@@ -1859,8 +1859,8 @@
               "label": "عدد الأعمدة (سطح المكتب)",
               "label_en": "Columns (desktop)",
               "note": {
-                "ar": "من 2 إلى 5، و4 في البداية. و«عدد الكروت (موبايل)» يخص السلايدر على الشاشات المتوسطة كالأجهزة اللوحية، أما الجوال فيعرض بطاقة واحدة بعرض الشاشة.",
-                "en": "2 to 5, 4 by default. «عدد الكروت (موبايل)» (cards on mobile) sets the slider on mid-size screens such as tablets; phones show one card across the screen."
+                "ar": "من 2 إلى 5، و4 في البداية. وللسلايدر على الجوال «عدد الكروت (موبايل)»: «تلقائي» في البداية (كرت على الجوال العادي وكرتان على الأعرض منه)، أو 1 أو 2 على كل جوال، أو 3 على الشاشات الأعرض.",
+                "en": "2 to 5, 4 by default. For the slider on phones, «عدد الكروت (موبايل)» (cards on mobile): «تلقائي» (auto) by default — one card on a regular phone, two on wider ones — or 1 or 2 on every phone, or 3 on wider screens."
               }
             },
             {
@@ -3954,8 +3954,8 @@
             }
           ],
           "tip": {
-            "ar": "ألوان التدرّج الأساسية أصفر كهرماني ثم زيتوني؛ فإن كنت تستخدم ألوانك الخاصة فاختر ألوان الشريط منها، أو أطفئ «تدرّج لوني للشريط (وإلا لون واحد)» ليأخذ الشريط «لون التمييز».",
-            "en": "The gradient's built-in colours are amber, then olive; if you use your own colours, pick the band's colours from them, or turn the gradient off so the band takes your accent colour."
+            "ar": "إن تركت ألوان التدرّج فارغة يأخذ الشريط «لون التمييز» في متجرك ثم درجة أغمق منه، فيناسب ألوانك وحده؛ ويمكنك اختيار ألوان خاصة للشريط، أو إطفاء «تدرّج لوني للشريط (وإلا لون واحد)» ليأخذ الشريط «لون التمييز» وحده.",
+            "en": "Leave the gradient colours empty and the band takes your store's accent colour, then a deeper shade of it, so it matches your colours by itself; you can also pick the band's own colours, or turn the gradient off so the band takes your accent colour alone."
           }
         },
         {
@@ -4403,8 +4403,8 @@
               "label": "عدد الأعمدة على الجوال",
               "label_en": "Columns on phones",
               "note": {
-                "ar": "1 أو 2 في قوائم المنتجات، و2 في البداية. والجوال الأضيق من 480 بكسل يعرض بطاقة واحدة في الصف دائماً، ليتسع السعر والزر.",
-                "en": "1 or 2 on product lists, 2 by default. Phones narrower than 480 px always show one card per row, so the price and button have room."
+                "ar": "«تلقائي» في البداية: بطاقة واحدة في الصف على الجوال الصغير، وبطاقتان على الأكبر منه. اختر 1 أو 2 لتثبيت العدد على كل جوال.",
+                "en": "«تلقائي» (auto) by default: one card per row on a small phone, two on a larger one. Pick 1 or 2 to fix the count on every phone."
               }
             },
             {
@@ -4666,8 +4666,8 @@
               "label": "عدد الأعمدة على الجوال",
               "label_en": "Columns on phones",
               "note": {
-                "ar": "1 أو 2، و2 في البداية؛ والجوال الأضيق من 480 بكسل يعرض بطاقة واحدة في الصف دائماً.",
-                "en": "1 or 2, 2 by default; phones narrower than 480 px always show one card per row."
+                "ar": "«تلقائي» في البداية: بطاقة واحدة على الجوال الصغير وبطاقتان على الأكبر؛ و1 أو 2 يثبّت العدد على كل جوال.",
+                "en": "«تلقائي» (auto) by default: one card on a small phone, two on a larger one; 1 or 2 fixes the count on every phone."
               }
             },
             {
@@ -5060,8 +5060,8 @@
             }
           ],
           "tip": {
-            "ar": "إن تركت «نص النشرة» فارغاً يظهر نص جاهز يعد العميل بخصم 10% على أول طلب؛ إن لم يكن عندك هذا العرض فاكتب نصك بنفسك.",
-            "en": "If you leave the newsletter text empty, a ready-made line promising 10% off the first order shows; if you don't offer that, write your own."
+            "ar": "إن تركت «نص النشرة» فارغاً يظهر سطر عام يدعو العميل للاشتراك ليصله الجديد والعروض؛ وإن كان عندك خصم للمشتركين فاكتبه فيه.",
+            "en": "If you leave the newsletter text empty, a general line invites customers to subscribe for new arrivals and offers; if you give subscribers a discount, write it there."
           }
         },
         {
