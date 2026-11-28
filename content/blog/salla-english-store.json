@@ -1,0 +1,22 @@
+{
+ "slug": "salla-english-store",
+ "title": {
+  "ar": "النسخة الإنجليزية من متجر سلة: ما الذي يُترجم وما الذي تكتبه بنفسك؟",
+  "en": "Your Salla store in English: what is translated and what you write yourself"
+ },
+ "summary": {
+  "ar": "فعّلت الإنجليزية في متجرك فظهرت أجزاء بالعربي؟ الفرق بين بيانات المتجر ونصوص الثيم، وكيف تكمل النسخة الإنجليزية خطوة بخطوة.",
+  "en": "Turned on English in your store and some parts stayed in Arabic? The difference between store data and theme texts, and how to complete the English version step by step."
+ },
+ "cover": "/blog/salla-english-store/cover.webp",
+ "date": "2026-11-28",
+ "tags": [
+  "سلة",
+  "تعدد اللغات | Languages"
+ ],
+ "body": {
+  "ar": "كثير من التجار يفعّلون اللغة الإنجليزية في متجر سلة، ثم يفاجَؤون بعناوين وأزرار ما زالت بالعربية. السبب أن في المتجر نوعين من النصوص، ولكل نوع مكان يُكتب فيه.\n\n## النوع الأول: بيانات المتجر\n\nالمنتجات والتصنيفات والصفحات والقوائم تحمل كل منها نسخة عربية ونسخة إنجليزية. تكتب النسخة الإنجليزية في خانات الإنجليزية لكل منتج أو تصنيف أو صفحة من لوحة التحكم. وتظهر هذه النسخ للزائر حين تكون اللغة الإنجليزية مفعّلة في متجرك.\n\n## النوع الثاني: نصوص الثيم\n\nعناوين أقسام الصفحة الرئيسية، ونصوص الأزرار، والجمل التي تكتبها في إعدادات الثيم، ليست بيانات منتجات. هذه تُكتب في **محرر الثيم** نفسه: بدّل لغة المحرر إلى الإنجليزية، ثم اكتب النصوص الإنجليزية لكل قسم واحفظ.\n\n## خطوات مختصرة\n\n1. فعّل اللغة الإنجليزية في إعدادات متجرك.\n2. أكمل الأسماء والأوصاف الإنجليزية للمنتجات والتصنيفات والصفحات.\n3. افتح محرر الثيم، وبدّل لغته إلى الإنجليزية، واكتب نصوص الأقسام والأزرار.\n4. افتح متجرك بالإنجليزية على الجوال، ومرّ على كل صفحة.\n\n## ما الذي تنتبه له؟\n\n- الصور التي فيها كتابة عربية تحتاج نسخة إنجليزية إن كان القسم يسمح بصورة لكل لغة.\n- الأسعار والأرقام تبقى كما هي، فلا تكتبها داخل النصوص إن أمكن.\n- الثيم الجيد يقلب الاتجاه وحده: من اليمين لليسار في العربية، ومن اليسار لليمين في الإنجليزية.\n\n## الخلاصة\n\nبيانات المتجر تُترجم من لوحة التحكم، ونصوص الثيم تُكتب في محرر الثيم بعد تبديل لغته. ثيماتنا لسلة، مثل [FUSE](/theme/fuse-salla/) و[مارك](/theme/marc/)، مبنية بالعربية والإنجليزية من البداية، ولكل قسم شرح يوضّح أين تكتب نصوصه.",
+  "en": "Many merchants turn on English in their Salla store and are surprised to find headings and buttons still in Arabic. The reason: a store holds two kinds of text, and each is written in its own place.\n\n## Kind one: store data\n\nProducts, categories, pages and menus each carry an Arabic and an English version. You write the English version in the English fields of each product, category or page in the dashboard. These versions show to visitors when English is switched on in your store.\n\n## Kind two: theme texts\n\nThe headings of the home page sections, button texts and the lines you type in the theme settings are not product data. These are written in the **theme editor** itself: switch the editor's language to English, then type the English texts for each section and save.\n\n## Short steps\n\n1. Turn on English in your store settings.\n2. Complete the English names and descriptions of products, categories and pages.\n3. Open the theme editor, switch its language to English, and type the section and button texts.\n4. Open your store in English on a phone and go through every page.\n\n## What to watch for\n\n- Pictures with Arabic writing need an English version where the section allows a picture per language.\n- Prices and numbers stay as they are, so avoid writing them inside texts where you can.\n- A good theme flips direction by itself: right to left in Arabic, left to right in English.\n\n## In short\n\nStore data is translated in the dashboard; theme texts are written in the theme editor after switching its language. Our Salla themes, such as [FUSE](/theme/fuse-salla/) and [Marc](/theme/marc/), are built in Arabic and English from the start, and every section's guide shows where its texts are written."
+ },
+ "published": true
+}

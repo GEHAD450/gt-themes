@@ -1,0 +1,22 @@
+{
+ "slug": "fast-store-on-phones",
+ "title": {
+  "ar": "كيف تجعل متجرك سريعاً على الجوال؟",
+  "en": "How to make your store fast on phones"
+ },
+ "summary": {
+  "ar": "أغلب زوار متجرك يأتون من الجوال، والمتجر البطيء يخسرهم قبل أن يروا منتجاتك. خطوات عملية تسرّع متجرك دون مبرمج.",
+  "en": "Most of your visitors come from phones, and a slow store loses them before they see your products. Practical steps to speed up your store without a developer."
+ },
+ "cover": "/blog/fast-store-on-phones/cover.webp",
+ "date": "2026-11-28",
+ "tags": [
+  "سرعة المتجر | Store speed",
+  "الجوال | Mobile"
+ ],
+ "body": {
+  "ar": "الزائر على الجوال لا ينتظر طويلاً. كل ثانية إضافية في تحميل الصفحة الأولى تعني زواراً يغادرون. الخبر الجيد أن أغلب أسباب البطء بيدك أنت لا بيد المبرمج.\n\n## 1. قِس قبل أن تغيّر\n\nافتح أداة Google PageSpeed Insights، والصق رابط متجرك، واقرأ نتيجة الجوال. أعد القياس بعد كل تعديل لتعرف ما الذي أفاد فعلاً.\n\n## 2. الصور أولاً\n\nالصور الكبيرة أكثر ما يبطئ المتاجر. قصّ كل صورة على شكل مكانها قبل رفعها، ولا ترفع صورة بآلاف البكسلات لمكان صغير. تعرّف على المقاسات المناسبة في [دليل مقاسات الصور](/blog/salla-image-sizes/).\n\n## 3. الفيديو بالرابط\n\nلا تضع فيديوهات ثقيلة في أعلى الصفحة الرئيسية. ارفع الفيديو على يوتيوب واستخدم رابطه، واجعل له صورة غلاف تظهر قبل تشغيله. اقرأ المزيد في [مقال فيديو الخلفية](/blog/store-video-background/).\n\n## 4. أقسام أقل وأوضح\n\nكل قسم في الصفحة الرئيسية يحمّل صوراً ومنتجات. عشرة أقسام مركّزة أفضل من عشرين قسماً متشابهاً. احذف أو أخفِ ما لا يضيف شيئاً.\n\n## 5. تطبيقات بحساب\n\nكل تطبيق تضيفه قد يضيف ملفات تُحمَّل في كل صفحة. راجع التطبيقات المثبتة، واحذف ما لا تستخدمه.\n\n## 6. ثيم مبني للسرعة\n\nالثيم هو الأساس: ثيم يحمّل الصور عند الحاجة، ويؤجل ما لا يظهر في الشاشة الأولى، يمنحك بداية سريعة مهما زادت منتجاتك.\n\n## الخلاصة\n\nابدأ بالصور، ثم الفيديو، ثم عدد الأقسام والتطبيقات، وقِس بعد كل خطوة. وإن أردت ثيماً بُني للجوال أولاً، تصفّح [ثيماتنا لسلة وزد](/#themes).",
+  "en": "A visitor on a phone does not wait long. Every extra second before the first page loads means visitors leaving. The good news: most causes of a slow store are in your hands, not a developer's.\n\n## 1. Measure before you change\n\nOpen Google PageSpeed Insights, paste your store's link and read the mobile result. Measure again after every change to know what really helped.\n\n## 2. Pictures first\n\nLarge pictures slow stores down more than anything else. Crop each picture to the shape of its place before uploading, and never upload thousands of pixels for a small spot. Find the right sizes in our [guide to picture sizes](/blog/salla-image-sizes/).\n\n## 3. Films by link\n\nDon't put heavy videos at the top of the home page. Upload the film to YouTube, use its link, and give it a cover picture that shows before it plays. Read more in our [article on background videos](/blog/store-video-background/).\n\n## 4. Fewer, clearer sections\n\nEvery home page section loads pictures and products. Ten focused sections beat twenty similar ones. Remove or hide what adds nothing.\n\n## 5. Apps with care\n\nEvery app you add may load files on every page. Review your installed apps and remove the ones you don't use.\n\n## 6. A theme built for speed\n\nThe theme is the foundation: one that loads pictures when they are needed and delays what is not on the first screen gives you a fast start however many products you add.\n\n## In short\n\nStart with pictures, then films, then the number of sections and apps, and measure after each step. If you'd like a theme built mobile first, browse [our Salla and Zid themes](/#themes)."
+ },
+ "published": true
+}
