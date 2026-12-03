@@ -2,16 +2,16 @@
   "slug": "fuse-salla",
   "platform": "salla",
   "name": {
-    "ar": "FUSE",
-    "en": "FUSE"
+    "ar": "FUSES",
+    "en": "FUSES"
   },
   "tagline": {
     "ar": "ثيم تقني لمتاجر الإلكترونيات والصوت والمنتجات الرقمية: مقارنة، باقة، ومساعد اختيار.",
     "en": "A tech theme for electronics, audio and digital-product stores: compare, bundle, finder."
   },
   "summary": {
-    "ar": "FUSE ثيم تقني بطابع ميداني لمتاجر الإلكترونيات والصوت والألعاب والمنتجات الرقمية. خلفية داكنة بزوايا مقطوعة ووسوم تقنية، بألوان تغيّرها كما تريد. يضم أقساماً تساعد الزائر على الاختيار: مقارنة الأجهزة، واكمل عدّتك، ومساعد اختيار الجهاز، مع هيرو بأربعة أشكال وبطاقة منتج وصفحة منتج مصممتين بعناية.",
-    "en": "FUSE is a tech theme with a field-gear character for electronics, audio, gaming and digital-product stores. A dark ground, cut corners and technical tags, in colours you change as you like. It brings sections that help the visitor choose — Compare Devices, Build Your Setup and Device Finder — with a hero in four layouts and a carefully detailed product card and product page."
+    "ar": "FUSES ثيم تقني بطابع ميداني لمتاجر الإلكترونيات والصوت والألعاب والمنتجات الرقمية. خلفية داكنة بزوايا مقطوعة ووسوم تقنية، بألوان تغيّرها كما تريد. يضم أقساماً تساعد الزائر على الاختيار: مقارنة الأجهزة، وأكمل عدّتك، ومساعد اختيار الجهاز، مع هيرو بأربعة أشكال وبطاقة منتج وصفحة منتج مصممتين بعناية.",
+    "en": "FUSES is a tech theme with a field-gear character for electronics, audio, gaming and digital-product stores. A dark ground, cut corners and technical tags, in colours you change as you like. It brings sections that help the visitor choose — Compare Devices, Build Your Setup and Device Finder — with a hero in four layouts and a carefully detailed product card and product page."
   },
   "cover": "/docs/fuse-salla/cover.webp",
   "demos": [
@@ -35,8 +35,8 @@
       "url": "",
       "image": "/docs/fuse-salla/look-gear.webp",
       "note": {
-        "ar": "ألوان FUSE الأصلية، زيتوني وليموني: ‎#14160E · ‎#A4B84A — المعاينة الحيّة بعد اعتماد الثيم في سلة",
-        "en": "FUSE's own colours, olive and lime: #14160E · #A4B84A — live preview once Salla approves the theme"
+        "ar": "ألوان FUSES الأصلية، زيتوني وليموني: ‎#14160E · ‎#A4B84A — المعاينة الحيّة بعد اعتماد الثيم في سلة",
+        "en": "FUSES' own colours, olive and lime: #14160E · #A4B84A — live preview once Salla approves the theme"
       }
     },
     {
@@ -54,20 +54,20 @@
   ],
   "highlights": [
     {
-      "ar": "20 قسماً خاصاً بـ FUSE للصفحة الرئيسية، إلى جانب أقسام سلة الكلاسيكية.",
-      "en": "20 FUSE home blocks, alongside Salla's classic blocks."
+      "ar": "20 قسماً خاصاً بـ FUSES للصفحة الرئيسية، إلى جانب أقسام سلة الكلاسيكية.",
+      "en": "20 FUSES home blocks, alongside Salla's classic blocks."
     },
     {
       "ar": "هيرو بأربعة أشكال: سبوتلايت تكتيكي، وشريط سينمائي مستمر، وأكورديون صور، وسلايدشو.",
       "en": "A hero in four layouts: tactical spotlight, continuous cinema strip, picture accordion and slideshow."
     },
     {
-      "ar": "أقسام تساعد الزائر على الاختيار: «مقارنة الأجهزة» و«اكمل عدّتك (باقة)» و«مساعد اختيار الجهاز».",
+      "ar": "أقسام تساعد الزائر على الاختيار: «مقارنة الأجهزة» و«أكمل عدّتك (باقة)» و«مساعد اختيار الجهاز».",
       "en": "Blocks that help the visitor choose: Compare Devices, Build Your Setup and Device Finder."
     },
     {
-      "ar": "ألوان FUSE الأصلية أو ألوانك الخاصة بمفتاح واحد، وخط عربي وخط لاتيني لكل من العناوين والنص.",
-      "en": "FUSE's own colours or yours with one switch, and an Arabic and a Latin font for headings and text."
+      "ar": "ألوان FUSES الأصلية أو ألوانك الخاصة بمفتاح واحد، وخط عربي وخط لاتيني لكل من العناوين والنص.",
+      "en": "FUSES' own colours or yours with one switch, and an Arabic and a Latin font for headings and text."
     },
     {
       "ar": "بطاقة منتج غنية: صورة ثانية وألوان عند المرور، وشارات للخصم ونفاد الكمية، وعدّاد للعروض.",
@@ -82,8 +82,8 @@
       "en": "A see-through header over the hero, a mega menu with picture cards and a search drawer with popular terms and quick links."
     },
     {
-      "ar": "فيديو بالرابط (يوتيوب أو MP4) في الهيرو وبانر القصّة وميديا + منتجات وبانر العد التنازلي وقسم يوتيوب والنافذة المنبثقة.",
-      "en": "Films by link (YouTube or MP4) in the hero, Story Banner, Media + Products, Countdown Banner, the YouTube block and the pop-up."
+      "ar": "فيديو بالرابط (يوتيوب أو MP4) في الهيرو وبانر القصّة وميديا + منتجات وقسم يوتيوب والنافذة المنبثقة، وملف MP4 في بانر العد التنازلي.",
+      "en": "Films by link (YouTube or MP4) in the hero, Story Banner, Media + Products, the YouTube block and the pop-up, and an MP4 file in the Countdown Banner."
     },
     {
       "ar": "نافذة عروض منبثقة، وشاشة تحميل، وزر واتساب وزر للعودة إلى الأعلى.",
@@ -110,8 +110,8 @@
           },
           "image": "/docs/fuse-salla/logo.webp",
           "text": {
-            "ar": "في FUSE خانات شعار مستقلة للعربية وللإنجليزية، ولسطح المكتب وللجوال. الخانة الفارغة تأخذ شعار اللغة الأخرى أو شعار سطح المكتب، وإن تركتها كلها فارغة يظهر شعار متجرك المسجّل في سلة، أو اسم المتجر إن لم يكن له شعار. ونسخة الجوال من الشعار تظهر أيضاً أعلى درج القائمة، أما الفوتر فله علامته الخاصة في «علامة الفوتر».",
-            "en": "FUSE has separate logo fields for Arabic and English, and for desktop and phones. An empty field takes the other language's logo or the desktop one; leave them all empty and your store logo from Salla is used, or the store's name if it has no logo. The phone version also sits at the top of the menu drawer, while the footer has its own mark under «علامة الفوتر»."
+            "ar": "في FUSES خانات شعار مستقلة للعربية وللإنجليزية، ولسطح المكتب وللجوال. الخانة الفارغة تأخذ شعار اللغة الأخرى أو شعار سطح المكتب، وإن تركتها كلها فارغة يظهر شعار متجرك المسجّل في سلة، أو اسم المتجر إن لم يكن له شعار. ونسخة الجوال من الشعار تظهر أيضاً أعلى درج القائمة، أما الفوتر فله علامته الخاصة في «علامة الفوتر».",
+            "en": "FUSES has separate logo fields for Arabic and English, and for desktop and phones. An empty field takes the other language's logo or the desktop one; leave them all empty and your store logo from Salla is used, or the store's name if it has no logo. The phone version also sits at the top of the menu drawer, while the footer has its own mark under «علامة الفوتر»."
           },
           "steps": {
             "ar": [
@@ -190,32 +190,32 @@
           },
           "image": "/docs/fuse-salla/colours-fonts.webp",
           "text": {
-            "ar": "يأتي FUSE بألوانه الخاصة، زيتوني داكن (#14160E) وأخضر ليموني (#A4B84A)، مع خطوطه وزواياه المشطوفة. ألوان الخلفية والنص والتمييز والأزرار لا تظهر في المحرر ولا تعمل إلا بعد تفعيل «استخدم ألواني الخاصة (بدل ألوان FUSE)»، والخطوط والأشكال كذلك مع «استخدم خطوطي وأشكالي الخاصة (بدل شكل FUSE)». في الصورة ثلاثة متاجر تجريبية: في الوسط ألوان FUSE والمفتاح مطفأ، وعلى اليمين متجر بألوانه الخاصة: كحلي (#0B1220) وأزرق سماوي (#4CC2FF)، وعلى اليسار متجر آخر بألوانه: فحمي (#121315) وكهرماني (#F5A524).",
-            "en": "FUSE comes in its own colours, dark olive (#14160E) and lime (#A4B84A), with its own fonts and cut corners. The background, text, accent and button colours only appear in the editor, and only take effect, once «استخدم ألواني الخاصة (بدل ألوان FUSE)» is on; fonts and shapes work the same way with «استخدم خطوطي وأشكالي الخاصة (بدل شكل FUSE)». The picture shows three demo stores: FUSE's own colours with the switch off in the middle, a store in its own navy (#0B1220) and sky blue (#4CC2FF) on the right, and another in its own charcoal (#121315) and amber (#F5A524) on the left."
+            "ar": "يأتي FUSES بألوانه الخاصة، زيتوني داكن (#14160E) وأخضر ليموني (#A4B84A)، مع خطوطه وزواياه المشطوفة. ألوان الخلفية والنص والتمييز والأزرار لا تظهر في المحرر ولا تعمل إلا بعد تفعيل «استخدم ألواني الخاصة (بدل ألوان FUSES)»، والخطوط والأشكال كذلك مع «استخدم خطوطي وأشكالي الخاصة (بدل شكل FUSES)». في الصورة ثلاثة متاجر تجريبية: في الوسط ألوان FUSES والمفتاح مطفأ، وعلى اليمين متجر بألوانه الخاصة: كحلي (#0B1220) وأزرق سماوي (#4CC2FF)، وعلى اليسار متجر آخر بألوانه: فحمي (#121315) وكهرماني (#F5A524).",
+            "en": "FUSES comes in its own colours, dark olive (#14160E) and lime (#A4B84A), with its own fonts and cut corners. The background, text, accent and button colours only appear in the editor, and only take effect, once «استخدم ألواني الخاصة (بدل ألوان FUSES)» is on; fonts and shapes work the same way with «استخدم خطوطي وأشكالي الخاصة (بدل شكل FUSES)». The picture shows three demo stores: FUSES' own colours with the switch off in the middle, a store in its own navy (#0B1220) and sky blue (#4CC2FF) on the right, and another in its own charcoal (#121315) and amber (#F5A524) on the left."
           },
           "steps": {
             "ar": [
               "في محرر الثيم افتح «الإعدادات العامة للثيم».",
-              "في مجموعة «الألوان» فعّل «استخدم ألواني الخاصة (بدل ألوان FUSE)»، ثم غيّر ما تريد من الألوان، ولوني الزر في مجموعة «الأزرار».",
-              "في مجموعة «الخطوط» فعّل «استخدم خطوطي وأشكالي الخاصة (بدل شكل FUSE)»، ثم اختر الخطوط والأشكال.",
+              "في مجموعة «الألوان» فعّل «استخدم ألواني الخاصة (بدل ألوان FUSES)»، ثم غيّر ما تريد من الألوان، ولوني الزر في مجموعة «الأزرار».",
+              "في مجموعة «الخطوط» فعّل «استخدم خطوطي وأشكالي الخاصة (بدل شكل FUSES)»، ثم اختر الخطوط والأشكال.",
               "اضبط «عرض الصفحة» في مجموعة «التخطيط»، و«شكل الأرقام» في مجموعة «عام».",
               "احفظ وراجع المتجر على الكمبيوتر والجوال."
             ],
             "en": [
               "In the theme editor, open the general settings («الإعدادات العامة للثيم»).",
-              "In «الألوان», switch on «استخدم ألواني الخاصة (بدل ألوان FUSE)», change the colours you want, and set the two button colours in «الأزرار».",
-              "In «الخطوط», switch on «استخدم خطوطي وأشكالي الخاصة (بدل شكل FUSE)», then choose your fonts and shapes.",
+              "In «الألوان», switch on «استخدم ألواني الخاصة (بدل ألوان FUSES)», change the colours you want, and set the two button colours in «الأزرار».",
+              "In «الخطوط», switch on «استخدم خطوطي وأشكالي الخاصة (بدل شكل FUSES)», then choose your fonts and shapes.",
               "Set the page width under «التخطيط», and the number style under «عام».",
               "Save and check the store on desktop and on a phone."
             ]
           },
           "settings": [
             {
-              "label": "استخدم ألواني الخاصة (بدل ألوان FUSE)",
-              "label_en": "Use my own colours (instead of FUSE's)",
+              "label": "استخدم ألواني الخاصة (بدل ألوان FUSES)",
+              "label_en": "Use my own colours (instead of FUSES')",
               "note": {
-                "ar": "مطفأ في البداية. بعد تفعيله تظهر «لون الخلفية» و«لون النص» و«لون التمييز» و«النص فوق لون التمييز» و«الخلفية الثانوية (الأشرطة والأقسام المميّزة)» و«النص على الخلفية الثانوية»، وتبدأ بألوان FUSE نفسها.",
-                "en": "Off by default. Once on, the background, text, accent, text-on-accent, secondary background (bands and highlighted blocks) and text-on-secondary colours appear, starting from FUSE's own."
+                "ar": "مطفأ في البداية. بعد تفعيله تظهر «لون الخلفية» و«لون النص» و«لون التمييز» و«النص فوق لون التمييز» و«الخلفية الثانوية (الأشرطة والأقسام المميّزة)» و«النص على الخلفية الثانوية»، وتبدأ بألوان FUSES نفسها.",
+                "en": "Off by default. Once on, the background, text, accent, text-on-accent, secondary background (bands and highlighted blocks) and text-on-secondary colours appear, starting from FUSES' own."
               }
             },
             {
@@ -230,13 +230,13 @@
               "label": "تأثير المرور على الزر",
               "label_en": "Button hover effect",
               "note": {
-                "ar": "«لمعة» أو «بدون»، ويعمل حتى مع ألوان FUSE.",
-                "en": "Shine or none; it works with FUSE's own colours too."
+                "ar": "«لمعة» أو «بدون»، ويعمل حتى مع ألوان FUSES.",
+                "en": "Shine or none; it works with FUSES' own colours too."
               }
             },
             {
-              "label": "استخدم خطوطي وأشكالي الخاصة (بدل شكل FUSE)",
-              "label_en": "Use my own fonts and shapes (instead of FUSE's look)",
+              "label": "استخدم خطوطي وأشكالي الخاصة (بدل شكل FUSES)",
+              "label_en": "Use my own fonts and shapes (instead of FUSES' look)",
               "note": {
                 "ar": "مطفأ في البداية. بعد تفعيله تظهر خانات الخطوط و«نمط العناوين» و«نقش الخلفية» و«شكل الزوايا»، و«استدارة الزوايا» في مجموعة «التخطيط».",
                 "en": "Off by default. Once on, the font, heading style, background pattern and corner shape choices appear, and the corner radius in the layout group."
@@ -254,16 +254,16 @@
               "label": "نمط العناوين",
               "label_en": "Heading style",
               "note": {
-                "ar": "«تكتيكي (شكل FUSE)» أو «عريض بشريط لوني» أو «بسيط بخط النص».",
-                "en": "Tactical (FUSE's own), bold with a colour bar, or simple in the body font."
+                "ar": "«تكتيكي (شكل FUSES)» أو «عريض بشريط لوني» أو «بسيط بخط النص».",
+                "en": "Tactical (FUSES' own), bold with a colour bar, or simple in the body font."
               }
             },
             {
               "label": "شكل الزوايا",
               "label_en": "Corner shape",
               "note": {
-                "ar": "«مشطوفة (شكل FUSE)»: زوايا مقصوصة · «دائرية»: تتبع «استدارة الزوايا» · «مدبّبة (أقواس)»: أقواس أعلى الصور والبطاقات.",
-                "en": "Chamfered (FUSE's own) cuts the corners · rounded follows the corner radius · pointed puts arches on top of pictures and cards."
+                "ar": "«مشطوفة (شكل FUSES)»: زوايا مقصوصة · «دائرية»: تتبع «استدارة الزوايا» · «مدبّبة (أقواس)»: أقواس أعلى الصور والبطاقات.",
+                "en": "Chamfered (FUSES' own) cuts the corners · rounded follows the corner radius · pointed puts arches on top of pictures and cards."
               }
             },
             {
@@ -1064,7 +1064,7 @@
               "label": "شكل الهيرو",
               "label_en": "Hero layout",
               "note": {
-                "ar": "أربعة أشكال: «سبوتلايت تكتيكي (Fuse)» وهو الشكل الذي يبدأ به القسم عند إضافته، و«شريط سينمائي مستمر»، و«أكورديون صور»، و«سلايدشو».",
+                "ar": "أربعة أشكال: «سبوتلايت تكتيكي (FUSES)» وهو الشكل الذي يبدأ به القسم عند إضافته، و«شريط سينمائي مستمر»، و«أكورديون صور»، و«سلايدشو».",
                 "en": "Four layouts: the tactical spotlight, which a new block starts with, the continuous cinema strip, the picture accordion and the slideshow."
               }
             },
@@ -1141,7 +1141,7 @@
         {
           "id": "hero-command",
           "title": {
-            "ar": "الهيرو الرئيسي — سبوتلايت تكتيكي (Fuse)",
+            "ar": "الهيرو الرئيسي — سبوتلايت تكتيكي (FUSES)",
             "en": "Hero — tactical spotlight"
           },
           "image": "/docs/fuse-salla/hero-command.webp",
@@ -1181,19 +1181,19 @@
             }
           ],
           "text": {
-            "ar": "«سبوتلايت تكتيكي (Fuse)» هو الشكل الذي يبدأ به القسم عند إضافته: صورة أو فيديو بعرض الشاشة، فوقه سطر علوي بين قوسين وعنوان ووصف ورقائق مواصفات وزرّان. وتمنحه أقواس في الأركان وخطوط أفقية خفيفة طابعاً تقنياً. تتبدل الشرائح بالتلاشي، ويتنقل الزائر بينها بالأسهم والنقاط أو بالسحب.",
+            "ar": "«سبوتلايت تكتيكي (FUSES)» هو الشكل الذي يبدأ به القسم عند إضافته: صورة أو فيديو بعرض الشاشة، فوقه سطر علوي بين قوسين وعنوان ووصف ورقائق مواصفات وزرّان. وتمنحه أقواس في الأركان وخطوط أفقية خفيفة طابعاً تقنياً. تتبدل الشرائح بالتلاشي، ويتنقل الزائر بينها بالأسهم والنقاط أو بالسحب.",
             "en": "The tactical spotlight is the layout a new Hero block starts with: a full-width picture or film with an eyebrow in brackets, a heading, a description, spec chips and two buttons over it. Corner brackets and fine horizontal lines give it a technical feel. Slides cross-fade, and visitors move between them with the arrows, the dots or a swipe."
           },
           "steps": {
             "ar": [
-              "في محرر الثيم أضف قسم «الهيرو الرئيسي» إلى الصفحة الرئيسية؛ يبدأ القسم على «سبوتلايت تكتيكي (Fuse)» في «شكل الهيرو».",
+              "في محرر الثيم أضف قسم «الهيرو الرئيسي» إلى الصفحة الرئيسية؛ يبدأ القسم على «سبوتلايت تكتيكي (FUSES)» في «شكل الهيرو».",
               "أضف شرائحك في «الشرائح / اللوحات»: «الصورة (سطح المكتب)» و«سطر علوي» و«العنوان» و«الوصف» و«نص الزر» و«الرابط».",
               "أضف «رقائق مواصفات (سبوتلايت)»: عبارة قصيرة في «النص» لكل رقاقة.",
               "اكتب «نص الزر الثانوي (سبوتلايت)» واختر «رابط الزر الثانوي».",
               "اضبط «تشغيل تلقائي» و«مدة الشريحة (ث)»، ثم احفظ."
             ],
             "en": [
-              "In the theme editor, add the «الهيرو الرئيسي» (Hero) block to the home page; it starts on «سبوتلايت تكتيكي (Fuse)» in «شكل الهيرو».",
+              "In the theme editor, add the «الهيرو الرئيسي» (Hero) block to the home page; it starts on «سبوتلايت تكتيكي (FUSES)» in «شكل الهيرو».",
               "Add your slides in «الشرائح / اللوحات»: the desktop picture, eyebrow, heading, description, button text and link.",
               "Add the spec chips in «رقائق مواصفات (سبوتلايت)», one short phrase per chip.",
               "Write the second button's text in «نص الزر الثانوي (سبوتلايت)» and pick «رابط الزر الثانوي».",
@@ -1803,8 +1803,8 @@
             }
           ],
           "text": {
-            "ar": "صف أو شبكة من منتجات متجرك ببطاقة FUSE، من مصدر تختاره: الأحدث، أو المخفّضة، أو الأكثر مبيعاً، أو الأعلى تقييماً، أو تصنيف محدد، أو منتجات تختارها بنفسك. فوقها عنوان القسم ورابط لعرض الكل، ولا يظهر القسم إذا لم يجد منتجات في مصدره.",
-            "en": "A row or grid of your store's products in the FUSE card, from a source you choose: newest, discounted, best-selling, top-rated, one category, or products you pick yourself. A heading and a 'view all' link sit above them, and the block stays hidden when its source has no products."
+            "ar": "صف أو شبكة من منتجات متجرك ببطاقة FUSES، من مصدر تختاره: الأحدث، أو المخفّضة، أو الأكثر مبيعاً، أو الأعلى تقييماً، أو تصنيف محدد، أو منتجات تختارها بنفسك. فوقها عنوان القسم ورابط لعرض الكل، ولا يظهر القسم إذا لم يجد منتجات في مصدره.",
+            "en": "A row or grid of your store's products in the FUSES card, from a source you choose: newest, discounted, best-selling, top-rated, one category, or products you pick yourself. A heading and a 'view all' link sit above them, and the block stays hidden when its source has no products."
           },
           "steps": {
             "ar": [
@@ -2303,7 +2303,7 @@
         {
           "id": "bundle-builder",
           "title": {
-            "ar": "اكمل عدّتك (باقة)",
+            "ar": "أكمل عدّتك (باقة)",
             "en": "Build your setup"
           },
           "image": "/docs/fuse-salla/bundle-builder.webp",
@@ -2348,14 +2348,14 @@
           },
           "steps": {
             "ar": [
-              "أضف قسم «اكمل عدّتك (باقة)»، واكتب «سطر علوي» و«العنوان» و«الوصف».",
+              "أضف قسم «أكمل عدّتك (باقة)»، واكتب «سطر علوي» و«العنوان» و«الوصف».",
               "اختر المنتج في «الجهاز الأساسي (منتج)»، واكتب «وصف الجهاز الأساسي» إن أردت.",
               "في «الإضافات» أضف حتى ثماني إضافات، واختر لكل منها «المنتج» واكتب «ملاحظة صغيرة».",
               "فعّل «مُحدّد افتراضيًا» للإضافات التي تريدها محدّدة عند فتح الصفحة.",
               "اكتب «نص زر الإضافة للسلة»، واختر «الرابط البديل» إن أردت رابطاً تحت الزر، ثم احفظ."
             ],
             "en": [
-              "Add the Build Your Setup block («اكمل عدّتك (باقة)») and write its eyebrow, heading and description.",
+              "Add the Build Your Setup block («أكمل عدّتك (باقة)») and write its eyebrow, heading and description.",
               "Pick the product in «الجهاز الأساسي (منتج)» (base device), and write a short description for it if you like.",
               "In «الإضافات» (add-ons), add up to eight; pick each one's product and write a small note.",
               "Switch on «مُحدّد افتراضيًا» (selected by default) for the add-ons that should be ticked when the page opens.",
@@ -2945,8 +2945,8 @@
               "label": "حافة مقوّسة",
               "label_en": "Arched edge",
               "note": {
-                "ar": "قوس مدبّب أعلى الصورة، يظهر فقط حين تفعّل «استخدم خطوطي وأشكالي الخاصة (بدل شكل FUSE)» وتختار «مدبّبة (أقواس)» من «شكل الزوايا». مع شكل FUSE الأصلي لا يتغير شيء.",
-                "en": "A pointed arch at the top of the picture. It only shows when you switch on your own fonts and shapes and choose the pointed corner shape; with FUSE's own shape nothing changes."
+                "ar": "قوس مدبّب أعلى الصورة، يظهر فقط حين تفعّل «استخدم خطوطي وأشكالي الخاصة (بدل شكل FUSES)» وتختار «مدبّبة (أقواس)» من «شكل الزوايا». مع شكل FUSES الأصلي لا يتغير شيء.",
+                "en": "A pointed arch at the top of the picture. It only shows when you switch on your own fonts and shapes and choose the pointed corner shape; with FUSES' own shape nothing changes."
               }
             },
             {
@@ -3076,8 +3076,8 @@
               "label": "إظهار أرقام البلاطات",
               "label_en": "Show tile numbers",
               "note": {
-                "ar": "رقم مفرّغ كبير في زاوية بطاقات الأيقونة والرقم، بحسب ترتيب البطاقة في القائمة؛ مفعّل في البداية.",
-                "en": "A large outlined number in the corner of icon and number tiles, by the tile's place in the list; on by default."
+                "ar": "رقم مفرّغ كبير في زاوية بطاقات الأيقونة والرقم. تُرقَّم البطاقات بترتيب ظهورها على الشاشة (01، 02، 03…) لا بترتيبها في القائمة؛ مفعّل في البداية.",
+                "en": "A large outlined number in the corner of icon and number tiles. Tiles are numbered in the order they appear on screen (01, 02, 03…), not by their place in the list; on by default."
               }
             },
             {
@@ -3484,7 +3484,7 @@
         {
           "id": "youtube",
           "title": {
-            "ar": "فيديو يوتيوب (ستايل FUSE)",
+            "ar": "فيديو يوتيوب (ستايل FUSES)",
             "en": "YouTube video"
           },
           "image": "/docs/fuse-salla/youtube.webp",
@@ -3513,14 +3513,14 @@
           },
           "steps": {
             "ar": [
-              "في محرر الثيم أضف قسم «فيديو يوتيوب (ستايل FUSE)».",
+              "في محرر الثيم أضف قسم «فيديو يوتيوب (ستايل FUSES)».",
               "اكتب «العنوان الرئيسي»، و«سطر علوي» و«وصف» إن أردت.",
               "الصق رابط الفيديو كما هو من يوتيوب في «رابط الفيديو على يوتيوب».",
               "ارفع «صورة الغلاف» واكتب «عنوان الفيديو (لقارئات الشاشة)».",
               "اختر «عرض الفيديو» و«أبعاد الفيديو»، ثم احفظ."
             ],
             "en": [
-              "In the theme editor, add the YouTube video (FUSE style) block («فيديو يوتيوب (ستايل FUSE)»).",
+              "In the theme editor, add the YouTube video (FUSES style) block («فيديو يوتيوب (ستايل FUSES)»).",
               "Write the main heading, plus an eyebrow and a description if you like.",
               "Paste the video's link, exactly as YouTube gives it, into «رابط الفيديو على يوتيوب».",
               "Upload a cover picture and write a video title for screen readers.",
@@ -3609,7 +3609,7 @@
         {
           "id": "blog-posts",
           "title": {
-            "ar": "المدونة (ستايل FUSE)",
+            "ar": "المدونة (ستايل FUSES)",
             "en": "Blog"
           },
           "image": "/docs/fuse-salla/blog-posts.webp",
@@ -3649,19 +3649,19 @@
             }
           ],
           "text": {
-            "ar": "مقالات تختارها من مدونة متجرك، في بطاقات FUSE نفسها التي تظهر في صفحة المدونة: صورة المقالة وعنوانها ونبذة منها ووسومها وتاريخها وكاتبها. تعرضها في سلايدر يتنقّل فيه الزائر بالأسهم أو بالسحب، أو في شبكة، وفي رأس القسم رابط إلى صفحة المدونة. ولا يظهر القسم قبل أن تختار مقالة واحدة على الأقل.",
-            "en": "Articles you pick from your store's blog, in the same FUSE cards as the blog page: each shows its picture, title, a short summary, tags, date and author. Show them in a slider that visitors move with the arrows or by dragging, or in a grid, with a link to the blog page in the block's header. The block stays hidden until you pick at least one article."
+            "ar": "مقالات تختارها من مدونة متجرك، في بطاقات FUSES نفسها التي تظهر في صفحة المدونة: صورة المقالة وعنوانها ونبذة منها ووسومها وتاريخها وكاتبها. تعرضها في سلايدر يتنقّل فيه الزائر بالأسهم أو بالسحب، أو في شبكة، وفي رأس القسم رابط إلى صفحة المدونة. ولا يظهر القسم قبل أن تختار مقالة واحدة على الأقل.",
+            "en": "Articles you pick from your store's blog, in the same FUSES cards as the blog page: each shows its picture, title, a short summary, tags, date and author. Show them in a slider that visitors move with the arrows or by dragging, or in a grid, with a link to the blog page in the block's header. The block stays hidden until you pick at least one article."
           },
           "steps": {
             "ar": [
               "ثبّت تطبيق المدونة من متجر تطبيقات سلة، وانشر فيه مقالاتك بصورها.",
-              "في محرر الثيم أضف قسم «المدونة (ستايل FUSE)».",
+              "في محرر الثيم أضف قسم «المدونة (ستايل FUSES)».",
               "اختر المقالات من «مقالات المدونة»، واكتب «العنوان الرئيسي».",
               "اختر «طريقة العرض» و«عدد المقالات في الصف (سطح المكتب)»، ثم احفظ."
             ],
             "en": [
               "Install the blog app from Salla's app store, and publish your articles there with their pictures.",
-              "In the theme editor, add the Blog (FUSE style) block («المدونة (ستايل FUSE)»).",
+              "In the theme editor, add the Blog (FUSES style) block («المدونة (ستايل FUSES)»).",
               "Pick the articles in «مقالات المدونة» (blog articles), and write the main heading.",
               "Choose the layout and the number of articles per row on desktop, then save."
             ]
@@ -3966,8 +3966,8 @@
           },
           "image": "",
           "text": {
-            "ar": "تبقى أقسام سلة الأصلية متاحة في FUSE بجانب أقسامه الخاصة، بتصميمها المعتاد في سلة، أما المنتجات فيها فتظهر ببطاقة FUSE نفسها. وهي: صور متحركة (محسنة)، صور متحركة مع نصوص، روابط سريعة، منتجات مميزة، عرض خاص + منتجات، منتج مميز + منتجات، منتجات متحركة مع خلفية، صور مربعة (محسنة)، الماركات التجارية، آراء عملاء مخصصة، والمدونة.",
-            "en": "Salla's original home blocks stay available in FUSE next to its own, in their usual Salla design, while the products in them appear in the FUSE card: Enhances Animated Images, Animated Images with Text, Quick Links, Featured products, Special offer + products, Featured product + products, Animated products with a background, Enhanced square images, Brands, Custom testimonials and Blog."
+            "ar": "تبقى أقسام سلة الأصلية متاحة في FUSES بجانب أقسامه الخاصة، بتصميمها المعتاد في سلة، أما المنتجات فيها فتظهر ببطاقة FUSES نفسها. وهي: صور متحركة (محسنة)، صور متحركة مع نصوص، روابط سريعة، منتجات مميزة، عرض خاص + منتجات، منتج مميز + منتجات، منتجات متحركة مع خلفية، صور مربعة (محسنة)، الماركات التجارية، آراء عملاء مخصصة، والمدونة.",
+            "en": "Salla's original home blocks stay available in FUSES next to its own, in their usual Salla design, while the products in them appear in the FUSES card: Enhances Animated Images, Animated Images with Text, Quick Links, Featured products, Special offer + products, Featured product + products, Animated products with a background, Enhanced square images, Brands, Custom testimonials and Blog."
           },
           "steps": {
             "ar": [
@@ -4064,8 +4064,8 @@
             }
           ],
           "tip": {
-            "ar": "لتبقى الصفحة كلها بشكل FUSE استخدم أقسامه المقابلة: «المدونة (ستايل FUSE)» بدل «المدونة»، و«آراء العملاء» بدل «آراء عملاء مخصصة»، و«شركاؤنا / الماركات» بدل «الماركات التجارية».",
-            "en": "To keep the whole page in FUSE's look, use its own matching blocks: Blog (FUSE style) instead of Blog, Testimonials instead of Custom testimonials, and Partners / brands instead of Brands."
+            "ar": "لتبقى الصفحة كلها بشكل FUSES استخدم أقسامه المقابلة: «المدونة (ستايل FUSES)» بدل «المدونة»، و«آراء العملاء» بدل «آراء عملاء مخصصة»، و«شركاؤنا / الماركات» بدل «الماركات التجارية».",
+            "en": "To keep the whole page in FUSES' look, use its own matching blocks: Blog (FUSES style) instead of Blog, Testimonials instead of Custom testimonials, and Partners / brands instead of Brands."
           }
         }
       ]
@@ -4085,8 +4085,8 @@
           },
           "image": "",
           "text": {
-            "ar": "سلة لا ترفع ملفات الفيديو، فالفيديو في FUSE رابط تلصقه في خانة الفيديو: رابط يوتيوب، أو رابط مباشر يفتح ملف MP4 نفسه. فيديو الخلفية يعمل صامتاً ومتكرراً، والصورة تبقى ظاهرة حتى يبدأ، ولمن فعّل تقليل الحركة في جهازه تبقى الصورة وحدها. ورابط يوتيوب في الخلفية ينتظر أول حركة من الزائر، كالتمرير أو اللمس أو تحريك المؤشر. أما قسم «فيديو يوتيوب (ستايل FUSE)» و«النافذة المنبثقة» فلا يعمل الفيديو فيهما حتى يضغط الزائر زر التشغيل.",
-            "en": "Salla doesn't take video uploads, so a film in FUSE is a link you paste into a video field: a YouTube link, or a direct link that opens the MP4 file itself. Background films play muted on a loop, the picture stays in view until the film starts, and visitors who ask their device for reduced motion see the picture alone. A YouTube background film waits for the visitor's first scroll, touch or mouse move. In the YouTube video (FUSE style) block and the pop-up, nothing plays until the visitor presses play."
+            "ar": "سلة لا ترفع ملفات الفيديو، فالفيديو في FUSES رابط تلصقه في خانة الفيديو: رابط يوتيوب، أو رابط مباشر يفتح ملف MP4 نفسه. فيديو الخلفية يعمل صامتاً ومتكرراً، والصورة تبقى ظاهرة حتى يبدأ، ولمن فعّل تقليل الحركة في جهازه تبقى الصورة وحدها. ورابط يوتيوب في الخلفية ينتظر أول حركة من الزائر، كالتمرير أو اللمس أو تحريك المؤشر. أما قسم «فيديو يوتيوب (ستايل FUSES)» و«النافذة المنبثقة» فلا يعمل الفيديو فيهما حتى يضغط الزائر زر التشغيل.",
+            "en": "Salla doesn't take video uploads, so a film in FUSES is a link you paste into a video field: a YouTube link, or a direct link that opens the MP4 file itself. Background films play muted on a loop, the picture stays in view until the film starts, and visitors who ask their device for reduced motion see the picture alone. A YouTube background film waits for the visitor's first scroll, touch or mouse move. In the YouTube video (FUSES style) block and the pop-up, nothing plays until the visitor presses play."
           },
           "steps": {
             "ar": [
@@ -4107,7 +4107,7 @@
               "label": "فيديو الشريحة (بدل الصورة)",
               "label_en": "Slide video (instead of the picture)",
               "note": {
-                "ar": "«الهيرو الرئيسي» بشكل «سبوتلايت تكتيكي (Fuse)» أو «سلايدشو»، داخل كل شريحة. لا يعمل في «شريط سينمائي مستمر» ولا «أكورديون صور»، وفي «سلايدشو» لا تظهر شريحة بلا «الصورة (سطح المكتب)».",
+                "ar": "«الهيرو الرئيسي» بشكل «سبوتلايت تكتيكي (FUSES)» أو «سلايدشو»، داخل كل شريحة. لا يعمل في «شريط سينمائي مستمر» ولا «أكورديون صور»، وفي «سلايدشو» لا تظهر شريحة بلا «الصورة (سطح المكتب)».",
                 "en": "The hero, in the spotlight or slideshow layout, inside each slide. The cinema strip and accordion layouts don't play it, and in the slideshow a slide with no desktop picture doesn't show."
               }
             },
@@ -4139,8 +4139,8 @@
               "label": "رابط الفيديو على يوتيوب",
               "label_en": "YouTube video link",
               "note": {
-                "ar": "قسم «فيديو يوتيوب (ستايل FUSE)»: تظهر «صورة الغلاف» مع زر تشغيل، أو صورة الفيديو من يوتيوب إن تركتها فارغة، ولا يُحمَّل الفيديو حتى يضغط الزائر. ويقبل أيضاً رابطاً مباشراً لملف MP4 يعمل بمشغّل المتصفح.",
-                "en": "The YouTube video (FUSE style) block: its cover picture shows with a play button, or YouTube's own picture of the film if you leave it empty, and the film only loads when the visitor presses play. A direct MP4 link works too, in the browser's own player."
+                "ar": "قسم «فيديو يوتيوب (ستايل FUSES)»: تظهر «صورة الغلاف» مع زر تشغيل، أو صورة الفيديو من يوتيوب إن تركتها فارغة، ولا يُحمَّل الفيديو حتى يضغط الزائر. ويقبل أيضاً رابطاً مباشراً لملف MP4 يعمل بمشغّل المتصفح.",
+                "en": "The YouTube video (FUSES style) block: its cover picture shows with a play button, or YouTube's own picture of the film if you leave it empty, and the film only loads when the visitor presses play. A direct MP4 link works too, in the browser's own player."
               }
             },
             {
@@ -4365,8 +4365,8 @@
             }
           ],
           "text": {
-            "ar": "بطاقة FUSE هي بطاقة المنتج الوحيدة في الثيم: تظهر في أقسام الرئيسية وقوائم المنتجات والمنتجات ذات الصلة. عليها شارة الخصم أو نفاد الكمية، وزر المفضلة وتحته العين التي تفتح العرض السريع، ثم الماركة أو التصنيف والاسم والسعر. وعلى الكمبيوتر، حين يقف المؤشر على البطاقة تظهر صورة المنتج الثانية ودوائر ألوانه وزر السلة، أما على الجوال فزر السلة ظاهر دائماً. والمنتج الذي له خيارات يأخذ بدل زر السلة زرّاً لاختيار الخيارات يفتح العرض السريع.",
-            "en": "The FUSE card is the theme's only product card: it shows in home blocks, product lists and related products. It carries the discount or sold-out badge, the wishlist heart with the quick-view eye under it, then the brand or category, the name and the price. On computers, resting the pointer on a card brings the product's second picture, its colour dots and the cart button; on phones the cart button is always shown. A product with options gets a choose-options button in place of the cart button; it opens quick view."
+            "ar": "بطاقة FUSES هي بطاقة المنتج الوحيدة في الثيم: تظهر في أقسام الرئيسية وقوائم المنتجات والمنتجات ذات الصلة. عليها شارة الخصم أو نفاد الكمية، وزر المفضلة وتحته العين التي تفتح العرض السريع، ثم الماركة أو التصنيف والاسم والسعر. وعلى الكمبيوتر، حين يقف المؤشر على البطاقة تظهر صورة المنتج الثانية ودوائر ألوانه وزر السلة، أما على الجوال فزر السلة ظاهر دائماً. والمنتج الذي له خيارات يأخذ بدل زر السلة زرّاً لاختيار الخيارات يفتح العرض السريع.",
+            "en": "The FUSES card is the theme's only product card: it shows in home blocks, product lists and related products. It carries the discount or sold-out badge, the wishlist heart with the quick-view eye under it, then the brand or category, the name and the price. On computers, resting the pointer on a card brings the product's second picture, its colour dots and the cart button; on phones the cart button is always shown. A product with options gets a choose-options button in place of the cart button; it opens quick view."
           },
           "steps": {
             "ar": [
@@ -5057,6 +5057,14 @@
                 "ar": "العلامة الكبيرة فوق النبذة، أو كلمة تكتبها في «أو اكتب كلمة/اسم بدل اللوجو»، مع «الحجم» و«الشفافية» و«المحاذاة».",
                 "en": "The large brand mark above the about text, or a word typed instead, with size, opacity and alignment."
               }
+            },
+            {
+              "label": "الاسم في سطر الحقوق",
+              "label_en": "Name in the copyright line",
+              "note": {
+                "ar": "يظهر بعد © في آخر الفوتر. بدونه يُستخدم اسم المتجر المسجّل في سلة.",
+                "en": "Shows after © at the bottom of the footer. Left empty, your store's name as registered in Salla is used."
+              }
             }
           ],
           "tip": {
@@ -5164,8 +5172,8 @@
           },
           "image": "",
           "text": {
-            "ar": "سلة لا ترفع ملفات الفيديو، فكل فيديو في FUSE رابط: من يوتيوب، أو رابط مباشر لملف MP4. الصق الرابط في «فيديو الشريحة (بدل الصورة)» داخل «الهيرو الرئيسي» بشكل «سبوتلايت تكتيكي (Fuse)» أو «سلايدشو»، وفي «رابط فيديو الكارت (بدل الصورة)» داخل «ميديا + منتجات»، وفي «رابط الفيديو على يوتيوب» داخل «فيديو يوتيوب (ستايل FUSE)». وفي «بانر القصّة (وسائط)» و«النافذة المنبثقة» اختر أولاً «فيديو» في «نوع الوسائط»، ثم الصق الرابط في «رابط الفيديو (يوتيوب أو ملف MP4)». أما «بانر العد التنازلي» فيقبل في «رابط فيديو الخلفية (MP4)» رابط ملف MP4 فقط، بعد اختيار «فيديو» في «خلفية النمط المكدّس».",
-            "en": "Salla doesn't take video uploads, so every film in FUSE is a link: YouTube, or a direct link to an MP4 file. Paste it into «فيديو الشريحة (بدل الصورة)» in the hero (spotlight or slideshow layout), «رابط فيديو الكارت (بدل الصورة)» in Media + products, or «رابط الفيديو على يوتيوب» in the YouTube video block. In the Story banner and the pop-up, first pick «فيديو» under «نوع الوسائط», then paste the link into «رابط الفيديو (يوتيوب أو ملف MP4)». The Countdown banner takes only an MP4 link, in «رابط فيديو الخلفية (MP4)», once you pick «فيديو» under «خلفية النمط المكدّس»."
+            "ar": "سلة لا ترفع ملفات الفيديو، فكل فيديو في FUSES رابط: من يوتيوب، أو رابط مباشر لملف MP4. الصق الرابط في «فيديو الشريحة (بدل الصورة)» داخل «الهيرو الرئيسي» بشكل «سبوتلايت تكتيكي (FUSES)» أو «سلايدشو»، وفي «رابط فيديو الكارت (بدل الصورة)» داخل «ميديا + منتجات»، وفي «رابط الفيديو على يوتيوب» داخل «فيديو يوتيوب (ستايل FUSES)». وفي «بانر القصّة (وسائط)» و«النافذة المنبثقة» اختر أولاً «فيديو» في «نوع الوسائط»، ثم الصق الرابط في «رابط الفيديو (يوتيوب أو ملف MP4)». أما «بانر العد التنازلي» فيقبل في «رابط فيديو الخلفية (MP4)» رابط ملف MP4 فقط، بعد اختيار «فيديو» في «خلفية النمط المكدّس».",
+            "en": "Salla doesn't take video uploads, so every film in FUSES is a link: YouTube, or a direct link to an MP4 file. Paste it into «فيديو الشريحة (بدل الصورة)» in the hero (spotlight or slideshow layout), «رابط فيديو الكارت (بدل الصورة)» in Media + products, or «رابط الفيديو على يوتيوب» in the YouTube video block. In the Story banner and the pop-up, first pick «فيديو» under «نوع الوسائط», then paste the link into «رابط الفيديو (يوتيوب أو ملف MP4)». The Countdown banner takes only an MP4 link, in «رابط فيديو الخلفية (MP4)», once you pick «فيديو» under «خلفية النمط المكدّس»."
           }
         },
         {
@@ -5176,8 +5184,8 @@
           },
           "image": "",
           "text": {
-            "ar": "يعمل FUSE بألوانه وخطوطه الخاصة حتى تفعّل في «الإعدادات العامة للثيم» مفتاح «استخدم ألواني الخاصة (بدل ألوان FUSE)» للألوان والأزرار، أو «استخدم خطوطي وأشكالي الخاصة (بدل شكل FUSE)» للخطوط والأشكال؛ وقبل تفعيله لا تظهر خاناته في المحرر ولا تعمل. وبعض الأشرطة والأقسام المميّزة تأخذ لونها من «الخلفية الثانوية (الأشرطة والأقسام المميّزة)»، لا من «لون الخلفية». وإذا تغيّر المتجر وبقي قسم واحد على حاله، فافتحه وانظر تحت «ألوان خاصة للقسم»: ألوان القسم أقوى من الألوان العامة، فأطفئ مفتاحها أو امسح خاناتها. وكذلك الهيدر والفوتر: ما تملؤه في «ألوان الهيدر» و«نمط الفوتر (الألوان)» يتقدّم على الألوان العامة.",
-            "en": "FUSE runs on its own colours and fonts until you switch on, in the general settings («الإعدادات العامة للثيم»), «استخدم ألواني الخاصة (بدل ألوان FUSE)» for colours and buttons, or «استخدم خطوطي وأشكالي الخاصة (بدل شكل FUSE)» for fonts and shapes; until then, the fields under each switch neither appear in the editor nor take effect. Some strips and featured blocks take their colour from «الخلفية الثانوية (الأشرطة والأقسام المميّزة)», not from «لون الخلفية». If the store changes but one block keeps its look, open it and look under «ألوان خاصة للقسم»: a block's own colours win over the general ones, so switch them off or clear them. The same goes for the header and the footer: whatever you fill in under «ألوان الهيدر» and «نمط الفوتر (الألوان)» wins over the general colours."
+            "ar": "يعمل FUSES بألوانه وخطوطه الخاصة حتى تفعّل في «الإعدادات العامة للثيم» مفتاح «استخدم ألواني الخاصة (بدل ألوان FUSES)» للألوان والأزرار، أو «استخدم خطوطي وأشكالي الخاصة (بدل شكل FUSES)» للخطوط والأشكال؛ وقبل تفعيله لا تظهر خاناته في المحرر ولا تعمل. وبعض الأشرطة والأقسام المميّزة تأخذ لونها من «الخلفية الثانوية (الأشرطة والأقسام المميّزة)»، لا من «لون الخلفية». وإذا تغيّر المتجر وبقي قسم واحد على حاله، فافتحه وانظر تحت «ألوان خاصة للقسم»: ألوان القسم أقوى من الألوان العامة، فأطفئ مفتاحها أو امسح خاناتها. وكذلك الهيدر والفوتر: ما تملؤه في «ألوان الهيدر» و«نمط الفوتر (الألوان)» يتقدّم على الألوان العامة.",
+            "en": "FUSES runs on its own colours and fonts until you switch on, in the general settings («الإعدادات العامة للثيم»), «استخدم ألواني الخاصة (بدل ألوان FUSES)» for colours and buttons, or «استخدم خطوطي وأشكالي الخاصة (بدل شكل FUSES)» for fonts and shapes; until then, the fields under each switch neither appear in the editor nor take effect. Some strips and featured blocks take their colour from «الخلفية الثانوية (الأشرطة والأقسام المميّزة)», not from «لون الخلفية». If the store changes but one block keeps its look, open it and look under «ألوان خاصة للقسم»: a block's own colours win over the general ones, so switch them off or clear them. The same goes for the header and the footer: whatever you fill in under «ألوان الهيدر» and «نمط الفوتر (الألوان)» wins over the general colours."
           }
         },
         {
@@ -5212,8 +5220,8 @@
           },
           "image": "",
           "text": {
-            "ar": "أطفئ «إظهار القسم» في أعلى إعدادات القسم، وهو موجود في كل أقسام FUSE. يختفي القسم من المتجر، وتبقى نصوصه وصوره وإعداداته محفوظة حتى تعيد تفعيل المفتاح نفسه.",
-            "en": "Turn off «إظهار القسم» (show section) at the top of the block's settings; every FUSE block has it. The block disappears from the store, and its texts, pictures and settings stay saved until you turn the same switch back on."
+            "ar": "أطفئ «إظهار القسم» في أعلى إعدادات القسم، وهو موجود في كل أقسام FUSES. يختفي القسم من المتجر، وتبقى نصوصه وصوره وإعداداته محفوظة حتى تعيد تفعيل المفتاح نفسه.",
+            "en": "Turn off «إظهار القسم» (show section) at the top of the block's settings; every FUSES block has it. The block disappears from the store, and its texts, pictures and settings stay saved until you turn the same switch back on."
           }
         },
         {
@@ -5231,12 +5239,12 @@
         {
           "id": "q-prices",
           "title": {
-            "ar": "هل تتحدّث الأسعار في «مقارنة الأجهزة» و«اكمل عدّتك (باقة)» و«مساعد اختيار الجهاز» تلقائياً؟",
+            "ar": "هل تتحدّث الأسعار في «مقارنة الأجهزة» و«أكمل عدّتك (باقة)» و«مساعد اختيار الجهاز» تلقائياً؟",
             "en": "Do the prices in Compare devices, Build your setup and Device finder update by themselves?"
           },
           "image": "",
           "text": {
-            "ar": "في «مقارنة الأجهزة» لا: خانة «السعر» نص تكتبه بنفسك ويظهر كما كتبته، فحدّثه كلما تغيّر سعر الجهاز، وفي النسخة الإنجليزية أيضاً إن كتبته فيها. أما «اكمل عدّتك (باقة)» فنعم: يأخذ سعر الجهاز الأساسي وكل إضافة، وخصمها وتوفّرها، من منتجات متجرك مباشرة، ويحسب الإجمالي والتوفير وحده. وكذلك «مساعد اختيار الجهاز»: سعر النتيجة يأتي من المنتج الذي تختاره لها في «المنتج»، وبلا منتج لا يظهر سعر.",
+            "ar": "في «مقارنة الأجهزة» لا: خانة «السعر» نص تكتبه بنفسك ويظهر كما كتبته، فحدّثه كلما تغيّر سعر الجهاز، وفي النسخة الإنجليزية أيضاً إن كتبته فيها. أما «أكمل عدّتك (باقة)» فنعم: يأخذ سعر الجهاز الأساسي وكل إضافة، وخصمها وتوفّرها، من منتجات متجرك مباشرة، ويحسب الإجمالي والتوفير وحده. وكذلك «مساعد اختيار الجهاز»: سعر النتيجة يأتي من المنتج الذي تختاره لها في «المنتج»، وبلا منتج لا يظهر سعر.",
             "en": "Not in Compare devices: its «السعر» field is text you type, shown exactly as typed, so update it whenever the device's price changes, in the English version too if you typed one. Build your setup does: it reads the price, discount and stock of the base device and of every add-on straight from your store's products, and works out the total and the saving by itself. So does Device finder: a result's price comes from the product you pick for it in «المنتج»; with no product, no price shows."
           }
         },
