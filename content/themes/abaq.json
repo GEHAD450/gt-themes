@@ -10,20 +10,41 @@
     "en": "A luxury perfume theme for Zid stores"
   },
   "summary": {
-    "ar": "عبق ثيم لمتاجر العطور والعود والبخور على منصة زد، بطابع داكن فاخر ولمسات ذهبية. يضم أقساماً صُممت لعالم العطور مثل هرم النوتات وتسوّق الإطلالة وقبل/بعد، ويعمل بالعربية والإنجليزية على كل الشاشات.",
-    "en": "Abaq is a Zid theme for perfume, oud and incense stores, with a dark luxurious look and gold accents. It adds sections made for fragrance stores, such as the notes pyramid, shop the look and before/after, and works in Arabic and English on every screen."
+    "ar": "عبق ثيم لمتاجر العطور والعود والبخور على منصة زد، بطابع داكن فاخر ولمسات ذهبية. يضم أقساماً صُممت لعالم العطور مثل هرم النوتات وتسوّق الإطلالة وقبل/بعد، ويعمل بالعربية والإنجليزية على كل الشاشات. ويأتي بثلاثة تصميمات جاهزة: عبق ونَدى وسَكَن.",
+    "en": "Abaq is a Zid theme for perfume, oud and incense stores, with a dark luxurious look and gold accents. It adds sections made for fragrance stores, such as the notes pyramid, shop the look and before/after, and works in Arabic and English on every screen. It comes with three ready designs: Abaq, Nada and Sakan."
   },
   "cover": "/docs/abaq/cover.webp",
   "demos": [
     {
       "label": {
-        "ar": "المتجر التجريبي",
-        "en": "Demo store"
+        "ar": "عبق — عطور وعود",
+        "en": "ABAQ — perfume and oud"
       },
-      "url": "https://f7azow.dev.zid.store/ar/?theme=2e122e22-e969-49d6-ab33-2b60aebd792b&md_token=SSeQquacf2VAzJkviToxnG9YUeOpDlxBujFXdjSkbgu6gcOXzbXegzsfMIEpP6J1&previewMode=true"
+      "url": "https://f7azow.zid.store",
+      "image": "/docs/abaq/look-abaq.webp"
+    },
+    {
+      "label": {
+        "ar": "نَدى — تجميل وعناية بالبشرة",
+        "en": "NADA — beauty and skincare"
+      },
+      "url": "https://izsivi.zid.store",
+      "image": "/docs/abaq/look-nada.webp"
+    },
+    {
+      "label": {
+        "ar": "سَكَن — معطّرات المنزل والشموع",
+        "en": "SAKAN — home fragrance and candles"
+      },
+      "url": "https://0t2tok.zid.store",
+      "image": "/docs/abaq/look-sakan.webp"
     }
   ],
   "highlights": [
+    {
+      "ar": "ثلاثة تصميمات جاهزة: عبق للعطور، ونَدى للتجميل، وسَكَن لمعطّرات المنزل",
+      "en": "Three ready designs: Abaq for perfume, Nada for beauty, Sakan for home fragrance"
+    },
     {
       "ar": "بانر رئيسي بشرائح أو فيديو مع أربعة أنماط انتقال، منها المشربية",
       "en": "Hero slideshow or video with four transitions, including a mashrabiya lattice"
@@ -55,10 +76,6 @@
     {
       "ar": "ترويسة بصورة لكل صفحة داخلية: المنتج والتصنيف والمدونة وغيرها",
       "en": "Image header for each inner page: product, category, blog and more"
-    },
-    {
-      "ar": "زر واتساب عائم وزر العودة للأعلى",
-      "en": "Floating WhatsApp and back-to-top buttons"
     },
     {
       "ar": "عربي وإنجليزي مع شعار مستقل لكل لغة",
@@ -103,6 +120,36 @@
           "tip": {
             "ar": "ارفع شعارك وصور البانر الرئيسي أولاً، فهي أول ما يراه العميل.",
             "en": "Upload your logo and main banner pictures first: they are the first thing customers see."
+          }
+        },
+        {
+          "id": "presets",
+          "title": {
+            "ar": "التصميمات الثلاثة الجاهزة",
+            "en": "The three ready designs"
+          },
+          "image": "/docs/abaq/presets.webp",
+          "text": {
+            "ar": "يأتي عبق بثلاثة تصميمات جاهزة في زد: عبق للعطور والعود (بنفسجي داكن وذهبي)، ونَدى لمستحضرات التجميل (وردي وأبيض)، وسَكَن لمعطّرات المنزل والشموع (فحمي وبرتقالي). يملأ التصميم الألوان والخطوط والهيدر والفوتر وأقسام الصفحة الرئيسية بترتيبها، ثم تستبدل الصور والنصوص بمحتوى متجرك.",
+            "en": "Abaq comes with three ready designs on Zid: Abaq for perfume and oud (deep purple and gold), Nada for beauty (pink and white) and Sakan for home fragrance and candles (charcoal and orange). A design fills in the colours, fonts, header, footer and the home-page sections in their order; you then swap the pictures and texts for your own."
+          },
+          "steps": {
+            "ar": [
+              "شاهد التصميمات الثلاثة حيّة من روابط المتاجر التجريبية أعلى هذه الصفحة.",
+              "اختر التصميم الأقرب لنشاط متجرك من التصميمات الجاهزة للثيم في زد.",
+              "افتح المحرّر وبدّل صور البانر والأقسام بصور منتجاتك ونصوصك.",
+              "غيّر الألوان من الإعدادات العامة إن أردت، ثم احفظ وانشر."
+            ],
+            "en": [
+              "See the three designs live from the demo-store links at the top of this page.",
+              "Pick the design closest to your store from the theme's ready designs on Zid.",
+              "Open the editor and swap the banner and section pictures and texts for your own.",
+              "Change the colours in the global settings if you like, then save and publish."
+            ]
+          },
+          "tip": {
+            "ar": "اختر التصميم في البداية، قبل أن تضبط الأقسام بنفسك، لأنه يغيّر الصفحة الرئيسية كلها.",
+            "en": "Pick the design first, before you set up sections yourself: it changes the whole home page."
           }
         },
         {
@@ -928,6 +975,14 @@
               }
             },
             {
+              "label": "نمط العرض",
+              "label_en": "Style Variant",
+              "note": {
+                "ar": "افتراضي · مضغوط: عنوان أصغر ونص أضيق، وعلى الجوال يكون الارتفاع هو الرقم المختار بالضبط.",
+                "en": "Default · Compact: a smaller heading and narrower text; on phones the height is exactly the number you pick."
+              }
+            },
+            {
               "label": "الحد الأدنى للارتفاع (موبايل / سطح المكتب)",
               "label_en": "Minimum Height (Mobile / Desktop)",
               "note": {
@@ -1393,6 +1448,120 @@
               }
             }
           ]
+        },
+        {
+          "id": "all-products",
+          "title": {
+            "ar": "جميع المنتجات",
+            "en": "All products"
+          },
+          "image": "/docs/abaq/all-products.webp",
+          "text": {
+            "ar": "يعرض منتجات متجرك في مكان واحد، مع أزرار تصفية حسب الفئة تُبنى تلقائياً، وقائمة ترتيب بالسعر أو الاسم، وزر «عرض المزيد» يضيف المنتجات دفعة بعد دفعة مع عدّاد وشريط تقدّم. له ثلاثة أشكال: شبكة، وتحريري بأول منتج كبير وصور مقوّسة، وقائمة بصفوف كالكتالوج.",
+            "en": "Shows your store's products in one place, with category filter buttons built automatically, a sort menu by price or name, and a “Show more” button that adds products batch by batch with a counter and a progress bar. It has three shapes: grid, editorial (a large first product and arched pictures) and list (catalogue rows)."
+          },
+          "steps": {
+            "ar": [
+              "أضف قسم «جميع المنتجات».",
+              "من «مصدر المنتجات» اختر «أحدث المنتجات» لعرض المتجر كله، أو اختر مجموعة بعينها.",
+              "اختر «شكل القسم»: شبكة أو تحريري أو قائمة.",
+              "فعّل «أزرار التصفية حسب الفئة» و«قائمة الترتيب (السعر / الاسم)» إن أردت.",
+              "حدّد «عدد المنتجات الظاهرة أولاً» ثم احفظ."
+            ],
+            "en": [
+              "Add the «جميع المنتجات» (all products) section.",
+              "In «مصدر المنتجات» (products source) pick «أحدث المنتجات» (newest products) to show the whole store, or pick one collection.",
+              "Choose «شكل القسم» (section style): grid, editorial or list.",
+              "Turn on «أزرار التصفية حسب الفئة» (category filter buttons) and «قائمة الترتيب (السعر / الاسم)» (sort menu) if you like.",
+              "Set «عدد المنتجات الظاهرة أولاً» (products shown at first), then save."
+            ]
+          },
+          "settings": [
+            {
+              "label": "مصدر المنتجات",
+              "label_en": "Products source",
+              "note": {
+                "ar": "«أحدث المنتجات» يعرض المتجر كله، أو اختر مجموعة.",
+                "en": "“Newest products” shows the whole store, or pick a collection."
+              }
+            },
+            {
+              "label": "تخطّي أول (عدد منتجات) / أقصى عدد للمنتجات",
+              "label_en": "Skip first (products) / Maximum products",
+              "note": {
+                "ar": "لعرض منتجات مختلفة عن قسم آخر بنفس المصدر؛ 0 = كل المنتجات.",
+                "en": "To show different products from another section with the same source; 0 = all products."
+              }
+            },
+            {
+              "label": "شكل القسم",
+              "label_en": "Section style",
+              "note": {
+                "ar": "شبكة — التفاصيل فوق الصورة · تحريري — أول منتج كبير وصور مقوّسة · قائمة — صفوف كالكتالوج.",
+                "en": "Grid — details over the picture · Editorial — a large first product, arched pictures · List — catalogue rows."
+              }
+            },
+            {
+              "label": "عدد الأعمدة — شبكة وتحريري (سطح المكتب) / عدد الأعمدة — قائمة (سطح المكتب)",
+              "label_en": "Columns — grid and editorial (desktop) / Columns — list (desktop)",
+              "note": {
+                "ar": "عدد البطاقات أو الصفوف في السطر على الكمبيوتر.",
+                "en": "How many cards or rows sit side by side on a computer."
+              }
+            },
+            {
+              "label": "نسبة صورة المنتج",
+              "label_en": "Product image ratio",
+              "note": {
+                "ar": "طولية 3:4 · طولية 4:5 · مربعة.",
+                "en": "Portrait 3:4 · Portrait 4:5 · Square."
+              }
+            },
+            {
+              "label": "أزرار التصفية حسب الفئة / أقصى عدد لأزرار الفئات / إظهار عدد المنتجات على كل زر",
+              "label_en": "Category filter buttons / Maximum category buttons / Show the product count on each button",
+              "note": {
+                "ar": "أزرار تُبنى تلقائياً من فئات المنتجات المعروضة.",
+                "en": "Buttons built automatically from the categories of the products shown."
+              }
+            },
+            {
+              "label": "قائمة الترتيب (السعر / الاسم)",
+              "label_en": "Sort menu (price / name)",
+              "note": {
+                "ar": "يرتّب العميل المنتجات بالسعر أو الاسم.",
+                "en": "Customers sort the products by price or name."
+              }
+            },
+            {
+              "label": "عدد المنتجات الظاهرة أولاً / نص زر «عرض المزيد»",
+              "label_en": "Products shown at first / “Show more” text",
+              "note": {
+                "ar": "كل ضغطة على «عرض المزيد» تضيف العدد نفسه.",
+                "en": "Each press on “Show more” adds the same number."
+              }
+            },
+            {
+              "label": "إظهار عدد المعروض وشريط التقدّم",
+              "label_en": "Show the count shown and a progress bar",
+              "note": {
+                "ar": "نص مثل «المعروض 8 من 24» مع شريط.",
+                "en": "A line such as “8 of 24 shown” with a bar."
+              }
+            },
+            {
+              "label": "إظهار رابط «تسوّق كل المنتجات»",
+              "label_en": "Show the “Shop all products” link",
+              "note": {
+                "ar": "رابط لصفحة كل المنتجات أسفل القسم.",
+                "en": "A link to the all-products page under the section."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "كرّر القسم بشكلين مختلفين: «تحريري» لأحدث العطور، و«قائمة» كقائمة أسعار.",
+            "en": "Repeat the section in two shapes: “Editorial” for new arrivals and “List” as a price list."
+          }
         },
         {
           "id": "shop-the-look",
