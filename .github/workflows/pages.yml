@@ -30,8 +30,10 @@ jobs:
       - run: npm ci
       - run: npm run build
         env:
-          NEXT_PUBLIC_BASE_PATH: ${{ steps.pages.outputs.base_path }}
-          NEXT_PUBLIC_SITE_URL: ${{ steps.pages.outputs.base_url }}
+          # the site has its own domain (gt-themes.com, set in the repository's Pages settings),
+          # so it lives at the root of that domain: no folder, and every link and the sitemap use https://gt-themes.com
+          NEXT_PUBLIC_BASE_PATH: ''
+          NEXT_PUBLIC_SITE_URL: https://gt-themes.com
           NEXT_PUBLIC_REPO: ${{ github.repository }}
           NEXT_PUBLIC_BRANCH: ${{ github.ref_name }}
       - run: touch out/.nojekyll

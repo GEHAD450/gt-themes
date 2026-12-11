@@ -4,7 +4,7 @@ import type { Locale, Platform, Text, Theme } from './types';
 export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || '';
 
 /** The site's full address, without a trailing slash: what search engines and shared links are given. */
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://gehad450.github.io/gt-themes').replace(/\/+$/, '');
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://gt-themes.com').replace(/\/+$/, '');
 
 /** A page or a file of the site as a full address ("/blog/" → "https://…/blog/"). */
 export const absolute = (path: string): string => `${SITE_URL}${path.startsWith('/') ? '' : '/'}${path}`;

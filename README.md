@@ -2,8 +2,8 @@
 
 | | |
 |---|---|
-| **الموقع** | https://gehad450.github.io/gt-themes/ |
-| **لوحة التحكم** | https://gehad450.github.io/gt-themes/admin/ |
+| **الموقع** | https://gt-themes.com/ |
+| **لوحة التحكم** | https://gt-themes.com/admin/ |
 | **المستودع على GitHub** | https://github.com/GEHAD450/gt-themes |
 | **النسخة على الجهاز** | `D:\GT-THEMES\gt-themes-site` |
 
