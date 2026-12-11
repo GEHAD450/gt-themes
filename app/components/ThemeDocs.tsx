@@ -11,6 +11,7 @@ import { Annotated, MarkerLegend } from './Annotated';
 import { dayText, PostCardLink } from './BlogViews';
 import { WorkingHours } from './Hours';
 import { hostOf, LiveBadge } from './Live';
+import { PhoneVideo } from './PhoneVideo';
 import { Inline } from './Prose';
 import { Shell, useEnglishTitle, useLocale, WhatsAppIcon } from './Shell';
 
@@ -89,6 +90,8 @@ function Body({ profile, theme, stores, posts, questions }: Props) {
   const demos = (theme.demos ?? []).filter((demo) => demo.url);
   /** The looks and demo stores shown as cards under the theme's name: those with a picture or a live address. */
   const looks = (theme.demos ?? []).filter((demo) => demo.image || demo.url);
+  /** The live demo store the phone recording shows, when there is one. */
+  const filmed = theme.video ? theme.demos?.[theme.video.demo] : undefined;
 
   return (
     <div className="container-px pb-10 pt-12">
@@ -156,6 +159,44 @@ function Body({ profile, theme, stores, posts, questions }: Props) {
           </button>
         )}
       </header>
+
+      {/* the theme on a phone: a short recording of one live demo store */}
+      {filmed?.url && theme.video && (
+        <section id="phone" className="mt-12 scroll-mt-28">
+          <div className="card grid items-center gap-8 p-6 sm:p-8 md:grid-cols-[auto_1fr] md:gap-12">
+            <PhoneVideo video={theme.video} label={pick(filmed.label, locale)} isAr={isAr} />
+            <div>
+              <h2 className="flex items-center gap-3 text-2xl font-black sm:text-3xl">
+                <span className="h-6 w-1.5 rounded-full" style={{ background: platform.color }} />
+                {isAr ? `${name} على الجوال` : `${name} on a phone`}
+              </h2>
+              <p className="mt-4 text-lg leading-loose text-white/75">
+                {isAr
+                  ? `تسجيل من شاشة جوال لمتجر «${pick(filmed.label, 'ar')}» التجريبي: الصفحة الرئيسية، ثم صفحة منتج.`
+                  : `A recording from a phone screen of the «${pick(filmed.label, 'en')}» demo store: the home page, then a product page.`}
+              </p>
+              <p className="mt-3 leading-relaxed text-white/55">
+                {isAr
+                  ? 'أغلب زوّار المتاجر يتسوّقون من الجوال، فافتح المتجر نفسه من جوالك وجرّب القائمة وصفحة المنتج والسلة.'
+                  : 'Most store visitors shop on their phones, so open the store itself on yours and try the menu, a product page and the cart.'}
+              </p>
+              <div className="mt-6 flex flex-wrap gap-3">
+                {buy && (
+                  <a href={buy} target="_blank" rel="noopener" className="btn btn-primary" title={isAr ? `اشترِ الثيم من ${market}` : `Buy the theme on ${market}`}>
+                    <ShoppingCart className="h-4 w-4" />
+                    {isAr ? 'اشترِ الثيم' : 'Buy the theme'}
+                    {theme.price ? ` · ${priceText(theme.price, locale)}` : ''}
+                  </a>
+                )}
+                <a href={filmed.url} target="_blank" rel="noopener" className="btn btn-ghost">
+                  <Smartphone className="h-4 w-4" />
+                  {isAr ? 'افتح المتجر التجريبي' : 'Open the demo store'}
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* the live demo stores — or, before the theme is public, its looks — each with its picture */}
       {looks.length > 0 && (

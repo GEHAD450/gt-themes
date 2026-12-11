@@ -136,10 +136,26 @@ export interface Theme {
   cover?: string;
   cover_size?: [number, number];
   demos?: ThemeDemo[];
+  /** A short recording of one demo store on a phone. */
+  video?: ThemeVideo;
   highlights?: Text[];
   /** The updates merchants received, newest first. */
   changelog?: ThemeUpdate[];
   groups: DocGroup[];
+}
+
+/** A short phone recording of a live demo store: its home page, then one product page. */
+export interface ThemeVideo {
+  /** The mp4 under /docs/<slug>/ */
+  src: string;
+  /** Its first frame, shown until it plays */
+  poster: string;
+  /** Width and height in pixels */
+  size: [number, number];
+  /** The demo store it records: its place in `demos` */
+  demo: number;
+  /** Length in seconds */
+  seconds: number;
 }
 
 /** One update of a theme as it reached the theme market: the day, the version when it is known, and what changed. */

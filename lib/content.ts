@@ -106,10 +106,10 @@ export const getTheme = (slug: string): Theme | undefined => getThemes().find((t
 export const themesOf = (platform: Platform): Theme[] => getThemes().filter((theme) => theme.platform === platform);
 
 /** A theme as the cards and menus need it — without its documentation and its list of updates. */
-export type ThemeCard = Omit<Theme, 'groups' | 'changelog'> & { sections: number };
+export type ThemeCard = Omit<Theme, 'groups' | 'changelog' | 'video'> & { sections: number };
 
 export const toCard = (theme: Theme): ThemeCard => {
-  const { groups, changelog: _changelog, ...rest } = theme;
+  const { groups, changelog: _changelog, video: _video, ...rest } = theme;
   return { ...rest, sections: groups.reduce((total, group) => total + group.sections.length, 0) };
 };
 

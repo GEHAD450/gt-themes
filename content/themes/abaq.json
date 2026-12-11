@@ -50,6 +50,16 @@
       "image": "/docs/abaq/look-sakan.webp"
     }
   ],
+  "video": {
+    "src": "/docs/abaq/phone.mp4",
+    "poster": "/docs/abaq/phone.webp",
+    "size": [
+      576,
+      1246
+    ],
+    "demo": 0,
+    "seconds": 18
+  },
   "highlights": [
     {
       "ar": "ثلاثة تصميمات جاهزة: عبق للعطور، ونَدى للتجميل، وسَكَن لمعطّرات المنزل",

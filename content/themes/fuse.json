@@ -50,6 +50,16 @@
       "image": "/docs/fuse/look-digital.webp"
     }
   ],
+  "video": {
+    "src": "/docs/fuse/phone.mp4",
+    "poster": "/docs/fuse/phone.webp",
+    "size": [
+      576,
+      1246
+    ],
+    "demo": 0,
+    "seconds": 18
+  },
   "highlights": [
     {
       "ar": "١٨ قسمًا للصفحة الرئيسية تُرتَّب وتُخفى كما تريد",

@@ -58,6 +58,16 @@
       "image": "/docs/marco/look-oasis.webp"
     }
   ],
+  "video": {
+    "src": "/docs/marco/phone.mp4",
+    "poster": "/docs/marco/phone.webp",
+    "size": [
+      576,
+      1246
+    ],
+    "demo": 0,
+    "seconds": 18
+  },
   "highlights": [
     {
       "ar": "ثلاثة استايلات (ماركو · فولت · واحة) تتبدّل بإعداد واحد",
