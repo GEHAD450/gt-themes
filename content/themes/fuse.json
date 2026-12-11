@@ -10,15 +10,15 @@
     "en": "A dark theme for electronics and smart-device stores on Zid"
   },
   "summary": {
-    "ar": "فيوز ثيم مصمَّم لمتاجر الإلكترونيات والأجهزة الذكية: واجهة داكنة بطابع تقني، وتجربة جوال أولًا، وعربي وإنجليزي كاملان. يضم ١٨ قسمًا للصفحة الرئيسية، منها أدوات خاصة بالأجهزة مثل مقارنة المواصفات ومساعد اختيار الجهاز وبناء الباقة، وكل ذلك يُضبط من محرر الثيم دون أي كود.",
-    "en": "FUSE is built for electronics and smart-device stores: a dark, technical look, a mobile-first experience and full Arabic and English. It offers 18 home-page sections, including device tools such as a spec comparison, a device finder and a bundle builder, all set up from the theme editor with no code."
+    "ar": "فيوز ثيم مصمَّم لمتاجر الإلكترونيات والأجهزة الذكية: واجهة داكنة بطابع تقني، وتجربة جوال أولًا، وعربي وإنجليزي كاملان. يضم ١٩ قسمًا للصفحة الرئيسية، منها أدوات خاصة بالأجهزة مثل مقارنة المواصفات ومساعد اختيار الجهاز وبناء الباقة، وكل ذلك يُضبط من محرر الثيم دون أي كود.",
+    "en": "FUSE is built for electronics and smart-device stores: a dark, technical look, a mobile-first experience and full Arabic and English. It offers 19 home-page sections, including device tools such as a spec comparison, a device finder and a bundle builder, all set up from the theme editor with no code."
   },
   "seo": {
     "title": {
       "ar": "ثيم فيوز لمتاجر الإلكترونيات والجوالات على زد"
     },
     "description": {
-      "ar": "ثيم زد داكن لمتاجر الإلكترونيات والجوالات والسماعات والمنتجات الرقمية، بـ١٨ قسمًا منها مقارنة المواصفات ومساعد اختيار الجهاز. شرح مصوّر لكل قسم ومعاينة حيّة."
+      "ar": "ثيم زد داكن لمتاجر الإلكترونيات والجوالات والسماعات والمنتجات الرقمية، بـ١٩ قسمًا منها مقارنة المواصفات ومساعد اختيار الجهاز. شرح مصوّر لكل قسم ومعاينة حيّة."
     }
   },
   "store_url": "https://themes.zid.sa/ar-sa/theme/318cf483-51e7-4ffa-b2a4-d5ea10f004ca",
@@ -62,8 +62,8 @@
   },
   "highlights": [
     {
-      "ar": "١٨ قسمًا للصفحة الرئيسية تُرتَّب وتُخفى كما تريد",
-      "en": "18 home-page sections to arrange or hide as you like"
+      "ar": "١٩ قسمًا للصفحة الرئيسية تُرتَّب وتُخفى كما تريد",
+      "en": "19 home-page sections to arrange or hide as you like"
     },
     {
       "ar": "هيرو بأربعة أشكال: سبوتلايت تكتيكي، شريط سينمائي، أكورديون، سلايدشو",
