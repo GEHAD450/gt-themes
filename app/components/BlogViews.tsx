@@ -5,7 +5,7 @@ import { ArrowLeft, ArrowRight, CalendarDays, ChevronLeft, ChevronRight, Clock, 
 import type { PostCard, ThemeCard } from '@/lib/content';
 import type { Locale, Post, Profile } from '@/lib/types';
 import { asset, marketUrl, pick, PLATFORMS, tagText, whatsappLink } from '@/lib/site';
-import { Prose, readingMinutes } from './Prose';
+import { headingsOf, Prose, readingMinutes } from './Prose';
 import { Shell, useEnglishTitle, useLocale, WhatsAppIcon } from './Shell';
 
 /** «٢٤ نوفمبر ٢٠٢٦» — the same on the server and in the browser, whatever the reader's time zone. */
@@ -174,7 +174,11 @@ function PostBody({ profile, post, more, themes }: { profile: Profile; post: Pos
   const Chevron = isAr ? ChevronLeft : ChevronRight;
   const title = pick(post.title, locale);
   useEnglishTitle(pick(post.title, 'en'));
-  const body = pick(post.body, locale);
+  // an article written in Arabic only keeps its Arabic text, right to left, when the site is in English
+  const arabicOnly = !isAr && !post.body.en?.trim();
+  const body = arabicOnly ? post.body.ar : pick(post.body, locale);
+  const sections = headingsOf(body);
+  const listInArabic = isAr || arabicOnly;
   const minutes = readingMinutes(body);
   const ask = whatsappLink(profile.whatsapp, isAr ? `مرحباً، قرأت مقال «${pick(post.title, 'ar')}» وعندي سؤال` : `Hello, I read "${title}" and I have a question`);
 
@@ -213,7 +217,26 @@ function PostBody({ profile, post, more, themes }: { profile: Profile; post: Pos
         </div>
       )}
 
-      <div className="mt-10">
+      {arabicOnly && <p className="mt-8 rounded-xl border border-white/10 bg-white/[0.03] px-4 py-3 text-sm text-white/60">This article is written in Arabic.</p>}
+
+      {/* a long article opens with its sections, each a link down to it */}
+      {sections.length >= 4 && (
+        <nav aria-label={listInArabic ? 'في هذا المقال' : 'In this article'} dir={arabicOnly ? 'rtl' : undefined} lang={arabicOnly ? 'ar' : undefined} className="card mt-8 p-5 sm:p-6">
+          <h2 className="text-base font-black text-white">{listInArabic ? 'في هذا المقال' : 'In this article'}</h2>
+          <ol className="mt-3 space-y-2 text-[0.95rem] leading-relaxed">
+            {sections.map((name, index) => (
+              <li key={index} className="flex gap-3">
+                <span className="w-5 shrink-0 text-white/35">{(index + 1).toLocaleString(listInArabic ? 'ar-EG' : 'en')}</span>
+                <a href={`#section-${index + 1}`} className="text-white/75 underline-offset-4 hover:text-brand-200 hover:underline">
+                  {name}
+                </a>
+              </li>
+            ))}
+          </ol>
+        </nav>
+      )}
+
+      <div className="mt-10" dir={arabicOnly ? 'rtl' : undefined} lang={arabicOnly ? 'ar' : undefined}>
         <Prose text={body} />
       </div>
 

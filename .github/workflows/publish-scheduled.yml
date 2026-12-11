@@ -1,0 +1,50 @@
+name: Publish scheduled articles
+
+# Every half hour: the articles the control panel scheduled, whose time has come, move from the
+# library to the blog (scripts/publish-due.mjs), then the site is rebuilt and published.
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: library
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            content
+            scripts
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - id: due
+        run: node scripts/publish-due.mjs
+      - if: steps.due.outputs.changed == 'true'
+        env:
+          SLUGS: ${{ steps.due.outputs.slugs }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add content
+          git commit -m "Blog: publish $SLUGS"
+          pushed=0
+          for attempt in 1 2 3; do
+            if git push; then pushed=1; break; fi
+            git pull --rebase
+          done
+          test "$pushed" = 1
+      # a push made with this workflow's own token starts no other workflow: ask for the site's rebuild
+      - if: steps.due.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --repo "${{ github.repository }}" --ref "${{ github.ref_name }}"

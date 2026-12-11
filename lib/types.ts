@@ -201,3 +201,37 @@ export interface Post {
   /** A draft (false) stays out of the site. */
   published: boolean;
 }
+
+/** What a library article is about: a platform, one of the services, or selling online in general. */
+export type LibraryKind = 'zid' | 'salla' | 'both' | 'setup' | 'manage' | 'service' | 'commerce' | 'season';
+
+/** planned: not written yet · ready: written, waiting for its day · scheduled: goes out at `at` · published: on the site. */
+export type LibraryStatus = 'planned' | 'ready' | 'scheduled' | 'published';
+
+/** One article of the year's plan, as `content/library/index.json.gz` lists it. */
+export interface LibraryEntry {
+  slug: string;
+  title: string;
+  /** The words merchants type into Google that the article answers. */
+  phrase: string;
+  kind: LibraryKind;
+  /** The day the plan suggests: YYYY-MM-DD. */
+  suggested: string;
+  /** Why that day matters (a season ahead), when it does. */
+  note?: string;
+  status: LibraryStatus;
+  /** When a scheduled article goes out: an ISO time. */
+  at?: string;
+  /** The day it went out: YYYY-MM-DD. */
+  published?: string;
+  /** Its length in words, once written. */
+  words?: number;
+}
+
+/**
+ * The articles library: written ahead, kept in the repository out of the site (and compressed, so
+ * the text is not readable there) until the owner publishes each one or its scheduled time comes.
+ */
+export interface Library {
+  entries: LibraryEntry[];
+}

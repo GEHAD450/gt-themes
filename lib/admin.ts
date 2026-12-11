@@ -128,6 +128,42 @@ export function github(repo: string, branch: string) {
     /** Where a committed file can be seen at once, before the site is rebuilt. */
     raw: (file: string): string => `https://raw.githubusercontent.com/${repo}/${branch}/${file}`,
 
+    /** The id of the branch's newest commit. */
+    async head(token: string): Promise<string> {
+      const ref = (await call(`/git/ref/heads/${encodeURIComponent(branch)}`, token)) as { object: { sha: string } };
+      return ref.object.sha;
+    },
+
+    /** A file's bytes as the branch (or the commit `at`) has it, or null when there is no such file. */
+    async bytes(file: string, token: string, at?: string): Promise<Uint8Array | null> {
+      try {
+        const entry = (await call(`/contents/${file}?ref=${encodeURIComponent(at ?? branch)}`, token)) as { content?: string };
+        return fromBase64(entry.content ?? '');
+      } catch (error) {
+        if (error instanceof GitHubError && error.status === 404) return null;
+        throw error;
+      }
+    },
+
+    /**
+     * Several files written or deleted (bytes: null) in ONE commit on top of the commit `base`.
+     * When the branch has moved past `base` meanwhile, GitHub refuses (422): read again and retry.
+     */
+    async commit(base: string, changes: { path: string; bytes: Uint8Array | null }[], message: string, token: string): Promise<string> {
+      const parent = (await call(`/git/commits/${base}`, token)) as { tree: { sha: string } };
+      const tree = await Promise.all(
+        changes.map(async ({ path, bytes }) => {
+          if (!bytes) return { path, mode: '100644', type: 'blob', sha: null };
+          const blob = (await call('/git/blobs', token, { method: 'POST', body: JSON.stringify({ content: toBase64(bytes), encoding: 'base64' }) })) as { sha: string };
+          return { path, mode: '100644', type: 'blob', sha: blob.sha };
+        })
+      );
+      const made = (await call('/git/trees', token, { method: 'POST', body: JSON.stringify({ base_tree: parent.tree.sha, tree }) })) as { sha: string };
+      const next = (await call('/git/commits', token, { method: 'POST', body: JSON.stringify({ message, tree: made.sha, parents: [base] }) })) as { sha: string };
+      await call(`/git/refs/heads/${encodeURIComponent(branch)}`, token, { method: 'PATCH', body: JSON.stringify({ sha: next.sha, force: false }) });
+      return next.sha;
+    },
+
     /** Commits a new version of a JSON file; returns its new id. */
     async write(file: string, value: unknown, sha: string | undefined, message: string, token: string): Promise<string> {
       const content = toBase64(new TextEncoder().encode(JSON.stringify(value, null, 2) + '\n'));

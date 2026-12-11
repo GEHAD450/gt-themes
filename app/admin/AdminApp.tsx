@@ -2,13 +2,14 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
-import { BookOpen, ExternalLink, KeyRound, Loader2, LogOut, Newspaper, Pencil, Plus, Save, Store, Trash2, UserRound } from 'lucide-react';
+import { BookOpen, CalendarClock, ExternalLink, KeyRound, Loader2, LogOut, Newspaper, Pencil, Plus, Save, Store, Trash2, UserRound } from 'lucide-react';
 import type { Feature, Profile, Service, StoreEntry, Text, WorkHours } from '@/lib/types';
 import { github, GitHubError, lockToken, unlockToken, type Lock } from '@/lib/admin';
 import { dayName, hourText, WEEK, ZONES } from '@/lib/hours';
 import { ICONS, iconOf } from '@/lib/icons';
 import { ga4IdOf } from '@/lib/site';
 import { BlogTab } from './BlogEditor';
+import { LibraryTab } from './LibraryTab';
 import { Field, Lines, Rows, ThemesTab } from './ThemeEditor';
 
 interface AdminFile {
@@ -16,7 +17,7 @@ interface AdminFile {
 }
 
 type Stage = 'loading' | 'offline' | 'unreachable' | 'setup' | 'login' | 'ready';
-type Tab = 'themes' | 'blog' | 'stores' | 'profile' | 'password';
+type Tab = 'themes' | 'blog' | 'library' | 'stores' | 'profile' | 'password';
 
 const MIN_PASSWORD = 10;
 
@@ -183,6 +184,7 @@ export function AdminApp({ repo, branch, themes }: { repo: string; branch: strin
               [
                 ['themes', 'الثيمات والشروح', BookOpen],
                 ['blog', 'المدونة', Newspaper],
+                ['library', 'مكتبة المقالات', CalendarClock],
                 ['stores', 'متاجر فعّلت الثيمات', Store],
                 ['profile', 'الصفحة الرئيسية وبياناتي', UserRound],
                 ['password', 'كلمة المرور', KeyRound],
@@ -205,6 +207,7 @@ export function AdminApp({ repo, branch, themes }: { repo: string; branch: strin
 
           {tab === 'themes' && <ThemesTab hub={hub} token={token} />}
           {tab === 'blog' && <BlogTab hub={hub} token={token} />}
+          {tab === 'library' && <LibraryTab hub={hub} token={token} />}
           {tab === 'stores' && <StoresTab hub={hub} token={token} themes={themes} />}
           {tab === 'profile' && <ProfileTab hub={hub} token={token} />}
           {tab === 'password' && <PasswordTab onChange={async (password) => saveLock(await lockToken(token, password), token)} />}

@@ -3,6 +3,8 @@ name: Publish the site
 on:
   push:
     branches: [main]
+    # the articles library is not part of the site: a change there alone needs no rebuild
+    paths-ignore: ['content/library/**']
   workflow_dispatch:
 
 permissions:

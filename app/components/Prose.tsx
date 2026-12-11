@@ -9,9 +9,27 @@ import { asset, ltrSizes } from '@/lib/site';
  *   - a point               1. a numbered step
  *   > a quote               ![what the picture shows](/blog/…/picture.webp)
  *   **strong words**        [a link](https://…)        `a setting's name`
+ *   | a | table |           (its second line: | --- | --- |)
  *
  * A blank line starts a new paragraph.
  */
+
+/** The ## headings of an article, in order: the list «في هذا المقال» links to them as #section-1, #section-2… */
+export const headingsOf = (text: string): string[] =>
+  text
+    .replace(/\r\n/g, '\n')
+    .split(/\n{2,}/)
+    .map((block) => block.trim())
+    .filter((block) => /^##\s+/.test(block) && !/^###/.test(block))
+    .map((block) => block.replace(/^##\s+/, '').replace(/\*\*(.+?)\*\*/g, '$1').replace(/`([^`]+)`/g, '$1').replace(/\[([^\]]+)\]\([^)\s]+\)/g, '$1'));
+
+/** A table row's cells: `| a | b |` → ["a", "b"]. */
+const cellsOf = (line: string): string[] =>
+  line
+    .replace(/^\|/, '')
+    .replace(/\|$/, '')
+    .split('|')
+    .map((cell) => cell.trim());
 
 /** Only addresses that cannot run code: web pages, mail, phone, and places in this site. */
 const safeLink = (href: string): string | null => (/^(https?:\/\/|mailto:|tel:|\/|#)/i.test(href.trim()) ? href.trim() : null);
@@ -75,6 +93,7 @@ export function Prose({ text, resolve }: { text: string; resolve?: (picture: str
     .filter(Boolean);
   // a picture of this site is shown from its folder; the control panel shows it from the repository before the site is rebuilt
   const pictureAt = (src: string) => (resolve ? resolve(src) : asset(src));
+  let section = 0;
 
   return (
     <div className="space-y-6 text-[1.05rem] leading-loose text-white/80">
@@ -90,10 +109,42 @@ export function Prose({ text, resolve }: { text: string; resolve?: (picture: str
           );
         }
         if (/^##\s+/.test(block)) {
+          section += 1;
           return (
-            <h2 key={key} className="pt-4 text-2xl font-black text-white sm:text-3xl">
+            <h2 key={key} id={`section-${section}`} className="scroll-mt-28 pt-4 text-2xl font-black text-white sm:text-3xl">
               {inline(strip(block, /^##\s+/), key)}
             </h2>
+          );
+        }
+
+        // a table: every line between bars, and dashes under the first row
+        if (lines.length >= 2 && lines.every((line) => line.startsWith('|') && line.endsWith('|')) && cellsOf(lines[1]).every((cell) => /^:?-{3,}:?$/.test(cell))) {
+          const [head, , ...rows] = lines.map(cellsOf);
+          return (
+            <div key={key} className="overflow-x-auto rounded-2xl border border-white/10">
+              <table className="w-full border-collapse text-[0.95rem] leading-relaxed" style={{ minWidth: `${Math.max(18, head.length * 9)}rem` }}>
+                <thead className="bg-white/[0.05]">
+                  <tr>
+                    {head.map((cell, column) => (
+                      <th key={column} scope="col" className="border-b border-white/10 px-4 py-3 text-start font-bold text-white">
+                        {inline(cell, `${key}-h${column}`)}
+                      </th>
+                    ))}
+                  </tr>
+                </thead>
+                <tbody>
+                  {rows.map((row, line) => (
+                    <tr key={line} className="border-b border-white/[0.06] last:border-0">
+                      {row.map((cell, column) => (
+                        <td key={column} className={`px-4 py-3 align-top ${column === 0 ? 'font-semibold text-white/90' : ''}`}>
+                          {inline(cell, `${key}-${line}-${column}`)}
+                        </td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
           );
         }
 
