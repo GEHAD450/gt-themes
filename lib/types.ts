@@ -104,12 +104,28 @@ export interface ThemeDemo {
   image_size?: [number, number];
 }
 
+/**
+ * What a search engine shows for the theme's page: a title in the words merchants search with
+ * («ثيم … لمتاجر … على زد») and one or two sentences. Optional: without it the page uses the
+ * theme's name, tagline and summary.
+ */
+export interface ThemeSeo {
+  title?: Text;
+  description?: Text;
+}
+
 export interface Theme {
   slug: string;
   platform: Platform;
   name: Text;
   tagline?: Text;
   summary?: Text;
+  seo?: ThemeSeo;
+  /**
+   * The theme's page in the platform's theme market, where merchants buy it — Zid:
+   * `https://themes.zid.sa/ar-sa/theme/<the listing's id>`. Gives the theme page its «اشترِ الثيم» buttons.
+   */
+  store_url?: string;
   cover?: string;
   cover_size?: [number, number];
   demos?: ThemeDemo[];

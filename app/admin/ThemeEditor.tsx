@@ -211,6 +211,12 @@ function ThemeEditor({ hub, token, slug, onClose }: { hub: Hub; token: string; s
           <Field label="سطر تعريفي (إنجليزي)" ltr value={theme.tagline?.en ?? ''} onChange={(en) => change({ ...theme, tagline: { ar: theme.tagline?.ar ?? '', en } })} />
           <Field label="نبذة (عربي)" area value={theme.summary?.ar ?? ''} onChange={(ar) => change({ ...theme, summary: { ...theme.summary, ar } })} />
           <Field label="نبذة (إنجليزي)" area ltr value={theme.summary?.en ?? ''} onChange={(en) => change({ ...theme, summary: { ar: theme.summary?.ar ?? '', en } })} />
+          <Field
+            label="رابط صفحة الثيم في سوق ثيمات المنصة (لزر «اشترِ الثيم»، اختياري)"
+            ltr
+            value={theme.store_url ?? ''}
+            onChange={(url) => change({ ...theme, store_url: url.trim() || undefined })}
+          />
         </div>
         <div className="grid gap-4 sm:grid-cols-2">
           <div>

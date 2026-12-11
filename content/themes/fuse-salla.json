@@ -13,6 +13,14 @@
     "ar": "FUSES ثيم تقني بطابع ميداني لمتاجر الإلكترونيات والصوت والألعاب والمنتجات الرقمية. خلفية داكنة بزوايا مقطوعة ووسوم تقنية، بألوان تغيّرها كما تريد. يضم أقساماً تساعد الزائر على الاختيار: مقارنة الأجهزة، وأكمل عدّتك، ومساعد اختيار الجهاز، مع هيرو بأربعة أشكال وبطاقة منتج وصفحة منتج مصممتين بعناية.",
     "en": "FUSES is a tech theme with a field-gear character for electronics, audio, gaming and digital-product stores. A dark ground, cut corners and technical tags, in colours you change as you like. It brings sections that help the visitor choose — Compare Devices, Build Your Setup and Device Finder — with a hero in four layouts and a carefully detailed product card and product page."
   },
+  "seo": {
+    "title": {
+      "ar": "ثيم FUSES لمتاجر الإلكترونيات والصوتيات على سلة"
+    },
+    "description": {
+      "ar": "ثيم سلة تقني لمتاجر الإلكترونيات والصوتيات والألعاب والمنتجات الرقمية، بأقسام مقارنة الأجهزة ومساعد اختيار الجهاز وبناء الباقة. شرح مصوّر لكل قسم وطريقة إعداده."
+    }
+  },
   "cover": "/docs/fuse-salla/cover.webp",
   "demos": [
     {

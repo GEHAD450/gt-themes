@@ -60,16 +60,28 @@ export function tagText(tag: string, locale: Locale): string {
 export const pick = (text: Text | undefined | null, locale: Locale): string =>
   !text ? '' : (locale === 'en' ? text.en : text.ar) || text.ar || text.en || '';
 
-export const PLATFORMS: Record<Platform, { name: Text; color: string; desc: Text }> = {
+/**
+ * The two platforms. `seo`: the title and description search engines show for the platform's
+ * page — keep the kinds of stores in the description in step with the platform's themes.
+ */
+export const PLATFORMS: Record<Platform, { name: Text; color: string; desc: Text; seo: { title: string; description: string } }> = {
   salla: {
     name: { ar: 'سلة', en: 'Salla' },
     color: '#1ec08b',
     desc: { ar: 'ثيمات سلة مع شرح كل قسم وطريقة إعداده', en: 'Salla themes, every section explained' },
+    seo: {
+      title: 'ثيمات سلة وقوالب جاهزة لمتجرك',
+      description: 'ثيمات سلة من GT-THEMES لمتاجر الأزياء والعبايات والإلكترونيات والمنتجات الرقمية: لكل ثيم شرح مصوّر لأقسامه وطريقة إعداده.',
+    },
   },
   zid: {
     name: { ar: 'زد', en: 'Zid' },
     color: '#a78bfa',
     desc: { ar: 'ثيمات زد مع شرح كل قسم وطريقة إعداده', en: 'Zid themes, every section explained' },
+    seo: {
+      title: 'ثيمات زد وقوالب جاهزة لمتجرك',
+      description: 'ثيمات زد من GT-THEMES لمتاجر الأزياء والعبايات والعطور والإلكترونيات: لكل ثيم شرح مصوّر لأقسامه وإعداداته ومعاينة حيّة على متجر تجريبي.',
+    },
   },
 };
 

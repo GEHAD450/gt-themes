@@ -160,7 +160,7 @@ function PostBody({ profile, post, more }: { profile: Profile; post: Post; more:
       {post.cover && (
         <div className="mt-8 overflow-hidden rounded-2xl border border-white/10">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={asset(post.cover)} alt="" width={post.cover_size?.[0]} height={post.cover_size?.[1]} className="block h-auto w-full" />
+          <img src={asset(post.cover)} alt={title} width={post.cover_size?.[0]} height={post.cover_size?.[1]} className="block h-auto w-full" />
         </div>
       )}
 

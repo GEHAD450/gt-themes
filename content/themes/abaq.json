@@ -13,6 +13,15 @@
     "ar": "عبق ثيم لمتاجر العطور والعود والبخور على منصة زد، بطابع داكن فاخر ولمسات ذهبية. يضم أقساماً صُممت لعالم العطور مثل هرم النوتات وتسوّق الإطلالة وقبل/بعد، ويعمل بالعربية والإنجليزية على كل الشاشات. ويأتي بثلاثة تصميمات جاهزة: عبق ونَدى وسَكَن.",
     "en": "Abaq is a Zid theme for perfume, oud and incense stores, with a dark luxurious look and gold accents. It adds sections made for fragrance stores, such as the notes pyramid, shop the look and before/after, and works in Arabic and English on every screen. It comes with three ready designs: Abaq, Nada and Sakan."
   },
+  "seo": {
+    "title": {
+      "ar": "ثيم عبق لمتاجر العطور والعود والبخور على زد"
+    },
+    "description": {
+      "ar": "ثيم زد فاخر لمتاجر العطور والعود والبخور والتجميل، بثلاثة تصميمات جاهزة (عبق، نَدى، سَكَن) وأقسام مثل هرم النوتات. شرح مصوّر لكل قسم ومعاينة حيّة."
+    }
+  },
+  "store_url": "https://themes.zid.sa/ar-sa/theme/d0862468-9f6f-45ae-9a35-47a838dd98e9",
   "cover": "/docs/abaq/cover.webp",
   "demos": [
     {

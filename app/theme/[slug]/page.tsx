@@ -1,7 +1,9 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { getProfile, getStores, getTheme, getThemes } from '@/lib/content';
-import { absolute } from '@/lib/site';
+import { breadcrumbData, themeDescription, themeGuideData, themeTitle } from '@/lib/seo';
+import { absolute, PLATFORMS } from '@/lib/site';
+import { JsonLd } from '../../components/JsonLd';
 import { ThemeDocs } from '../../components/ThemeDocs';
 
 export const dynamicParams = false;
@@ -12,15 +14,26 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const theme = getTheme(slug);
   if (!theme) return {};
-  const title = `شرح ثيم ${theme.name.ar}`;
+  const title = themeTitle(theme);
+  const description = themeDescription(theme);
   const url = absolute(`/theme/${theme.slug}/`);
   const images = theme.cover ? [{ url: absolute(theme.cover), width: theme.cover_size?.[0], height: theme.cover_size?.[1] }] : undefined;
-  return { title, description: theme.summary?.ar, alternates: { canonical: url }, openGraph: { title, description: theme.summary?.ar, url, images } };
+  return { title, description, alternates: { canonical: url }, openGraph: { title, description, url, images } };
 }
 
 export default async function ThemePage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const theme = getTheme(slug);
   if (!theme) notFound();
-  return <ThemeDocs profile={getProfile()} theme={theme} stores={getStores().filter((store) => store.theme === slug)} />;
+  const profile = getProfile();
+  const trail = [
+    { name: `ثيمات ${PLATFORMS[theme.platform].name.ar}`, path: `/platform/${theme.platform}/` },
+    { name: theme.name.ar, path: `/theme/${theme.slug}/` },
+  ];
+  return (
+    <>
+      <JsonLd items={[themeGuideData(theme, profile), breadcrumbData(trail)]} />
+      <ThemeDocs profile={profile} theme={theme} stores={getStores().filter((store) => store.theme === slug)} />
+    </>
+  );
 }

@@ -1,7 +1,9 @@
 import type { Metadata } from 'next';
 import { getPost, getPosts, getProfile, toPostCard } from '@/lib/content';
+import { articleData, breadcrumbData } from '@/lib/seo';
 import { absolute } from '@/lib/site';
 import { BlogIndex, BlogPost } from '../../components/BlogViews';
+import { JsonLd } from '../../components/JsonLd';
 
 export const dynamicParams = false;
 
@@ -33,27 +35,19 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
   const post = getPost(slug);
   if (!post) return <BlogIndex profile={profile} posts={[]} />;
 
-  // what search engines read about the article
-  const about = {
-    '@context': 'https://schema.org',
-    '@type': 'Article',
-    headline: post.title.ar,
-    description: post.summary.ar,
-    datePublished: post.date,
-    inLanguage: 'ar',
-    mainEntityOfPage: absolute(`/blog/${post.slug}/`),
-    image: post.cover ? [absolute(post.cover)] : undefined,
-    author: { '@type': 'Person', name: profile.name.ar },
-    publisher: { '@type': 'Organization', name: profile.brand, logo: { '@type': 'ImageObject', url: absolute('/brand/gt-themes-avatar.png') } },
-  };
   const more = getPosts()
     .filter((other) => other.slug !== post.slug)
     .slice(0, 2)
     .map(toPostCard);
+  const trail = [
+    { name: 'المدونة', path: '/blog/' },
+    { name: post.title.ar, path: `/blog/${post.slug}/` },
+  ];
 
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(about).replace(/</g, '\\u003c') }} />
+      {/* what search engines read about the article, and its place in the site */}
+      <JsonLd items={[articleData(post, profile), breadcrumbData(trail)]} />
       <BlogPost profile={profile} post={post} more={more} />
     </>
   );

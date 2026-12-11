@@ -13,6 +13,14 @@
     "ar": "مارك ثيم تحريري لمتاجر الأزياء وأسلوب الحياة، يأتي بثلاث هويات جاهزة تختار بينها بإعداد واحد: ماركو الكريمي، وفولت الداكن، وواحة الأخضر والذهبي. يضم أقساماً صُممت للبيع البصري مثل تسوّق الإطلالة، ومُنسّق الإطلالة، ومُحدِّد المقاس، وبانر العد التنازلي، إلى جانب صفحة منتج وبطاقة منتج وعرض سريع بتفاصيل مدروسة.",
     "en": "Marc is an editorial theme for fashion and lifestyle stores, with three ready-made looks you switch between in one setting: the creamy Marco, the dark Vault and the emerald-and-gold Oasis. It brings sections made for visual selling, such as Shop the Outfit, Outfit Builder, Fit Finder and Countdown Banner, along with a carefully detailed product page, product card and quick view."
   },
+  "seo": {
+    "title": {
+      "ar": "ثيم مارك لمتاجر الأزياء والعبايات على سلة"
+    },
+    "description": {
+      "ar": "ثيم سلة لمتاجر الأزياء والعبايات والستريت وير ودور العطور، بثلاث هويات جاهزة تتبدّل بإعداد واحد، ومحدِّد مقاس وتسوّق الإطلالة. شرح مصوّر لكل قسم وطريقة إعداده."
+    }
+  },
   "cover": "/docs/marc/cover.webp",
   "demos": [
     {

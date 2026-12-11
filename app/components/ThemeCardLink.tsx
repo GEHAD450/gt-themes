@@ -28,7 +28,7 @@ export function ThemeCardLink({ theme }: { theme: ThemeCard }) {
           // eslint-disable-next-line @next/next/no-img-element
           <img
             src={asset(theme.cover)}
-            alt=""
+            alt={isAr ? `واجهة ثيم ${name} على ${pick(platform.name, locale)}` : `The ${name} theme for ${pick(platform.name, locale)}`}
             width={theme.cover_size?.[0]}
             height={theme.cover_size?.[1]}
             loading="lazy"

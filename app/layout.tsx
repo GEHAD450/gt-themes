@@ -1,10 +1,9 @@
 import type { Metadata } from 'next';
 import './globals.css';
 import { getProfile } from '@/lib/content';
+import { SITE_DESCRIPTION as description } from '@/lib/seo';
 import { absolute, SITE_URL } from '@/lib/site';
 import { LocaleProvider } from './components/Shell';
-
-const description = 'GT-THEMES: تطوير ثيمات سلة وزد، إنشاء ثيمات خاصة، وتجهيز المتاجر من الصفر حتى الانطلاق — مع شرح مصوّر لكل ثيم ودعم مباشر على واتساب.';
 
 export const metadata: Metadata = {
   metadataBase: new URL(`${SITE_URL}/`),

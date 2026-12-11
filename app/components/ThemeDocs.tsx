@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
-import { ChevronDown, ChevronLeft, ChevronRight, ExternalLink, Eye, Lightbulb, Link2, Monitor, Search, Smartphone, Store, X } from 'lucide-react';
+import { ChevronDown, ChevronLeft, ChevronRight, ExternalLink, Eye, Lightbulb, Link2, Monitor, Search, ShoppingCart, Smartphone, Store, X } from 'lucide-react';
 import type { DocSection, Profile, StoreEntry, Theme } from '@/lib/types';
 import { asset, countOf, pick, PLATFORMS, SECTIONS, whatsappLink } from '@/lib/site';
 import { Annotated, MarkerLegend } from './Annotated';
@@ -73,6 +73,10 @@ function Body({ profile, theme, stores }: { profile: Profile; theme: Theme; stor
 
   const total = theme.groups.reduce((sum, group) => sum + group.sections.length, 0);
   const help = whatsappLink(profile.whatsapp, isAr ? `مرحباً، أحتاج مساعدة في ثيم ${pick(theme.name, 'ar')}` : `Hello, I need help with the ${pick(theme.name, 'en')} theme`);
+  /** The theme's page in the platform's theme market (in the reader's language), where it is bought. */
+  const buy = theme.store_url ? (isAr ? theme.store_url : theme.store_url.replace('/ar-sa/', '/en-sa/')) : '';
+  const market = isAr ? `سوق ثيمات ${pick(platform.name, 'ar')}` : `the ${pick(platform.name, 'en')} theme market`;
+  const setup = whatsappLink(profile.whatsapp, isAr ? `مرحباً، أريد تجهيز متجري بثيم ${pick(theme.name, 'ar')}` : `Hello, I would like my store set up with the ${pick(theme.name, 'en')} theme`);
   const demos = (theme.demos ?? []).filter((demo) => demo.url);
   /** The looks that have a picture: shown as a small gallery under the theme's name. */
   const looks = (theme.demos ?? []).filter((demo) => demo.image);
@@ -101,7 +105,13 @@ function Body({ profile, theme, stores }: { profile: Profile; theme: Theme; stor
           {theme.tagline && <p className="mt-2 text-lg text-brand-300">{pick(theme.tagline, locale)}</p>}
           {theme.summary && <p className="mt-4 leading-relaxed text-white/65">{pick(theme.summary, locale)}</p>}
           <div className="mt-6 flex flex-wrap gap-3">
-            <a href="#guide" className="btn btn-primary">
+            {buy && (
+              <a href={buy} target="_blank" rel="noopener" className="btn btn-primary" title={isAr ? `اشترِ الثيم من ${market}` : `Buy the theme on ${market}`}>
+                <ShoppingCart className="h-4 w-4" />
+                {isAr ? 'اشترِ الثيم' : 'Buy the theme'}
+              </a>
+            )}
+            <a href="#guide" className={`btn ${buy ? 'btn-ghost' : 'btn-primary'}`}>
               {isAr ? 'شرح الثيم' : 'The guide'} · {countOf(total, locale, SECTIONS)}
             </a>
             <a href="#stores" className="btn btn-ghost">
@@ -115,6 +125,7 @@ function Body({ profile, theme, stores }: { profile: Profile; theme: Theme; stor
               </a>
             ))}
           </div>
+          {buy && <p className="mt-3 text-xs text-white/45">{isAr ? `الشراء من ${market} الرسمي.` : `Bought on ${market}.`}</p>}
         </div>
         {theme.cover && (
           <button
@@ -270,6 +281,28 @@ function Body({ profile, theme, stores }: { profile: Profile; theme: Theme; stor
               )}
             </section>
           ))}
+
+          {/* after the guide: buy the theme, or have the store set up with it */}
+          {buy && (
+            <div className="card mb-10 flex flex-col items-center gap-4 p-7 text-center sm:flex-row sm:text-start" style={{ borderColor: `${platform.color}55` }}>
+              <div className="flex-1">
+                <h3 className="text-lg font-bold text-white">{isAr ? `ابدأ متجرك بثيم ${name}` : `Start your store with ${name}`}</h3>
+                <p className="mt-1 text-sm text-white/55">
+                  {isAr ? `اشترِ الثيم من ${market}، أو اطلب تجهيز متجرك به بالكامل.` : `Buy the theme on ${market}, or have your whole store set up with it.`}
+                </p>
+              </div>
+              <div className="flex flex-wrap justify-center gap-3">
+                <a href={buy} target="_blank" rel="noopener" className="btn btn-primary">
+                  <ShoppingCart className="h-4 w-4" />
+                  {isAr ? 'اشترِ الثيم' : 'Buy the theme'}
+                </a>
+                <a href={setup} target="_blank" rel="noreferrer" className="btn btn-ghost">
+                  <WhatsAppIcon className="h-4 w-4 text-[#25d366]" />
+                  {isAr ? 'تجهيز المتجر' : 'Store setup'}
+                </a>
+              </div>
+            </div>
+          )}
 
           {/* stores running the theme */}
           <section id="stores" className="scroll-mt-28">

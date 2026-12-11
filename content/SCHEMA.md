@@ -13,6 +13,12 @@ key out (the site falls back to Arabic).
   "name": { "ar": "مارك", "en": "Marc" },
   "tagline": { "ar": "ثيم أزياء بثلاث إطلالات", "en": "A fashion theme with three looks" },
   "summary": { "ar": "فقرة من ٢–٣ جمل: لمن الثيم وما الذي يميّزه.", "en": "…" },
+  "seo": {                             // optional: what Google shows for the page (Arabic is enough)
+    "title": { "ar": "ثيم مارك لمتاجر الأزياء والعبايات على سلة" },  // the words merchants search with, about 45 characters
+    "description": { "ar": "جملة أو جملتان (نحو ١٥٠ حرفاً): لمن الثيم وأهم ما فيه." }
+  },
+  "store_url": "https://themes.zid.sa/ar-sa/theme/<listing id>",  // optional: the theme's page in the platform's theme market;
+                                       // it gives the page its «اشترِ الثيم» buttons (the English page links the /en-sa/ copy)
   "cover": "/docs/marc/cover.webp",    // a wide picture of the theme's home page
   "demos": [                           // live demo stores, if any (leave [] when unknown)
     { "label": { "ar": "ماركو — أزياء نسائية", "en": "Marco — women's fashion" }, "url": "https://…" }
