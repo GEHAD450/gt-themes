@@ -22,6 +22,7 @@
     }
   },
   "store_url": "https://themes.zid.sa/ar-sa/theme/bdfb4349-7f4b-4e5e-bae5-1b8b27d13fce",
+  "price": 977.5,
   "cover": "/docs/marco/cover.webp",
   "demos": [
     {
@@ -97,6 +98,56 @@
     {
       "ar": "أزرار عائمة: واتساب والعودة للأعلى",
       "en": "Floating WhatsApp and back-to-top buttons"
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-11",
+      "version": "1.1.2",
+      "notes": [
+        {
+          "ar": "صورة لكل خيار في حقول «تخصيص المنتج»، في صفحة المنتج وفي العرض السريع.",
+          "en": "A picture for each choice in the product customization fields, on the product page and in quick view."
+        },
+        {
+          "ar": "النافذة المنبثقة تظهر في كل زيارة كإعداد افتراضي.",
+          "en": "The pop-up shows on every visit by default."
+        },
+        {
+          "ar": "عناوين صور «كتالوج الإطلالات» تظهر على شاشات اللمس.",
+          "en": "Lookbook picture captions show on touch screens."
+        },
+        {
+          "ar": "إصلاح عدّاد العروض على بطاقات المنتجات، وشارة استايل واحة.",
+          "en": "Fixes to the offer countdown on product cards and to the OASIS style’s badge."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "notes": [
+        {
+          "ar": "نافذة عروض منبثقة جديدة في إعدادات الثيم («النافذة المنبثقة»).",
+          "en": "A new promo pop-up in the theme settings («النافذة المنبثقة»)."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "notes": [
+        {
+          "ar": "أربعة أقسام جديدة للصفحة الرئيسية: العلامات التجارية، والفيديو، والمدونة، والفروع مع خريطة Google.",
+          "en": "Four new home-page sections: brands, video, blog, and branches with a Google map."
+        },
+        {
+          "ar": "أيقونات الثقة، وأزرار تحكم وسحب باللمس في السلايدشو، وعدّاد العروض على البطاقات، وأرقام الصفحات.",
+          "en": "Trust icons, slideshow controls and swipe, the offer countdown on cards, and page numbers."
+        },
+        {
+          "ar": "صور الثيم وفيديوهاته الافتراضية داخل الثيم نفسه بلا روابط خارجية، وإصلاح صور بانرات التصنيفات.",
+          "en": "The theme’s default pictures and videos ship inside the theme with no outside links, and category banner pictures are fixed."
+        }
+      ]
     }
   ],
   "groups": [

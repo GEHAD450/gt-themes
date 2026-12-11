@@ -117,6 +117,7 @@ export function Shell({ profile, children }: { profile: Profile; children: React
     { href: '/#services', label: isAr ? 'خدماتنا' : 'Services', on: false },
     { href: '/platform/salla/', label: isAr ? 'ثيمات سلة' : 'Salla themes', on: pathname.startsWith('/platform/salla') },
     { href: '/platform/zid/', label: isAr ? 'ثيمات زد' : 'Zid themes', on: pathname.startsWith('/platform/zid') },
+    { href: '/demos/', label: isAr ? 'متاجر تجريبية' : 'Live demos', on: pathname.startsWith('/demos') },
     { href: '/blog/', label: isAr ? 'المدونة' : 'Blog', on: pathname.startsWith('/blog') },
     { href: '/#contact', label: isAr ? 'تواصل' : 'Contact', on: false },
   ];
@@ -224,6 +225,19 @@ export function Shell({ profile, children }: { profile: Profile; children: React
             <WorkingHours hours={profile.hours} locale={locale} />
           </div>
         )}
+        <nav aria-label={isAr ? 'روابط الموقع' : 'Site links'} className="mt-6 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-sm text-white/55">
+          {[
+            { href: '/demos/', label: isAr ? 'متاجر تجريبية حيّة' : 'Live demo stores' },
+            { href: '/which-theme/', label: isAr ? 'أي ثيم يناسب متجرك؟' : 'Which theme suits your store?' },
+            { href: '/blog/', label: isAr ? 'المدونة' : 'Blog' },
+            { href: '/about/', label: isAr ? 'من نحن' : 'About us' },
+            { href: '/privacy/', label: isAr ? 'سياسة الخصوصية' : 'Privacy policy' },
+          ].map((link) => (
+            <Link key={link.href} href={link.href} className="hover:text-white">
+              {link.label}
+            </Link>
+          ))}
+        </nav>
         <div className="mt-6 flex items-center justify-center gap-3 text-xs text-white/30">
           <span>
             © {new Date().getFullYear()} {profile.brand}

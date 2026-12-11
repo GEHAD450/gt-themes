@@ -22,6 +22,7 @@
     }
   },
   "store_url": "https://themes.zid.sa/ar-sa/theme/d0862468-9f6f-45ae-9a35-47a838dd98e9",
+  "price": 575,
   "cover": "/docs/abaq/cover.webp",
   "demos": [
     {
@@ -89,6 +90,61 @@
     {
       "ar": "عربي وإنجليزي مع شعار مستقل لكل لغة",
       "en": "Arabic and English, with a separate logo for each language"
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-11",
+      "version": "1.1.5",
+      "notes": [
+        {
+          "ar": "صورة لكل خيار في حقول «تخصيص المنتج»، في صفحة المنتج وفي العرض السريع.",
+          "en": "A picture for each choice in the product customization fields, on the product page and in quick view."
+        },
+        {
+          "ar": "النافذة المنبثقة تظهر في كل زيارة كإعداد افتراضي.",
+          "en": "The pop-up shows on every visit by default."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "notes": [
+        {
+          "ar": "نافذة عروض منبثقة جديدة في إعدادات الثيم («النافذة المنبثقة»).",
+          "en": "A new promo pop-up in the theme settings («النافذة المنبثقة»)."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "notes": [
+        {
+          "ar": "قائمة الهيدر تبقى في سطر واحد: الروابط التي لا تتسع تنتقل إلى «المزيد».",
+          "en": "The header menu stays on one line: links that do not fit move into «More»."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "notes": [
+        {
+          "ar": "قسم جديد «جميع المنتجات» بثلاثة أشكال، مع أزرار للتصنيفات وترتيب وزر «عرض المزيد».",
+          "en": "A new «All products» section in three styles, with category chips, sorting and a «Show more» button."
+        },
+        {
+          "ar": "في صفحة المنتج والعرض السريع: السعر يتغيّر مع الكمية، وصور للخيارات، والمعرض يعرض صور الخيار المختار فقط.",
+          "en": "On the product page and in quick view: the price follows the quantity, choices have pictures, and the gallery shows only the chosen choice’s pictures."
+        },
+        {
+          "ar": "الأقسام تتبع ألوان الثيم، وشعار إنجليزي مستقل، وشكل «مضغوط» للبانر الرئيسي.",
+          "en": "Sections follow the theme colours, a separate English logo, and a «Compact» hero style."
+        },
+        {
+          "ar": "بانرات الصفحات الداخلية تأخذ صورة البانر الرئيسية ما لم تُحدَّد لها صورة، وإصلاح صورة رأس صفحات التصنيفات.",
+          "en": "Inner-page banners use the main banner picture unless they are given their own, and the category pages’ header picture is fixed."
+        }
+      ]
     }
   ],
   "groups": [

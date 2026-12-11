@@ -60,6 +60,11 @@ function inline(text: string, at: string): ReactNode[] {
   return parts;
 }
 
+/** One line with the inline marks only (**bold**, `code`, [a link](address)): a short answer, a note. */
+export function Inline({ text }: { text: string }) {
+  return <>{inline(ltrSizes(text), 'i')}</>;
+}
+
 const strip = (line: string, mark: RegExp) => line.replace(mark, '');
 
 export function Prose({ text, resolve }: { text: string; resolve?: (picture: string) => string }) {

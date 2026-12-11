@@ -85,6 +85,51 @@ export const articleData = (post: { slug: string; title: { ar: string }; summary
   publisher: publisher(profile),
 });
 
+/** Questions and answers shown on a page, in plain text (one FAQPage per page). */
+export const faqData = (items: { q: string; a: string }[]) => ({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  inLanguage: 'ar',
+  mainEntity: items.map((item) => ({
+    '@type': 'Question',
+    name: item.q,
+    acceptedAnswer: { '@type': 'Answer', text: item.a },
+  })),
+});
+
+/** The about page: who builds the themes, as the organization and the developer behind it. */
+export const aboutData = (profile: Profile, description: string) => ({
+  '@context': 'https://schema.org',
+  '@type': 'AboutPage',
+  name: `من نحن — ${profile.brand}`,
+  description,
+  inLanguage: 'ar',
+  url: absolute('/about/'),
+  about: { '@id': absolute('/#organization') },
+  mainEntity: {
+    '@type': 'Person',
+    name: profile.name.ar,
+    alternateName: profile.name.en || undefined,
+    jobTitle: profile.role.ar,
+    worksFor: { '@id': absolute('/#organization') },
+    knowsAbout: profile.skills,
+  },
+});
+
+/** A page that gathers other pages or stores (the live demo stores, the theme chooser). */
+export const collectionData = (name: string, description: string, path: string, items: { name: string; url: string }[]) => ({
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name,
+  description,
+  inLanguage: 'ar',
+  url: absolute(path),
+  mainEntity: {
+    '@type': 'ItemList',
+    itemListElement: items.map((item, index) => ({ '@type': 'ListItem', position: index + 1, name: item.name, url: item.url })),
+  },
+});
+
 /** A page's place in the site (الرئيسية › … › the page), as the breadcrumb at the top of the page shows it. */
 export const breadcrumbData = (trail: { name: string; path: string }[]) => ({
   '@context': 'https://schema.org',

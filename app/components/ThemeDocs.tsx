@@ -4,27 +4,33 @@ import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { ChevronDown, ChevronLeft, ChevronRight, ExternalLink, Eye, Lightbulb, Link2, Monitor, Search, ShoppingCart, Smartphone, Store, X } from 'lucide-react';
 import type { PostCard } from '@/lib/content';
+import type { Question } from '@/lib/faq';
 import type { DocSection, Profile, StoreEntry, Theme } from '@/lib/types';
-import { asset, countOf, marketUrl, pick, PLATFORMS, SECTIONS, whatsappLink } from '@/lib/site';
+import { asset, countOf, liveStores, marketUrl, pick, PLATFORMS, priceText, SECTIONS, whatsappLink } from '@/lib/site';
 import { Annotated, MarkerLegend } from './Annotated';
-import { PostCardLink } from './BlogViews';
+import { dayText, PostCardLink } from './BlogViews';
 import { WorkingHours } from './Hours';
+import { hostOf, LiveBadge } from './Live';
+import { Inline } from './Prose';
 import { Shell, useEnglishTitle, useLocale, WhatsAppIcon } from './Shell';
 
+type Props = { profile: Profile; theme: Theme; stores: StoreEntry[]; posts: PostCard[]; questions: Question[] };
+
 /** A theme's guide: every section with its picture, what it is for and how to set it up. */
-export function ThemeDocs({ profile, theme, stores, posts }: { profile: Profile; theme: Theme; stores: StoreEntry[]; posts: PostCard[] }) {
+export function ThemeDocs(props: Props) {
   return (
-    <Shell profile={profile}>
-      <Body profile={profile} theme={theme} stores={stores} posts={posts} />
+    <Shell profile={props.profile}>
+      <Body {...props} />
     </Shell>
   );
 }
+
 
 const fold = (text: string) => text.toLowerCase().replace(/[ً-ْـ]/g, '');
 
 const LOOKS = { one: 'شكل واحد', two: 'شكلين', few: 'أشكال', many: 'شكلاً', en: ['look', 'looks'] as [string, string] };
 
-function Body({ profile, theme, stores, posts }: { profile: Profile; theme: Theme; stores: StoreEntry[]; posts: PostCard[] }) {
+function Body({ profile, theme, stores, posts, questions }: Props) {
   const { locale } = useLocale();
   const isAr = locale === 'ar';
   const platform = PLATFORMS[theme.platform];
@@ -79,9 +85,10 @@ function Body({ profile, theme, stores, posts }: { profile: Profile; theme: Them
   const buy = marketUrl(theme, locale);
   const market = isAr ? `سوق ثيمات ${pick(platform.name, 'ar')}` : `the ${pick(platform.name, 'en')} theme market`;
   const setup = whatsappLink(profile.whatsapp, isAr ? `مرحباً، أريد تجهيز متجري بثيم ${pick(theme.name, 'ar')}` : `Hello, I would like my store set up with the ${pick(theme.name, 'en')} theme`);
+  /** The live demo stores: real stores on the platform that run the theme. */
   const demos = (theme.demos ?? []).filter((demo) => demo.url);
-  /** The looks that have a picture: shown as a small gallery under the theme's name. */
-  const looks = (theme.demos ?? []).filter((demo) => demo.image);
+  /** The looks and demo stores shown as cards under the theme's name: those with a picture or a live address. */
+  const looks = (theme.demos ?? []).filter((demo) => demo.image || demo.url);
 
   return (
     <div className="container-px pb-10 pt-12">
@@ -106,28 +113,36 @@ function Body({ profile, theme, stores, posts }: { profile: Profile; theme: Them
           <h1 className="mt-4 text-4xl font-black sm:text-5xl">{name}</h1>
           {theme.tagline && <p className="mt-2 text-lg text-brand-300">{pick(theme.tagline, locale)}</p>}
           {theme.summary && <p className="mt-4 leading-relaxed text-white/65">{pick(theme.summary, locale)}</p>}
-          <div className="mt-6 flex flex-wrap gap-3">
+          {buy && theme.price ? (
+            <p className="mt-5 flex flex-wrap items-baseline gap-x-2 gap-y-1">
+              <span className="text-2xl font-black text-white">{priceText(theme.price, locale)}</span>
+              <span className="text-sm text-white/50">{isAr ? `في ${market} الرسمي` : `on ${market}`}</span>
+            </p>
+          ) : null}
+          <div className="mt-5 flex flex-wrap gap-3">
             {buy && (
               <a href={buy} target="_blank" rel="noopener" className="btn btn-primary" title={isAr ? `اشترِ الثيم من ${market}` : `Buy the theme on ${market}`}>
                 <ShoppingCart className="h-4 w-4" />
                 {isAr ? 'اشترِ الثيم' : 'Buy the theme'}
               </a>
             )}
+            {demos.length > 0 && (
+              <a href="#previews" className="btn btn-ghost">
+                <Eye className="h-4 w-4" />
+                {isAr ? `جرّبه على ${liveStores(demos.length, 'ar')}` : `Try it on ${liveStores(demos.length, 'en')}`}
+              </a>
+            )}
             <a href="#guide" className={`btn ${buy ? 'btn-ghost' : 'btn-primary'}`}>
               {isAr ? 'شرح الثيم' : 'The guide'} · {countOf(total, locale, SECTIONS)}
             </a>
-            <a href="#stores" className="btn btn-ghost">
-              <Store className="h-4 w-4" />
-              {isAr ? 'متاجر فعّلت الثيم' : 'Stores using it'}
-            </a>
-            {demos.map((demo) => (
-              <a key={demo.url} href={demo.url} target="_blank" rel="noreferrer" className="btn btn-ghost">
-                <Eye className="h-4 w-4" />
-                {isAr ? `معاينة حيّة · ${pick(demo.label, locale)}` : `Live preview · ${pick(demo.label, locale)}`}
+            {stores.length > 0 && (
+              <a href="#stores" className="btn btn-ghost">
+                <Store className="h-4 w-4" />
+                {isAr ? 'متاجر فعّلت الثيم' : 'Stores using it'}
               </a>
-            ))}
+            )}
           </div>
-          {buy && <p className="mt-3 text-xs text-white/45">{isAr ? `الشراء من ${market} الرسمي.` : `Bought on ${market}.`}</p>}
+          {buy && !theme.price && <p className="mt-3 text-xs text-white/45">{isAr ? `الشراء من ${market} الرسمي.` : `Bought on ${market}.`}</p>}
         </div>
         {theme.cover && (
           <button
@@ -142,50 +157,103 @@ function Body({ profile, theme, stores, posts }: { profile: Profile; theme: Them
         )}
       </header>
 
-      {/* the theme's looks / demo stores, each with its picture */}
+      {/* the live demo stores — or, before the theme is public, its looks — each with its picture */}
       {looks.length > 0 && (
         <section id="previews" className="mt-12 scroll-mt-28">
-          <h2 className="mb-5 flex items-center gap-3 text-2xl font-black">
+          <h2 className="mb-2 flex items-center gap-3 text-2xl font-black">
             <span className="h-6 w-1.5 rounded-full" style={{ background: platform.color }} />
-            {looks.length === 1 ? (isAr ? 'معاينة الثيم' : 'The theme at a glance') : isAr ? `الثيم في ${countOf(looks.length, 'ar', LOOKS)}` : `The theme in ${countOf(looks.length, 'en', LOOKS)}`}
+            {demos.length > 0
+              ? isAr
+                ? `جرّب ${name} على ${liveStores(demos.length, 'ar')}`
+                : `Try ${name} on ${liveStores(demos.length, 'en')}`
+              : looks.length === 1
+                ? isAr
+                  ? 'معاينة الثيم'
+                  : 'The theme at a glance'
+                : isAr
+                  ? `الثيم في ${countOf(looks.length, 'ar', LOOKS)}`
+                  : `The theme in ${countOf(looks.length, 'en', LOOKS)}`}
           </h2>
-          <ul className={`grid gap-5 ${looks.length >= 3 ? 'md:grid-cols-3' : looks.length === 2 ? 'md:grid-cols-2' : ''}`}>
+          {demos.length > 0 && (
+            <p className="mb-5 max-w-3xl text-sm leading-relaxed text-white/60">
+              {isAr
+                ? `متاجر حقيقية على ${pick(platform.name, 'ar')} تعمل بثيم ${name}${demos.length > 1 ? '، كل متجر لنشاط مختلف' : ''}. افتحها من جوالك أو الكمبيوتر، وتصفّح الأقسام وصفحات المنتجات كما سيراها عملاؤك.`
+                : `Real ${pick(platform.name, 'en')} stores running ${name}${demos.length > 1 ? ', each for a different kind of store' : ''}. Open them on your phone or computer and browse the sections and product pages as your customers will.`}
+            </p>
+          )}
+          <ul className={`grid gap-5 ${demos.length === 0 ? 'mt-5' : ''} ${looks.length >= 3 ? 'md:grid-cols-3' : looks.length === 2 ? 'md:grid-cols-2' : ''}`}>
             {looks.map((look, index) => {
               const label = pick(look.label, locale);
+              const picture = look.image ? (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img
+                  src={asset(look.image)}
+                  alt={look.url ? (isAr ? `متجر ${label} التجريبي` : `The ${label} demo store`) : label}
+                  width={look.image_size?.[0]}
+                  height={look.image_size?.[1]}
+                  loading="lazy"
+                  decoding="async"
+                  className="aspect-[16/10] w-full object-cover object-top transition duration-500 group-hover:scale-[1.03]"
+                />
+              ) : (
+                <span className="grid aspect-[16/10] w-full place-items-center" style={{ background: `linear-gradient(135deg, ${platform.color}33, transparent)` }}>
+                  <Store className="h-10 w-10" style={{ color: platform.color }} />
+                </span>
+              );
               return (
                 <li key={index} className="card group flex flex-col overflow-hidden">
-                  <button
-                    type="button"
-                    onClick={() => setZoom({ src: asset(look.image), alt: label })}
-                    className="block overflow-hidden"
-                    aria-label={isAr ? `تكبير صورة ${label}` : `Enlarge the picture of ${label}`}
-                  >
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img
-                      src={asset(look.image)}
-                      alt={label}
-                      width={look.image_size?.[0]}
-                      height={look.image_size?.[1]}
-                      loading="lazy"
-                      decoding="async"
-                      className="aspect-[16/10] w-full object-cover object-top transition duration-500 group-hover:scale-[1.03]"
-                    />
-                  </button>
-                  <div className="flex flex-1 flex-wrap items-center justify-between gap-3 p-4">
-                    <h3 className="font-bold text-white">{label}</h3>
+                  {look.url ? (
+                    // a live store's picture opens the store itself
+                    <a href={look.url} target="_blank" rel="noopener" className="relative block overflow-hidden" aria-label={isAr ? `افتح متجر ${label} التجريبي` : `Open the ${label} demo store`}>
+                      {picture}
+                      <LiveBadge isAr={isAr} />
+                    </a>
+                  ) : look.image ? (
+                    <button type="button" onClick={() => setZoom({ src: asset(look.image), alt: label })} className="block overflow-hidden" aria-label={isAr ? `تكبير صورة ${label}` : `Enlarge the picture of ${label}`}>
+                      {picture}
+                    </button>
+                  ) : (
+                    picture
+                  )}
+                  {/* the button sits on its own line, so cards in a row match whatever the name's length */}
+                  <div className="flex flex-1 flex-col items-start gap-3 p-4">
+                    <div className="w-full min-w-0">
+                      <h3 className="font-bold text-white">{label}</h3>
+                      {look.url && (
+                        <span dir="ltr" className={`mt-0.5 block truncate font-mono text-xs text-white/40 ${isAr ? 'text-right' : 'text-left'}`}>
+                          {hostOf(look.url)}
+                        </span>
+                      )}
+                    </div>
                     {look.url ? (
-                      <a href={look.url} target="_blank" rel="noreferrer" className="btn btn-ghost px-4 py-2">
-                        <Eye className="h-4 w-4" />
-                        {isAr ? 'معاينة حيّة' : 'Live preview'}
+                      <a href={look.url} target="_blank" rel="noopener" className="btn btn-ghost mt-auto px-4 py-2">
+                        <ExternalLink className="h-4 w-4" />
+                        {isAr ? 'افتح المتجر' : 'Open the store'}
                       </a>
                     ) : (
-                      <span className="rounded-lg border border-dashed border-white/10 px-3 py-1.5 text-xs text-white/45">{pick(look.note, locale) || (isAr ? 'المعاينة قريباً' : 'Preview soon')}</span>
+                      <span className="mt-auto rounded-lg border border-dashed border-white/10 px-3 py-1.5 text-xs text-white/45">{pick(look.note, locale) || (isAr ? 'المعاينة قريباً' : 'Preview soon')}</span>
                     )}
                   </div>
                 </li>
               );
             })}
           </ul>
+          {demos.length > 0 && (
+            <p className="mt-4 text-xs leading-relaxed text-white/45">
+              {isAr ? 'متاجر تجريبية من GT-THEMES لعرض الثيم، وليست متاجر عملاء. ' : 'Demo stores by GT-THEMES to show the theme, not client stores. '}
+              <Link href="/demos/" className="font-semibold text-brand-300 underline decoration-brand-400/40 underline-offset-4 hover:text-brand-200">
+                {isAr ? 'كل المتاجر التجريبية' : 'All demo stores'}
+              </Link>
+              {stores.length === 0 && (
+                <>
+                  {' · '}
+                  <a href={help} target="_blank" rel="noreferrer" className="underline decoration-white/20 underline-offset-4 hover:text-white">
+                    {isAr ? 'فعّلت الثيم على متجرك؟ أرسل رابطه لنضيفه هنا' : 'Running it on your store? Send its address to be listed'}
+                  </a>
+                </>
+              )}
+            </p>
+          )}
         </section>
       )}
 
@@ -198,6 +266,22 @@ function Body({ profile, theme, stores, posts }: { profile: Profile; theme: Them
             </li>
           ))}
         </ul>
+      )}
+
+      {/* what merchants ask before buying: folded answers, all in the page for search engines */}
+      {questions.length > 0 && (
+        <section id="before-you-buy" className="mt-12 scroll-mt-28">
+          <h2 className="mb-5 flex items-center gap-3 text-2xl font-black">
+            <span className="h-6 w-1.5 rounded-full" style={{ background: platform.color }} />
+            {isAr ? `أسئلة قبل شراء ثيم ${name}` : `Before you buy ${name}`}
+          </h2>
+          {/* overflow-clip, not -hidden: a hidden overflow makes a scroll container, and a link to the first questions would land under the menu */}
+          <div className="card divide-y divide-white/10 overflow-clip">
+            {questions.map((question) => (
+              <BuyerQuestion key={question.id} question={question} />
+            ))}
+          </div>
+        </section>
       )}
 
       {/* the guide */}
@@ -269,7 +353,7 @@ function Body({ profile, theme, stores, posts }: { profile: Profile; theme: Them
                 {pick(group.title, locale)}
               </h2>
               {group.kind === 'faq' ? (
-                <div className="card divide-y divide-white/10 overflow-hidden">
+                <div className="card divide-y divide-white/10 overflow-clip">
                   {group.sections.map((section) => (
                     <QuestionRow key={section.id} section={section} onZoom={setZoom} unfolded={query.trim() !== ''} />
                   ))}
@@ -306,24 +390,47 @@ function Body({ profile, theme, stores, posts }: { profile: Profile; theme: Them
             </div>
           )}
 
-          {/* stores running the theme */}
-          <section id="stores" className="scroll-mt-28">
-            <h2 className="mb-5 flex items-center gap-3 text-2xl font-black">
-              <span className="h-6 w-1.5 rounded-full" style={{ background: platform.color }} />
-              {isAr ? 'متاجر فعّلت الثيم' : 'Stores using this theme'}
-            </h2>
-            {stores.length === 0 ? (
-              <div className="card p-8 text-center">
-                <Store className="mx-auto h-10 w-10 text-white/30" />
-                <p className="mt-3 text-white/60">
-                  {isAr ? 'تُضاف هنا المتاجر التي تعمل بالثيم. فعّلتَ الثيم على متجرك؟ أرسل رابطه ليظهر هنا.' : 'Stores running the theme are listed here. Running it on yours? Send its address to be listed.'}
-                </p>
-                <a href={help} target="_blank" rel="noreferrer" className="btn btn-ghost mt-5">
-                  <WhatsAppIcon className="h-4 w-4 text-[#25d366]" />
-                  {isAr ? 'أرسل رابط متجرك' : 'Send your store'}
-                </a>
-              </div>
-            ) : (
+          {/* the updates merchants received */}
+          {theme.changelog && theme.changelog.length > 0 && (
+            <section id="updates" className="scroll-mt-28">
+              <h2 className="mb-5 flex items-center gap-3 text-2xl font-black">
+                <span className="h-6 w-1.5 rounded-full" style={{ background: platform.color }} />
+                {isAr ? 'سجل التحديثات' : 'What’s new'}
+              </h2>
+              <ol className="card divide-y divide-white/10 overflow-hidden">
+                {theme.changelog.map((update) => (
+                  <li key={update.date} className="grid gap-3 p-5 sm:grid-cols-[10.5rem_1fr] sm:gap-6 sm:p-6">
+                    <div className="flex flex-wrap items-center gap-2 sm:block">
+                      <time dateTime={update.date} className="font-bold text-white">
+                        {dayText(update.date, locale)}
+                      </time>
+                      {update.version && (
+                        <span dir="ltr" className="inline-block rounded-md border border-white/15 bg-white/5 px-2 py-0.5 font-mono text-[11px] text-white/70 sm:mt-1.5 sm:block sm:w-fit">
+                          v{update.version}
+                        </span>
+                      )}
+                    </div>
+                    <ul className="space-y-2">
+                      {update.notes.map((note, index) => (
+                        <li key={index} className="flex gap-2.5 text-sm leading-relaxed text-white/70">
+                          <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full" style={{ background: platform.color }} />
+                          <span>{pick(note, locale)}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </li>
+                ))}
+              </ol>
+            </section>
+          )}
+
+          {/* stores running the theme: shown once there is one */}
+          {stores.length > 0 && (
+            <section id="stores" className="mt-12 scroll-mt-28">
+              <h2 className="mb-5 flex items-center gap-3 text-2xl font-black">
+                <span className="h-6 w-1.5 rounded-full" style={{ background: platform.color }} />
+                {isAr ? 'متاجر فعّلت الثيم' : 'Stores using this theme'}
+              </h2>
               <ul className="grid gap-4 sm:grid-cols-2">
                 {stores.map((store) => (
                   <li key={store.id}>
@@ -343,8 +450,13 @@ function Body({ profile, theme, stores, posts }: { profile: Profile; theme: Them
                   </li>
                 ))}
               </ul>
-            )}
-          </section>
+              <p className="mt-4 text-xs text-white/45">
+                <a href={help} target="_blank" rel="noreferrer" className="underline decoration-white/20 underline-offset-4 hover:text-white">
+                  {isAr ? 'فعّلت الثيم على متجرك؟ أرسل رابطه ليظهر هنا' : 'Running it on your store? Send its address to be listed'}
+                </a>
+              </p>
+            </section>
+          )}
 
           {/* articles that go with the theme */}
           {posts.length > 0 && (
@@ -582,17 +694,52 @@ function QuestionRow({ section, onZoom, unfolded }: { section: DocSection; onZoo
           <ChevronDown className={`h-5 w-5 shrink-0 text-brand-300 transition-transform ${shown ? 'rotate-180' : ''}`} />
         </button>
       </h3>
-      {shown && (
-        <div id={`${section.id}-answer`} className="space-y-6 px-5 pb-6 sm:px-6">
-          {section.image && (
-            <button type="button" onClick={() => onZoom({ src: asset(section.image), alt: title })} className="block overflow-hidden rounded-xl border border-white/10 bg-black/30" aria-label={locale === 'ar' ? `تكبير صورة ${title}` : `Enlarge the picture of ${title}`}>
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={asset(section.image)} alt={title} width={section.image_size?.[0]} height={section.image_size?.[1]} loading="lazy" decoding="async" className="block h-auto max-h-[26rem] w-auto max-w-full" />
-            </button>
-          )}
-          <SectionNotes section={section} />
-        </div>
-      )}
+      {/* the answer stays in the page while folded, so search engines read it too */}
+      <div id={`${section.id}-answer`} hidden={!shown} className="space-y-6 px-5 pb-6 sm:px-6">
+        {section.image && (
+          <button type="button" onClick={() => onZoom({ src: asset(section.image), alt: title })} className="block overflow-hidden rounded-xl border border-white/10 bg-black/30" aria-label={locale === 'ar' ? `تكبير صورة ${title}` : `Enlarge the picture of ${title}`}>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={asset(section.image)} alt={title} width={section.image_size?.[0]} height={section.image_size?.[1]} loading="lazy" decoding="async" className="block h-auto max-h-[26rem] w-auto max-w-full" />
+          </button>
+        )}
+        <SectionNotes section={section} />
+      </div>
+    </div>
+  );
+}
+
+/** A question asked before buying: folded like the guide's questions, its short answer may hold links. */
+function BuyerQuestion({ question }: { question: Question }) {
+  const { locale } = useLocale();
+  const [open, setOpen] = useState(false);
+
+  // a link to the question opens it
+  useEffect(() => {
+    const check = () => {
+      if (window.location.hash === `#${question.id}`) setOpen(true);
+    };
+    check();
+    window.addEventListener('hashchange', check);
+    return () => window.removeEventListener('hashchange', check);
+  }, [question.id]);
+
+  return (
+    <div id={question.id} className="scroll-mt-28">
+      <h3>
+        <button
+          type="button"
+          aria-expanded={open}
+          aria-controls={`${question.id}-answer`}
+          onClick={() => setOpen(!open)}
+          className="flex w-full items-center justify-between gap-4 px-5 py-4 text-start font-bold text-white transition hover:bg-white/[0.03] sm:px-6"
+        >
+          <span>{pick(question.q, locale)}</span>
+          <ChevronDown className={`h-5 w-5 shrink-0 text-brand-300 transition-transform ${open ? 'rotate-180' : ''}`} />
+        </button>
+      </h3>
+      <p id={`${question.id}-answer`} hidden={!open} className="px-5 pb-5 leading-relaxed text-white/70 sm:px-6">
+        <Inline text={pick(question.a, locale)} />
+      </p>
     </div>
   );
 }

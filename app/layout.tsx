@@ -1,8 +1,9 @@
 import type { Metadata } from 'next';
+import Script from 'next/script';
 import './globals.css';
 import { getProfile } from '@/lib/content';
 import { SITE_DESCRIPTION as description } from '@/lib/seo';
-import { absolute, SITE_URL } from '@/lib/site';
+import { absolute, ga4IdOf, SITE_URL } from '@/lib/site';
 import { LocaleProvider } from './components/Shell';
 
 export const metadata: Metadata = {
@@ -23,6 +24,8 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
+  // the Google Analytics 4 ID from the control panel
+  const ga4 = ga4IdOf(getProfile().ga4_id);
   return (
     <html lang="ar" dir="rtl">
       <head>
@@ -35,6 +38,15 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       </head>
       <body>
         <LocaleProvider>{children}</LocaleProvider>
+        {/* visits are counted only once an ID is set in the control panel; the privacy page then says so */}
+        {ga4 && (
+          <>
+            <Script src={`https://www.googletagmanager.com/gtag/js?id=${ga4}`} strategy="afterInteractive" />
+            <Script id="ga4" strategy="afterInteractive">
+              {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${ga4}');`}
+            </Script>
+          </>
+        )}
       </body>
     </html>
   );

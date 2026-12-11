@@ -58,6 +58,11 @@ export interface Profile {
   whatsapp_message: Text;
   /** The code Google Search Console gives to prove the site is the owner's (the `content` of its meta tag). */
   google_verification?: string;
+  /**
+   * The Google Analytics 4 measurement ID ("G-…"). Without it the site loads no analytics and sets
+   * no cookies; with it, the privacy page says so.
+   */
+  ga4_id?: string;
 }
 
 /** An arrow on a section's picture: where it points (percent of the picture) and what it says. */
@@ -126,11 +131,23 @@ export interface Theme {
    * `https://themes.zid.sa/ar-sa/theme/<the listing's id>`. Gives the theme page its «اشترِ الثيم» buttons.
    */
   store_url?: string;
+  /** The price on the platform's theme market, in Saudi riyals, as the theme's listing shows it. */
+  price?: number;
   cover?: string;
   cover_size?: [number, number];
   demos?: ThemeDemo[];
   highlights?: Text[];
+  /** The updates merchants received, newest first. */
+  changelog?: ThemeUpdate[];
   groups: DocGroup[];
+}
+
+/** One update of a theme as it reached the theme market: the day, the version when it is known, and what changed. */
+export interface ThemeUpdate {
+  /** YYYY-MM-DD */
+  date: string;
+  version?: string;
+  notes: Text[];
 }
 
 /** A store that runs one of the themes — managed from the control panel. */

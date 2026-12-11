@@ -7,6 +7,7 @@ import type { Feature, Profile, Service, StoreEntry, Text, WorkHours } from '@/l
 import { github, GitHubError, lockToken, unlockToken, type Lock } from '@/lib/admin';
 import { dayName, hourText, WEEK, ZONES } from '@/lib/hours';
 import { ICONS, iconOf } from '@/lib/icons';
+import { ga4IdOf } from '@/lib/site';
 import { BlogTab } from './BlogEditor';
 import { Field, Lines, Rows, ThemesTab } from './ThemeEditor';
 
@@ -580,6 +581,18 @@ function ProfileTab({ hub, token }: { hub: Hub; token: string }) {
             setProfile({ ...profile, google_verification: code });
           }}
         />
+      </div>
+
+      <div>
+        <label className="label">معرّف القياس في Google Analytics 4 (اختياري — يبدأ بـ G-، من «مصادر البيانات» في إعدادات Analytics). بدونه لا يُحمَّل أي إحصاء.</label>
+        <input
+          className="field font-mono"
+          dir="ltr"
+          placeholder="G-XXXXXXXXXX"
+          value={profile.ga4_id ?? ''}
+          onChange={(event) => setProfile({ ...profile, ga4_id: event.target.value.trim() || undefined })}
+        />
+        {profile.ga4_id && !ga4IdOf(profile.ga4_id) && <p className="mt-1.5 text-xs text-amber-300">المعرّف يبدأ بـ G- ثم حروف وأرقام، مثل G-AB12CD34EF. بهذا الشكل لن يعمل.</p>}
       </div>
 
       <h2 className="pt-2 font-bold text-white">التعريف</h2>

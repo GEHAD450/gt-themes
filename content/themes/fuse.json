@@ -22,6 +22,7 @@
     }
   },
   "store_url": "https://themes.zid.sa/ar-sa/theme/318cf483-51e7-4ffa-b2a4-d5ea10f004ca",
+  "price": 977.5,
   "cover": "/docs/fuse/cover.webp",
   "demos": [
     {
@@ -29,21 +30,24 @@
         "ar": "فيوز — درونز وكاميرات وجوالات",
         "en": "FUSE — drones, cameras and phones"
       },
-      "url": "https://is0e6s.zid.store"
+      "url": "https://is0e6s.zid.store",
+      "image": "/docs/fuse/look-gear.webp"
     },
     {
       "label": {
         "ar": "فيوز — سماعات وصوتيات",
         "en": "FUSE — headphones and audio"
       },
-      "url": "https://hddb6a.zid.store"
+      "url": "https://hddb6a.zid.store",
+      "image": "/docs/fuse/look-sound.webp"
     },
     {
       "label": {
         "ar": "فيوز — منتجات رقمية",
         "en": "FUSE — digital products"
       },
-      "url": "https://iverlb.zid.store"
+      "url": "https://iverlb.zid.store",
+      "image": "/docs/fuse/look-digital.webp"
     }
   ],
   "highlights": [
@@ -86,6 +90,52 @@
     {
       "ar": "عربي وإنجليزي مع شعار مستقل لكل لغة",
       "en": "Arabic and English, with a separate logo for each language"
+    }
+  ],
+  "changelog": [
+    {
+      "date": "2026-12-11",
+      "version": "1.0.17",
+      "notes": [
+        {
+          "ar": "صورة لكل خيار في حقول «تخصيص المنتج»، في صفحة المنتج وفي العرض السريع.",
+          "en": "A picture for each choice in the product customization fields, on the product page and in quick view."
+        },
+        {
+          "ar": "بانرات الصفحات الداخلية تستخدم الصورة الرئيسية.",
+          "en": "Inner-page banners use the main picture."
+        },
+        {
+          "ar": "عناوين صور «كتالوج الإطلالات» تظهر على شاشات اللمس.",
+          "en": "Lookbook picture captions show on touch screens."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-07",
+      "notes": [
+        {
+          "ar": "زر النافذة المنبثقة يفتح الرابط المحدَّد في لوحة التحكم، والروابط الخارجية تفتح في تبويب جديد.",
+          "en": "The pop-up button opens the link set in the control panel, and outside links open in a new tab."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "notes": [
+        {
+          "ar": "زر «نفدت الكمية» على بطاقة المنتج، ودرجات ألوان من اللون المميز، وعدّاد العروض على شاشات اللمس، وأرقام الصفحات.",
+          "en": "A sold-out button on product cards, shades tinted from the accent colour, the offer countdown on touch screens, and page numbers."
+        },
+        {
+          "ar": "قسم فيديو جديد، وأرقام للأقسام، وإصلاحات للجوال وللعرض السريع.",
+          "en": "A new video section, section numbers, and fixes for phones and quick view."
+        },
+        {
+          "ar": "صور الثيم داخل الثيم نفسه بلا روابط خارجية، وإصلاح صور البانرات ومسار الصفحة على الكمبيوتر.",
+          "en": "The theme’s pictures ship inside the theme with no outside links, and banner and breadcrumb pictures on desktop are fixed."
+        }
+      ]
     }
   ],
   "groups": [

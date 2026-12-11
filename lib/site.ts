@@ -103,6 +103,27 @@ export function countOf(count: number, locale: Locale, noun: { one: string; two:
 export const SECTIONS = { one: 'قسم واحد', two: 'قسمان', few: 'أقسام', many: 'قسماً', en: ['section', 'sections'] as [string, string] };
 export const THEMES = { one: 'ثيم واحد', two: 'ثيمان', few: 'ثيمات', many: 'ثيماً', en: ['theme', 'themes'] as [string, string] };
 
+/** «متجر تجريبي حيّ», «متجران تجريبيان حيّان», «٣ متاجر تجريبية حيّة» — "3 live demo stores" in English. */
+export function liveStores(count: number, locale: Locale): string {
+  if (locale === 'en') return `${count} live demo ${count === 1 ? 'store' : 'stores'}`;
+  if (count === 1) return 'متجر تجريبي حيّ';
+  if (count === 2) return 'متجران تجريبيان حيّان';
+  const tail = count % 100;
+  return `${count} ${tail >= 3 && tail <= 10 ? 'متاجر تجريبية حيّة' : 'متجراً تجريبياً حيّاً'}`;
+}
+
+/** A price in Saudi riyals as merchants read it: «977.50 ر.س», "SAR 977.50"; whole amounts without decimals. */
+export function priceText(amount: number, locale: Locale): string {
+  const figure = Number.isInteger(amount) ? String(amount) : amount.toFixed(2);
+  return locale === 'ar' ? `${figure} ر.س` : `SAR ${figure}`;
+}
+
+/** The Google Analytics 4 ID when it has the shape Google gives it ("G-…"); '' otherwise, and then no analytics loads. */
+export const ga4IdOf = (id: string | undefined): string => {
+  const value = (id ?? '').trim().toUpperCase();
+  return /^G-[A-Z0-9]{4,20}$/.test(value) ? value : '';
+};
+
 /** The address that opens a WhatsApp chat with the number, with a first message ready. */
 export const whatsappLink = (number: string, message?: string): string =>
   `https://wa.me/${number.replace(/\D/g, '')}${message ? `?text=${encodeURIComponent(message)}` : ''}`;

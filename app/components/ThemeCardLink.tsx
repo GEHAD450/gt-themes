@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { ArrowLeft, ArrowRight, Eye, LayoutTemplate } from 'lucide-react';
 import type { ThemeCard } from '@/lib/content';
-import { asset, countOf, pick, PLATFORMS, SECTIONS } from '@/lib/site';
+import { asset, countOf, pick, PLATFORMS, priceText, SECTIONS } from '@/lib/site';
 import { useLocale } from './Shell';
 
 /** A theme as a card: its cover, its name, a way into its guide and — when it has one — its live preview. */
@@ -48,11 +48,14 @@ export function ThemeCardLink({ theme }: { theme: ThemeCard }) {
         </span>
       </Link>
       <div className="flex flex-1 flex-col p-5">
-        <h3 className="text-lg font-bold text-white">
-          <Link href={guide} className="hover:text-brand-200">
-            {name}
-          </Link>
-        </h3>
+        <div className="flex items-baseline justify-between gap-3">
+          <h3 className="text-lg font-bold text-white">
+            <Link href={guide} className="hover:text-brand-200">
+              {name}
+            </Link>
+          </h3>
+          {theme.store_url && theme.price ? <span className="shrink-0 text-sm font-bold text-white/80">{priceText(theme.price, locale)}</span> : null}
+        </div>
         {theme.tagline && <p className="mt-1 text-sm text-brand-300">{pick(theme.tagline, locale)}</p>}
         {theme.summary && <p className="mt-3 line-clamp-3 flex-1 text-sm leading-relaxed text-white/55">{pick(theme.summary, locale)}</p>}
         <div className="mt-auto flex flex-wrap items-center gap-2 pt-5">

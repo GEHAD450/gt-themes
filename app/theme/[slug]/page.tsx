@@ -1,7 +1,8 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { getProfile, getStores, getTheme, getThemes, postsForTheme, toPostCard } from '@/lib/content';
-import { breadcrumbData, themeDescription, themeGuideData, themeTitle } from '@/lib/seo';
+import { buyerQuestions, plainAnswer, siblingOf } from '@/lib/faq';
+import { breadcrumbData, faqData, themeDescription, themeGuideData, themeTitle } from '@/lib/seo';
 import { absolute, PLATFORMS } from '@/lib/site';
 import { JsonLd } from '../../components/JsonLd';
 import { ThemeDocs } from '../../components/ThemeDocs';
@@ -26,18 +27,29 @@ export default async function ThemePage({ params }: { params: Promise<{ slug: st
   const theme = getTheme(slug);
   if (!theme) notFound();
   const profile = getProfile();
+  const questions = buyerQuestions(theme, profile, siblingOf(theme, getThemes()));
   const trail = [
     { name: `ثيمات ${PLATFORMS[theme.platform].name.ar}`, path: `/platform/${theme.platform}/` },
     { name: theme.name.ar, path: `/theme/${theme.slug}/` },
   ];
+  // the questions before buying, then the guide's own questions: one list for search engines
+  const asked = [
+    ...questions.map((question) => ({ q: question.q.ar, a: plainAnswer(question.a.ar) })),
+    ...theme.groups
+      .filter((group) => group.kind === 'faq')
+      .flatMap((group) => group.sections)
+      .filter((section) => section.text?.ar)
+      .map((section) => ({ q: section.title.ar, a: plainAnswer(section.text?.ar ?? '') })),
+  ];
   return (
     <>
-      <JsonLd items={[themeGuideData(theme, profile), breadcrumbData(trail)]} />
+      <JsonLd items={[themeGuideData(theme, profile), breadcrumbData(trail), ...(asked.length > 0 ? [faqData(asked)] : [])]} />
       <ThemeDocs
         profile={profile}
         theme={theme}
         stores={getStores().filter((store) => store.theme === slug)}
         posts={postsForTheme(theme).map(toPostCard)}
+        questions={questions}
       />
     </>
   );

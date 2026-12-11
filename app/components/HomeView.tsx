@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
-import { ArrowLeft, ArrowRight, Briefcase, Check, Mail, Phone, Store } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Briefcase, Check, Eye, Mail, Phone, Store } from 'lucide-react';
 import type { PostCard, ThemeCard } from '@/lib/content';
 import type { Platform, Profile } from '@/lib/types';
 import { hourText } from '@/lib/hours';
@@ -302,6 +302,15 @@ function HomeBody({ profile, themes, posts }: { profile: Profile; themes: ThemeC
         <section id="themes" className="container-px scroll-mt-28 py-14">
           <SectionHeader tag={isAr ? 'الثيمات' : 'Themes'} title={isAr ? 'كل الثيمات وشروحها' : 'All themes and their guides'} />
           <ThemesSlider themes={themes} isAr={isAr} />
+          <div className="mt-8 flex flex-wrap justify-center gap-3">
+            <Link href="/demos/" className="btn btn-ghost">
+              <Eye className="h-4 w-4" />
+              {isAr ? 'جرّب الثيمات على متاجر حيّة' : 'Try the themes on live stores'}
+            </Link>
+            <Link href="/which-theme/" className="btn btn-ghost">
+              {isAr ? 'أي ثيم يناسب متجرك؟' : 'Which theme suits your store?'}
+            </Link>
+          </div>
         </section>
       )}
 

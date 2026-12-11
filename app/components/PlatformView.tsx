@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { ChevronLeft, ChevronRight } from 'lucide-react';
+import { ChevronLeft, ChevronRight, Eye } from 'lucide-react';
 import type { ThemeCard } from '@/lib/content';
 import type { Platform, Profile } from '@/lib/types';
 import { pick, PLATFORMS } from '@/lib/site';
@@ -59,6 +59,18 @@ function Body({ platform, themes }: { platform: Platform; themes: ThemeCard[] })
           ))}
         </div>
       )}
+
+      <div className="mt-10 flex flex-wrap justify-center gap-3">
+        {themes.some((theme) => (theme.demos ?? []).some((demo) => demo.url)) && (
+          <Link href="/demos/" className="btn btn-ghost">
+            <Eye className="h-4 w-4" />
+            {isAr ? 'جرّب الثيمات على متاجر حيّة' : 'Try the themes on live stores'}
+          </Link>
+        )}
+        <Link href="/which-theme/" className="btn btn-ghost">
+          {isAr ? 'أي ثيم يناسب متجرك؟' : 'Which theme suits your store?'}
+        </Link>
+      </div>
     </div>
   );
 }

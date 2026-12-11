@@ -217,6 +217,11 @@ function ThemeEditor({ hub, token, slug, onClose }: { hub: Hub; token: string; s
             value={theme.store_url ?? ''}
             onChange={(url) => change({ ...theme, store_url: url.trim() || undefined })}
           />
+          <PriceField
+            label="السعر في سوق الثيمات بالريال (اختياري — كما يظهر في صفحة الثيم، مثل 977.5)"
+            value={theme.price}
+            onChange={(price) => change({ ...theme, price })}
+          />
         </div>
         <div className="grid gap-4 sm:grid-cols-2">
           <div>
@@ -529,6 +534,29 @@ export function Field({ label, value, onChange, ltr, area }: { label: string; va
       ) : (
         <input className="field" dir={ltr ? 'ltr' : undefined} value={value} onChange={(event) => onChange(event.target.value)} />
       )}
+    </div>
+  );
+}
+
+/** A price typed freely ("977.5", Arabic digits too): kept as a number, or nothing when the box is empty. */
+function PriceField({ label, value, onChange }: { label: string; value: number | undefined; onChange: (next: number | undefined) => void }) {
+  const [draft, setDraft] = useState(value ? String(value) : '');
+  return (
+    <div>
+      <label className="label">{label}</label>
+      <input
+        className="field"
+        dir="ltr"
+        inputMode="decimal"
+        placeholder="977.5"
+        value={draft}
+        onChange={(event) => {
+          const typed = event.target.value.replace(/[٠-٩]/g, (digit) => String('٠١٢٣٤٥٦٧٨٩'.indexOf(digit))).replace(/[,٫]/g, '.');
+          setDraft(typed);
+          const amount = Number(typed);
+          onChange(typed.trim() && Number.isFinite(amount) && amount > 0 ? amount : undefined);
+        }}
+      />
     </div>
   );
 }
