@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import { getProfile, getStores, getTheme, getThemes } from '@/lib/content';
+import { getProfile, getStores, getTheme, getThemes, postsForTheme, toPostCard } from '@/lib/content';
 import { breadcrumbData, themeDescription, themeGuideData, themeTitle } from '@/lib/seo';
 import { absolute, PLATFORMS } from '@/lib/site';
 import { JsonLd } from '../../components/JsonLd';
@@ -33,7 +33,12 @@ export default async function ThemePage({ params }: { params: Promise<{ slug: st
   return (
     <>
       <JsonLd items={[themeGuideData(theme, profile), breadcrumbData(trail)]} />
-      <ThemeDocs profile={profile} theme={theme} stores={getStores().filter((store) => store.theme === slug)} />
+      <ThemeDocs
+        profile={profile}
+        theme={theme}
+        stores={getStores().filter((store) => store.theme === slug)}
+        posts={postsForTheme(theme).map(toPostCard)}
+      />
     </>
   );
 }

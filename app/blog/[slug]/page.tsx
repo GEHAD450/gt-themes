@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { getPost, getPosts, getProfile, toPostCard } from '@/lib/content';
+import { getPost, getPosts, getProfile, morePosts, themesForPost, toCard, toPostCard } from '@/lib/content';
 import { articleData, breadcrumbData } from '@/lib/seo';
 import { absolute } from '@/lib/site';
 import { BlogIndex, BlogPost } from '../../components/BlogViews';
@@ -35,10 +35,8 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
   const post = getPost(slug);
   if (!post) return <BlogIndex profile={profile} posts={[]} />;
 
-  const more = getPosts()
-    .filter((other) => other.slug !== post.slug)
-    .slice(0, 2)
-    .map(toPostCard);
+  const more = morePosts(post).map(toPostCard);
+  const themes = themesForPost(post).map(toCard);
   const trail = [
     { name: 'المدونة', path: '/blog/' },
     { name: post.title.ar, path: `/blog/${post.slug}/` },
@@ -48,7 +46,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
     <>
       {/* what search engines read about the article, and its place in the site */}
       <JsonLd items={[articleData(post, profile), breadcrumbData(trail)]} />
-      <BlogPost profile={profile} post={post} more={more} />
+      <BlogPost profile={profile} post={post} more={more} themes={themes} />
     </>
   );
 }

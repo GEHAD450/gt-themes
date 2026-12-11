@@ -3,17 +3,19 @@
 import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { ChevronDown, ChevronLeft, ChevronRight, ExternalLink, Eye, Lightbulb, Link2, Monitor, Search, ShoppingCart, Smartphone, Store, X } from 'lucide-react';
+import type { PostCard } from '@/lib/content';
 import type { DocSection, Profile, StoreEntry, Theme } from '@/lib/types';
-import { asset, countOf, pick, PLATFORMS, SECTIONS, whatsappLink } from '@/lib/site';
+import { asset, countOf, marketUrl, pick, PLATFORMS, SECTIONS, whatsappLink } from '@/lib/site';
 import { Annotated, MarkerLegend } from './Annotated';
+import { PostCardLink } from './BlogViews';
 import { WorkingHours } from './Hours';
 import { Shell, useEnglishTitle, useLocale, WhatsAppIcon } from './Shell';
 
 /** A theme's guide: every section with its picture, what it is for and how to set it up. */
-export function ThemeDocs({ profile, theme, stores }: { profile: Profile; theme: Theme; stores: StoreEntry[] }) {
+export function ThemeDocs({ profile, theme, stores, posts }: { profile: Profile; theme: Theme; stores: StoreEntry[]; posts: PostCard[] }) {
   return (
     <Shell profile={profile}>
-      <Body profile={profile} theme={theme} stores={stores} />
+      <Body profile={profile} theme={theme} stores={stores} posts={posts} />
     </Shell>
   );
 }
@@ -22,7 +24,7 @@ const fold = (text: string) => text.toLowerCase().replace(/[ً-ْـ]/g, '');
 
 const LOOKS = { one: 'شكل واحد', two: 'شكلين', few: 'أشكال', many: 'شكلاً', en: ['look', 'looks'] as [string, string] };
 
-function Body({ profile, theme, stores }: { profile: Profile; theme: Theme; stores: StoreEntry[] }) {
+function Body({ profile, theme, stores, posts }: { profile: Profile; theme: Theme; stores: StoreEntry[]; posts: PostCard[] }) {
   const { locale } = useLocale();
   const isAr = locale === 'ar';
   const platform = PLATFORMS[theme.platform];
@@ -74,7 +76,7 @@ function Body({ profile, theme, stores }: { profile: Profile; theme: Theme; stor
   const total = theme.groups.reduce((sum, group) => sum + group.sections.length, 0);
   const help = whatsappLink(profile.whatsapp, isAr ? `مرحباً، أحتاج مساعدة في ثيم ${pick(theme.name, 'ar')}` : `Hello, I need help with the ${pick(theme.name, 'en')} theme`);
   /** The theme's page in the platform's theme market (in the reader's language), where it is bought. */
-  const buy = theme.store_url ? (isAr ? theme.store_url : theme.store_url.replace('/ar-sa/', '/en-sa/')) : '';
+  const buy = marketUrl(theme, locale);
   const market = isAr ? `سوق ثيمات ${pick(platform.name, 'ar')}` : `the ${pick(platform.name, 'en')} theme market`;
   const setup = whatsappLink(profile.whatsapp, isAr ? `مرحباً، أريد تجهيز متجري بثيم ${pick(theme.name, 'ar')}` : `Hello, I would like my store set up with the ${pick(theme.name, 'en')} theme`);
   const demos = (theme.demos ?? []).filter((demo) => demo.url);
@@ -343,6 +345,21 @@ function Body({ profile, theme, stores }: { profile: Profile; theme: Theme; stor
               </ul>
             )}
           </section>
+
+          {/* articles that go with the theme */}
+          {posts.length > 0 && (
+            <section id="articles" className="mt-12 scroll-mt-28">
+              <h2 className="mb-5 flex items-center gap-3 text-2xl font-black">
+                <span className="h-6 w-1.5 rounded-full" style={{ background: platform.color }} />
+                {isAr ? 'مقالات تفيدك' : 'Helpful articles'}
+              </h2>
+              <div className="grid gap-6 sm:grid-cols-2 xl:grid-cols-3">
+                {posts.map((post) => (
+                  <PostCardLink key={post.slug} post={post} />
+                ))}
+              </div>
+            </section>
+          )}
 
           <div className="card mt-10 flex flex-col items-center gap-4 p-7 text-center sm:flex-row sm:text-start">
             <div className="flex-1">

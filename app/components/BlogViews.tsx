@@ -1,10 +1,10 @@
 'use client';
 
 import Link from 'next/link';
-import { ArrowLeft, ArrowRight, CalendarDays, ChevronLeft, ChevronRight, Clock, PenLine } from 'lucide-react';
-import type { PostCard } from '@/lib/content';
+import { ArrowLeft, ArrowRight, CalendarDays, ChevronLeft, ChevronRight, Clock, PenLine, ShoppingCart } from 'lucide-react';
+import type { PostCard, ThemeCard } from '@/lib/content';
 import type { Locale, Post, Profile } from '@/lib/types';
-import { asset, pick, tagText, whatsappLink } from '@/lib/site';
+import { asset, marketUrl, pick, PLATFORMS, tagText, whatsappLink } from '@/lib/site';
 import { Prose, readingMinutes } from './Prose';
 import { Shell, useEnglishTitle, useLocale, WhatsAppIcon } from './Shell';
 
@@ -110,16 +110,65 @@ function IndexBody({ posts }: { posts: PostCard[] }) {
   );
 }
 
-/** One article, with the articles to read after it. */
-export function BlogPost({ profile, post, more }: { profile: Profile; post: Post; more: PostCard[] }) {
+/** One article, with the themes it goes with and the articles to read after it. */
+export function BlogPost({ profile, post, more, themes }: { profile: Profile; post: Post; more: PostCard[]; themes: ThemeCard[] }) {
   return (
     <Shell profile={profile}>
-      <PostBody profile={profile} post={post} more={more} />
+      <PostBody profile={profile} post={post} more={more} themes={themes} />
     </Shell>
   );
 }
 
-function PostBody({ profile, post, more }: { profile: Profile; post: Post; more: PostCard[] }) {
+/** A theme as one row under an article: its picture, its name and platform, its guide and — when it is sold — its buy button. */
+function ThemeRow({ theme }: { theme: ThemeCard }) {
+  const { locale } = useLocale();
+  const isAr = locale === 'ar';
+  const platform = PLATFORMS[theme.platform];
+  const name = pick(theme.name, locale);
+  const guide = `/theme/${theme.slug}/`;
+  const buy = marketUrl(theme, locale);
+
+  return (
+    <li className="flex flex-col gap-4 p-4 sm:flex-row sm:items-center sm:p-5">
+      <Link href={guide} className="group flex min-w-0 flex-1 items-center gap-4">
+        {theme.cover && (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
+            src={asset(theme.cover)}
+            alt=""
+            width={theme.cover_size?.[0]}
+            height={theme.cover_size?.[1]}
+            loading="lazy"
+            decoding="async"
+            className="h-16 w-24 shrink-0 rounded-lg border border-white/10 object-cover object-top"
+          />
+        )}
+        <span className="min-w-0">
+          <span className="flex flex-wrap items-center gap-2">
+            <span className="font-bold text-white group-hover:text-brand-200">{name}</span>
+            <span className="rounded-full px-2 py-0.5 text-[10px] font-bold text-[#0a0a0f]" style={{ background: platform.color }}>
+              {pick(platform.name, locale)}
+            </span>
+          </span>
+          {theme.tagline && <span className="mt-1 block text-sm leading-relaxed text-white/55">{pick(theme.tagline, locale)}</span>}
+        </span>
+      </Link>
+      <div className="flex shrink-0 flex-wrap gap-2">
+        <Link href={guide} className="btn btn-ghost px-4 py-2 text-sm">
+          {isAr ? 'شرح الثيم' : 'The guide'}
+        </Link>
+        {buy && (
+          <a href={buy} target="_blank" rel="noopener" className="btn btn-primary px-4 py-2 text-sm">
+            <ShoppingCart className="h-4 w-4" />
+            {isAr ? 'اشترِ الثيم' : 'Buy the theme'}
+          </a>
+        )}
+      </div>
+    </li>
+  );
+}
+
+function PostBody({ profile, post, more, themes }: { profile: Profile; post: Post; more: PostCard[]; themes: ThemeCard[] }) {
   const { locale } = useLocale();
   const isAr = locale === 'ar';
   const Chevron = isAr ? ChevronLeft : ChevronRight;
@@ -167,6 +216,18 @@ function PostBody({ profile, post, more }: { profile: Profile; post: Post; more:
       <div className="mt-10">
         <Prose text={body} />
       </div>
+
+      {/* the themes the article goes with: their guides, and where they are bought */}
+      {themes.length > 0 && (
+        <section className="mt-12">
+          <h2 className="mb-4 text-xl font-black">{isAr ? 'ثيمات تناسب متجرك' : 'Themes for your store'}</h2>
+          <ul className="card divide-y divide-white/10 overflow-hidden">
+            {themes.map((theme) => (
+              <ThemeRow key={theme.slug} theme={theme} />
+            ))}
+          </ul>
+        </section>
+      )}
 
       <div className="card mt-12 flex flex-col items-center gap-4 p-7 text-center sm:flex-row sm:text-start">
         <div className="flex-1">

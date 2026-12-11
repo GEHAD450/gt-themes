@@ -1,4 +1,4 @@
-import type { Locale, Platform, Text } from './types';
+import type { Locale, Platform, Text, Theme } from './types';
 
 /** The folder the site is served from ("" on its own domain, "/gt-themes" on a project site). */
 export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || '';
@@ -8,6 +8,10 @@ export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://gehad450.g
 
 /** A page or a file of the site as a full address ("/blog/" → "https://…/blog/"). */
 export const absolute = (path: string): string => `${SITE_URL}${path.startsWith('/') ? '' : '/'}${path}`;
+
+/** The theme's page in its platform's theme market, in the reader's language: where it is bought ('' when it has none). */
+export const marketUrl = (theme: Pick<Theme, 'store_url'>, locale: Locale): string =>
+  !theme.store_url ? '' : locale === 'ar' ? theme.store_url : theme.store_url.replace('/ar-sa/', '/en-sa/');
 
 /** A file of the `public` folder (a picture named in the content files), with the base path. */
 export const asset = (file: string | undefined | null): string => {

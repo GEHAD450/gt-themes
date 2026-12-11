@@ -157,6 +157,12 @@ export interface Post {
   /** The day it was published: YYYY-MM-DD. */
   date: string;
   tags?: string[];
+  /**
+   * The themes the article is about (their slugs), shown under it with their guide and buy buttons,
+   * and its card on those themes' pages. Without it the article goes with its platform's themes,
+   * from its tags «سلة» / «زد».
+   */
+  themes?: string[];
   /** The article itself, in the simple marks `Prose` understands (## heading, - list, **bold**, [link](address), ![picture](address)). */
   body: Text;
   /** A draft (false) stays out of the site. */

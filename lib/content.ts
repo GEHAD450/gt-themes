@@ -128,6 +128,55 @@ export function getPosts(): Post[] {
 
 export const getPost = (slug: string): Post | undefined => getPosts().find((post) => post.slug === slug);
 
+/** The tag that names each platform in an article's tags («سلة | Salla» counts as «سلة»). */
+const PLATFORM_TAGS: Record<Platform, string> = { salla: 'سلة', zid: 'زد' };
+
+/** The platforms an article is about, read from its tags. */
+export const postPlatforms = (post: Pick<Post, 'tags'>): Platform[] => {
+  const tags = (post.tags ?? []).map((tag) => tag.split('|')[0].trim());
+  return (Object.keys(PLATFORM_TAGS) as Platform[]).filter((platform) => tags.includes(PLATFORM_TAGS[platform]));
+};
+
+/** The themes shown under an article: the ones it names, else its one platform's themes, else every theme. */
+export function themesForPost(post: Post): Theme[] {
+  const themes = getThemes();
+  const named = (post.themes ?? []).map((slug) => themes.find((theme) => theme.slug === slug)).filter((theme): theme is Theme => Boolean(theme));
+  if (named.length > 0) return named;
+  const platforms = postPlatforms(post);
+  return platforms.length === 1 ? themes.filter((theme) => theme.platform === platforms[0]) : themes;
+}
+
+/**
+ * The articles shown on a theme's page, newest first within each kind: those that name the theme,
+ * then those about its platform alone, then those about both platforms, then the general ones.
+ * An article about the other platform only is never shown.
+ */
+export function postsForTheme(theme: Theme, count = 3): Post[] {
+  const kind = (post: Post): number => {
+    if ((post.themes ?? []).includes(theme.slug)) return 0;
+    const platforms = postPlatforms(post);
+    if (platforms.length === 0) return 3;
+    if (!platforms.includes(theme.platform)) return -1;
+    return platforms.length === 1 ? 1 : 2;
+  };
+  return getPosts()
+    .map((post) => ({ post, kind: kind(post) }))
+    .filter(({ kind }) => kind >= 0)
+    .sort((a, b) => a.kind - b.kind || b.post.date.localeCompare(a.post.date))
+    .slice(0, count)
+    .map(({ post }) => post);
+}
+
+/** The articles to read after one: those sharing one of its platforms first, then the newest. */
+export function morePosts(post: Post, count = 2): Post[] {
+  const mine = postPlatforms(post);
+  const apart = (other: Post) => (postPlatforms(other).some((platform) => mine.includes(platform)) ? 0 : 1);
+  return getPosts()
+    .filter((other) => other.slug !== post.slug)
+    .sort((a, b) => apart(a) - apart(b) || b.date.localeCompare(a.date))
+    .slice(0, count);
+}
+
 /** An article as the lists need it — without its text. */
 export type PostCard = Omit<Post, 'body'>;
 
