@@ -209,6 +209,10 @@ export function LibraryTab({ hub, token }: { hub: Hub; token: string }) {
   if (!library) return <p className="mt-10 text-center text-white/50">{note || 'جارٍ تحميل المكتبة…'}</p>;
 
   const count = (status: LibraryStatus) => library.entries.filter((entry) => entry.status === status).length;
+  /** The article whose turn it is: the next scheduled one, or else the first ready one by its suggested day. */
+  const next =
+    library.entries.filter((entry) => entry.status === 'scheduled' && entry.at).sort((a, b) => Date.parse(a.at!) - Date.parse(b.at!))[0] ??
+    library.entries.filter((entry) => entry.status === 'ready').sort((a, b) => a.suggested.localeCompare(b.suggested))[0];
   const words = query.trim();
   const listed = library.entries
     .map((entry, index) => ({ entry, n: index + 1 }))
@@ -234,6 +238,12 @@ export function LibraryTab({ hub, token }: { hub: Hub; token: string }) {
           المقالات هنا لا تظهر على الموقع ولا في جوجل قبل نشرها. «نشر الآن» يُظهر المقال خلال دقيقتين، و«جدولة» تنشره وحدها في ميعاده (خلال نصف ساعة منه) حتى
           والأجهزة مغلقة. بعد النشر يُعدَّل المقال من تبويب «المدونة». المواعيد بتوقيت هذا الجهاز: {zone()}.
         </p>
+        {next && (
+          <p className="rounded-xl border border-amber-300/25 bg-amber-300/10 px-4 py-3 text-sm leading-relaxed text-amber-100">
+            <b>عليه الدور:</b> «{next.title}»{' '}
+            {next.status === 'scheduled' && next.at ? `· ينزل وحده ${moment(next.at)}` : '· جاهز وينتظر ميعاداً'}
+          </p>
+        )}
         {count('ready') > 0 && (
           <div className="flex flex-wrap items-center gap-2 border-t border-white/10 pt-4">
             <span className="text-sm text-white/70">جدولة كل المقالات الجاهزة على أيامها المقترحة، الساعة</span>
@@ -318,6 +328,7 @@ export function LibraryTab({ hub, token }: { hub: Hub; token: string }) {
                   )}
                 </div>
                 <div className="flex shrink-0 flex-wrap items-center gap-2">
+                  {entry.slug === next?.slug && <span className="rounded-md bg-amber-300 px-2.5 py-1 text-xs font-bold text-black">عليه الدور</span>}
                   <span className={`rounded-md px-2.5 py-1 text-xs font-semibold ${STATUS[entry.status].tone}`}>{STATUS[entry.status].name}</span>
                   {(entry.status === 'ready' || entry.status === 'scheduled') && (
                     <>
