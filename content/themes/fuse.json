@@ -104,6 +104,20 @@
   ],
   "changelog": [
     {
+      "date": "2026-12-12",
+      "version": "1.0.18",
+      "notes": [
+        {
+          "ar": "زر «أضِف العدّة للسلة» في «أكمل عدّتك» يضيف ما اختاره العميل إلى السلة، والمنتج الذي له خيارات يفتح العرض السريع لاختيارها، وأسفل الزر ما أُضيف وما بقي.",
+          "en": "The “Add setup to cart” button in “Build your setup” puts what the shopper picked in the cart; a product with options opens its quick view to choose them, and a note shows what was added and what is left."
+        },
+        {
+          "ar": "إعداد جديد «اربط الجهاز الأساسي بمنتج» ليُضاف الجهاز إلى السلة مع العدّة.",
+          "en": "A new setting links the base device to a product, so it is added to the cart with the set."
+        }
+      ]
+    },
+    {
       "date": "2026-12-11",
       "version": "1.0.17",
       "notes": [
@@ -1894,26 +1908,26 @@
         {
           "id": "bundle-builder",
           "title": {
-            "ar": "اكمل عدّتك (باقة)",
+            "ar": "أكمل عدّتك (باقة)",
             "en": "Build your setup"
           },
           "image": "/docs/fuse/bundle-builder.webp",
           "image_mobile": "/docs/fuse/bundle-builder-m.webp",
           "text": {
-            "ar": "جهاز أساسي ثابت بجانب قائمة إكسسوارات يختارها العميل بعلامة صح، فيتحدّث الإجمالي والتوفير مباشرة، ثم يضيف المختار إلى السلة بزر واحد.",
-            "en": "A fixed base device beside a list of add-ons the customer ticks; the total and savings update live, then one button adds the selection to the cart."
+            "ar": "جهاز أساسي بجانب قائمة إكسسوارات يختارها العميل بعلامة صح، فيتحدّث الإجمالي والتوفير مباشرة، ثم يضيف العدّة إلى السلة بزر واحد. والمنتج الذي له لون أو مقاس يفتح العرض السريع ليختاره العميل.",
+            "en": "A base device beside a list of add-ons the customer ticks; the total and savings update live, then one button adds the set to the cart. A product with a colour or a size opens its quick view for the customer to choose."
           },
           "steps": {
             "ar": [
               "أضف القسم واكتب العنوان و«العملة».",
-              "عبّئ بيانات الجهاز الأساسي: الاسم والوصف والصورة و«سعر الجهاز الأساسي (رقم فقط)».",
+              "عبّئ بيانات الجهاز الأساسي: الاسم والوصف والصورة و«سعر الجهاز الأساسي (رقم فقط)»، ثم اختر منتجه من «اربط الجهاز الأساسي بمنتج».",
               "في «الإضافات» أضف كل إكسسوار بسعره وسعره قبل الخصم.",
               "اربط كل إضافة بمنتجها من «اربط بمنتج (للإضافة للسلة)».",
               "حدّد ما يكون مختارًا مسبقًا واكتب نص زر الإضافة للسلة."
             ],
             "en": [
               "Add the section and write the heading and currency label.",
-              "Fill the base device: name, description, image and base price (number only).",
+              "Fill the base device: name, description, image and base price (number only), then pick its product in \"Link the base device to a product\".",
               "In Add-ons add each accessory with its price and compare-at price.",
               "Link each add-on to its product with \"Link a product (for add-to-cart)\".",
               "Choose which are selected by default and write the add-to-cart button text."
@@ -1929,6 +1943,14 @@
               }
             },
             {
+              "label": "اربط الجهاز الأساسي بمنتج (ليُضاف للسلة مع العدّة)",
+              "label_en": "Link the base device to a product (added to the cart with the set)",
+              "note": {
+                "ar": "اختياري. بدونه يضيف الزر الإكسسوارات فقط.",
+                "en": "Optional. Without it the button adds the add-ons only."
+              }
+            },
+            {
               "label": "الإضافات",
               "label_en": "Add-ons",
               "note": {
@@ -1940,8 +1962,8 @@
               "label": "اربط بمنتج (للإضافة للسلة)",
               "label_en": "Link a product (for add-to-cart)",
               "note": {
-                "ar": "الإضافات المرتبطة بمنتج فقط هي التي تدخل السلة.",
-                "en": "Only add-ons linked to a product go into the cart."
+                "ar": "ما لم يُربط بمنتج لا يدخل السلة، ويظهر للعميل أنه لم يُضف.",
+                "en": "An add-on with no product does not go into the cart, and the customer is told so."
               }
             },
             {
@@ -1970,8 +1992,8 @@
             }
           ],
           "tip": {
-            "ar": "الزر يضيف الإضافات المختارة المرتبطة بمنتجات فقط، أما الجهاز الأساسي فلا يُضاف تلقائيًا؛ ضع رابطه في «نص الرابط البديل» أو في قسم آخر. والأسعار هنا تُكتب يدويًا فاجعلها مطابقة لأسعار منتجاتك.",
-            "en": "The button adds only the ticked add-ons that are linked to products; the base device is not added automatically, so link to it with the alternate link or another section. Prices here are typed by hand, so keep them matching your products."
+            "ar": "اربط الجهاز الأساسي وكل إضافة بمنتجها، ثم جرّب الزر بنفسك قبل النشر. والأسعار هنا تُكتب يدويًا فاجعلها مطابقة لأسعار منتجاتك.",
+            "en": "Link the base device and every add-on to its product, then try the button yourself before publishing. Prices here are typed by hand, so keep them matching your products."
           },
           "markers": [
             {
@@ -3714,7 +3736,7 @@
           },
           "image": "",
           "text": {
-            "ar": "لا. الأسعار في «مقارنة الأجهزة» و«اكمل عدّتك (باقة)» و«مساعد اختيار الجهاز» تكتبها بنفسك في إعدادات القسم، فحدّثها كلما غيّرت أسعار منتجاتك. أما أقسام المنتجات والبطاقات فتقرأ السعر من المنتج مباشرة.",
+            "ar": "لا. الأسعار في «مقارنة الأجهزة» و«أكمل عدّتك (باقة)» و«مساعد اختيار الجهاز» تكتبها بنفسك في إعدادات القسم، فحدّثها كلما غيّرت أسعار منتجاتك. أما أقسام المنتجات والبطاقات فتقرأ السعر من المنتج مباشرة.",
             "en": "No. Prices in Compare devices, Build your setup and Device finder are typed in the section settings, so update them when your prices change. Product sections and cards read the price from the product."
           }
         },

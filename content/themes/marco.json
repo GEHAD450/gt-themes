@@ -112,6 +112,16 @@
   ],
   "changelog": [
     {
+      "date": "2026-12-12",
+      "version": "1.1.3",
+      "notes": [
+        {
+          "ar": "زر «أضف الطقم كامل» في «مُنسّق الإطلالة» وزر «أضِف الإطلالة كاملة» في «تسوّق الإطلالة» يضيفان القطع إلى السلة، والقطعة التي لها مقاس أو لون تفتح العرض السريع لاختياره، وأسفل الزر ما أُضيف وما بقي.",
+          "en": "“Add the full outfit” in the outfit builder and “Add the full look” in shop the outfit put the pieces in the cart; a piece with a size or a colour opens its quick view to choose it, and a note shows what was added and what is left."
+        }
+      ]
+    },
+    {
       "date": "2026-12-11",
       "version": "1.1.2",
       "notes": [
@@ -1603,8 +1613,8 @@
           },
           "image": "/docs/marco/complete-the-outfit.webp",
           "text": {
-            "ar": "صورة إطلالة كبيرة عليها نقاط مرقّمة، كل نقطة تشير إلى قطعة في القائمة بجانبها بصورتها وسعرها. يضيف الزائر قطعة واحدة أو الإطلالة كاملة إلى السلة بضغطة.",
-            "en": "A large outfit picture with numbered hotspots, each pointing to a piece in the list beside it with its picture and price. Visitors add one piece or the whole look to the cart in one click."
+            "ar": "صورة إطلالة كبيرة عليها نقاط مرقّمة، كل نقطة تشير إلى قطعة في القائمة بجانبها بصورتها وسعرها. يضيف الزائر قطعة واحدة أو الإطلالة كاملة إلى السلة بضغطة. والقطعة التي لها مقاس أو لون تفتح العرض السريع لاختياره.",
+            "en": "A large outfit picture with numbered hotspots, each pointing to a piece in the list beside it with its picture and price. Visitors add one piece or the whole look to the cart in one click. A piece with a size or a colour opens its quick view to choose it."
           },
           "steps": {
             "ar": [
@@ -1720,8 +1730,8 @@
           },
           "image": "/docs/marco/outfit-builder.webp",
           "text": {
-            "ar": "يبني الزائر طقمه بنفسه: لكل خانة (معطف، أعلى، أسفل، أحذية، حقيبة، إكسسوار) يتنقّل بين الخيارات ويرى الإطلالة مجمّعة، ويتحدّث إجمالي الطقم فورًا، ثم يضيف الطقم كله.",
-            "en": "The visitor builds their own outfit: for each slot (outerwear, top, bottom, shoes, bag, accessory) they flip through options, see the assembled look and a live outfit total, then add the whole set."
+            "ar": "يبني الزائر طقمه بنفسه: لكل خانة (معطف، أعلى، أسفل، أحذية، حقيبة، إكسسوار) يتنقّل بين الخيارات ويرى الإطلالة مجمّعة، ويتحدّث إجمالي الطقم فورًا، ثم يضيف الطقم كله إلى السلة، والقطعة التي لها مقاس أو لون تفتح العرض السريع لاختياره.",
+            "en": "The visitor builds their own outfit: for each slot (outerwear, top, bottom, shoes, bag, accessory) they flip through options, see the assembled look and a live outfit total, then add the whole set to the cart; a piece with a size or a colour opens its quick view to choose it."
           },
           "steps": {
             "ar": [

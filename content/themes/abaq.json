@@ -104,6 +104,16 @@
   ],
   "changelog": [
     {
+      "date": "2026-12-12",
+      "version": "1.1.6",
+      "notes": [
+        {
+          "ar": "«تسوّق الإطلالة» على الجوال: بطاقة المنتج تظهر كاملة أسفل الشاشة مهما كان مكان النقطة على الصورة.",
+          "en": "Shop the look on phones: the product card shows in full at the bottom of the screen, wherever the dot is on the picture."
+        }
+      ]
+    },
+    {
       "date": "2026-12-11",
       "version": "1.1.5",
       "notes": [
