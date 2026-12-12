@@ -1,0 +1,505 @@
+'use client';
+
+import { useId, useState } from 'react';
+import { ArrowRight, Check, Copy, Download, ExternalLink, Eye, EyeOff, KeyRound, LifeBuoy, Loader2, RefreshCw, Save } from 'lucide-react';
+import { CODE_LENGTH, GitHubError, plainCode, type AdminFile } from '@/lib/admin';
+
+const MIN_PASSWORD = 10;
+
+/** What a failed call to GitHub means, in words the owner can act on. */
+export function explain(error: unknown): string {
+  if (error instanceof GitHubError) {
+    if (error.status === 401) return 'مفتاح GitHub المحفوظ انتهت مدته أو أُلغي. يلزم مفتاح جديد من GitHub (تبويب «كلمة المرور»، أو «نسيتم كلمة المرور؟» في شاشة الدخول).';
+    if (error.status === 403) return 'المفتاح لا يملك صلاحية الكتابة على هذا المستودع (Contents: Read and write).';
+    if (error.status === 404) return 'لم أجد المستودع أو الملف. تأكدوا أن المفتاح مخصّص لهذا المستودع.';
+    if (error.status === 409 || error.status === 422) return 'الملف تغيّر من مكان آخر. حدّثوا الصفحة ثم أعيدوا التعديل.';
+    return `GitHub: ${error.message}`;
+  }
+  return 'تعذّر الاتصال. تأكدوا من الإنترنت ثم حاولوا مرة أخرى.';
+}
+
+const day = (ymd: string) => new Intl.DateTimeFormat('ar-EG', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${ymd}T00:00:00Z`));
+
+/* ------------------------------------------------------------------ fields */
+
+function PasswordField({ label, value, onChange, kind, autoFocus }: { label: string; value: string; onChange: (next: string) => void; kind: 'current-password' | 'new-password'; autoFocus?: boolean }) {
+  const id = useId();
+  const [shown, setShown] = useState(false);
+  return (
+    <div>
+      <label className="label" htmlFor={id}>
+        {label}
+      </label>
+      <div className="relative">
+        <input id={id} type={shown ? 'text' : 'password'} dir="ltr" className="field pr-12" required autoFocus={autoFocus} autoComplete={kind} value={value} onChange={(event) => onChange(event.target.value)} />
+        <button
+          type="button"
+          className="absolute inset-y-0 right-0 grid w-11 place-items-center text-white/45 transition hover:text-white"
+          onClick={() => setShown(!shown)}
+          aria-label={shown ? 'إخفاء كلمة المرور' : 'إظهار كلمة المرور'}
+        >
+          {shown ? <EyeOff className="h-4 w-4" /> : <Eye className="h-4 w-4" />}
+        </button>
+      </div>
+    </div>
+  );
+}
+
+/** Lets the browser's password manager file the password under one name, so it can fill it in next time. */
+const AccountName = () => <input type="text" name="username" autoComplete="username" value="GT-THEMES" readOnly hidden />;
+
+const wrong = (password: string, again: string): string =>
+  password.length < MIN_PASSWORD ? `كلمة المرور ${MIN_PASSWORD} أحرف على الأقل.` : password !== again ? 'كلمتا المرور غير متطابقتين.' : '';
+
+function NewPassword({ password, again, onChange }: { password: string; again: string; onChange: (password: string, again: string) => void }) {
+  return (
+    <div className="grid gap-4 sm:grid-cols-2">
+      <PasswordField label={`كلمة المرور الجديدة (${MIN_PASSWORD} أحرف على الأقل)`} kind="new-password" value={password} onChange={(next) => onChange(next, again)} />
+      <PasswordField label="كلمة المرور مرة أخرى" kind="new-password" value={again} onChange={(next) => onChange(password, next)} />
+    </div>
+  );
+}
+
+const Submit = ({ busy, wide, children }: { busy: boolean; wide?: boolean; children: React.ReactNode }) => (
+  <button type="submit" className={`btn btn-primary ${wide ? 'w-full' : ''}`} disabled={busy}>
+    {busy ? <Loader2 className="h-4 w-4 animate-spin" /> : <Save className="h-4 w-4" />}
+    {children}
+  </button>
+);
+
+/* ------------------------------------------------------------------ coming in */
+
+export function Login({ onLogin, onForgot }: { onLogin: (password: string, remember: boolean) => Promise<string>; onForgot: () => void }) {
+  const [password, setPassword] = useState('');
+  const [remember, setRemember] = useState(true);
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState('');
+
+  return (
+    <form
+      className="card mx-auto mt-10 max-w-md space-y-5 p-6 sm:p-8"
+      onSubmit={async (event) => {
+        event.preventDefault();
+        setBusy(true);
+        setError(await onLogin(password, remember));
+        setBusy(false);
+      }}
+    >
+      <h2 className="text-lg font-bold text-white">الدخول</h2>
+      <AccountName />
+      <PasswordField label="كلمة المرور" kind="current-password" autoFocus value={password} onChange={setPassword} />
+      <label className="flex cursor-pointer items-start gap-3 text-sm text-white/75">
+        <input type="checkbox" className="mt-1 h-4 w-4 shrink-0 accent-violet-500" checked={remember} onChange={(event) => setRemember(event.target.checked)} />
+        <span>
+          البقاء داخل اللوحة على هذا الجهاز
+          <span className="mt-1 block text-xs leading-relaxed text-white/40">تُفتح بدون كلمة المرور حتى بعد إغلاق المتصفح، لمدة ٣٠ يوماً من آخر زيارة. على جهاز مشترك أزيلوا العلامة.</span>
+        </span>
+      </label>
+      {error && (
+        <p role="alert" className="text-sm leading-relaxed text-red-300">
+          {error}
+        </p>
+      )}
+      <button type="submit" className="btn btn-primary w-full" disabled={busy}>
+        {busy && <Loader2 className="h-4 w-4 animate-spin" />}
+        دخول
+      </button>
+      <button type="button" onClick={onForgot} className="btn btn-ghost w-full">
+        <LifeBuoy className="h-4 w-4" />
+        نسيتم كلمة المرور؟
+      </button>
+    </form>
+  );
+}
+
+/**
+ * The way back in without the password: the recovery code, or a new key from GitHub (which proves
+ * that the visitor owns the repository). Both end with a new password; the site's contents are not touched.
+ */
+export function Forgot({
+  repo,
+  file,
+  onCode,
+  onKey,
+  onBack,
+}: {
+  repo: string;
+  file: AdminFile | null;
+  onCode: (code: string, password: string) => Promise<string>;
+  onKey: (token: string, password: string) => Promise<void>;
+  onBack: () => void;
+}) {
+  const hasCode = Boolean(file?.recovery);
+  const [way, setWay] = useState<'code' | 'key'>(hasCode ? 'code' : 'key');
+  const [code, setCode] = useState('');
+  const [password, setPassword] = useState('');
+  const [again, setAgain] = useState('');
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState('');
+  const codeId = useId();
+
+  return (
+    <div className="mx-auto mt-8 max-w-2xl space-y-5">
+      <div className="card space-y-4 p-6 sm:p-8">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <h2 className="text-lg font-bold text-white">استعادة الدخول</h2>
+          <button type="button" className="btn btn-ghost px-4 py-2" onClick={onBack}>
+            <ArrowRight className="h-4 w-4" />
+            رجوع إلى الدخول
+          </button>
+        </div>
+        <p className="text-sm leading-relaxed text-white/60">من هنا تُختار كلمة مرور جديدة. المقالات والصور وكل بيانات الموقع تبقى كما هي.</p>
+        <div className="flex flex-wrap gap-2">
+          <button type="button" aria-pressed={way === 'code'} className={`btn px-4 py-2 ${way === 'code' ? 'btn-primary' : 'btn-ghost'}`} onClick={() => setWay('code')}>
+            بكود الاستعادة
+          </button>
+          <button type="button" aria-pressed={way === 'key'} className={`btn px-4 py-2 ${way === 'key' ? 'btn-primary' : 'btn-ghost'}`} onClick={() => setWay('key')}>
+            بدون الكود
+          </button>
+        </div>
+        <p className="text-xs leading-relaxed text-white/40">اللوحة مفتوحة على جهاز آخر؟ من تبويب «كلمة المرور» هناك تتغيّر الكلمة بدون الحاجة إلى القديمة.</p>
+      </div>
+
+      {way === 'key' && <KeyForm repo={repo} title="كلمة مرور جديدة بمفتاح من GitHub" onDone={onKey} />}
+
+      {way === 'code' && !hasCode && (
+        <p className="card p-6 text-sm leading-loose text-white/70">
+          لم يُنشأ كود استعادة لهذه اللوحة بعد. اختاروا «بدون الكود»، وبعد الدخول أنشئوا الكود من تبويب «كلمة المرور» للمرة القادمة.
+        </p>
+      )}
+
+      {way === 'code' && hasCode && (
+        <form
+          className="card space-y-5 p-6 sm:p-8"
+          onSubmit={async (event) => {
+            event.preventDefault();
+            if (plainCode(code).length !== CODE_LENGTH) return setError(`الكود ${CODE_LENGTH} حرفاً ورقماً، في ست مجموعات.`);
+            const bad = wrong(password, again);
+            if (bad) return setError(bad);
+            setBusy(true);
+            setError(await onCode(code, password));
+            setBusy(false);
+          }}
+        >
+          <AccountName />
+          <div>
+            <label className="label" htmlFor={codeId}>
+              كود الاستعادة{file?.recovery_at ? ` (أُنشئ يوم ${day(file.recovery_at)})` : ''}
+            </label>
+            <input
+              id={codeId}
+              dir="ltr"
+              className="field font-mono uppercase tracking-wider"
+              required
+              autoComplete="off"
+              spellCheck={false}
+              placeholder="XXXX-XXXX-XXXX-XXXX-XXXX-XXXX"
+              value={code}
+              onChange={(event) => setCode(event.target.value)}
+            />
+          </div>
+          <NewPassword
+            password={password}
+            again={again}
+            onChange={(next, nextAgain) => {
+              setPassword(next);
+              setAgain(nextAgain);
+            }}
+          />
+          {error && (
+            <p role="alert" className="text-sm leading-relaxed text-red-300">
+              {error}
+            </p>
+          )}
+          <Submit busy={busy}>حفظ الكلمة الجديدة والدخول</Submit>
+        </form>
+      )}
+    </div>
+  );
+}
+
+/* ------------------------------------------------------------------ GitHub's key */
+
+/** GitHub's page for a new key with everything filled in except the choice of the repository. */
+function keyPage(repo: string): string {
+  const [owner, name] = repo.split('/');
+  const fields = new URLSearchParams({
+    name: `${name} panel ${new Date().toISOString().slice(0, 10)}`,
+    description: 'GT-THEMES control panel',
+    target_name: owner,
+    expires_in: '366',
+    contents: 'write',
+  });
+  return `https://github.com/settings/personal-access-tokens/new?${fields}`;
+}
+
+export function KeyForm({ repo, title, note, onDone }: { repo: string; title: string; note?: string; onDone: (token: string, password: string) => Promise<void> }) {
+  const [token, setToken] = useState('');
+  const [password, setPassword] = useState('');
+  const [again, setAgain] = useState('');
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState('');
+  const tokenId = useId();
+
+  return (
+    <form
+      className="card space-y-5 p-6 sm:p-8"
+      onSubmit={async (event) => {
+        event.preventDefault();
+        const bad = wrong(password, again);
+        if (bad) return setError(bad);
+        setBusy(true);
+        setError('');
+        try {
+          await onDone(token.trim(), password);
+        } catch (reason) {
+          setError(reason instanceof GitHubError && reason.status === 401 ? 'GitHub لا يعرف هذا المفتاح. انسخوه كاملاً من جديد.' : explain(reason));
+        } finally {
+          setBusy(false);
+        }
+      }}
+    >
+      <div>
+        <h2 className="text-lg font-bold text-white">{title}</h2>
+        <p className="mt-2 text-sm leading-relaxed text-white/60">
+          {note ?? 'اللوحة تحفظ التعديلات في GitHub مباشرة، فتحتاج مرة واحدة إلى «مفتاح» من حساب GitHub نفسه. يُحفظ مشفّراً بكلمة المرور، وبعدها يكون الدخول بالكلمة فقط.'}
+        </p>
+      </div>
+
+      <ol className="space-y-3 rounded-xl border border-white/10 bg-white/[0.02] p-4 text-sm leading-relaxed text-white/70">
+        <li className="flex flex-wrap items-center gap-3">
+          <span>١. افتحوا صفحة المفتاح: الاسم والصلاحية والمدة مكتوبة فيها.</span>
+          <a href={keyPage(repo)} target="_blank" rel="noreferrer" className="btn btn-ghost px-4 py-2">
+            <ExternalLink className="h-4 w-4" />
+            صفحة المفتاح في GitHub
+          </a>
+        </li>
+        <li>
+          ٢. تحت Repository access اختاروا «Only select repositories» ثم المستودع{' '}
+          <span dir="ltr" className="font-mono text-brand-200">
+            {repo}
+          </span>
+          .
+        </li>
+        <li>٣. اضغطوا Generate token في آخر الصفحة، ثم انسخوا المفتاح والصقوه هنا.</li>
+      </ol>
+
+      <AccountName />
+      <div>
+        <label className="label" htmlFor={tokenId}>
+          المفتاح
+        </label>
+        <input id={tokenId} dir="ltr" className="field font-mono" required autoComplete="off" spellCheck={false} value={token} onChange={(event) => setToken(event.target.value)} placeholder="github_pat_…" />
+      </div>
+      <NewPassword
+        password={password}
+        again={again}
+        onChange={(next, nextAgain) => {
+          setPassword(next);
+          setAgain(nextAgain);
+        }}
+      />
+      <p className="text-xs leading-relaxed text-white/40">كلمة طويلة غير مستعملة في مكان آخر: الملف المشفّر نفسه ظاهر في المستودع، وقوّته من قوّة الكلمة.</p>
+      {error && (
+        <p role="alert" className="text-sm leading-relaxed text-red-300">
+          {error}
+        </p>
+      )}
+      <Submit busy={busy}>حفظ والدخول</Submit>
+    </form>
+  );
+}
+
+/* ------------------------------------------------------------------ the tab "password" */
+
+/** The date a year after the key was made: GitHub gives a key no longer life than that. */
+export const keyEnds = (file: AdminFile | null): string => {
+  if (!file?.key_at) return '';
+  const end = new Date(`${file.key_at}T00:00:00Z`);
+  end.setUTCDate(end.getUTCDate() + 365);
+  return end.toISOString().slice(0, 10);
+};
+
+export function PasswordTab({
+  repo,
+  file,
+  onPassword,
+  onCode,
+  onKey,
+}: {
+  repo: string;
+  file: AdminFile | null;
+  onPassword: (password: string) => Promise<void>;
+  /** Makes a recovery code, saves its lock, and returns the code to be shown once. */
+  onCode: () => Promise<string>;
+  onKey: (token: string, password: string) => Promise<void>;
+}) {
+  const [password, setPassword] = useState('');
+  const [again, setAgain] = useState('');
+  const [busy, setBusy] = useState<'' | 'password' | 'code'>('');
+  const [note, setNote] = useState('');
+  const [code, setCode] = useState('');
+  const [codeNote, setCodeNote] = useState('');
+  const [copied, setCopied] = useState(false);
+  const [renew, setRenew] = useState(false);
+  const ends = keyEnds(file);
+
+  const makeCode = async () => {
+    if (file?.recovery && !window.confirm('إنشاء كود جديد يلغي الكود القديم. نكمل؟')) return;
+    setBusy('code');
+    setCodeNote('');
+    setCopied(false);
+    try {
+      setCode(await onCode());
+    } catch (reason) {
+      setCodeNote(explain(reason));
+    } finally {
+      setBusy('');
+    }
+  };
+
+  const download = () => {
+    const text = [
+      'GT-THEMES — كود استعادة لوحة التحكم',
+      '',
+      code,
+      '',
+      `لوحة التحكم: ${window.location.origin}${window.location.pathname}`,
+      'عند نسيان كلمة المرور: شاشة الدخول ← نسيتم كلمة المرور؟ ← بكود الاستعادة ← اكتبوا الكود واختاروا كلمة جديدة.',
+      'من يملك هذا الكود يستطيع دخول اللوحة: احفظوه في مكان لا يصل إليه غيركم.',
+    ].join('\r\n');
+    const link = document.createElement('a');
+    link.href = URL.createObjectURL(new Blob(['﻿', text], { type: 'text/plain;charset=utf-8' }));
+    link.download = 'GT-THEMES-recovery-code.txt';
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(link.href), 10_000);
+  };
+
+  return (
+    <div className="mt-6 grid items-start gap-6 lg:grid-cols-2">
+      <form
+        className="card space-y-4 p-6"
+        onSubmit={async (event) => {
+          event.preventDefault();
+          const bad = wrong(password, again);
+          if (bad) return setNote(bad);
+          setBusy('password');
+          setNote('');
+          try {
+            await onPassword(password);
+            setPassword('');
+            setAgain('');
+            setNote('تم تغيير كلمة المرور. الأجهزة الأخرى ستطلب الكلمة الجديدة.');
+          } catch (reason) {
+            setNote(explain(reason));
+          } finally {
+            setBusy('');
+          }
+        }}
+      >
+        <h2 className="font-bold text-white">تغيير كلمة المرور</h2>
+        <p className="text-sm leading-relaxed text-white/55">الكلمة القديمة غير مطلوبة: الدخول الحالي يكفي.</p>
+        <AccountName />
+        <NewPassword
+          password={password}
+          again={again}
+          onChange={(next, nextAgain) => {
+            setPassword(next);
+            setAgain(nextAgain);
+          }}
+        />
+        {note && (
+          <p role="status" className="text-sm leading-relaxed text-white/75">
+            {note}
+          </p>
+        )}
+        <Submit busy={busy === 'password'}>تغيير الكلمة</Submit>
+      </form>
+
+      <div className="card space-y-4 p-6">
+        <h2 className="flex items-center gap-2 font-bold text-white">
+          <LifeBuoy className="h-4 w-4 text-brand-300" />
+          كود الاستعادة
+        </h2>
+        <p className="text-sm leading-relaxed text-white/55">
+          عند نسيان كلمة المرور يفتح هذا الكود اللوحة لاختيار كلمة جديدة.{' '}
+          {file?.recovery ? (file.recovery_at ? `الكود الحالي أُنشئ يوم ${day(file.recovery_at)}.` : 'يوجد كود محفوظ.') : 'لا يوجد كود حتى الآن.'}
+        </p>
+        {code ? (
+          <div className="space-y-4">
+            <p dir="ltr" className="select-all break-all rounded-xl border border-brand-400/40 bg-brand-500/10 px-4 py-4 text-center font-mono text-lg font-bold leading-loose tracking-wider text-white">
+              {code}
+            </p>
+            <p className="text-sm leading-relaxed text-amber-200">يظهر هذه المرة فقط. احفظوه خارج هذا الجهاز: على الجوال، أو مع كلمات المرور، أو مطبوعاً. من يملكه يستطيع دخول اللوحة.</p>
+            <div className="flex flex-wrap gap-2">
+              <button
+                type="button"
+                className="btn btn-primary px-4 py-2"
+                onClick={() =>
+                  navigator.clipboard.writeText(code).then(
+                    () => setCopied(true),
+                    () => setCodeNote('تعذّر النسخ: حدّدوا الكود وانسخوه، أو نزّلوه كملف.')
+                  )
+                }
+              >
+                {copied ? <Check className="h-4 w-4" /> : <Copy className="h-4 w-4" />}
+                {copied ? 'نُسخ' : 'نسخ'}
+              </button>
+              <button type="button" className="btn btn-ghost px-4 py-2" onClick={download}>
+                <Download className="h-4 w-4" />
+                تنزيله كملف
+              </button>
+              <button type="button" className="btn btn-ghost px-4 py-2" onClick={() => setCode('')}>
+                حفظته
+              </button>
+            </div>
+          </div>
+        ) : (
+          <button type="button" className={`btn ${file?.recovery ? 'btn-ghost' : 'btn-primary'}`} disabled={busy === 'code'} onClick={() => void makeCode()}>
+            {busy === 'code' ? <Loader2 className="h-4 w-4 animate-spin" /> : file?.recovery ? <RefreshCw className="h-4 w-4" /> : <LifeBuoy className="h-4 w-4" />}
+            {file?.recovery ? 'إنشاء كود جديد' : 'إنشاء كود الاستعادة'}
+          </button>
+        )}
+        {codeNote && <p className="text-sm leading-relaxed text-red-300">{codeNote}</p>}
+      </div>
+
+      <div className="card space-y-4 p-6 lg:col-span-2">
+        <h2 className="flex items-center gap-2 font-bold text-white">
+          <KeyRound className="h-4 w-4 text-brand-300" />
+          مفتاح GitHub
+        </h2>
+        <p className="text-sm leading-relaxed text-white/55">
+          المفتاح الذي تحفظ به اللوحة تعديلاتها، ومدته سنة على الأكثر.{' '}
+          {ends && file?.key_at ? `أُضيف يوم ${day(file.key_at)}، فيلزم تجديده قبل ${day(ends)}.` : ''} المقالات المجدولة تنزل في مواعيدها حتى لو انتهى.
+        </p>
+        {/* every older copy of admin.json stays in the repository's history: only a new key closes them */}
+        <p className="text-sm leading-relaxed text-white/55">
+          إذا وصلت كلمة المرور أو كود الاستعادة إلى شخص آخر فتغييرهما وحده لا يكفي: جدّدوا المفتاح هنا، ثم احذفوا القديم من{' '}
+          <a href="https://github.com/settings/personal-access-tokens" target="_blank" rel="noreferrer" className="text-brand-300 underline underline-offset-4">
+            صفحة المفاتيح في GitHub
+          </a>
+          .
+        </p>
+        {!renew && (
+          <button type="button" className="btn btn-ghost" onClick={() => setRenew(true)}>
+            <RefreshCw className="h-4 w-4" />
+            تجديد المفتاح
+          </button>
+        )}
+      </div>
+      {renew && (
+        <div className="lg:col-span-2">
+          <KeyForm
+            repo={repo}
+            title="تجديد مفتاح GitHub"
+            note="بعد الحفظ يعمل المفتاح الجديد بكلمة المرور المكتوبة هنا (الحالية نفسها أو كلمة جديدة)، ويلزم إنشاء كود استعادة جديد لأن القديم يفتح المفتاح القديم."
+            onDone={async (token, next) => {
+              await onKey(token, next);
+              setRenew(false);
+            }}
+          />
+        </div>
+      )}
+    </div>
+  );
+}

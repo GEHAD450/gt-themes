@@ -1,7 +1,8 @@
 name: Publish scheduled articles
 
-# Every half hour: the articles the control panel scheduled, whose time has come, move from the
-# library to the blog (scripts/publish-due.mjs), then the site is rebuilt and published.
+# The articles the control panel scheduled, whose time has come, move from the library to the blog
+# (scripts/publish-due.mjs), then the site is rebuilt and published. clock.yml starts it on time;
+# GitHub's own timer below is only a second chance, it can be hours late.
 on:
   schedule:
     - cron: '7,37 * * * *'

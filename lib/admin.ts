@@ -3,10 +3,14 @@
  * server to log in to. What CAN change the site is a commit to its repository, and only
  * someone holding a GitHub token for that repository can make one.
  *
- * So: the owner's token is kept IN the repository, encrypted with her password
+ * So: the owner's token is kept IN the repository, encrypted with the panel's password
  * (`content/admin.json`). Typing the password in the panel decrypts the token in the
- * browser; the panel then saves her edits as commits through GitHub's API. Without the
+ * browser; the panel then saves the edits as commits through GitHub's API. Without the
  * password the file is noise; the token never leaves the browser except to api.github.com.
+ *
+ * A forgotten password cannot be mailed back by static files. The same token is therefore
+ * locked a second time with a recovery code the owner keeps (`recovery`): the code opens it
+ * and a new password is chosen. Staying signed in on a device is `lib/session.ts`.
  */
 
 export interface Lock {
@@ -16,6 +20,18 @@ export interface Lock {
   iv: string;
   /** The token, AES-GCM encrypted. */
   data: string;
+}
+
+/** `content/admin.json` */
+export interface AdminFile {
+  /** The token under the password; null before the first setup. */
+  lock: Lock | null;
+  /** The same token under the recovery code. */
+  recovery?: Lock | null;
+  /** The day the recovery code was made. */
+  recovery_at?: string;
+  /** The day GitHub's token was given to the panel: it lives a year at most. */
+  key_at?: string;
 }
 
 const ITERATIONS = 310_000;
@@ -53,6 +69,29 @@ export async function unlockToken(lock: Lock, password: string): Promise<string 
   } catch {
     return null;
   }
+}
+
+/* --- the recovery code --- */
+
+/** Digits and capital letters without those that read alike (I, L, O, U). */
+const CODE_LETTERS = '0123456789ABCDEFGHJKMNPQRSTVWXYZ';
+export const CODE_LENGTH = 24;
+
+/** 24 random letters (120 bits), in groups of four: 7K3M-9QWE-… */
+export function newRecoveryCode(): string {
+  const bytes = crypto.getRandomValues(new Uint8Array(CODE_LENGTH));
+  const letters = Array.from(bytes, (byte) => CODE_LETTERS[byte % 32]).join('');
+  return letters.match(/.{4}/g)!.join('-');
+}
+
+/** The code as it is used for the lock, however it was typed: small letters, spaces, Arabic digits, O for 0. */
+export function plainCode(typed: string): string {
+  return typed
+    .toUpperCase()
+    .replace(/[٠-٩]/g, (digit) => String('٠١٢٣٤٥٦٧٨٩'.indexOf(digit)))
+    .replace(/O/g, '0')
+    .replace(/[IL]/g, '1')
+    .replace(/[^0-9A-Z]/g, '');
 }
 
 /* --- GitHub: reading and committing the content files --- */

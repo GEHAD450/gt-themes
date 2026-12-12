@@ -1,9 +1,9 @@
 import type { Metadata } from 'next';
-import Script from 'next/script';
 import './globals.css';
 import { getProfile } from '@/lib/content';
 import { SITE_DESCRIPTION as description } from '@/lib/seo';
 import { absolute, ga4IdOf, SITE_URL } from '@/lib/site';
+import { Analytics } from './components/Analytics';
 import { LocaleProvider } from './components/Shell';
 
 export const metadata: Metadata = {
@@ -39,14 +39,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <LocaleProvider>{children}</LocaleProvider>
         {/* visits are counted only once an ID is set in the control panel; the privacy page then says so */}
-        {ga4 && (
-          <>
-            <Script src={`https://www.googletagmanager.com/gtag/js?id=${ga4}`} strategy="afterInteractive" />
-            <Script id="ga4" strategy="afterInteractive">
-              {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${ga4}');`}
-            </Script>
-          </>
-        )}
+        {ga4 && <Analytics id={ga4} />}
       </body>
     </html>
   );

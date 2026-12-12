@@ -15,7 +15,7 @@ const STATUS: Record<LibraryStatus, { name: string; tone: string }> = {
   ready: { name: 'جاهز', tone: 'bg-brand-500/20 text-brand-200' },
   scheduled: { name: 'مجدول', tone: 'bg-amber-400/15 text-amber-200' },
   published: { name: 'منشور', tone: 'bg-green-400/15 text-green-300' },
-  planned: { name: 'قيد الكتابة', tone: 'bg-white/10 text-white/55' },
+  planned: { name: 'قيد التجهيز', tone: 'bg-white/10 text-white/55' },
 };
 const ORDER: LibraryStatus[] = ['ready', 'scheduled', 'published', 'planned'];
 
@@ -52,7 +52,7 @@ const zone = () => {
 /**
  * The articles written ahead. Each waits here, out of the site, until the owner publishes it or
  * gives it a day and an hour; `.github/workflows/publish-scheduled.yml` publishes a scheduled one
- * every half hour, with every device switched off.
+ * at its time (`clock.yml` wakes it), with every device switched off.
  */
 export function LibraryTab({ hub, token }: { hub: Hub; token: string }) {
   const [library, setLibrary] = useState<Library | null>(null);
@@ -84,7 +84,7 @@ export function LibraryTab({ hub, token }: { hub: Hub; token: string }) {
   /**
    * Reads the library at the branch's newest commit, lets `change` edit it, and commits the edit
    * with the files it adds or removes, all in one commit. When the branch moves meanwhile (the
-   * half-hourly publisher, another device), it reads again and starts over.
+   * publisher of scheduled articles, another device), it reads again and starts over.
    */
   const run = async (slug: string, message: string, change: (library: Library, at: string) => Promise<{ files?: Change[]; done: string }>) => {
     setBusy(slug);
@@ -128,7 +128,7 @@ export function LibraryTab({ hub, token }: { hub: Hub; token: string }) {
       const entry = entryOf(from, slug, ['ready', 'scheduled']);
       entry.status = 'scheduled';
       entry.at = when.toISOString();
-      return { done: `تمت الجدولة: ينزل المقال ${moment(entry.at)}، خلال نصف ساعة من الميعاد.` };
+      return { done: `تمت الجدولة: ينزل المقال ${moment(entry.at)}، في دقائق من الميعاد.` };
     });
     if (ok) setEditing(null);
   };
@@ -235,7 +235,7 @@ export function LibraryTab({ hub, token }: { hub: Hub; token: string }) {
           ))}
         </div>
         <p className="text-sm leading-loose text-white/60">
-          المقالات هنا لا تظهر على الموقع ولا في جوجل قبل نشرها. «نشر الآن» يُظهر المقال خلال دقيقتين، و«جدولة» تنشره وحدها في ميعاده (خلال نصف ساعة منه) حتى
+          المقالات هنا لا تظهر على الموقع ولا في جوجل قبل نشرها. «نشر الآن» يُظهر المقال خلال دقيقتين، و«جدولة» تنشره وحدها في ميعاده، بفارق دقائق قليلة، حتى
           والأجهزة مغلقة. بعد النشر يُعدَّل المقال من تبويب «المدونة». المواعيد بتوقيت هذا الجهاز: {zone()}.
         </p>
         {next && (

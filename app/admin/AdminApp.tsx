@@ -2,55 +2,49 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
-import { BookOpen, CalendarClock, ExternalLink, KeyRound, Loader2, LogOut, Newspaper, Pencil, Plus, Save, Store, Trash2, UserRound } from 'lucide-react';
+import { BookOpen, CalendarClock, ExternalLink, KeyRound, LifeBuoy, Loader2, LogOut, Newspaper, Pencil, Plus, Save, Store, Trash2, UserRound } from 'lucide-react';
 import type { Feature, Profile, Service, StoreEntry, Text, WorkHours } from '@/lib/types';
-import { github, GitHubError, lockToken, unlockToken, type Lock } from '@/lib/admin';
+import { github, GitHubError, lockToken, newRecoveryCode, plainCode, unlockToken, type AdminFile } from '@/lib/admin';
 import { dayName, hourText, WEEK, ZONES } from '@/lib/hours';
 import { ICONS, iconOf } from '@/lib/icons';
+import { endSession, keepSession, openSession } from '@/lib/session';
 import { ga4IdOf } from '@/lib/site';
 import { BlogTab } from './BlogEditor';
+import { dropDraft, readPlace, unsaved, useDraft, writePlace, type Tab } from './keep';
 import { LibraryTab } from './LibraryTab';
+import { explain, Forgot, keyEnds, KeyForm, Login, PasswordTab } from './SignIn';
 import { Field, Lines, Rows, ThemesTab } from './ThemeEditor';
 
-interface AdminFile {
-  lock: Lock | null;
-}
+type Stage = 'loading' | 'offline' | 'unreachable' | 'setup' | 'login' | 'forgot' | 'ready';
 
-type Stage = 'loading' | 'offline' | 'unreachable' | 'setup' | 'login' | 'ready';
-type Tab = 'themes' | 'blog' | 'library' | 'stores' | 'profile' | 'password';
-
-const MIN_PASSWORD = 10;
-
-/** What a failed call to GitHub means, in words the owner can act on. */
-function explain(error: unknown): string {
-  if (error instanceof GitHubError) {
-    if (error.status === 401) return 'مفتاح GitHub غير صالح أو انتهت مدته. أنشئي مفتاحاً جديداً ثم أعيدي الإعداد.';
-    if (error.status === 403) return 'المفتاح لا يملك صلاحية الكتابة على هذا المستودع (Contents: Read and write).';
-    if (error.status === 404) return 'لم أجد المستودع أو الملف. تأكدي أن المفتاح مخصّص لهذا المستودع.';
-    if (error.status === 409 || error.status === 422) return 'الملف تغيّر من مكان آخر. حدّثي الصفحة ثم أعيدي التعديل.';
-    return `GitHub: ${error.message}`;
-  }
-  return 'تعذّر الاتصال. تأكدي من الإنترنت ثم حاولي مرة أخرى.';
-}
+const LOCK_FILE = 'content/admin.json';
+const today = () => new Date().toISOString().slice(0, 10);
 
 /**
  * The control panel. It runs entirely in the browser: the password opens the owner's GitHub
  * token (kept encrypted in the repository), and every save is a commit to the repository —
- * the site rebuilds itself from it within a couple of minutes.
+ * the site rebuilds itself from it within a couple of minutes. A device stays signed in
+ * (lib/session.ts), and a refresh comes back to the same place with the unsaved work (keep.ts).
  */
 export function AdminApp({ repo, branch, themes }: { repo: string; branch: string; themes: { slug: string; name: string }[] }) {
   const hub = useMemo(() => github(repo, branch), [repo, branch]);
   const [stage, setStage] = useState<Stage>('loading');
-  const [lock, setLock] = useState<Lock | null>(null);
+  const [file, setFile] = useState<AdminFile | null>(null);
   const [token, setToken] = useState('');
+  const [remember, setRemember] = useState(false);
   const [tab, setTab] = useState<Tab>('themes');
+  /** The article or theme that is open in the tab: its name, "" for a new one, null for the list. */
+  const [item, setItem] = useState<string | null>(null);
   const [error, setError] = useState('');
   /** Counts the tries to reach GitHub: "try again" reads the lock afresh. */
   const [tries, setTries] = useState(0);
 
-  // Is there a password yet? Read without a token: from GitHub's file server first (it does not
-  // ration visitors), from its API if that fails. When neither answers, say so — never offer
-  // "first-time setup" on a guess, the panel may already have a password.
+  useEffect(() => {
+    const place = readPlace();
+    setTab(place.tab);
+    setItem(place.item);
+  }, []);
+
   useEffect(() => {
     if (!repo) {
       setStage('offline');
@@ -58,29 +52,103 @@ export function AdminApp({ repo, branch, themes }: { repo: string; branch: strin
     }
     let gone = false;
     setStage('loading');
-    hub
-      .peek<AdminFile>('content/admin.json')
-      .catch(() => hub.read<AdminFile>('content/admin.json').then((file) => file.value))
-      .then(async (file) => {
+    setError('');
+
+    const start = async () => {
+      // Signed in on this device already? Then the panel opens at once, if the password is still the same.
+      const kept = await openSession();
+      if (kept) {
+        try {
+          const [writes, admin] = await Promise.all([hub.canWrite(kept.token), hub.read<AdminFile>(LOCK_FILE, kept.token)]);
+          if (gone) return;
+          if (writes && admin.value.lock?.iv === kept.lockId) {
+            setFile(admin.value);
+            setRemember(kept.remember);
+            setToken(kept.token);
+            setStage('ready');
+            return;
+          }
+          await endSession();
+          setError(writes ? 'تغيّرت كلمة المرور من جهاز آخر. الدخول بالكلمة الجديدة.' : explain(new GitHubError(403, 'no push')));
+        } catch (reason) {
+          if (gone) return;
+          // the connection failed, not the key: stay signed in and let the visitor try again
+          if (!(reason instanceof GitHubError && reason.status === 401)) return setStage('unreachable');
+          await endSession();
+          setError(explain(reason));
+        }
+      }
+
+      // Is there a password yet? Read without a token: from GitHub's file server first (it does not
+      // ration visitors), from its API if that fails. When neither answers, say so — never offer
+      // "first-time setup" on a guess, the panel may already have a password.
+      try {
+        const copy = await hub.peek<AdminFile>(LOCK_FILE).catch(() => hub.read<AdminFile>(LOCK_FILE).then((read) => read.value));
         // "no password yet" may be a copy a few minutes old: confirm with the API when it answers
-        const found = file.lock ?? (await hub.read<AdminFile>('content/admin.json').then((fresh) => fresh.value.lock).catch(() => null));
+        const found = copy.lock ? copy : await hub.read<AdminFile>(LOCK_FILE).then((read) => read.value).catch(() => copy);
         if (gone) return;
-        setLock(found);
-        setError('');
-        setStage(found ? 'login' : 'setup');
-      })
-      .catch(() => !gone && setStage('unreachable'));
+        setFile(found);
+        setStage(found.lock ? 'login' : 'setup');
+      } catch {
+        if (!gone) setStage('unreachable');
+      }
+    };
+    void start();
     return () => {
       gone = true;
     };
   }, [hub, repo, tries]);
 
-  const saveLock = async (next: Lock, withToken: string) => {
-    // the file's current id is asked for with the token, so a stale copy never blocks the save
-    const current = await hub.read<AdminFile>('content/admin.json', withToken).catch(() => null);
-    await hub.write('content/admin.json', { lock: next }, current?.sha, 'Control panel: password', withToken);
-    setLock(next);
+  /** The panel's file with some of it replaced. It is read with the token first, so a stale copy never undoes anything. */
+  const saveFile = async (change: Partial<AdminFile>, message: string, withToken: string) => {
+    const current = await hub.read<AdminFile>(LOCK_FILE, withToken).catch((reason) => {
+      if (reason instanceof GitHubError && reason.status === 404) return null;
+      throw reason;
+    });
+    const next: AdminFile = { ...(current?.value ?? { lock: null }), ...change };
+    await hub.write(LOCK_FILE, next, current?.sha, message, withToken);
+    setFile(next);
   };
+
+  const enter = async (withToken: string, lockId: string, stay: boolean) => {
+    await keepSession({ token: withToken, lockId, remember: stay });
+    setRemember(stay);
+    setToken(withToken);
+    setError('');
+    setStage('ready');
+  };
+
+  /** A new key from GitHub with a password of its own. The recovery code opened the old key: a new one is needed. */
+  const newKey = async (withToken: string, password: string, stay: boolean) => {
+    if (!(await hub.canWrite(withToken))) throw new GitHubError(403, 'no push');
+    const lock = await lockToken(withToken, password);
+    await saveFile({ lock, recovery: null, recovery_at: undefined, key_at: today() }, 'Control panel: key', withToken);
+    await enter(withToken, lock.iv, stay);
+  };
+
+  /**
+   * Opens the token with the password or the recovery code. The copy read when the page opened can
+   * lag a few minutes behind a change: GitHub's API is asked for the file as it is now before the
+   * answer is "wrong".
+   */
+  const unlock = async (which: 'lock' | 'recovery', secret: string): Promise<{ token: string; file: AdminFile } | null> => {
+    const copies = [async () => file, () => hub.read<AdminFile>(LOCK_FILE).then((read) => read.value).catch(() => null)];
+    for (const copy of copies) {
+      const from = await copy();
+      const opened = from?.[which] ? await unlockToken(from[which], secret) : null;
+      if (from && opened) return { token: opened, file: from };
+    }
+    return null;
+  };
+
+  const go = (next: Tab) => {
+    setTab(next);
+    setItem(null);
+    writePlace(next);
+  };
+
+  const ends = keyEnds(file);
+  const endsSoon = Boolean(ends) && Date.parse(ends) - Date.now() < 30 * 86_400_000;
 
   return (
     <div className="container-px max-w-5xl pb-16 pt-10">
@@ -99,6 +167,7 @@ export function AdminApp({ repo, branch, themes }: { repo: string; branch: strin
               type="button"
               className="btn btn-ghost px-4 py-2"
               onClick={() => {
+                void endSession();
                 setToken('');
                 setStage('login');
               }}
@@ -110,7 +179,11 @@ export function AdminApp({ repo, branch, themes }: { repo: string; branch: strin
         </div>
       </div>
 
-      {error && stage !== 'ready' && <p className="mt-5 rounded-xl border border-red-500/30 bg-red-500/10 p-4 text-sm text-red-200">{error}</p>}
+      {error && stage !== 'ready' && (
+        <p role="alert" className="mt-5 rounded-xl border border-red-500/30 bg-red-500/10 p-4 text-sm leading-relaxed text-red-200">
+          {error}
+        </p>
+      )}
 
       {stage === 'loading' && (
         <p className="mt-16 flex items-center justify-center gap-3 text-white/60">
@@ -122,63 +195,90 @@ export function AdminApp({ repo, branch, themes }: { repo: string; branch: strin
       {stage === 'offline' && (
         <div className="card mt-8 p-7 leading-relaxed text-white/70">
           <h2 className="text-lg font-bold text-white">اللوحة تعمل بعد رفع الموقع على GitHub</h2>
-          <p className="mt-2">هذه نسخة محلية من الموقع. بعد رفعه، افتحي هذه الصفحة من عنوان الموقع نفسه لتجهيز كلمة المرور وتعديل البيانات.</p>
+          <p className="mt-2">هذه نسخة محلية من الموقع. بعد رفعه تُفتح هذه الصفحة من عنوان الموقع نفسه لتجهيز كلمة المرور وتعديل البيانات.</p>
         </div>
       )}
 
       {stage === 'unreachable' && (
         <div className="card mt-8 p-7 leading-relaxed text-white/70">
           <h2 className="text-lg font-bold text-white">تعذّر الوصول إلى GitHub الآن</h2>
-          <p className="mt-2">اللوحة تقرأ بياناتها من GitHub ولم يصل الرد. تأكدي من الإنترنت ثم حاولي مرة أخرى — بياناتك وكلمة المرور كما هي.</p>
+          <p className="mt-2">اللوحة تقرأ بياناتها من GitHub ولم يصل الرد. تأكدوا من الإنترنت ثم حاولوا مرة أخرى: البيانات وكلمة المرور كما هي.</p>
           <button type="button" className="btn btn-primary mt-5" onClick={() => setTries((count) => count + 1)}>
-            حاولي مرة أخرى
+            محاولة أخرى
           </button>
         </div>
       )}
 
       {stage === 'setup' && (
-        <Setup
-          repo={repo}
-          onDone={async (newToken, password) => {
-            if (!(await hub.canWrite(newToken))) throw new GitHubError(403, 'no push');
-            await saveLock(await lockToken(newToken, password), newToken);
-            setToken(newToken);
+        <div className="mx-auto mt-8 max-w-2xl">
+          <KeyForm repo={repo} title="الإعداد لأول مرة" onDone={(newToken, password) => newKey(newToken, password, false)} />
+        </div>
+      )}
+
+      {stage === 'login' && (
+        <Login
+          onForgot={() => {
             setError('');
-            setStage('ready');
+            setStage('forgot');
+          }}
+          onLogin={async (password, stay) => {
+            const opened = await unlock('lock', password);
+            if (!opened) return 'كلمة المرور غير صحيحة.';
+            try {
+              if (!(await hub.canWrite(opened.token))) return explain(new GitHubError(403, 'no push'));
+            } catch (reason) {
+              return explain(reason);
+            }
+            setFile(opened.file);
+            await enter(opened.token, opened.file.lock!.iv, stay);
+            return '';
           }}
         />
       )}
 
-      {stage === 'login' && lock && (
-        <Login
-          onReset={() => setStage('setup')}
-          onLogin={async (password) => {
-            let opened = await unlockToken(lock, password);
-            if (!opened) {
-              // the copy read when the page opened can lag a few minutes behind a password change:
-              // ask GitHub's API for the lock as it is now before calling the password wrong
-              const fresh = await hub.read<AdminFile>('content/admin.json').catch(() => null);
-              if (fresh?.value.lock) {
-                opened = await unlockToken(fresh.value.lock, password);
-                if (opened) setLock(fresh.value.lock);
-              }
-            }
-            if (!opened) return 'كلمة المرور غير صحيحة.';
+      {stage === 'forgot' && (
+        <Forgot
+          repo={repo}
+          file={file}
+          onBack={() => setStage('login')}
+          onKey={(newToken, password) => newKey(newToken, password, false)}
+          onCode={async (code, password) => {
+            const opened = await unlock('recovery', plainCode(code));
+            if (!opened) return 'الكود غير صحيح. إن أُنشئ كود أحدث فالقديم لا يعمل.';
             try {
-              if (!(await hub.canWrite(opened))) return 'المفتاح المحفوظ لم يعد يملك صلاحية الكتابة. أعيدي الإعداد بمفتاح جديد.';
+              if (!(await hub.canWrite(opened.token))) return explain(new GitHubError(403, 'no push'));
+              const lock = await lockToken(opened.token, password);
+              await saveFile({ lock }, 'Control panel: password', opened.token);
+              await enter(opened.token, lock.iv, false);
+              return '';
             } catch (reason) {
-              return explain(reason);
+              return reason instanceof GitHubError && reason.status === 401 ? 'الكود صحيح، لكن مفتاح GitHub الذي يفتحه انتهت مدته. اختاروا «بدون الكود».' : explain(reason);
             }
-            setToken(opened);
-            setError('');
-            setStage('ready');
-            return '';
           }}
         />
       )}
 
       {stage === 'ready' && (
         <>
+          {!file?.recovery && tab !== 'password' && (
+            <div className="mt-6 flex flex-wrap items-center gap-3 rounded-2xl border border-amber-300/25 bg-amber-300/10 px-4 py-3 text-sm leading-relaxed text-amber-100">
+              <LifeBuoy className="h-4 w-4 shrink-0" />
+              <span className="min-w-[14rem] flex-1">لا يوجد كود استعادة حتى الآن. إنشاؤه يأخذ دقيقة، ويعيد فتح اللوحة عند نسيان كلمة المرور.</span>
+              <button type="button" className="btn btn-ghost px-4 py-2" onClick={() => go('password')}>
+                إنشاء الكود
+              </button>
+            </div>
+          )}
+          {endsSoon && (
+            <div className="mt-6 flex flex-wrap items-center gap-3 rounded-2xl border border-amber-300/25 bg-amber-300/10 px-4 py-3 text-sm leading-relaxed text-amber-100">
+              <KeyRound className="h-4 w-4 shrink-0" />
+              <span className="min-w-[14rem] flex-1">مفتاح GitHub يقترب من نهاية مدته، وبعدها تتوقف اللوحة عن الحفظ. تجديده يأخذ دقيقتين.</span>
+              <button type="button" className="btn btn-ghost px-4 py-2" onClick={() => go('password')}>
+                تجديد المفتاح
+              </button>
+            </div>
+          )}
+
           <div role="tablist" className="mt-8 flex flex-wrap gap-2">
             {(
               [
@@ -190,14 +290,7 @@ export function AdminApp({ repo, branch, themes }: { repo: string; branch: strin
                 ['password', 'كلمة المرور', KeyRound],
               ] as const
             ).map(([key, label, Icon]) => (
-              <button
-                key={key}
-                type="button"
-                role="tab"
-                aria-selected={tab === key}
-                onClick={() => setTab(key)}
-                className={`btn px-4 py-2.5 ${tab === key ? 'btn-primary' : 'btn-ghost'}`}
-              >
+              <button key={key} type="button" role="tab" aria-selected={tab === key} onClick={() => go(key)} className={`btn px-4 py-2.5 ${tab === key ? 'btn-primary' : 'btn-ghost'}`}>
                 <Icon className="h-4 w-4" />
                 {label}
               </button>
@@ -205,126 +298,31 @@ export function AdminApp({ repo, branch, themes }: { repo: string; branch: strin
           </div>
           <p className="mt-4 text-xs text-white/40">كل حفظ يُسجَّل في GitHub، ويظهر على الموقع خلال دقيقتين تقريباً.</p>
 
-          {tab === 'themes' && <ThemesTab hub={hub} token={token} />}
-          {tab === 'blog' && <BlogTab hub={hub} token={token} />}
+          {tab === 'themes' && <ThemesTab hub={hub} token={token} start={item} onPlace={(open) => writePlace('themes', open)} />}
+          {tab === 'blog' && <BlogTab hub={hub} token={token} start={item} onPlace={(open) => writePlace('blog', open)} />}
           {tab === 'library' && <LibraryTab hub={hub} token={token} />}
           {tab === 'stores' && <StoresTab hub={hub} token={token} themes={themes} />}
           {tab === 'profile' && <ProfileTab hub={hub} token={token} />}
-          {tab === 'password' && <PasswordTab onChange={async (password) => saveLock(await lockToken(token, password), token)} />}
+          {tab === 'password' && (
+            <PasswordTab
+              repo={repo}
+              file={file}
+              onPassword={async (password) => {
+                const lock = await lockToken(token, password);
+                await saveFile({ lock }, 'Control panel: password', token);
+                await keepSession({ token, lockId: lock.iv, remember });
+              }}
+              onCode={async () => {
+                const code = newRecoveryCode();
+                await saveFile({ recovery: await lockToken(token, plainCode(code)), recovery_at: today() }, 'Control panel: recovery code', token);
+                return code;
+              }}
+              onKey={(newToken, password) => newKey(newToken, password, remember)}
+            />
+          )}
         </>
       )}
     </div>
-  );
-}
-
-/* ------------------------------------------------------------------ first time */
-
-function Setup({ repo, onDone }: { repo: string; onDone: (token: string, password: string) => Promise<void> }) {
-  const [token, setToken] = useState('');
-  const [password, setPassword] = useState('');
-  const [again, setAgain] = useState('');
-  const [busy, setBusy] = useState(false);
-  const [error, setError] = useState('');
-
-  return (
-    <form
-      className="card mt-8 space-y-5 p-6 sm:p-8"
-      onSubmit={async (event) => {
-        event.preventDefault();
-        if (password.length < MIN_PASSWORD) return setError(`كلمة المرور ${MIN_PASSWORD} أحرف على الأقل.`);
-        if (password !== again) return setError('كلمتا المرور غير متطابقتين.');
-        setBusy(true);
-        setError('');
-        try {
-          await onDone(token.trim(), password);
-        } catch (reason) {
-          setError(explain(reason));
-        } finally {
-          setBusy(false);
-        }
-      }}
-    >
-      <div>
-        <h2 className="text-lg font-bold text-white">الإعداد لأول مرة</h2>
-        <p className="mt-2 text-sm leading-relaxed text-white/60">
-          اللوحة تحفظ تعديلاتك في GitHub مباشرة، فتحتاج مرة واحدة إلى «مفتاح» من حسابك. يُحفظ المفتاح مشفّراً بكلمة المرور التي تختارينها، وبعدها تدخلين بكلمة المرور فقط.
-        </p>
-      </div>
-
-      <ol className="space-y-2 rounded-xl border border-white/10 bg-white/[0.02] p-4 text-sm leading-relaxed text-white/70">
-        <li>١. افتحي GitHub ← صورتك أعلى الصفحة ← Settings ← Developer settings ← Personal access tokens ← Fine-grained tokens ← Generate new token.</li>
-        <li>
-          ٢. Repository access: اختاري «Only select repositories» ثم المستودع{' '}
-          <span dir="ltr" className="font-mono text-brand-200">
-            {repo}
-          </span>
-          .
-        </li>
-        <li>٣. Permissions ← Repository permissions ← Contents: اختاري «Read and write».</li>
-        <li>٤. Expiration: اختاري مدة طويلة (سنة)، ثم Generate token وانسخي المفتاح.</li>
-      </ol>
-
-      <div>
-        <label className="label" htmlFor="admin-token">
-          مفتاح GitHub
-        </label>
-        <input id="admin-token" dir="ltr" className="field font-mono" required autoComplete="off" value={token} onChange={(event) => setToken(event.target.value)} placeholder="github_pat_…" />
-      </div>
-      <div className="grid gap-4 sm:grid-cols-2">
-        <div>
-          <label className="label" htmlFor="admin-password">
-            كلمة مرور اللوحة ({MIN_PASSWORD} أحرف على الأقل)
-          </label>
-          <input id="admin-password" type="password" dir="ltr" className="field" required autoComplete="new-password" value={password} onChange={(event) => setPassword(event.target.value)} />
-        </div>
-        <div>
-          <label className="label" htmlFor="admin-password-again">
-            أعيدي كتابتها
-          </label>
-          <input id="admin-password-again" type="password" dir="ltr" className="field" required autoComplete="new-password" value={again} onChange={(event) => setAgain(event.target.value)} />
-        </div>
-      </div>
-      <p className="text-xs leading-relaxed text-white/40">اختاري كلمة مرور طويلة لا تستخدمينها في مكان آخر: الملف المشفّر نفسه ظاهر في المستودع، وقوّته من قوّة كلمتك.</p>
-      {error && <p className="text-sm text-red-300">{error}</p>}
-      <button type="submit" className="btn btn-primary" disabled={busy}>
-        {busy ? <Loader2 className="h-4 w-4 animate-spin" /> : <Save className="h-4 w-4" />}
-        حفظ والدخول
-      </button>
-    </form>
-  );
-}
-
-function Login({ onLogin, onReset }: { onLogin: (password: string) => Promise<string>; onReset: () => void }) {
-  const [password, setPassword] = useState('');
-  const [busy, setBusy] = useState(false);
-  const [error, setError] = useState('');
-
-  return (
-    <form
-      className="card mx-auto mt-10 max-w-md space-y-5 p-6 sm:p-8"
-      onSubmit={async (event) => {
-        event.preventDefault();
-        setBusy(true);
-        setError(await onLogin(password));
-        setBusy(false);
-      }}
-    >
-      <h2 className="text-lg font-bold text-white">الدخول</h2>
-      <div>
-        <label className="label" htmlFor="admin-login">
-          كلمة المرور
-        </label>
-        <input id="admin-login" type="password" dir="ltr" className="field" required autoFocus autoComplete="current-password" value={password} onChange={(event) => setPassword(event.target.value)} />
-      </div>
-      {error && <p className="text-sm text-red-300">{error}</p>}
-      <button type="submit" className="btn btn-primary w-full" disabled={busy}>
-        {busy && <Loader2 className="h-4 w-4 animate-spin" />}
-        دخول
-      </button>
-      <button type="button" onClick={onReset} className="block w-full text-center text-xs text-white/40 hover:text-white/70">
-        نسيتِ كلمة المرور؟ أعيدي الإعداد بمفتاح GitHub جديد
-      </button>
-    </form>
   );
 }
 
@@ -509,18 +507,30 @@ function ProfileTab({ hub, token }: { hub: Hub; token: string }) {
   const [note, setNote] = useState('');
   /** Counts the saves: the lists are drawn afresh after each one, from what was actually saved. */
   const [saves, setSaves] = useState(0);
+  const [dirty, setDirty] = useState(false);
+  useDraft('profile', profile, dirty, sha);
 
   useEffect(() => {
     hub
       .read<Profile>('content/profile.json', token)
       .then(({ value, sha: id }) => {
-        setProfile(value);
+        const mine = unsaved<Profile>('profile', id);
+        setProfile(mine ?? value);
         setSha(id);
+        if (mine) {
+          setDirty(true);
+          setNote('استُرجعت تعديلات لم تُحفظ.');
+        }
       })
       .catch((reason) => setNote(explain(reason)));
   }, [hub, token]);
 
   if (!profile) return <p className="mt-10 text-center text-white/50">{note || 'جارٍ تحميل البيانات…'}</p>;
+
+  const change = (next: Profile) => {
+    setProfile(next);
+    setDirty(true);
+  };
 
   const text = (label: string, value: string, onChange: (next: string) => void, options: { ltr?: boolean; area?: boolean } = {}) => (
     <div>
@@ -555,6 +565,8 @@ function ProfileTab({ hub, token }: { hub: Hub; token: string }) {
           setSha(await hub.write('content/profile.json', clean, sha, 'Profile: update', token));
           setProfile(clean);
           setSaves((count) => count + 1);
+          setDirty(false);
+          dropDraft('profile');
           setNote('تم الحفظ. يظهر على الموقع خلال دقيقتين تقريباً.');
         } catch (reason) {
           setNote(explain(reason));
@@ -565,13 +577,13 @@ function ProfileTab({ hub, token }: { hub: Hub; token: string }) {
     >
       <h2 className="font-bold text-white">طرق التواصل</h2>
       <div className="grid gap-4 sm:grid-cols-3">
-        {text('البريد الإلكتروني', profile.email, (email) => setProfile({ ...profile, email }), { ltr: true })}
-        {text('رقم الهاتف', profile.phone, (phone) => setProfile({ ...profile, phone }), { ltr: true })}
-        {text('رقم واتساب (أرقام فقط مع كود الدولة)', profile.whatsapp, (whatsapp) => setProfile({ ...profile, whatsapp }), { ltr: true })}
+        {text('البريد الإلكتروني', profile.email, (email) => change({ ...profile, email }), { ltr: true })}
+        {text('رقم الهاتف', profile.phone, (phone) => change({ ...profile, phone }), { ltr: true })}
+        {text('رقم واتساب (أرقام فقط مع كود الدولة)', profile.whatsapp, (whatsapp) => change({ ...profile, whatsapp }), { ltr: true })}
       </div>
 
       <div>
-        <label className="label">رمز توثيق Google Search Console (اختياري — الصقي الرمز الذي يعطيه جوجل ليتأكد أن الموقع لك)</label>
+        <label className="label">رمز توثيق Google Search Console (اختياري — الرمز الذي يعطيه جوجل ليتأكد من ملكية الموقع)</label>
         <input
           className="field font-mono"
           dir="ltr"
@@ -581,7 +593,7 @@ function ProfileTab({ hub, token }: { hub: Hub; token: string }) {
             // the whole <meta … content="…"> tag can be pasted: only the code is kept
             const pasted = event.target.value.trim();
             const code = /content=["']([^"']+)["']/.exec(pasted)?.[1] ?? pasted;
-            setProfile({ ...profile, google_verification: code });
+            change({ ...profile, google_verification: code });
           }}
         />
       </div>
@@ -593,36 +605,36 @@ function ProfileTab({ hub, token }: { hub: Hub; token: string }) {
           dir="ltr"
           placeholder="G-XXXXXXXXXX"
           value={profile.ga4_id ?? ''}
-          onChange={(event) => setProfile({ ...profile, ga4_id: event.target.value.trim() || undefined })}
+          onChange={(event) => change({ ...profile, ga4_id: event.target.value.trim() || undefined })}
         />
         {profile.ga4_id && !ga4IdOf(profile.ga4_id) && <p className="mt-1.5 text-xs text-amber-300">المعرّف يبدأ بـ G- ثم حروف وأرقام، مثل G-AB12CD34EF. بهذا الشكل لن يعمل.</p>}
       </div>
 
       <h2 className="pt-2 font-bold text-white">التعريف</h2>
       <div className="grid gap-4 sm:grid-cols-2">
-        {text('الاسم (عربي)', profile.name.ar, (ar) => setProfile({ ...profile, name: { ...profile.name, ar } }))}
-        {text('الاسم (إنجليزي)', profile.name.en ?? '', (en) => setProfile({ ...profile, name: { ...profile.name, en } }), { ltr: true })}
-        {text('المسمّى (عربي)', profile.role.ar, (ar) => setProfile({ ...profile, role: { ...profile.role, ar } }))}
-        {text('المسمّى (إنجليزي)', profile.role.en ?? '', (en) => setProfile({ ...profile, role: { ...profile.role, en } }), { ltr: true })}
-        {text('نبذة (عربي)', profile.bio.ar, (ar) => setProfile({ ...profile, bio: { ...profile.bio, ar } }), { area: true })}
-        {text('نبذة (إنجليزي)', profile.bio.en ?? '', (en) => setProfile({ ...profile, bio: { ...profile.bio, en } }), { area: true, ltr: true })}
-        {text('عنوان الصفحة الرئيسية (عربي)', profile.hero_title.ar, (ar) => setProfile({ ...profile, hero_title: { ...profile.hero_title, ar } }))}
-        {text('عنوان الصفحة الرئيسية (إنجليزي)', profile.hero_title.en ?? '', (en) => setProfile({ ...profile, hero_title: { ...profile.hero_title, en } }), { ltr: true })}
-        {text('السطر تحت العنوان (عربي)', profile.hero_subtitle.ar, (ar) => setProfile({ ...profile, hero_subtitle: { ...profile.hero_subtitle, ar } }), { area: true })}
-        {text('السطر تحت العنوان (إنجليزي)', profile.hero_subtitle.en ?? '', (en) => setProfile({ ...profile, hero_subtitle: { ...profile.hero_subtitle, en } }), { area: true, ltr: true })}
+        {text('الاسم (عربي)', profile.name.ar, (ar) => change({ ...profile, name: { ...profile.name, ar } }))}
+        {text('الاسم (إنجليزي)', profile.name.en ?? '', (en) => change({ ...profile, name: { ...profile.name, en } }), { ltr: true })}
+        {text('المسمّى (عربي)', profile.role.ar, (ar) => change({ ...profile, role: { ...profile.role, ar } }))}
+        {text('المسمّى (إنجليزي)', profile.role.en ?? '', (en) => change({ ...profile, role: { ...profile.role, en } }), { ltr: true })}
+        {text('نبذة (عربي)', profile.bio.ar, (ar) => change({ ...profile, bio: { ...profile.bio, ar } }), { area: true })}
+        {text('نبذة (إنجليزي)', profile.bio.en ?? '', (en) => change({ ...profile, bio: { ...profile.bio, en } }), { area: true, ltr: true })}
+        {text('عنوان الصفحة الرئيسية (عربي)', profile.hero_title.ar, (ar) => change({ ...profile, hero_title: { ...profile.hero_title, ar } }))}
+        {text('عنوان الصفحة الرئيسية (إنجليزي)', profile.hero_title.en ?? '', (en) => change({ ...profile, hero_title: { ...profile.hero_title, en } }), { ltr: true })}
+        {text('السطر تحت العنوان (عربي)', profile.hero_subtitle.ar, (ar) => change({ ...profile, hero_subtitle: { ...profile.hero_subtitle, ar } }), { area: true })}
+        {text('السطر تحت العنوان (إنجليزي)', profile.hero_subtitle.en ?? '', (en) => change({ ...profile, hero_subtitle: { ...profile.hero_subtitle, en } }), { area: true, ltr: true })}
       </div>
       <p className="text-xs leading-relaxed text-white/40">في النبذة: الكلمات بين نجمتين من كل جهة — مثل **٧ سنوات** — تظهر بارزة على الموقع.</p>
       <Lines
         key={`points-${saves}`}
         label="نقاط تحت النبذة (سطر لكل نقطة — بالعربية | بالإنجليزية)"
         value={toLines(profile.bio_points)}
-        onChange={(lines) => setProfile({ ...profile, bio_points: fromLines(lines) })}
+        onChange={(lines) => change({ ...profile, bio_points: fromLines(lines) })}
       />
 
       <h2 className="pt-2 font-bold text-white">مواعيد العمل</h2>
       {(() => {
         const hours = profile.hours ?? DEFAULT_HOURS;
-        const setHours = (next: WorkHours) => setProfile({ ...profile, hours: next });
+        const setHours = (next: WorkHours) => change({ ...profile, hours: next });
         return (
           <div className="space-y-4">
             <div className="flex flex-wrap gap-2">
@@ -682,7 +694,7 @@ function ProfileTab({ hub, token }: { hub: Hub; token: string }) {
       <Rows<Service>
         key={`services-${saves}`}
         items={profile.services ?? []}
-        onChange={(services) => setProfile({ ...profile, services })}
+        onChange={(services) => change({ ...profile, services })}
         blank={() => ({ icon: 'star', title: { ar: '' }, text: { ar: '' }, points: [], tags: [] })}
         addLabel="خدمة جديدة"
         name={(service) => service.title.ar}
@@ -704,7 +716,7 @@ function ProfileTab({ hub, token }: { hub: Hub; token: string }) {
       <Rows<Feature>
         key={`features-${saves}`}
         items={profile.features ?? []}
-        onChange={(features) => setProfile({ ...profile, features })}
+        onChange={(features) => change({ ...profile, features })}
         blank={() => ({ icon: 'star', title: { ar: '' }, text: { ar: '' } })}
         addLabel="ميزة جديدة"
         name={(feature) => feature.title.ar}
@@ -724,14 +736,14 @@ function ProfileTab({ hub, token }: { hub: Hub; token: string }) {
       <div className="space-y-3">
         {profile.experience.map((item, index) => (
           <div key={index} className="grid gap-3 sm:grid-cols-[1fr_1fr_auto]">
-            <input className="field" placeholder="بالعربية" value={item.ar} onChange={(event) => setProfile({ ...profile, experience: profile.experience.map((row, at) => (at === index ? { ...row, ar: event.target.value } : row)) })} />
-            <input className="field" dir="ltr" placeholder="In English" value={item.en ?? ''} onChange={(event) => setProfile({ ...profile, experience: profile.experience.map((row, at) => (at === index ? { ...row, en: event.target.value } : row)) })} />
-            <button type="button" className="btn btn-danger px-3" aria-label="حذف السطر" onClick={() => setProfile({ ...profile, experience: profile.experience.filter((_, at) => at !== index) })}>
+            <input className="field" placeholder="بالعربية" value={item.ar} onChange={(event) => change({ ...profile, experience: profile.experience.map((row, at) => (at === index ? { ...row, ar: event.target.value } : row)) })} />
+            <input className="field" dir="ltr" placeholder="In English" value={item.en ?? ''} onChange={(event) => change({ ...profile, experience: profile.experience.map((row, at) => (at === index ? { ...row, en: event.target.value } : row)) })} />
+            <button type="button" className="btn btn-danger px-3" aria-label="حذف السطر" onClick={() => change({ ...profile, experience: profile.experience.filter((_, at) => at !== index) })}>
               <Trash2 className="h-4 w-4" />
             </button>
           </div>
         ))}
-        <button type="button" className="btn btn-ghost px-4 py-2" onClick={() => setProfile({ ...profile, experience: [...profile.experience, { ar: '', en: '' }] })}>
+        <button type="button" className="btn btn-ghost px-4 py-2" onClick={() => change({ ...profile, experience: [...profile.experience, { ar: '', en: '' }] })}>
           <Plus className="h-4 w-4" />
           سطر جديد
         </button>
@@ -748,7 +760,7 @@ function ProfileTab({ hub, token }: { hub: Hub; token: string }) {
               className="field"
               dir="ltr"
               value={stat.value}
-              onChange={(event) => setProfile({ ...profile, stats: profile.stats.map((row, at) => (at === index ? { ...row, value: Number(event.target.value) || 0 } : row)) })}
+              onChange={(event) => change({ ...profile, stats: profile.stats.map((row, at) => (at === index ? { ...row, value: Number(event.target.value) || 0 } : row)) })}
             />
           </div>
         ))}
@@ -759,58 +771,32 @@ function ProfileTab({ hub, token }: { hub: Hub; token: string }) {
           {busy ? <Loader2 className="h-4 w-4 animate-spin" /> : <Save className="h-4 w-4" />}
           حفظ البيانات
         </button>
-        {note && <p className="text-sm text-white/60">{note}</p>}
+        {dirty && (
+          <button
+            type="button"
+            className="btn btn-ghost"
+            disabled={busy}
+            onClick={() => {
+              if (!window.confirm('التراجع عن كل التعديلات التي لم تُحفظ؟')) return;
+              dropDraft('profile');
+              setDirty(false);
+              setNote('');
+              setProfile(null);
+              hub
+                .read<Profile>('content/profile.json', token)
+                .then(({ value, sha: id }) => {
+                  setProfile(value);
+                  setSha(id);
+                  setSaves((count) => count + 1);
+                })
+                .catch((reason) => setNote(explain(reason)));
+            }}
+          >
+            تراجع عن التعديلات
+          </button>
+        )}
+        {(note || dirty) && <p className="text-sm text-white/60">{note || 'تعديلات لم تُحفظ'}</p>}
       </div>
-    </form>
-  );
-}
-
-/* ------------------------------------------------------------------ password */
-
-function PasswordTab({ onChange }: { onChange: (password: string) => Promise<void> }) {
-  const [password, setPassword] = useState('');
-  const [again, setAgain] = useState('');
-  const [busy, setBusy] = useState(false);
-  const [note, setNote] = useState('');
-
-  return (
-    <form
-      className="card mt-6 max-w-md space-y-4 p-6"
-      onSubmit={async (event) => {
-        event.preventDefault();
-        if (password.length < MIN_PASSWORD) return setNote(`كلمة المرور ${MIN_PASSWORD} أحرف على الأقل.`);
-        if (password !== again) return setNote('كلمتا المرور غير متطابقتين.');
-        setBusy(true);
-        try {
-          await onChange(password);
-          setPassword('');
-          setAgain('');
-          setNote('تم تغيير كلمة المرور.');
-        } catch (reason) {
-          setNote(explain(reason));
-        } finally {
-          setBusy(false);
-        }
-      }}
-    >
-      <h2 className="font-bold text-white">تغيير كلمة المرور</h2>
-      <div>
-        <label className="label" htmlFor="new-password">
-          كلمة المرور الجديدة
-        </label>
-        <input id="new-password" type="password" dir="ltr" className="field" required autoComplete="new-password" value={password} onChange={(event) => setPassword(event.target.value)} />
-      </div>
-      <div>
-        <label className="label" htmlFor="new-password-again">
-          أعيدي كتابتها
-        </label>
-        <input id="new-password-again" type="password" dir="ltr" className="field" required autoComplete="new-password" value={again} onChange={(event) => setAgain(event.target.value)} />
-      </div>
-      {note && <p className="text-sm text-white/60">{note}</p>}
-      <button type="submit" className="btn btn-primary" disabled={busy}>
-        {busy ? <Loader2 className="h-4 w-4 animate-spin" /> : <Save className="h-4 w-4" />}
-        تغيير
-      </button>
     </form>
   );
 }

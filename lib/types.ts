@@ -205,7 +205,7 @@ export interface Post {
 /** What a library article is about: a platform, one of the services, or selling online in general. */
 export type LibraryKind = 'zid' | 'salla' | 'both' | 'setup' | 'manage' | 'service' | 'commerce' | 'season';
 
-/** planned: not written yet · ready: written, waiting for its day · scheduled: goes out at `at` · published: on the site. */
+/** planned: being written, or waiting for its pictures · ready: written, waiting for its day · scheduled: goes out at `at` · published: on the site. */
 export type LibraryStatus = 'planned' | 'ready' | 'scheduled' | 'published';
 
 /** One article of the year's plan, as `content/library/index.json.gz` lists it. */

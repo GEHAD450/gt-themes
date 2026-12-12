@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { Mail, Menu, Phone, X } from 'lucide-react';
 import type { Locale, Profile } from '@/lib/types';
-import { pick, whatsappLink } from '@/lib/site';
+import { asset, pick, whatsappLink } from '@/lib/site';
 import { WorkingHours } from './Hours';
 import { Logo } from './Logo';
 
@@ -243,9 +243,10 @@ export function Shell({ profile, children }: { profile: Profile; children: React
             © {new Date().getFullYear()} {profile.brand}
           </span>
           <span aria-hidden="true">·</span>
-          <Link href="/admin/" className="hover:text-white/60">
+          {/* a plain link: the panel starts as a page of its own, without the site's Google Analytics */}
+          <a href={asset('/admin/')} className="hover:text-white/60">
             {isAr ? 'لوحة التحكم' : 'Control panel'}
-          </Link>
+          </a>
         </div>
       </footer>
 

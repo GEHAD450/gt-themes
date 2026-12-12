@@ -5,17 +5,12 @@ import { ArrowDown, ArrowUp, ChevronDown, ChevronUp, ImagePlus, Loader2, Plus, S
 import type { DocGroup, DocSection, Marker, Platform, Text, Theme, ThemeDemo } from '@/lib/types';
 import { github, GitHubError } from '@/lib/admin';
 import { Annotated } from '../components/Annotated';
+import { dropDraft, unsaved, useDraft } from './keep';
+import { explain } from './SignIn';
 
 type Hub = ReturnType<typeof github>;
 
 const uid = (prefix: string) => `${prefix}-${Date.now().toString(36)}${Math.floor(Math.random() * 1296).toString(36)}`;
-
-const fail = (error: unknown) =>
-  error instanceof GitHubError
-    ? error.status === 409 || error.status === 422
-      ? 'الملف تغيّر من مكان آخر. حدّثي الصفحة ثم أعيدي التعديل.'
-      : `GitHub: ${error.message}`
-    : 'تعذّر الاتصال. حاولي مرة أخرى.';
 
 /**
  * A picture chosen from the device, made ready for the site in the browser: scaled down to
@@ -35,9 +30,9 @@ export async function shrink(file: File, maxWidth: number): Promise<Uint8Array> 
 
 /* ------------------------------------------------------------------ the list of themes */
 
-export function ThemesTab({ hub, token }: { hub: Hub; token: string }) {
+export function ThemesTab({ hub, token, start, onPlace }: { hub: Hub; token: string; start: string | null; onPlace: (open: string | null) => void }) {
   const [files, setFiles] = useState<string[] | null>(null);
-  const [open, setOpen] = useState<string | null>(null);
+  const [open, setOpen] = useState<string | null>(start || null);
   const [note, setNote] = useState('');
   const [fresh, setFresh] = useState({ slug: '', platform: 'salla' as Platform, ar: '', en: '' });
   const [busy, setBusy] = useState(false);
@@ -46,9 +41,11 @@ export function ThemesTab({ hub, token }: { hub: Hub; token: string }) {
     hub
       .list('content/themes', token)
       .then((names) => setFiles(names.filter((name) => name.endsWith('.json')).map((name) => name.replace(/\.json$/, ''))))
-      .catch((error) => setNote(fail(error)));
+      .catch((error) => setNote(explain(error)));
   // eslint-disable-next-line react-hooks/exhaustive-deps
   useEffect(() => void load(), [hub, token]);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  useEffect(() => onPlace(open), [open]);
 
   if (open) return <ThemeEditor hub={hub} token={token} slug={open} onClose={() => setOpen(null)} />;
   if (!files) return <p className="mt-10 text-center text-white/50">{note || 'جارٍ تحميل الثيمات…'}</p>;
@@ -91,7 +88,7 @@ export function ThemesTab({ hub, token }: { hub: Hub; token: string }) {
             setFresh({ slug: '', platform: fresh.platform, ar: '', en: '' });
             setOpen(slug);
           } catch (error) {
-            setNote(fail(error));
+            setNote(explain(error));
           } finally {
             setBusy(false);
           }
@@ -142,15 +139,23 @@ function ThemeEditor({ hub, token, slug, onClose }: { hub: Hub; token: string; s
   /** Pictures uploaded in this visit: shown from GitHub until the site is rebuilt. */
   const [uploaded, setUploaded] = useState<Record<string, string>>({});
 
+  const draft = `themes/${slug}`;
+  useDraft(draft, theme, dirty, sha);
+
   useEffect(() => {
     hub
       .read<Theme>(file, token)
       .then(({ value, sha: id }) => {
-        setTheme(value);
+        const mine = unsaved<Theme>(draft, id);
+        setTheme(mine ?? value);
         setSha(id);
+        if (mine) {
+          setDirty(true);
+          setNote('استُرجعت تعديلات لم تُحفظ.');
+        }
       })
-      .catch((error) => setNote(fail(error)));
-  }, [hub, token, file]);
+      .catch((error) => setNote(explain(error)));
+  }, [hub, token, file, draft]);
 
   if (!theme) return <p className="mt-10 text-center text-white/50">{note || 'جارٍ تحميل الثيم…'}</p>;
 
@@ -166,10 +171,11 @@ function ThemeEditor({ hub, token, slug, onClose }: { hub: Hub; token: string; s
     setNote('');
     try {
       setSha(await hub.write(file, theme, sha, `Themes: update ${slug}`, token));
+      dropDraft(draft);
       setDirty(false);
       setNote('تم الحفظ. يظهر على الموقع خلال دقيقتين تقريباً.');
     } catch (error) {
-      setNote(fail(error));
+      setNote(explain(error));
     } finally {
       setBusy(false);
     }
@@ -187,7 +193,12 @@ function ThemeEditor({ hub, token, slug, onClose }: { hub: Hub; token: string; s
   return (
     <div className="mt-6 space-y-6">
       <div className="sticky top-20 z-30 flex flex-wrap items-center gap-3 rounded-2xl border border-white/10 bg-bg/90 p-3 backdrop-blur-xl">
-        <button type="button" className="btn btn-ghost px-4 py-2" onClick={() => (!dirty || window.confirm('توجد تعديلات لم تُحفظ. الخروج بدون حفظ؟')) && onClose()}>
+        <button type="button" className="btn btn-ghost px-4 py-2" onClick={() => {
+            if (dirty && !window.confirm('توجد تعديلات لم تُحفظ. الخروج بدون حفظ؟')) return;
+            dropDraft(draft);
+            onClose();
+          }}
+        >
           <X className="h-4 w-4" />
           كل الثيمات
         </button>
@@ -251,7 +262,7 @@ function ThemeEditor({ hub, token, slug, onClose }: { hub: Hub; token: string; s
               <div className="grid gap-4 sm:grid-cols-2">
                 <Field label="الاسم (عربي)" value={demo.label.ar} onChange={(ar) => set({ ...demo, label: { ...demo.label, ar } })} />
                 <Field label="الاسم (إنجليزي)" ltr value={demo.label.en ?? ''} onChange={(en) => set({ ...demo, label: { ...demo.label, en } })} />
-                <Field label="رابط المعاينة الحيّة (اتركيه فارغاً إن لم يُنشر بعد)" ltr value={demo.url} onChange={(url) => set({ ...demo, url: url.trim() })} />
+                <Field label="رابط المعاينة الحيّة (فارغ إن لم يُنشر بعد)" ltr value={demo.url} onChange={(url) => set({ ...demo, url: url.trim() })} />
                 <Field label="ملاحظة تظهر مكان زر المعاينة إن لم يوجد رابط (اختياري)" value={demo.note?.ar ?? ''} onChange={(ar) => set({ ...demo, note: ar ? { ...demo.note, ar } : undefined })} />
                 <PictureField label="صورة هذا الشكل (عريضة)" src={show(demo.image)} onPick={async (chosen) => set({ ...demo, image: await upload(chosen, 'look', 1400) })} onClear={() => set({ ...demo, image: '' })} />
               </div>
@@ -384,7 +395,7 @@ function SectionForm({
 
       {section.image && (
         <div>
-          <label className="label">الأسهم على الصورة — اضغطي على المكان الذي تريدين الإشارة إليه، ثم اكتبي شرحه</label>
+          <label className="label">الأسهم على الصورة — اضغطوا على المكان المطلوب، ثم اكتبوا شرحه</label>
           <div className="overflow-hidden rounded-xl border border-white/10 bg-black/30 p-2 text-center">
             <Annotated src={show(section.image)} alt={section.title.ar} markers={markers} className="block max-h-[32rem] w-auto max-w-full" onPick={(x, y) => setMarkers([...markers, { x, y, text: { ar: '' } }])} />
           </div>

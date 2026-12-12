@@ -5,16 +5,11 @@ import { Eye, EyeOff, ImagePlus, Loader2, Pencil, Plus, Save, Trash2, X } from '
 import type { Post } from '@/lib/types';
 import { github, GitHubError } from '@/lib/admin';
 import { Prose } from '../components/Prose';
+import { dropDraft, unsaved, useDraft } from './keep';
+import { explain } from './SignIn';
 import { Field, shrink } from './ThemeEditor';
 
 type Hub = ReturnType<typeof github>;
-
-const fail = (error: unknown) =>
-  error instanceof GitHubError
-    ? error.status === 409 || error.status === 422
-      ? 'الملف تغيّر من مكان آخر. حدّثي الصفحة ثم أعيدي التعديل.'
-      : `GitHub: ${error.message}`
-    : 'تعذّر الاتصال. حاولي مرة أخرى.';
 
 const today = () => new Date().toISOString().slice(0, 10);
 
@@ -22,10 +17,10 @@ const blank = (): Post => ({ slug: '', title: { ar: '' }, summary: { ar: '' }, c
 
 /* ------------------------------------------------------------------ the list of articles */
 
-export function BlogTab({ hub, token }: { hub: Hub; token: string }) {
+export function BlogTab({ hub, token, start, onPlace }: { hub: Hub; token: string; start: string | null; onPlace: (open: string | null) => void }) {
   const [slugs, setSlugs] = useState<string[] | null>(null);
   /** The article being written: its slug, or "" for a new one; null shows the list. */
-  const [open, setOpen] = useState<string | null>(null);
+  const [open, setOpen] = useState<string | null>(start);
   const [note, setNote] = useState('');
 
   const load = () =>
@@ -33,9 +28,11 @@ export function BlogTab({ hub, token }: { hub: Hub; token: string }) {
       .list('content/blog', token)
       .then((names) => setSlugs(names.filter((name) => name.endsWith('.json')).map((name) => name.replace(/\.json$/, ''))))
       // no article has been written yet: the folder is not there
-      .catch((error) => (error instanceof GitHubError && error.status === 404 ? setSlugs([]) : setNote(fail(error))));
+      .catch((error) => (error instanceof GitHubError && error.status === 404 ? setSlugs([]) : setNote(explain(error))));
   // eslint-disable-next-line react-hooks/exhaustive-deps
   useEffect(() => void load(), [hub, token]);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  useEffect(() => onPlace(open), [open]);
 
   if (open !== null) {
     return (
@@ -44,6 +41,7 @@ export function BlogTab({ hub, token }: { hub: Hub; token: string }) {
         token={token}
         slug={open}
         taken={slugs ?? []}
+        onSaved={onPlace}
         onClose={() => {
           setOpen(null);
           void load();
@@ -82,7 +80,22 @@ export function BlogTab({ hub, token }: { hub: Hub; token: string }) {
 
 /* ------------------------------------------------------------------ one article */
 
-function PostEditor({ hub, token, slug, taken, onClose }: { hub: Hub; token: string; slug: string; taken: string[]; onClose: () => void }) {
+function PostEditor({
+  hub,
+  token,
+  slug,
+  taken,
+  onSaved,
+  onClose,
+}: {
+  hub: Hub;
+  token: string;
+  slug: string;
+  taken: string[];
+  /** A new article has its name now: a refresh opens it by that name. */
+  onSaved: (name: string) => void;
+  onClose: () => void;
+}) {
   const fresh = slug === '';
   const [post, setPost] = useState<Post | null>(fresh ? blank() : null);
   const [sha, setSha] = useState<string | undefined>();
@@ -92,16 +105,25 @@ function PostEditor({ hub, token, slug, taken, onClose }: { hub: Hub; token: str
   const [note, setNote] = useState('');
   const [preview, setPreview] = useState(false);
   const bodyBox = useRef<HTMLTextAreaElement>(null);
+  /** Where the unsaved changes are copied to while they are written. */
+  const draft = `blog/${saved && post ? post.slug : 'new'}`;
+  useDraft(draft, post, dirty, sha);
 
   useEffect(() => {
-    if (fresh) return;
+    const bring = (value: Post | null, id?: string) => {
+      const mine = unsaved<Post>(`blog/${slug || 'new'}`, id);
+      if (mine ?? value) setPost(mine ?? value);
+      setSha(id);
+      if (mine) {
+        setDirty(true);
+        setNote('استُرجعت تعديلات لم تُحفظ.');
+      }
+    };
+    if (fresh) return bring(null);
     hub
       .read<Post>(`content/blog/${slug}.json`, token)
-      .then(({ value, sha: id }) => {
-        setPost(value);
-        setSha(id);
-      })
-      .catch((error) => setNote(fail(error)));
+      .then(({ value, sha: id }) => bring(value, id))
+      .catch((error) => setNote(explain(error)));
   }, [hub, token, slug, fresh]);
 
   if (!post) return <p className="mt-10 text-center text-white/50">{note || 'جارٍ تحميل المقال…'}</p>;
@@ -118,20 +140,22 @@ function PostEditor({ hub, token, slug, taken, onClose }: { hub: Hub; token: str
 
   const save = async (publish?: boolean) => {
     if (!nameOk) return setNote('اسم المقال في الرابط: حروف إنجليزية صغيرة وأرقام وشرطات، ٣ أحرف على الأقل — مثل salla-image-sizes.');
-    if (!saved && taken.includes(name)) return setNote('يوجد مقال بهذا الاسم في الرابط. اختاري اسماً آخر.');
-    if (!post.title.ar.trim()) return setNote('اكتبي عنوان المقال.');
+    if (!saved && taken.includes(name)) return setNote('يوجد مقال بهذا الاسم في الرابط. يلزم اسم آخر.');
+    if (!post.title.ar.trim()) return setNote('عنوان المقال فارغ.');
     if (!/^\d{4}-\d{2}-\d{2}$/.test(post.date)) return setNote('التاريخ بهذا الشكل: 2026-11-24');
     setBusy(true);
     setNote('');
     try {
       const next: Post = { ...post, slug: name, published: publish ?? post.published, tags: (post.tags ?? []).map((tag) => tag.trim()).filter(Boolean) };
       setSha(await hub.write(file, next, sha, `Blog: ${saved ? 'update' : 'new'} ${name}`, token));
+      dropDraft(draft);
       setPost(next);
       setSaved(true);
       setDirty(false);
-      setNote(next.published ? 'تم الحفظ. يظهر المقال على الموقع خلال دقيقتين تقريباً.' : 'حُفظ كمسودة — لا يظهر على الموقع حتى تنشريه.');
+      onSaved(name);
+      setNote(next.published ? 'تم الحفظ. يظهر المقال على الموقع خلال دقيقتين تقريباً.' : 'حُفظ كمسودة — لا يظهر على الموقع قبل نشره.');
     } catch (error) {
-      setNote(fail(error));
+      setNote(explain(error));
     } finally {
       setBusy(false);
     }
@@ -148,13 +172,13 @@ function PostEditor({ hub, token, slug, taken, onClose }: { hub: Hub; token: str
     const chosen = event.target.files?.[0];
     event.target.value = '';
     if (!chosen) return;
-    if (!nameOk) return setNote('اكتبي اسم المقال في الرابط أولاً، ثم ارفعي الصور.');
+    if (!nameOk) return setNote('يلزم اسم المقال في الرابط أولاً، ثم رفع الصور.');
     setBusy(true);
     setNote('');
     try {
       done(await upload(chosen, label, width));
     } catch (error) {
-      setNote(error instanceof GitHubError ? fail(error) : 'تعذّر رفع الصورة.');
+      setNote(error instanceof GitHubError ? explain(error) : 'تعذّر رفع الصورة.');
     } finally {
       setBusy(false);
     }
@@ -172,7 +196,12 @@ function PostEditor({ hub, token, slug, taken, onClose }: { hub: Hub; token: str
   return (
     <div className="mt-6 space-y-6">
       <div className="sticky top-20 z-30 flex flex-wrap items-center gap-3 rounded-2xl border border-white/10 bg-bg/90 p-3 backdrop-blur-xl">
-        <button type="button" className="btn btn-ghost px-4 py-2" onClick={() => (!dirty || window.confirm('توجد تعديلات لم تُحفظ. الخروج بدون حفظ؟')) && onClose()}>
+        <button type="button" className="btn btn-ghost px-4 py-2" onClick={() => {
+            if (dirty && !window.confirm('توجد تعديلات لم تُحفظ. الخروج بدون حفظ؟')) return;
+            dropDraft(draft);
+            onClose();
+          }}
+        >
           <X className="h-4 w-4" />
           كل المقالات
         </button>
@@ -273,9 +302,10 @@ function PostEditor({ hub, token, slug, taken, onClose }: { hub: Hub; token: str
             setBusy(true);
             try {
               await hub.remove(file, sha, `Blog: remove ${name}`, token);
+              dropDraft(draft);
               onClose();
             } catch (error) {
-              setNote(fail(error));
+              setNote(explain(error));
               setBusy(false);
             }
           }}
