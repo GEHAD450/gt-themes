@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { getPosts, getProfile, getThemes, toCard, toPostCard } from '@/lib/content';
-import { organizationData, websiteData } from '@/lib/seo';
+import { HOME_FAQ } from '@/lib/guides';
+import { faqData, organizationData, websiteData } from '@/lib/seo';
 import { absolute } from '@/lib/site';
 import { HomeView } from './components/HomeView';
 import { JsonLd } from './components/JsonLd';
@@ -11,7 +12,7 @@ export default function HomePage() {
   const profile = getProfile();
   return (
     <>
-      <JsonLd items={[organizationData(profile), websiteData(profile)]} />
+      <JsonLd items={[organizationData(profile), websiteData(profile), faqData(HOME_FAQ.map((item) => ({ q: item.q.ar, a: item.a.ar })))]} />
       <HomeView profile={profile} themes={getThemes().map(toCard)} posts={getPosts().slice(0, 3).map(toPostCard)} />
     </>
   );

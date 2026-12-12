@@ -6,9 +6,12 @@ import { ArrowLeft, ArrowRight, Briefcase, Check, Eye, Mail, Phone, Store } from
 import type { PostCard, ThemeCard } from '@/lib/content';
 import type { Platform, Profile } from '@/lib/types';
 import { hourText } from '@/lib/hours';
+import { HOME_FAQ } from '@/lib/guides';
 import { iconOf } from '@/lib/icons';
 import { countOf, pick, PLATFORMS, THEMES, whatsappLink } from '@/lib/site';
+import { Answers } from './Answers';
 import { PostCardLink } from './BlogViews';
+import { CompareTable } from './CompareTable';
 import { useOpenNow, WorkingHours } from './Hours';
 import { Shell, useEnglishTitle, useLocale, WhatsAppIcon } from './Shell';
 import { ThemesSlider } from './ThemesSlider';
@@ -300,8 +303,14 @@ function HomeBody({ profile, themes, posts }: { profile: Profile; themes: ThemeC
       {/* themes */}
       {themes.length > 0 && (
         <section id="themes" className="container-px scroll-mt-28 py-14">
-          <SectionHeader tag={isAr ? 'الثيمات' : 'Themes'} title={isAr ? 'كل الثيمات وشروحها' : 'All themes and their guides'} />
+          <SectionHeader
+            tag={isAr ? 'الثيمات' : 'Themes'}
+            title={isAr ? 'ثيمات سلة وزد في مكان واحد' : 'Salla and Zid themes in one place'}
+            sub={isAr ? 'لكل ثيم شرح مصوّر لأقسامه وإعداداته، تقرؤه قبل أن تشتري.' : 'Each theme has an illustrated guide to its sections and options, to read before buying.'}
+          />
           <ThemesSlider themes={themes} isAr={isAr} />
+          <h3 id="compare" className="mb-5 mt-14 scroll-mt-28 text-center text-2xl font-black">{isAr ? 'قارن بين الثيمات وأسعارها' : 'Compare the themes and their prices'}</h3>
+          <CompareTable themes={themes} />
           <div className="mt-8 flex flex-wrap justify-center gap-3">
             <Link href="/demos/" className="btn btn-ghost">
               <Eye className="h-4 w-4" />
@@ -380,6 +389,14 @@ function HomeBody({ profile, themes, posts }: { profile: Profile; themes: ThemeC
           </div>
         </section>
       )}
+
+      {/* questions before choosing a theme */}
+      <section id="questions" className="container-px scroll-mt-28 py-14">
+        <SectionHeader tag={isAr ? 'أسئلة شائعة' : 'Questions'} title={isAr ? 'أسئلة قبل اختيار ثيم سلة أو زد' : 'Before you choose a Salla or Zid theme'} />
+        <div className="mx-auto max-w-3xl">
+          <Answers items={HOME_FAQ} />
+        </div>
+      </section>
 
       {/* the newest articles */}
       {posts.length > 0 && (
