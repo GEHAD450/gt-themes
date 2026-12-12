@@ -1,0 +1,62 @@
+name: Clock for the scheduled articles
+
+# GitHub's own timer (on: schedule) is best effort: it can be hours late or stay silent. This clock keeps the articles'
+# time. Every round looks at the library and waits in an environment whose timer holds the job (no machine runs
+# meanwhile), then starts the next round; when an article's time has come it starts publish-scheduled.yml.
+# One chain at a time: a new round replaces a waiting one, so a change in the library, a run by hand or GitHub's late
+# timer can only repair the chain.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['content/library/index.json.gz', '.github/workflows/clock.yml', 'scripts/next-due.mjs']
+  schedule:
+    - cron: '23 */2 * * *'
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: clock
+  cancel-in-progress: true
+
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    outputs:
+      wait: ${{ steps.next.outputs.wait }}
+      minutes: ${{ steps.next.outputs.minutes }}
+      looked: ${{ steps.next.outputs.looked }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            content/library
+            scripts
+      - id: next
+        run: node scripts/next-due.mjs
+      - if: steps.next.outputs.due == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run publish-scheduled.yml --repo "${{ github.repository }}" --ref "${{ github.ref_name }}"
+
+  hold:
+    needs: look
+    if: needs.look.outputs.wait != ''
+    runs-on: ubuntu-latest
+    environment: ${{ needs.look.outputs.wait }}
+    steps:
+      # an environment without its timer would make the rounds race: stop then
+      - run: |
+          waited=$(( $(date +%s) - ${{ needs.look.outputs.looked }} ))
+          echo "Waited $waited seconds of ${{ needs.look.outputs.minutes }} minutes."
+          test "$waited" -ge $(( ${{ needs.look.outputs.minutes }} * 50 ))
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for attempt in 1 2 3 4 5; do
+            if gh workflow run clock.yml --repo "${{ github.repository }}" --ref "${{ github.ref_name }}"; then exit 0; fi
+            sleep 20
+          done
+          exit 1
