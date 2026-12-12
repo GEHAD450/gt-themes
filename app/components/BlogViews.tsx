@@ -6,6 +6,7 @@ import type { PostCard, ThemeCard } from '@/lib/content';
 import type { Locale, Post, Profile } from '@/lib/types';
 import { asset, marketUrl, pick, PLATFORMS, tagText, whatsappLink } from '@/lib/site';
 import { headingsOf, Prose, readingMinutes } from './Prose';
+import { ShareArticle } from './ShareArticle';
 import { Shell, useEnglishTitle, useLocale, WhatsAppIcon } from './Shell';
 
 /** «٢٤ نوفمبر ٢٠٢٦» — the same on the server and in the browser, whatever the reader's time zone. */
@@ -208,6 +209,7 @@ function PostBody({ profile, post, more, themes }: { profile: Profile; post: Pos
             {isAr ? `${minutes.toLocaleString('ar-EG')} د قراءة` : `${minutes} min read`}
           </span>
         </div>
+        <ShareArticle path={`/blog/${post.slug}/`} title={title} />
       </header>
 
       {post.cover && (
@@ -239,6 +241,8 @@ function PostBody({ profile, post, more, themes }: { profile: Profile; post: Pos
       <div className="mt-10" dir={arabicOnly ? 'rtl' : undefined} lang={arabicOnly ? 'ar' : undefined}>
         <Prose text={body} />
       </div>
+
+      <ShareArticle path={`/blog/${post.slug}/`} title={title} heading />
 
       {/* the themes the article goes with: their guides, and where they are bought */}
       {themes.length > 0 && (
