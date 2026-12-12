@@ -7,6 +7,11 @@ name: Clock for the scheduled articles
 # timer can only repair the chain.
 on:
   workflow_dispatch:
+    inputs:
+      rehearse:
+        description: 'A short round to see that the chain goes on: wait-1, wait-5 …'
+        required: false
+        default: ''
   push:
     branches: [main]
     paths: ['content/library/index.json.gz', '.github/workflows/clock.yml', 'scripts/next-due.mjs']
@@ -25,8 +30,7 @@ jobs:
   look:
     runs-on: ubuntu-latest
     outputs:
-      wait: ${{ steps.next.outputs.wait }}
-      minutes: ${{ steps.next.outputs.minutes }}
+      wait: ${{ inputs.rehearse || steps.next.outputs.wait }}
       looked: ${{ steps.next.outputs.looked }}
     steps:
       - uses: actions/checkout@v4
@@ -48,10 +52,13 @@ jobs:
     environment: ${{ needs.look.outputs.wait }}
     steps:
       # an environment without its timer would make the rounds race: stop then
-      - run: |
-          waited=$(( $(date +%s) - ${{ needs.look.outputs.looked }} ))
-          echo "Waited $waited seconds of ${{ needs.look.outputs.minutes }} minutes."
-          test "$waited" -ge $(( ${{ needs.look.outputs.minutes }} * 50 ))
+      - env:
+          ROOM: ${{ needs.look.outputs.wait }}
+          LOOKED: ${{ needs.look.outputs.looked }}
+        run: |
+          waited=$(( $(date +%s) - LOOKED ))
+          echo "Waited $waited seconds of ${ROOM#wait-} minutes."
+          test "$waited" -ge $(( ${ROOM#wait-} * 50 ))
       - env:
           GH_TOKEN: ${{ github.token }}
         run: |
