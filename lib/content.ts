@@ -126,7 +126,22 @@ export function getPosts(): Post[] {
     .sort((a, b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug));
 }
 
-export const getPost = (slug: string): Post | undefined => getPosts().find((post) => post.slug === slug);
+/**
+ * A link to an article that is not out yet (or was taken down) keeps its words and loses the
+ * address, so no reader lands on a missing page. The link is back by itself with the build that
+ * publishes that article.
+ */
+const withLiveLinks = (post: Post, live: Set<string>): Post => {
+  const clean = (text: string): string =>
+    text.replace(/\[([^\]]+)\]\(\/blog\/([a-z0-9-]+)\/?(?:#[^)\s]*)?\)/g, (link, words: string, slug: string) => (live.has(slug) ? link : words));
+  return { ...post, body: { ...post.body, ar: clean(post.body.ar), ...(post.body.en ? { en: clean(post.body.en) } : {}) } };
+};
+
+export function getPost(slug: string): Post | undefined {
+  const posts = getPosts();
+  const post = posts.find((item) => item.slug === slug);
+  return post && withLiveLinks(post, new Set(posts.map((item) => item.slug)));
+}
 
 /** The tag that names each platform in an article's tags («سلة | Salla» counts as «سلة»). */
 const PLATFORM_TAGS: Record<Platform, string> = { salla: 'سلة', zid: 'زد' };
