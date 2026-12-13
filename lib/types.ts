@@ -52,6 +52,9 @@ export interface Profile {
   stats: { value: number; label: Text }[];
   skills: string[];
   email: string;
+  /** the addresses the contact section names for buying and for help; empty = not shown */
+  email_sales?: string;
+  email_support?: string;
   phone: string;
   /** Digits only, with the country code: the number WhatsApp opens. */
   whatsapp: string;

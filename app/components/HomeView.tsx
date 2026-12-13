@@ -435,11 +435,26 @@ function HomeBody({ profile, themes, posts }: { profile: Profile; themes: ThemeC
               <WorkingHours hours={profile.hours} locale={locale} />
             </div>
           )}
-          <div className="mt-5 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-sm text-white/55">
-            <a href={`mailto:${profile.email}`} dir="ltr" className="inline-flex items-center gap-2 hover:text-brand-300">
-              <Mail className="h-4 w-4" />
-              {profile.email}
-            </a>
+          <div className="mt-6 grid gap-3 text-sm sm:grid-cols-3">
+            {[
+              { label: isAr ? 'قبل الشراء' : 'Before you buy', address: profile.email_sales },
+              { label: isAr ? 'الدعم الفني' : 'Technical support', address: profile.email_support },
+              { label: isAr ? 'أي استفسار آخر' : 'Anything else', address: profile.email },
+            ]
+              .filter((line) => line.address)
+              .map((line) => (
+                <a key={line.address} href={`mailto:${line.address}`} className="rounded-xl border border-white/10 px-3 py-3 text-white/55 transition hover:border-brand-400/50 hover:text-brand-300">
+                  <span className="flex items-center justify-center gap-2 font-bold text-white/80">
+                    <Mail className="h-4 w-4" />
+                    {line.label}
+                  </span>
+                  <span dir="ltr" className="mt-1 block [overflow-wrap:anywhere]">
+                    {line.address}
+                  </span>
+                </a>
+              ))}
+          </div>
+          <div className="mt-5 text-sm text-white/55">
             <a href={`tel:${profile.phone}`} dir="ltr" className="inline-flex items-center gap-2 hover:text-brand-300">
               <Phone className="h-4 w-4" />
               {profile.phone}

@@ -41,9 +41,12 @@ export const organizationData = (profile: Profile) => ({
   description: SITE_DESCRIPTION,
   email: profile.email || undefined,
   telephone: profile.phone || undefined,
-  contactPoint: profile.phone
-    ? { '@type': 'ContactPoint', contactType: 'customer support', telephone: profile.phone, availableLanguage: ['Arabic', 'English'] }
-    : undefined,
+  contactPoint: [
+    ...(profile.phone || profile.email_support
+      ? [{ '@type': 'ContactPoint', contactType: 'customer support', telephone: profile.phone || undefined, email: profile.email_support || undefined, availableLanguage: ['Arabic', 'English'] }]
+      : []),
+    ...(profile.email_sales ? [{ '@type': 'ContactPoint', contactType: 'sales', email: profile.email_sales, availableLanguage: ['Arabic', 'English'] }] : []),
+  ],
 });
 
 /** The site itself: its name as search results show it. */

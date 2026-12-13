@@ -578,6 +578,8 @@ function ProfileTab({ hub, token }: { hub: Hub; token: string }) {
       <h2 className="font-bold text-white">طرق التواصل</h2>
       <div className="grid gap-4 sm:grid-cols-3">
         {text('البريد الإلكتروني', profile.email, (email) => change({ ...profile, email }), { ltr: true })}
+        {text('بريد المبيعات', profile.email_sales || '', (email_sales) => change({ ...profile, email_sales }), { ltr: true })}
+        {text('بريد الدعم الفني', profile.email_support || '', (email_support) => change({ ...profile, email_support }), { ltr: true })}
         {text('رقم الهاتف', profile.phone, (phone) => change({ ...profile, phone }), { ltr: true })}
         {text('رقم واتساب (أرقام فقط مع كود الدولة)', profile.whatsapp, (whatsapp) => change({ ...profile, whatsapp }), { ltr: true })}
       </div>
