@@ -127,3 +127,15 @@ export const ga4IdOf = (id: string | undefined): string => {
 /** The address that opens a WhatsApp chat with the number, with a first message ready. */
 export const whatsappLink = (number: string, message?: string): string =>
   `https://wa.me/${number.replace(/\D/g, '')}${message ? `?text=${encodeURIComponent(message)}` : ''}`;
+
+/**
+ * The brand's social accounts: shown as icons in the footer, and given to search engines as
+ * the Organization's `sameAs` so Google ties these profiles to the brand (more trust).
+ */
+export const SOCIAL_LINKS: { name: string; label: string; href: string }[] = [
+  { name: 'instagram', label: 'Instagram', href: 'https://www.instagram.com/gt_themes' },
+  { name: 'tiktok', label: 'TikTok', href: 'https://www.tiktok.com/@gtthemes' },
+  { name: 'x', label: 'X', href: 'https://x.com/GT_THEMES' },
+  { name: 'youtube', label: 'YouTube', href: 'https://www.youtube.com/@GT-THEMES' },
+  { name: 'facebook', label: 'Facebook', href: 'https://www.facebook.com/1475265932339136' },
+];

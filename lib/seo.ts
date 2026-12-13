@@ -1,5 +1,5 @@
 import type { Platform, Profile, Theme } from './types';
-import { absolute, PLATFORMS } from './site';
+import { absolute, PLATFORMS, SOCIAL_LINKS } from './site';
 
 /**
  * What search engines read about the site, besides the pages' text: titles and descriptions in
@@ -39,6 +39,7 @@ export const organizationData = (profile: Profile) => ({
   url: absolute('/'),
   logo: brandLogo(),
   description: SITE_DESCRIPTION,
+  sameAs: SOCIAL_LINKS.map((social) => social.href),
   email: profile.email || undefined,
   telephone: profile.phone || undefined,
   contactPoint: [
