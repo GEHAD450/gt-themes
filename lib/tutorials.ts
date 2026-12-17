@@ -135,6 +135,98 @@ export const TUTORIALS: Tutorial[] = [
       },
     ],
   },
+  {
+    slug: 'abaq-zid',
+    theme: 'abaq',
+    platform: 'zid',
+    youtube: '7bhTUeP8JvM',
+    uploaded: '2026-12-17T18:31:47Z',
+    seconds: 311,
+    poster: '/videos/abaq-zid.jpg',
+    title: t('طريقة تركيب وتثبيت ثيم عبق على متجر زد', 'How to install and set up the Abaq theme on a Zid store'),
+    lead: t(
+      'شرح بالفيديو خطوة بخطوة وبلا برمجة لثيم عبق لمتاجر العطور: تفعيل الثيم، والتصميمات والألوان والخطوط، وأقسام الصفحة الرئيسية مثل هرم النوتات، وصفحة المنتج، حتى نشر متجرك.',
+      'A step-by-step video for the Abaq perfume theme, no code needed: activating it, its looks, colours and fonts, home page sections such as the notes pyramid, and the product page, all the way to publishing your store.',
+    ),
+    description: t(
+      'فيديو يشرح طريقة تركيب وتثبيت ثيم عبق على متجر زد خطوة بخطوة: تفعيل الثيم، والتصميمات والألوان والخطوط، وترتيب الأقسام، وهرم النوتات، وصفحة المنتج، ثم النشر.',
+      'A video on installing and setting up the Abaq theme on a Zid store, step by step: activating it, looks, colours and fonts, arranging sections, the notes pyramid, the product page, then publishing.',
+    ),
+    chapters: [
+      {
+        at: 0,
+        title: t('المقدمة', 'Introduction'),
+        text: t(
+          'ما يغطيه الفيديو: تفعيل الثيم، والألوان والخطوط، وأقسام الصفحة الرئيسية، وصفحة المنتج، حتى نشر متجر العطور.',
+          'What the video covers: activating the theme, colours and fonts, the home page sections and the product page, up to publishing your perfume store.',
+        ),
+      },
+      {
+        at: 18,
+        title: t('طريقة تركيب الثيم وتفعيله في زد', 'Installing and activating the theme on Zid'),
+        text: t(
+          'بعد شراء الثيم افتح لوحة تحكم زد، ثم «المتجر الإلكتروني» ثم «الثيمات»، وستجد عبق تحت الثيمات المثبّتة. اضغط النقاط الثلاث واختر «تفعيل»، ثم «تخصيص» ليفتح المحرّر.',
+          'After buying the theme, open Zid’s control panel, then «المتجر الإلكتروني» and «الثيمات»: Abaq is under the installed themes. Press the three dots, choose «تفعيل», then «تخصيص» to open the editor.',
+        ),
+      },
+      {
+        at: 39,
+        title: t('محرّر الثيمات في زد', 'Zid’s theme editor'),
+        text: t(
+          'على اليمين أقسام الصفحة، وعلى اليسار متجرك كما يراه العميل. ومن الشريط العلوي تختار لغة المتجر وتعاين نسخة الجوال.',
+          'The page’s sections are on the right and your store as customers see it on the left. The top bar switches the store’s language and shows the phone version.',
+        ),
+      },
+      {
+        at: 53,
+        title: t('التصميمات الجاهزة والألوان والخطوط', 'Ready looks, colours and fonts'),
+        text: t(
+          'يأتي عبق بثلاثة تصميمات جاهزة تراها حيّة في المتاجر التجريبية: عبق للعطور والعود، وندى للتجميل والعناية، وسكن لمعطّرات المنزل والشموع. ومن أيقونة الإعدادات تغيّر اللون الأساسي وخلفية الصفحة ولون النص، ونوع الخط، وصورة ترويسة الصفحات الداخلية، وخلفية الصفحة الرئيسية، وتفعّل زر واتساب وزر العودة لأعلى الصفحة.',
+          'Abaq comes with three ready looks you can see live on the demo stores: Abaq for perfume and oud, Nada for beauty and care, Sakan for home fragrance and candles. From the settings icon you change the main colour, page background and text colour, the font, the inner pages’ header picture and the home page background, and turn on the WhatsApp and back-to-top buttons.',
+        ),
+      },
+      {
+        at: 112,
+        title: t('أعلى الصفحة: الرأس والشعار وشريط الإعلانات', 'The top of the page: header, logo and announcement bar'),
+        text: t(
+          'ارفع شعارك للعربية والإنجليزية وللكمبيوتر والجوال، واختر شكل قائمة التصنيفات: كبيرة بالصور أو بسيطة، وثبّت الرأس أعلى الصفحة إن أردت، واكتب رسائل شريط الإعلانات القصيرة مثل الشحن المجاني.',
+          'Upload your logo for Arabic and English, desktop and phone; choose the category menu, large with pictures or simple; keep the header fixed if you like; and write the announcement bar’s short messages, such as free shipping.',
+        ),
+      },
+      {
+        at: 150,
+        title: t('ترتيب أقسام الصفحة الرئيسية وإضافتها وتعديلها', 'Arranging, adding and editing the home page sections'),
+        text: t(
+          'اسحب القسم من النقاط بجانبه لتغيير مكانه، ومن النقاط الثلاث أخفِه أو كرّره أو احذفه أو انسخه للإنجليزية. أضف قسماً جديداً من «إضافة قسم» واختر من أقسام عبق، وعدّل أي قسم بالقلم. ولكل لغة محتوى صفحة رئيسية مستقل.',
+          'Drag a section by its handle to move it; from its three dots hide, duplicate, delete or copy it to English. Add a section with «إضافة قسم» and pick one of Abaq’s, and edit any section with its pencil. Each language has its own home page content.',
+        ),
+      },
+      {
+        at: 192,
+        title: t('أقسام عبق المميزة: هرم النوتات وتسوّق الإطلالة وقبل وبعد', 'Abaq’s own sections: the notes pyramid, shop the look and before and after'),
+        text: t(
+          'البانر الرئيسي صورة أو شرائح أو فيديو بأربعة أنماط انتقال أجملها المشربية، وهرم النوتات بطبقات العطر الثلاث: المقدمة والقلب والأساس، وتسوّق الإطلالة بنقاط تفتح المنتج بسعره، وقبل وبعد بمؤشر يسحبه العميل، والعدّ التنازلي لعرضك المحدود، ومعها التصنيفات بصورها والمنتجات بالفلاتر وآراء العملاء وشبكة المزايا والأسئلة الشائعة.',
+          'A hero banner of a picture, slides or a video with four transitions (the mashrabiya one is the finest), the notes pyramid with the perfume’s top, heart and base notes, shop the look with spots that open a product and its price, before and after with a handle the customer drags, and a countdown for your limited offer; plus categories with pictures, products with filters, reviews, a benefits grid and questions.',
+        ),
+      },
+      {
+        at: 249,
+        title: t('صفحة المنتج وصفحة التصنيف', 'The product page and the category page'),
+        text: t(
+          'صورة الترويسة، ومعرض الصور، والأحجام والكمية، وصف الضمانات تحت زر السلة. وفي صفحة التصنيف ترويسة بصورة، وترتيب للمنتجات، ونسبة الخصم على كل منتج. وكلها من إعدادات الثيم: بطاقة المنتج، وصفحة المنتج، وعدّاد العروض.',
+          'A header picture, the gallery, sizes and quantity, and a row of guarantees under the cart button. The category page has a header picture, sorting and the discount on every product. All of it is set from the theme settings: the product card, the product page and the offers countdown.',
+        ),
+      },
+      {
+        at: 277,
+        title: t('أسفل الصفحة ونشر التعديلات', 'The footer and publishing'),
+        text: t(
+          'ألوان أسفل الصفحة، ونبذة متجرك، ومجموعات الروابط، والنشرة البريدية، وحساباتك في مواقع التواصل، ثم عاين المتجر على الجوال واضغط «نشر» لتظهر التعديلات لعملائك.',
+          'The footer’s colours, about your store, link groups, the newsletter and your social accounts; then preview the store on a phone and press «نشر» so your customers see the changes.',
+        ),
+      },
+    ],
+  },
 ];
 
 export const getTutorial = (slug: string): Tutorial | undefined => TUTORIALS.find((tutorial) => tutorial.slug === slug);
