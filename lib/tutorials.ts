@@ -227,6 +227,98 @@ export const TUTORIALS: Tutorial[] = [
       },
     ],
   },
+  {
+    slug: 'fuse-zid',
+    theme: 'fuse',
+    platform: 'zid',
+    youtube: 'AMeIM9lEacM',
+    uploaded: '2026-12-17T21:00:33Z',
+    seconds: 353,
+    poster: '/videos/fuse-zid.jpg',
+    title: t('طريقة تركيب وتثبيت ثيم فيوز على متجر زد', 'How to install and set up the FUSE theme on a Zid store'),
+    lead: t(
+      'شرح بالفيديو خطوة بخطوة وبلا برمجة لثيم فيوز بواجهة المنتجات الرقمية: تفعيل الثيم، والواجهات والألوان والخطوط، وأقسام الصفحة الرئيسية مثل مساعد الاختيار وجهّز هدية، وصفحة المنتج، حتى نشر متجرك.',
+      'A step-by-step video for the FUSE theme on its digital products look, no code needed: activating it, its looks, colours and fonts, home page sections such as the card finder and the gift builder, and the product page, all the way to publishing your store.',
+    ),
+    description: t(
+      'فيديو يشرح طريقة تركيب وتثبيت ثيم فيوز على متجر زد خطوة بخطوة: تفعيل الثيم، والواجهات والألوان والخطوط، وترتيب الأقسام، ومساعد الاختيار، وصفحة المنتج، ثم النشر.',
+      'A video on installing and setting up the FUSE theme on a Zid store, step by step: activating it, looks, colours and fonts, arranging sections, the card finder, the product page, then publishing.',
+    ),
+    chapters: [
+      {
+        at: 0,
+        title: t('المقدمة', 'Introduction'),
+        text: t(
+          'ما يغطيه الفيديو: تفعيل الثيم، والألوان والخطوط، وأقسام الصفحة الرئيسية، وصفحة المنتج، حتى نشر متجر المنتجات الرقمية وبطاقات الألعاب والاشتراكات.',
+          'What the video covers: activating the theme, colours and fonts, the home page sections and the product page, up to publishing your store of digital products, game cards and subscriptions.',
+        ),
+      },
+      {
+        at: 22,
+        title: t('طريقة تركيب الثيم وتفعيله في زد', 'Installing and activating the theme on Zid'),
+        text: t(
+          'بعد شراء الثيم افتح لوحة تحكم زد، ثم «المتجر الإلكتروني» ثم «الثيمات»، وستجد فيوز تحت الثيمات المثبّتة. اضغط النقاط الثلاث واختر «تفعيل»، ثم «تخصيص» ليفتح المحرّر.',
+          'After buying the theme, open Zid’s control panel, then «المتجر الإلكتروني» and «الثيمات»: FUSE is under the installed themes. Press the three dots, choose «تفعيل», then «تخصيص» to open the editor.',
+        ),
+      },
+      {
+        at: 43,
+        title: t('محرّر الثيمات في زد', 'Zid’s theme editor'),
+        text: t(
+          'على اليمين أقسام الصفحة، وعلى اليسار متجرك كما يراه العميل. ومن الشريط العلوي تختار لغة المتجر وتعاين نسخة الجوال.',
+          'The page’s sections are on the right and your store as customers see it on the left. The top bar switches the store’s language and shows the phone version.',
+        ),
+      },
+      {
+        at: 57,
+        title: t('الواجهات الجاهزة والألوان والخطوط', 'Ready looks, colours and fonts'),
+        text: t(
+          'يأتي فيوز بثلاث واجهات جاهزة تراها حيّة في المتاجر التجريبية: الأجهزة والإلكترونيات، والصوتيات، والمنتجات الرقمية، والشرح على واجهة المنتجات الرقمية. ومن أيقونة الإعدادات تفعّل ألوانك الخاصة لخلفية الموقع والنص واللون المميّز، وتختار لون الأزرار وتأثير المرور عليها، وخطوط العناوين والنص بالعربية والإنجليزية، وشاشة التحميل بشعارك، والنافذة المنبثقة لكود خصم أو عرض جديد، وزر واتساب وزر العودة لأعلى الصفحة.',
+          'FUSE comes with three ready looks you can see live on the demo stores: devices and electronics, audio, and digital products; the video uses the digital products look. From the settings icon you turn on your own colours for the background, text and accent, choose the buttons’ colour and hover effect, heading and body fonts in Arabic and English, a loading screen with your logo, a pop-up for a discount code or a new offer, and the WhatsApp and back-to-top buttons.',
+        ),
+      },
+      {
+        at: 122,
+        title: t('أعلى الصفحة: الرأس والشعار وشريط الإعلانات والبحث', 'The top of the page: header, logo, announcement bar and search'),
+        text: t(
+          'في أعلى الصفحة خمسة أقسام: إعدادات الرأس وفيها شكل قائمة التصنيفات، كبيرة بالصور أو بسيطة، وتثبيت الرأس، والشعار للعربية والإنجليزية وللكمبيوتر والجوال، وشريط الإعلانات برسائلك القصيرة مثل كود خصم لأول طلب، والبحث بالكلمات الأكثر بحثاً وروابط سريعة، ودرج القائمة الجانبية.',
+          'The top of the page has five sections: header settings with the category menu, large with pictures or simple, and a fixed header; the logo for Arabic and English, desktop and phone; the announcement bar with your short messages, such as a first-order discount code; search with the most searched words and quick links; and the side menu drawer.',
+        ),
+      },
+      {
+        at: 176,
+        title: t('ترتيب أقسام الصفحة الرئيسية وإضافتها وتعديلها', 'Arranging, adding and editing the home page sections'),
+        text: t(
+          'اسحب القسم من النقاط بجانبه لتغيير مكانه، ومن النقاط الثلاث أخفِه أو كرّره أو احذفه أو انسخه للإنجليزية. أضف قسماً جديداً من «إضافة قسم» واختر من أقسام فيوز، وعدّل أي قسم بالقلم. ولكل لغة محتوى صفحة رئيسية مستقل.',
+          'Drag a section by its handle to move it; from its three dots hide, duplicate, delete or copy it to English. Add a section with «إضافة قسم» and pick one of FUSE’s, and edit any section with its pencil. Each language has its own home page content.',
+        ),
+      },
+      {
+        at: 218,
+        title: t('أقسام فيوز المميزة: الهيرو ومساعد الاختيار وجدول المقارنة وجهّز هدية', 'FUSE’s own sections: the hero, the card finder, the comparison table and the gift builder'),
+        text: t(
+          'الهيرو الرئيسي بأربعة أشكال: سبوتلايت، والشريط السينمائي المتحرك، وأكورديون الصور، والسلايدشو. ومساعد الاختيار بثلاثة أسئلة يقترح بعدها البطاقة المناسبة، وجدول المقارنة لباقات العملات بسعر كل مئة عملة وشارة الأوفر، و«جهّز هدية» ليجمع العميل بطاقة أساسية مع إضافاتها ويرى المجموع ويضيف الكل للسلة بضغطة، وشبكة المزايا، ومعها عدّاد العروض والمنتجات بالتبويبات وكتالوج الإطلالات وآراء العملاء والفيديو المميّز والأسئلة الشائعة.',
+          'A main hero in four styles: spotlight, a moving cinematic strip, a picture accordion and a slideshow. The card finder asks three questions and then suggests the right card; the comparison table sets coin packs side by side with the price per hundred coins and a best-value badge; the gift builder lets the customer put a base card and add-ons together, see the total and add it all to the cart at once; plus a benefits grid, an offers countdown, tabbed products, a lookbook, reviews, a featured video and questions.',
+        ),
+      },
+      {
+        at: 286,
+        title: t('صفحة المنتج وإعدادات بطاقة المنتج', 'The product page and the product card settings'),
+        text: t(
+          'صورة الترويسة، ومعرض صور البطاقة، والسعر والكمية، وصف المزايا تحت زر السلة: تسليم فوري ومنتج أصلي ودفع آمن، ثم أسئلة عن البطاقة وبطاقات مشابهة وشريط شراء ثابت. وكلها من إعدادات الثيم: بطاقة المنتج وشاراتها، وصفحة المنتج ومزاياها، وعدّاد العروض بتاريخ انتهائه.',
+          'A header picture, the card’s gallery, price and quantity, and a row of benefits under the cart button (instant delivery, genuine product, secure payment), then questions about the card, similar cards and a sticky buy bar. All of it is set from the theme settings: the product card and its badges, the product page and its benefits, and the offers countdown with its end date.',
+        ),
+      },
+      {
+        at: 319,
+        title: t('أسفل الصفحة ونشر التعديلات', 'The footer and publishing'),
+        text: t(
+          'ألوان أسفل الصفحة، ونبذة متجرك، ومجموعات الروابط، والنشرة البريدية، وحساباتك في مواقع التواصل، ثم عاين المتجر على الجوال واضغط «نشر» لتظهر التعديلات لعملائك.',
+          'The footer’s colours, about your store, link groups, the newsletter and your social accounts; then preview the store on a phone and press «نشر» so your customers see the changes.',
+        ),
+      },
+    ],
+  },
 ];
 
 export const getTutorial = (slug: string): Tutorial | undefined => TUTORIALS.find((tutorial) => tutorial.slug === slug);
