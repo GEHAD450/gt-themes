@@ -141,6 +141,7 @@ export function Shell({ profile, children }: { profile: Profile; children: React
     { href: '/platform/salla/', label: isAr ? 'ثيمات سلة' : 'Salla themes', on: pathname.startsWith('/platform/salla') },
     { href: '/platform/zid/', label: isAr ? 'ثيمات زد' : 'Zid themes', on: pathname.startsWith('/platform/zid') },
     { href: '/demos/', label: isAr ? 'متاجر تجريبية' : 'Live demos', on: pathname.startsWith('/demos') },
+    { href: '/tutorials/', label: isAr ? 'شروحات' : 'Tutorials', on: pathname.startsWith('/tutorials') },
     { href: '/blog/', label: isAr ? 'المدونة' : 'Blog', on: pathname.startsWith('/blog') },
     { href: '/#contact', label: isAr ? 'تواصل' : 'Contact', on: false },
   ];
@@ -265,6 +266,7 @@ export function Shell({ profile, children }: { profile: Profile; children: React
         </nav>
         <nav aria-label={isAr ? 'روابط الموقع' : 'Site links'} className="mt-6 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-sm text-white/55">
           {[
+            { href: '/tutorials/', label: isAr ? 'طريقة تركيب الثيمات بالفيديو' : 'How to install a theme, on video' },
             { href: '/demos/', label: isAr ? 'متاجر تجريبية حيّة' : 'Live demo stores' },
             { href: '/which-theme/', label: isAr ? 'أي ثيم يناسب متجرك؟' : 'Which theme suits your store?' },
             { href: '/blog/', label: isAr ? 'المدونة' : 'Blog' },

@@ -2,8 +2,9 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { getProfile, getStores, getTheme, getThemes, postsForTheme, toPostCard } from '@/lib/content';
 import { buyerQuestions, plainAnswer, siblingOf } from '@/lib/faq';
-import { breadcrumbData, faqData, themeDescription, themeGuideData, themeTitle } from '@/lib/seo';
+import { breadcrumbData, faqData, themeDescription, themeGuideData, themeTitle, videoData } from '@/lib/seo';
 import { absolute, PLATFORMS } from '@/lib/site';
+import { tutorialsOf } from '@/lib/tutorials';
 import { JsonLd } from '../../components/JsonLd';
 import { ThemeDocs } from '../../components/ThemeDocs';
 
@@ -43,7 +44,14 @@ export default async function ThemePage({ params }: { params: Promise<{ slug: st
   ];
   return (
     <>
-      <JsonLd items={[themeGuideData(theme, profile), breadcrumbData(trail), ...(asked.length > 0 ? [faqData(asked)] : [])]} />
+      <JsonLd
+        items={[
+          themeGuideData(theme, profile),
+          breadcrumbData(trail),
+          ...tutorialsOf(theme.slug).map((tutorial) => videoData(tutorial, profile, false)),
+          ...(asked.length > 0 ? [faqData(asked)] : []),
+        ]}
+      />
       <ThemeDocs
         profile={profile}
         theme={theme}

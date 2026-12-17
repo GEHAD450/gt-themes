@@ -1,5 +1,6 @@
 import type { Platform, Profile, Theme } from './types';
 import { absolute, PLATFORMS, SOCIAL_LINKS } from './site';
+import { embedUrl, isoDuration, type Tutorial } from './tutorials';
 
 /**
  * What search engines read about the site, besides the pages' text: titles and descriptions in
@@ -144,6 +145,37 @@ export const breadcrumbData = (trail: { name: string; path: string }[]) => ({
     name: step.name,
     item: absolute(step.path),
   })),
+});
+
+/**
+ * A tutorial video, as search engines read it: where it plays, how long it is, when it came out. On its
+ * own page (`watchPage`) it also lists its chapters as key moments, each with the page's address at that
+ * second (`?t=17`), which the page's player starts from.
+ */
+export const videoData = (tutorial: Tutorial, profile: Profile, watchPage: boolean) => ({
+  '@context': 'https://schema.org',
+  '@type': 'VideoObject',
+  name: tutorial.title.ar,
+  description: tutorial.description.ar,
+  thumbnailUrl: [absolute(tutorial.poster)],
+  uploadDate: tutorial.uploaded,
+  duration: isoDuration(tutorial.seconds),
+  embedUrl: embedUrl(tutorial.youtube),
+  url: absolute(`/tutorials/${tutorial.slug}/`),
+  inLanguage: 'ar',
+  isFamilyFriendly: true,
+  publisher: publisher(profile),
+  ...(watchPage
+    ? {
+        hasPart: tutorial.chapters.map((chapter, index) => ({
+          '@type': 'Clip',
+          name: chapter.title.ar,
+          startOffset: chapter.at,
+          endOffset: tutorial.chapters[index + 1]?.at ?? tutorial.seconds,
+          url: absolute(`/tutorials/${tutorial.slug}/?t=${chapter.at}`),
+        })),
+      }
+    : {}),
 });
 
 /** The text of a `<script type="application/ld+json">`: `<` is escaped so no text can close the tag. */

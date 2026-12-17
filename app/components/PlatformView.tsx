@@ -1,11 +1,12 @@
 'use client';
 
 import Link from 'next/link';
-import { Check, ChevronLeft, ChevronRight, Eye } from 'lucide-react';
+import { Check, ChevronLeft, ChevronRight, CirclePlay, Eye } from 'lucide-react';
 import type { PostCard, ThemeCard } from '@/lib/content';
 import { PLATFORM_GUIDES } from '@/lib/guides';
 import type { Platform, Profile } from '@/lib/types';
 import { pick, PLATFORMS } from '@/lib/site';
+import { TUTORIALS } from '@/lib/tutorials';
 import { Answers } from './Answers';
 import { PostCardLink } from './BlogViews';
 import { CompareTable } from './CompareTable';
@@ -117,6 +118,15 @@ function Body({ platform, themes, posts }: { platform: Platform; themes: ThemeCa
             ))}
           </ol>
           <p className="mt-5 text-sm leading-relaxed text-white/55">{pick(guide.install.note, locale)}</p>
+          {TUTORIALS.some((tutorial) => tutorial.platform === platform) && (
+            <Link
+              href="/tutorials/"
+              className="mt-4 inline-flex items-center gap-2 font-semibold text-brand-300 underline decoration-brand-400/40 underline-offset-4 hover:text-brand-200"
+            >
+              <CirclePlay className="h-4 w-4" />
+              {isAr ? `شاهد طريقة تثبيت ثيمات ${pick(info.name, 'ar')} بالفيديو` : `Watch how to install ${pick(info.name, 'en')} themes, on video`}
+            </Link>
+          )}
         </section>
         <section id="questions" className="scroll-mt-28">
           <h2 className="mb-5 text-2xl font-black">{isAr ? `أسئلة شائعة عن ثيمات ${pick(info.name, 'ar')}` : `Questions about ${pick(info.name, 'en')} themes`}</h2>

@@ -2,11 +2,12 @@
 
 import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
-import { ChevronDown, ChevronLeft, ChevronRight, ExternalLink, Eye, Lightbulb, Link2, Monitor, Search, ShoppingCart, Smartphone, Store, X } from 'lucide-react';
+import { ChevronDown, ChevronLeft, ChevronRight, CirclePlay, ExternalLink, Eye, Lightbulb, Link2, Monitor, Search, ShoppingCart, Smartphone, Store, X } from 'lucide-react';
 import type { PostCard } from '@/lib/content';
 import type { Question } from '@/lib/faq';
 import type { DocSection, Profile, StoreEntry, Theme } from '@/lib/types';
 import { asset, countOf, liveStores, marketUrl, pick, PLATFORMS, priceText, SECTIONS, whatsappLink } from '@/lib/site';
+import { tutorialsOf } from '@/lib/tutorials';
 import { Annotated, MarkerLegend } from './Annotated';
 import { dayText, PostCardLink } from './BlogViews';
 import { WorkingHours } from './Hours';
@@ -14,6 +15,7 @@ import { hostOf, LiveBadge } from './Live';
 import { PhoneVideo } from './PhoneVideo';
 import { Inline } from './Prose';
 import { Shell, useEnglishTitle, useLocale, WhatsAppIcon } from './Shell';
+import { ThemeVideos } from './Tutorials';
 
 type Props = { profile: Profile; theme: Theme; stores: StoreEntry[]; posts: PostCard[]; questions: Question[] };
 
@@ -92,6 +94,8 @@ function Body({ profile, theme, stores, posts, questions }: Props) {
   const looks = (theme.demos ?? []).filter((demo) => demo.image || demo.url);
   /** The live demo store the phone recording shows, when there is one. */
   const filmed = theme.video ? theme.demos?.[theme.video.demo] : undefined;
+  /** The theme's tutorial videos: they play in the guide, under the theme's name. */
+  const videos = tutorialsOf(theme.slug);
 
   return (
     <div className="container-px pb-10 pt-12">
@@ -135,6 +139,12 @@ function Body({ profile, theme, stores, posts, questions }: Props) {
                 {isAr ? `جرّبه على ${liveStores(demos.length, 'ar')}` : `Try it on ${liveStores(demos.length, 'en')}`}
               </a>
             )}
+            {videos.length > 0 && (
+              <a href="#video" className="btn btn-ghost">
+                <CirclePlay className="h-4 w-4" />
+                {isAr ? 'شرح بالفيديو' : 'Video tutorial'}
+              </a>
+            )}
             <a href="#guide" className={`btn ${buy ? 'btn-ghost' : 'btn-primary'}`}>
               {isAr ? 'شرح الثيم' : 'The guide'} · {countOf(total, locale, SECTIONS)}
             </a>
@@ -159,6 +169,9 @@ function Body({ profile, theme, stores, posts, questions }: Props) {
           </button>
         )}
       </header>
+
+      {/* the theme's tutorial videos: how to install it and set it up, chapter by chapter */}
+      {videos.length > 0 && <ThemeVideos tutorials={videos} color={platform.color} />}
 
       {/* the theme on a phone: a short recording of one live demo store */}
       {filmed?.url && theme.video && (

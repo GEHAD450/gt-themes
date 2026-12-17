@@ -1,0 +1,227 @@
+import type { Answer } from './guides';
+import type { Platform, Text } from './types';
+
+/**
+ * The tutorial videos. Each one is on YouTube (the channel @GT-THEMES), has a page of its own on the site
+ * (/tutorials/<slug>/: the player, the chapters and the steps in writing) and plays inside its theme's guide
+ * (/theme/<theme>/). Titles and descriptions open with the words merchants search with
+ * («طريقة تركيب وتثبيت ثيم … على متجر زد»), in plain Arabic, never stuffed.
+ *
+ * A new video: its YouTube id, the time it went public, its length, its chapters (the `chapters` of the
+ * video's definition in the studio, the same times as its YouTube description) and a 1280×720 picture
+ * in public/videos/<slug>.jpg.
+ */
+export interface TutorialChapter {
+  /** Where it starts, in seconds from the beginning. */
+  at: number;
+  title: Text;
+  /** What the chapter shows, in one or two sentences: the page's written guide. */
+  text: Text;
+}
+
+export interface Tutorial {
+  slug: string;
+  /** The theme it explains: its slug. */
+  theme: string;
+  platform: Platform;
+  /** The YouTube video's id. */
+  youtube: string;
+  /** When it went public on YouTube (an ISO time). */
+  uploaded: string;
+  /** Its length in seconds. */
+  seconds: number;
+  /** Its picture, 1280×720, under public/. */
+  poster: string;
+  title: Text;
+  /** One line under the title. */
+  lead: Text;
+  /** What search engines show under the title: about 150 letters. */
+  description: Text;
+  chapters: TutorialChapter[];
+}
+
+const t = (ar: string, en: string): Text => ({ ar, en });
+
+export const TUTORIALS: Tutorial[] = [
+  {
+    slug: 'marco-zid',
+    theme: 'marco',
+    platform: 'zid',
+    youtube: 'oi4-PR0htv8',
+    uploaded: '2026-12-17T15:27:58Z',
+    seconds: 322,
+    poster: '/videos/marco-zid.jpg',
+    title: t('طريقة تركيب وتثبيت ثيم ماركو على متجر زد', 'How to install and set up the MARCO theme on a Zid store'),
+    lead: t(
+      'شرح بالفيديو خطوة بخطوة وبلا برمجة: تفعيل الثيم، والألوان والخطوط، وأقسام الصفحة الرئيسية، وصفحة المنتج، حتى نشر متجرك.',
+      'A step-by-step video, no code needed: activating the theme, colours and fonts, the home page sections and the product page, all the way to publishing your store.',
+    ),
+    description: t(
+      'فيديو يشرح طريقة تركيب وتثبيت ثيم ماركو على متجر زد خطوة بخطوة: تفعيل الثيم، والألوان والخطوط، وترتيب الأقسام، وصفحة المنتج ودليل المقاسات، ثم النشر.',
+      'A video on installing and setting up the MARCO theme on a Zid store, step by step: activating it, colours and fonts, arranging sections, the product page and size guide, then publishing.',
+    ),
+    chapters: [
+      {
+        at: 0,
+        title: t('المقدمة', 'Introduction'),
+        text: t(
+          'ما يغطيه الفيديو: تفعيل الثيم، والشكل والألوان، وأقسام الصفحة الرئيسية، وصفحة المنتج، حتى نشر متجرك.',
+          'What the video covers: activating the theme, its looks and colours, the home page sections and the product page, up to publishing your store.',
+        ),
+      },
+      {
+        at: 17,
+        title: t('طريقة تركيب الثيم وتفعيله في زد', 'Installing and activating the theme on Zid'),
+        text: t(
+          'بعد شراء الثيم افتح لوحة تحكم زد، ثم «المتجر الإلكتروني» ثم «الثيمات»، وستجد ماركو تحت الثيمات المثبّتة. اضغط النقاط الثلاث واختر «تفعيل»، ثم «تخصيص» ليفتح المحرّر.',
+          'After buying the theme, open Zid’s control panel, then «المتجر الإلكتروني» and «الثيمات»: MARCO is under the installed themes. Press the three dots, choose «تفعيل», then «تخصيص» to open the editor.',
+        ),
+      },
+      {
+        at: 38,
+        title: t('محرّر الثيمات في زد', 'Zid’s theme editor'),
+        text: t(
+          'على اليمين أقسام الصفحة، وعلى اليسار متجرك كما يراه العميل. ومن الشريط العلوي تختار لغة المتجر وتعاين نسخة الجوال.',
+          'The page’s sections are on the right and your store as customers see it on the left. The top bar switches the store’s language and shows the phone version.',
+        ),
+      },
+      {
+        at: 52,
+        title: t('تخصيص الشكل والألوان والخطوط', 'Looks, colours and fonts'),
+        text: t(
+          'من أيقونة الإعدادات اختر أحد الأشكال الثلاثة: ماركو الفاتح، أو واحة بالأخضر والذهبي، أو الداكن بلمسة النيون، أو فعّل ألوانك الخاصة للخلفية والنص والأزرار، وخطوطك للعناوين والنص بالعربية والإنجليزية. وتحتها عرض الصفحة واستدارة الزوايا وزر واتساب العائم ووصف المتجر لمحركات البحث.',
+          'From the settings icon pick one of three looks (light MARCO, Oasis in green and gold, or dark with a touch of neon) or turn on your own colours for the background, text and buttons, and your own heading and body fonts in Arabic and English. Below them: page width, corner rounding, a floating WhatsApp button and the store’s description for search engines.',
+        ),
+      },
+      {
+        at: 109,
+        title: t('أعلى الصفحة: الرأس والشعار وشريط الإعلانات', 'The top of the page: header, logo and announcement bar'),
+        text: t(
+          'ارفع شعارك للعربية والإنجليزية وللكمبيوتر والجوال، واختر شكل قائمة التصنيفات: كبيرة بالصور أو بسيطة، وثبّت الرأس أعلى الصفحة إن أردت، واكتب رسائل شريط الإعلانات القصيرة مثل الشحن المجاني.',
+          'Upload your logo for Arabic and English, desktop and phone; choose the category menu, large with pictures or simple; keep the header fixed if you like; and write the announcement bar’s short messages, such as free shipping.',
+        ),
+      },
+      {
+        at: 147,
+        title: t('ترتيب أقسام الصفحة الرئيسية وإضافتها وتعديلها', 'Arranging, adding and editing the home page sections'),
+        text: t(
+          'اسحب القسم من النقاط بجانبه لتغيير مكانه، ومن النقاط الثلاث أخفِه أو كرّره أو احذفه أو انسخه للإنجليزية. أضف قسماً جديداً من «إضافة قسم»، وعدّل أي قسم بالقلم. ولكل لغة محتوى صفحة رئيسية مستقل.',
+          'Drag a section by its handle to move it; from its three dots hide, duplicate, delete or copy it to English. Add a section with «إضافة قسم» and edit any section with its pencil. Each language has its own home page content.',
+        ),
+      },
+      {
+        at: 190,
+        title: t('أقسام ماركو المميزة: تسوّق الإطلالة ومنسّق الإطلالة ومحدّد المقاس', 'MARCO’s own sections: shop the look, the look builder and the size finder'),
+        text: t(
+          'الهيرو بثلاثة أشكال، وتسوّق الإطلالة بنقاط مرقّمة على الصورة، ومنسّق الإطلالة، وكتالوج الإطلالات، ومحدّد المقاس من جدولك بلا تطبيق خارجي، ومعها المنتجات بتبويبات وآراء العملاء والعدّ التنازلي والأسئلة الشائعة.',
+          'A hero in three styles, shop the look with numbered spots on the picture, the look builder, the lookbook and a size finder from your own chart with no outside app; plus tabbed products, reviews, a countdown and questions.',
+        ),
+      },
+      {
+        at: 252,
+        title: t('صفحة المنتج ودليل المقاسات', 'The product page and size guide'),
+        text: t(
+          'صور كبيرة تُكبَّر عند مرور الماوس، واختيار اللون والمقاس، وأيقونات المزايا تحت زر السلة، وزر دليل المقاسات، وشريط شراء ثابت أسفل الشاشة، وكلها من إعدادات الثيم.',
+          'Large pictures that zoom on hover, colour and size choices, benefit icons under the cart button, a size guide button and a sticky buy bar, all set from the theme settings.',
+        ),
+      },
+      {
+        at: 289,
+        title: t('أسفل الصفحة ونشر التعديلات', 'The footer and publishing'),
+        text: t(
+          'ارفع شعار أسفل الصفحة، واكتب نبذة متجرك، وأضف مجموعات الروابط وحساباتك في مواقع التواصل، ثم عاين المتجر على الجوال واضغط «نشر» لتظهر التعديلات لعملائك.',
+          'Upload the footer logo, write about your store, add link groups and your social accounts, then preview the store on a phone and press «نشر» so your customers see the changes.',
+        ),
+      },
+    ],
+  },
+];
+
+export const getTutorial = (slug: string): Tutorial | undefined => TUTORIALS.find((tutorial) => tutorial.slug === slug);
+
+/** A theme's videos, for its guide. */
+export const tutorialsOf = (theme: string): Tutorial[] => TUTORIALS.filter((tutorial) => tutorial.theme === theme);
+
+/** A time as YouTube writes it: 0:17, 4:49. */
+export const clockOf = (seconds: number): string => `${Math.floor(seconds / 60)}:${String(Math.floor(seconds % 60)).padStart(2, '0')}`;
+
+/** A length as schema.org wants it: PT5M22S. */
+export const isoDuration = (seconds: number): string => `PT${Math.floor(seconds / 60)}M${Math.round(seconds % 60)}S`;
+
+/** The YouTube player of a video: what the pages embed. */
+export const embedUrl = (id: string): string => `https://www.youtube.com/embed/${id}`;
+
+/** The video's page on YouTube, from a second when one is given. */
+export const watchUrl = (id: string, at = 0): string => `https://www.youtube.com/watch?v=${id}${at > 0 ? `&t=${at}s` : ''}`;
+
+/** The watch page's title for search engines (the site adds « — GT-THEMES»). */
+export const tutorialPageTitle = (tutorial: Tutorial): string => `${tutorial.title.ar} بالفيديو`;
+
+/** The page that gathers the videos: /tutorials/. */
+export const TUTORIALS_PAGE: {
+  title: string;
+  description: string;
+  heading: Text;
+  intro: Text;
+  setup: { title: Text; items: { title: Text; text: Text }[] };
+  faq: Answer[];
+} = {
+  title: 'طريقة تركيب وتثبيت ثيمات سلة وزد بالفيديو',
+  description:
+    'شروحات بالفيديو لطريقة تركيب وتثبيت ثيمات سلة وزد خطوة بخطوة: شراء الثيم وتفعيله، والألوان والخطوط، وترتيب الأقسام، وصفحة المنتج، ونشر التعديلات على متجرك الإلكتروني.',
+  heading: t('طريقة تركيب وتثبيت ثيمات سلة وزد', 'How to install themes on Salla and Zid'),
+  intro: t(
+    'ثيماتنا ثيمات احترافية لسلة وزد، ولكل ثيم شرح بالفيديو يرافقك من التثبيت والتفعيل حتى نشر متجرك، بلا سطر برمجة واحد. شاهد شرح ثيمك، أو اقرأ الخطوات المكتوبة لكل منصة تحت الفيديوهات.',
+    'Our themes are professional themes for Salla and Zid, and each has a video that takes you from installing and activating it to publishing your store, without a line of code. Watch your theme’s video, or read the written steps for each platform below.',
+  ),
+  setup: {
+    title: t('بعد التثبيت: جهّز متجرك في سبع خطوات', 'After installing: get your store ready in seven steps'),
+    items: [
+      { title: t('الشعار', 'The logo'), text: t('للعربية والإنجليزية، وللكمبيوتر والجوال.', 'For Arabic and English, desktop and phone.') },
+      { title: t('الألوان والخطوط', 'Colours and fonts'), text: t('شكل جاهز من أشكال الثيم، أو ألوان علامتك وخطوطها.', 'One of the theme’s ready looks, or your brand’s own colours and fonts.') },
+      { title: t('أعلى الصفحة', 'The top of the page'), text: t('قائمة التصنيفات، وشريط الإعلانات برسائلك القصيرة.', 'The category menu, and the announcement bar with your short messages.') },
+      { title: t('أقسام الصفحة الرئيسية', 'The home page sections'), text: t('رتّبها، وأضف منها ما يناسب منتجاتك، واملأ كل لغة على حدة.', 'Arrange them, add the ones that suit your products, and fill in each language on its own.') },
+      { title: t('صفحة المنتج', 'The product page'), text: t('الصور، والخيارات، وأيقونات المزايا تحت زر السلة.', 'Pictures, options, and benefit icons under the cart button.') },
+      { title: t('أسفل الصفحة', 'The footer'), text: t('نبذة المتجر، ومجموعات الروابط، وحسابات التواصل.', 'About the store, link groups and social accounts.') },
+      { title: t('المعاينة ثم النشر', 'Preview, then publish'), text: t('افتح المتجر من الجوال، ثم انشر التعديلات لعملائك.', 'Open the store on a phone, then publish the changes to your customers.') },
+    ],
+  },
+  faq: [
+    {
+      q: t('كم يستغرق تركيب الثيم على سلة أو زد؟', 'How long does it take to install a theme on Salla or Zid?'),
+      a: t(
+        'التثبيت والتفعيل دقائق معدودة. أما تجهيز الأقسام بصورك ونصوصك فيعتمد على حجم متجرك، ويختصره عليك الفيديو لأنه يمرّ على الإعدادات بترتيبها.',
+        'Installing and activating take a few minutes. Filling the sections with your pictures and texts depends on the size of your store, and the video shortens it by going through the settings in order.',
+      ),
+    },
+    {
+      q: t('هل يرى عملائي التعديلات قبل أن أنتهي منها؟', 'Do my customers see my changes before I finish?'),
+      a: t(
+        'لا. في زد يرى عملاؤك ثيمك الحالي حتى تضغط «تفعيل»، ولا تظهر تعديلات المحرّر إلا بعد «نشر». وفي سلة تبقى النسخة التجريبية في «تصميم المتجر» بعيدة عن عملائك حتى تنشرها.',
+        'No. On Zid your customers see your current theme until you press «تفعيل», and the editor’s changes show only after «نشر». On Salla the trial copy under «تصميم المتجر» stays out of sight until you publish it.',
+      ),
+    },
+    {
+      q: t('هل أستطيع الرجوع إلى ثيمي القديم بعد التثبيت؟', 'Can I go back to my old theme after installing?'),
+      a: t(
+        'نعم. يبقى الثيم القديم في قائمة ثيماتك فتعيد تفعيله متى شئت، ومنتجاتك وطلباتك لا تتأثر لأنها في المتجر لا في الثيم. أما أقسام الصفحة الرئيسية فلكل ثيم أقسامه.',
+        'Yes. The old theme stays in your list of themes, so you can activate it again whenever you like, and your products and orders are untouched because they belong to the store, not the theme. The home page sections, though, are each theme’s own.',
+      ),
+    },
+    {
+      q: t('هل يصلح الشرح نفسه لكل ثيمات المنصة؟', 'Does the same video work for every theme on the platform?'),
+      a: t(
+        'خطوات التثبيت والتفعيل والمحرّر والنشر واحدة في كل ثيمات المنصة. أما الأقسام المميزة فتختلف من ثيم لآخر، لذلك لكل ثيم من ثيماتنا فيديو يشرح أقسامه.',
+        'Installing, activating, the editor and publishing are the same for every theme on the platform. The special sections differ from theme to theme, so each of our themes has a video of its own.',
+      ),
+    },
+    {
+      q: t('واجهتني مشكلة أثناء التركيب، ماذا أفعل؟', 'I ran into a problem while installing. What now?'),
+      a: t(
+        'راسلنا من صفحة الدعم أو على واتساب، مع لقطة شاشة للخطوة التي توقفت عندها، ونساعدك حتى يعمل متجرك.',
+        'Write to us from the support page or on WhatsApp, with a screenshot of the step you stopped at, and we will help until your store works.',
+      ),
+      more: { href: '/support/', label: t('الدعم والاسترجاع', 'Support and refunds') },
+    },
+  ],
+};
