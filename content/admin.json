@@ -1,9 +1,10 @@
 {
   "lock": {
     "iterations": 310000,
-    "salt": "NWkMupcS+p8sYFOyu8SMXA==",
-    "iv": "LtNvYxqw9orex+iG",
-    "data": "NigoMxg7PvO4EaAZ5okf7F1CaHW7yue1iaPacgeTXDJrxDjIFbpiRv0f24hOW544QtyWZyQmMiOorepAkxyHhzBRGRCToNu7NRCUAr6gJml/P0ToS1BcMVfU/1w/TFaWYlUOzgwNaY8pjRzaIw=="
+    "salt": "Znoq8EQFiQLnLOoon2h0RA==",
+    "iv": "EzEWTu3Us92a0Pq+",
+    "data": "fjdhfC3rwmiDeEcyPaY695KmHUvRY7EAuvcIWp5iZEy3A/l8SZkW6EbVbwfkZ0W222ssLTLfeqn2myp6w9VFsMLZvKi13jzzSuN+0CLufF2YkRMSE+ccN7EBJ1OkjQpUCEzlErYRFC260p0uvw=="
   },
-  "key_at": "2026-11-24"
+  "key_at": "2026-12-17",
+  "recovery": null
 }
