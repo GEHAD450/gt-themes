@@ -15,13 +15,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/blog/',
     ...getThemes().map((theme) => `/theme/${theme.slug}/`),
     '/about/',
+    '/support/',
     '/privacy/',
   ];
+  const quiet = ['/about/', '/support/', '/privacy/'];
   return [
     ...pages.map((page) => ({
       url: absolute(page),
-      changeFrequency: page === '/privacy/' || page === '/about/' ? ('monthly' as const) : ('weekly' as const),
-      priority: page === '/' ? 1 : page === '/privacy/' ? 0.3 : page === '/about/' ? 0.5 : 0.8,
+      changeFrequency: quiet.includes(page) ? ('monthly' as const) : ('weekly' as const),
+      priority: page === '/' ? 1 : page === '/privacy/' ? 0.3 : page === '/support/' ? 0.4 : page === '/about/' ? 0.5 : 0.8,
     })),
     ...getPosts().map((post) => ({ url: absolute(`/blog/${post.slug}/`), lastModified: post.date, changeFrequency: 'monthly' as const, priority: 0.7 })),
   ];

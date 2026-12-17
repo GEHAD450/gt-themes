@@ -26,7 +26,7 @@ const STORE_KIND: Record<Theme['platform'], Text> = { salla: { ar: 'سلة', en:
  * The questions on a theme's page before its guide: how it is bought and turned on, what it costs,
  * where it can be tried, and what comes with it. Every answer is a fact of the theme's own data, of
  * the developer's profile or of the platform's help pages: nothing here promises what the theme or
- * the platform does not do. Refunds and update terms are left out until the owner states them.
+ * the platform does not do. Updates and refunds say only what the /support/ page states.
  */
 export function buyerQuestions(theme: Theme, profile: Profile, sibling?: Theme): Question[] {
   const ar = theme.name.ar;
@@ -168,10 +168,30 @@ export function buyerQuestions(theme: Theme, profile: Profile, sibling?: Theme):
     id: 'buy-support',
     q: { ar: 'كيف أحصل على المساعدة إذا احتجتها؟', en: 'How do I get help if I need it?' },
     a: {
-      ar: `[على واتساب](${chat('ar')})، فيصل سؤالك إلى من بنى الثيم نفسه.${hours('ar') ? ` مواعيد الرد: ${hours('ar')}.` : ''}`,
-      en: `[On WhatsApp](${chat('en')}), where your question reaches the person who built the theme.${hours('en') ? ` Replies: ${hours('en')}.` : ''}`,
+      ar: `[على واتساب](${chat('ar')})، فيصل سؤالك إلى من بنى الثيم نفسه.${hours('ar') ? ` مواعيد الرد: ${hours('ar')}.` : ''} وما يشمله الدعم في صفحة [الدعم والاسترجاع](/support/).`,
+      en: `[On WhatsApp](${chat('en')}), where your question reaches the person who built the theme.${hours('en') ? ` Replies: ${hours('en')}.` : ''} What support covers is on the [support and refunds](/support/) page.`,
     },
   });
+
+  if (sold) {
+    const changes = (theme.changelog ?? []).length > 0;
+    list.push({
+      id: 'buy-updates',
+      q: { ar: `هل تحديثات ثيم ${ar} مجانية؟`, en: `Are updates to ${en} free?` },
+      a: {
+        ar: `نعم. كل تحديث للثيم مجاني لمن اشتراه، ويصل إلى متجرك عن طريق ${platform.ar} بعد اعتماده.${changes ? ' وما تغيّر في كل إصدار في [سجل التحديثات](#updates).' : ''}`,
+        en: `Yes. Every update is free for those who bought the theme, and reaches your store through ${platform.en} once approved.${changes ? ' What changed in each version is under [What’s new](#updates).' : ''}`,
+      },
+    });
+    list.push({
+      id: 'buy-refund',
+      q: { ar: `هل يمكن استرداد المبلغ بعد شراء ثيم ${ar}؟`, en: `Can I get a refund after buying ${en}?` },
+      a: {
+        ar: `الشراء والدفع يتمّان في ${zid ? 'سوق ثيمات زد' : 'متجر ثيمات سلة'}، فاسترداد المبلغ يخضع لسياسة ${platform.ar}. وإذا ظهر خلل في الثيم ولم نتمكن من إصلاحه، نساعدك في طلب الاسترداد. التفاصيل في [الدعم والاسترجاع](/support/).`,
+        en: `The theme is bought and paid for on the ${zid ? 'Zid theme market' : 'Salla theme store'}, so refunds follow ${platform.en}’s policy. If the theme has a fault we cannot fix, we help you ask for a refund. Details are on the [support and refunds](/support/) page.`,
+      },
+    });
+  }
 
   list.push({
     id: 'buy-setup',

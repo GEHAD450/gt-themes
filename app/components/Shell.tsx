@@ -269,6 +269,7 @@ export function Shell({ profile, children }: { profile: Profile; children: React
             { href: '/which-theme/', label: isAr ? 'أي ثيم يناسب متجرك؟' : 'Which theme suits your store?' },
             { href: '/blog/', label: isAr ? 'المدونة' : 'Blog' },
             { href: '/about/', label: isAr ? 'من نحن' : 'About us' },
+            { href: '/support/', label: isAr ? 'الدعم والاسترجاع' : 'Support and refunds' },
             { href: '/privacy/', label: isAr ? 'سياسة الخصوصية' : 'Privacy policy' },
           ].map((link) => (
             <Link key={link.href} href={link.href} className="hover:text-white">
