@@ -51,6 +51,12 @@ export const STORE_KINDS: StoreKind[] = [
     picks: [{ theme: 'abaq', look: 1 }],
   },
   {
+    id: 'furniture',
+    title: t('أثاث وديكور ومتاجر كبيرة', 'Furniture, décor and large catalogues'),
+    needs: t('قائمة أقسام بالصور حتى المستوى الثالث، وصور غرف تُفتح منها المنتجات، وعدّاد عرض داخل البطاقة.', 'A picture menu down to third-level categories, room pictures that open their products, and an offer countdown inside the card.'),
+    picks: [{ theme: 'diwan', look: 0 }],
+  },
+  {
     id: 'home-fragrance',
     title: t('معطّرات المنزل والشموع', 'Home fragrance and candles'),
     needs: t('هرم النوتات، وتسوّق الإطلالة بنقاط على صورة الغرفة، وتصميم سَكَن الجاهز لمعطّرات المنزل.', 'A notes pyramid, shop-the-look hotspots on a room picture, and the ready-made SAKAN design for home fragrance.'),
