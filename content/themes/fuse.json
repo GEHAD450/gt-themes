@@ -22,7 +22,12 @@
     }
   },
   "store_url": "https://themes.zid.sa/ar-sa/theme/318cf483-51e7-4ffa-b2a4-d5ea10f004ca",
-  "price": 977.5,
+  "price": 250,
+  "price_was": 690,
+  "price_label": {
+    "ar": "عرض إطلاق",
+    "en": "Launch offer"
+  },
   "cover": "/docs/fuse/cover.webp",
   "demos": [
     {

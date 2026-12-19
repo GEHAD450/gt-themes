@@ -3,7 +3,8 @@
 import Link from 'next/link';
 import { ArrowLeft, ArrowRight, Eye, LayoutTemplate } from 'lucide-react';
 import type { ThemeCard } from '@/lib/content';
-import { asset, countOf, pick, PLATFORMS, priceText, SECTIONS } from '@/lib/site';
+import { asset, countOf, pick, PLATFORMS, SECTIONS } from '@/lib/site';
+import { PriceTag } from './PriceTag';
 import { useLocale } from './Shell';
 
 /** A theme as a card: its cover, its name, a way into its guide and — when it has one — its live preview. */
@@ -54,7 +55,7 @@ export function ThemeCardLink({ theme }: { theme: ThemeCard }) {
               {name}
             </Link>
           </h3>
-          {theme.store_url && theme.price ? <span className="shrink-0 text-sm font-bold text-white/80">{priceText(theme.price, locale)}</span> : null}
+          {theme.store_url && theme.price ? <span className="shrink-0"><PriceTag theme={theme} locale={locale} /></span> : null}
         </div>
         {theme.tagline && <p className="mt-1 text-sm text-brand-300">{pick(theme.tagline, locale)}</p>}
         {theme.summary && <p className="mt-3 line-clamp-3 flex-1 text-sm leading-relaxed text-white/55">{pick(theme.summary, locale)}</p>}

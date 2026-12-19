@@ -136,6 +136,10 @@ export interface Theme {
   store_url?: string;
   /** The price on the platform's theme market, in Saudi riyals, as the theme's listing shows it. */
   price?: number;
+  /** The price before an offer, shown struck through next to `price` (only when higher). */
+  price_was?: number;
+  /** A short word beside an offer price, such as «عرض إطلاق» / "Launch offer". */
+  price_label?: Text;
   cover?: string;
   cover_size?: [number, number];
   demos?: ThemeDemo[];

@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { BookOpen, ChevronLeft, ChevronRight, CirclePlay, Clock, ListVideo, Play, ShoppingCart, Youtube } from 'lucide-react';
 import { PLATFORM_GUIDES } from '@/lib/guides';
 import type { Platform, Profile, Text } from '@/lib/types';
-import { asset, countOf, pick, PLATFORMS, priceText } from '@/lib/site';
+import { asset, countOf, offerText, pick, PLATFORMS } from '@/lib/site';
 import { clockOf, embedUrl, TUTORIALS, TUTORIALS_PAGE, watchUrl, type Tutorial } from '@/lib/tutorials';
 import { Answers } from './Answers';
 import { Shell, useEnglishTitle, useLocale } from './Shell';
@@ -326,7 +326,7 @@ function Watch({ tutorial, theme, themes }: { tutorial: Tutorial; theme: Tutoria
           <a href={buy} target="_blank" rel="noopener" className="btn btn-primary">
             <ShoppingCart className="h-4 w-4" />
             {isAr ? `اشترِ ثيم ${name}` : `Buy the ${name} theme`}
-            {theme?.price ? ` · ${priceText(theme.price, locale)}` : ''}
+            {theme?.price ? ` · ${offerText(theme, locale)}` : ''}
           </a>
         )}
         {theme && (

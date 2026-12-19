@@ -1,5 +1,5 @@
 import { hoursText, ZONES } from './hours';
-import { countOf, liveStores, priceText, SECTIONS, whatsappLink } from './site';
+import { countOf, liveStores, offerText, SECTIONS, whatsappLink } from './site';
 import type { Locale, Profile, Text, Theme } from './types';
 
 /**
@@ -70,8 +70,8 @@ export function buyerQuestions(theme: Theme, profile: Profile, sibling?: Theme):
       id: 'buy-price',
       q: { ar: `كم سعر ثيم ${ar}؟`, en: `How much does ${en} cost?` },
       a: {
-        ar: `**${priceText(theme.price, 'ar')}** في ${zid ? 'سوق ثيمات زد' : 'متجر ثيمات سلة'}. السعر النهائي يظهر في صفحة الثيم على ${platform.ar} قبل الدفع.`,
-        en: `**${priceText(theme.price, 'en')}** on the ${platform.en} theme market. The final price shows on the theme’s ${platform.en} page before you pay.`,
+        ar: `**${offerText(theme, 'ar')}** في ${zid ? 'سوق ثيمات زد' : 'متجر ثيمات سلة'}. السعر النهائي يظهر في صفحة الثيم على ${platform.ar} قبل الدفع.`,
+        en: `**${offerText(theme, 'en')}** on the ${platform.en} theme market. The final price shows on the theme’s ${platform.en} page before you pay.`,
       },
     });
   }

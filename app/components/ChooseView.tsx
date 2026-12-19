@@ -5,7 +5,7 @@ import { ChevronLeft, ChevronRight, ExternalLink, ShoppingCart } from 'lucide-re
 import type { ThemeCard } from '@/lib/content';
 import type { Profile } from '@/lib/types';
 import { STORE_KINDS } from '@/lib/choose';
-import { asset, marketUrl, pick, PLATFORMS, priceText, whatsappLink } from '@/lib/site';
+import { asset, marketUrl, offerText, pick, PLATFORMS, whatsappLink } from '@/lib/site';
 import { CompareTable } from './CompareTable';
 import { LiveBadge } from './Live';
 import { Shell, useEnglishTitle, useLocale, WhatsAppIcon } from './Shell';
@@ -114,7 +114,7 @@ function Body({ profile, themes }: { profile: Profile; themes: ThemeCard[] }) {
                           {buy ? (
                             <a href={buy} target="_blank" rel="noopener" className="btn btn-primary px-3 py-1.5 text-xs">
                               <ShoppingCart className="h-3.5 w-3.5" />
-                              {theme.price ? priceText(theme.price, locale) : isAr ? 'اشترِ الثيم' : 'Buy'}
+                              {theme.price ? offerText(theme, locale) : isAr ? 'اشترِ الثيم' : 'Buy'}
                             </a>
                           ) : (
                             <span className="rounded-lg border border-dashed border-white/15 px-3 py-1.5 text-xs text-white/50">

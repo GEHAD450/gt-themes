@@ -233,6 +233,22 @@ function ThemeEditor({ hub, token, slug, onClose }: { hub: Hub; token: string; s
             value={theme.price}
             onChange={(price) => change({ ...theme, price })}
           />
+          <PriceField
+            label="السعر قبل العرض (اختياري — يظهر مشطوبًا جنب السعر، امسحه لما العرض يخلص)"
+            value={theme.price_was}
+            onChange={(price_was) => change({ ...theme, price_was })}
+          />
+          <Field
+            label="كلمة العرض (عربي، اختياري — مثل «عرض إطلاق»)"
+            value={theme.price_label?.ar ?? ''}
+            onChange={(ar) => change({ ...theme, price_label: ar || theme.price_label?.en ? { ar, en: theme.price_label?.en ?? '' } : undefined })}
+          />
+          <Field
+            label="كلمة العرض (إنجليزي)"
+            ltr
+            value={theme.price_label?.en ?? ''}
+            onChange={(en) => change({ ...theme, price_label: en || theme.price_label?.ar ? { ar: theme.price_label?.ar ?? '', en } : undefined })}
+          />
         </div>
         <div className="grid gap-4 sm:grid-cols-2">
           <div>

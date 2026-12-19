@@ -4,7 +4,8 @@ import Link from 'next/link';
 import { ChevronLeft, ChevronRight, ExternalLink, ShoppingCart, Store } from 'lucide-react';
 import type { ThemeCard } from '@/lib/content';
 import type { Profile, ThemeDemo } from '@/lib/types';
-import { asset, liveStores, marketUrl, pick, PLATFORMS, priceText, whatsappLink } from '@/lib/site';
+import { asset, liveStores, marketUrl, pick, PLATFORMS, whatsappLink } from '@/lib/site';
+import { PriceTag } from './PriceTag';
 import { hostOf, LiveBadge } from './Live';
 import { Shell, useEnglishTitle, useLocale, WhatsAppIcon } from './Shell';
 
@@ -124,7 +125,7 @@ function Body({ profile, themes }: { profile: Profile; themes: ThemeCard[] }) {
                 {theme.tagline && <p className="mt-2 text-white/60">{pick(theme.tagline, locale)}</p>}
               </div>
               <div className="flex shrink-0 flex-wrap items-center gap-3">
-                {buy && theme.price ? <span className="text-lg font-black text-white">{priceText(theme.price, locale)}</span> : null}
+                {buy && theme.price ? <PriceTag theme={theme} locale={locale} big /> : null}
                 <Link href={`/theme/${theme.slug}/`} className="btn btn-ghost px-4 py-2">
                   {isAr ? 'شرح الثيم' : 'The guide'}
                 </Link>

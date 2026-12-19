@@ -35,8 +35,8 @@ export const HOME_FAQ: Answer[] = [
   {
     q: t('كم سعر ثيمات سلة وزد؟', 'How much do Salla and Zid themes cost?'),
     a: t(
-      'يحدد كل مطوّر سعر ثيمه. ثيماتنا على زد: ماركو وفيوز بسعر 977.50 ر.س لكل منهما، وعبق بسعر 575 ر.س. أما نسختا سلة فلم تُعرضا للبيع بعد، وسنعلن السعر حين تعتمدهما سلة.',
-      'Each developer sets the price. Ours on Zid: MARCO and FUSE at SAR 977.50 each, Abaq at SAR 575. The Salla versions are not on sale yet; we will announce the price once Salla approves them.',
+      'يحدد كل مطوّر سعر ثيمه. ثيماتنا على زد: ماركو وفيوز وعبق بسعر 250 ر.س لكل منها، عرض إطلاق بدل 690 ر.س. أما نسختا سلة فلم تُعرضا للبيع بعد، وسنعلن السعر حين تعتمدهما سلة.',
+      'Each developer sets the price. Ours on Zid: MARCO, FUSE and Abaq at SAR 250 each, a launch offer instead of SAR 690. The Salla versions are not on sale yet; we will announce the price once Salla approves them.',
     ),
   },
   {
@@ -82,7 +82,7 @@ export const PLATFORM_GUIDES: Record<Platform, PlatformGuide> = {
     price: {
       title: t('أسعار ثيمات زد', 'What Zid themes cost'),
       paragraphs: [
-        t('المطوّر هو من يحدد السعر، ويظهر بالريال في بطاقة الثيم وصفحته. أسعار ثيماتنا: ماركو وفيوز 977.50 ر.س لكل منهما، وعبق 575 ر.س.', 'The developer sets the price, shown in riyals on the theme’s card and page. Ours: MARCO and FUSE at SAR 977.50 each, Abaq at SAR 575.'),
+        t('المطوّر هو من يحدد السعر، ويظهر بالريال في بطاقة الثيم وصفحته. أسعار ثيماتنا: ماركو وفيوز وعبق 250 ر.س لكل منها، عرض إطلاق بدل 690 ر.س.', 'The developer sets the price, shown in riyals on the theme’s card and page. Ours: MARCO, FUSE and Abaq at SAR 250 each, a launch offer instead of SAR 690.'),
         t('والثيم منفصل عن باقتك: حسب صفحة أسعار زد في ديسمبر 2026، الوصول إلى متجر الثيمات من مزايا باقة الانطلاقة وما فوقها. وفي السوق ثيمات مجانية أيضاً إن كنت في البداية.', 'The theme is separate from your plan: according to Zid’s pricing page in December 2026, access to the theme store comes with the الانطلاقة plan and above. The market has free themes too, if you are just starting.'),
       ],
     },

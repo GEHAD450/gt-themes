@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import type { ThemeCard } from '@/lib/content';
 import { STORE_KINDS } from '@/lib/choose';
-import { countOf, pick, PLATFORMS, priceText, SECTIONS } from '@/lib/site';
+import { countOf, offerText, pick, PLATFORMS, SECTIONS } from '@/lib/site';
 import { useLocale } from './Shell';
 
 const DESIGNS = { one: 'تصميم واحد', two: 'تصميمان', few: 'تصميمات', many: 'تصميماً', en: ['design', 'designs'] as [string, string] };
@@ -57,7 +57,7 @@ export function CompareTable({ themes }: { themes: ThemeCard[] }) {
                   </Link>
                 </td>
                 <td className="whitespace-nowrap px-5 py-4 font-bold text-white">
-                  {theme.store_url && theme.price ? priceText(theme.price, locale) : <span className="font-normal text-white/50">{isAr ? `بانتظار اعتماد ${pick(platform.name, 'ar')}` : 'Awaiting approval'}</span>}
+                  {theme.store_url && theme.price ? offerText(theme, locale) : <span className="font-normal text-white/50">{isAr ? `بانتظار اعتماد ${pick(platform.name, 'ar')}` : 'Awaiting approval'}</span>}
                 </td>
               </tr>
             );

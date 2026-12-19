@@ -113,6 +113,15 @@ export function liveStores(count: number, locale: Locale): string {
 }
 
 /** A price in Saudi riyals as merchants read it: «977.50 ر.س», "SAR 977.50"; whole amounts without decimals. */
+/** A price in running text, with its offer when there is one: «250 ر.س (عرض إطلاق بدل 690 ر.س)». */
+export function offerText(theme: { price?: number; price_was?: number; price_label?: Text }, locale: Locale): string {
+  if (!theme.price) return '';
+  const now = priceText(theme.price, locale), label = theme.price_label ? pick(theme.price_label, locale) : '';
+  if (!theme.price_was || theme.price_was <= theme.price) return label ? `${now} (${label})` : now;
+  const was = priceText(theme.price_was, locale);
+  return locale === 'ar' ? `${now} (${label ? label + ' ' : ''}بدل ${was})` : `${now} (${label ? label + ', ' : ''}was ${was})`;
+}
+
 export function priceText(amount: number, locale: Locale): string {
   const figure = Number.isInteger(amount) ? String(amount) : amount.toFixed(2);
   return locale === 'ar' ? `${figure} ر.س` : `SAR ${figure}`;

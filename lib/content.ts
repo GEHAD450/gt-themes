@@ -106,8 +106,8 @@ export const getTheme = (slug: string): Theme | undefined => getThemes().find((t
 export const themesOf = (platform: Platform): Theme[] => getThemes().filter((theme) => theme.platform === platform);
 
 /** What the video pages show of each theme: its name, and where it is bought. */
-export const tutorialThemes = (): Pick<Theme, 'slug' | 'name' | 'store_url' | 'price'>[] =>
-  getThemes().map((theme) => ({ slug: theme.slug, name: theme.name, store_url: theme.store_url, price: theme.price }));
+export const tutorialThemes = (): Pick<Theme, 'slug' | 'name' | 'store_url' | 'price' | 'price_was' | 'price_label'>[] =>
+  getThemes().map((theme) => ({ slug: theme.slug, name: theme.name, store_url: theme.store_url, price: theme.price, price_was: theme.price_was, price_label: theme.price_label }));
 
 /** A theme as the cards and menus need it — without its documentation and its list of updates. */
 export type ThemeCard = Omit<Theme, 'groups' | 'changelog' | 'video'> & { sections: number };

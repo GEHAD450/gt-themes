@@ -6,7 +6,8 @@ import { ChevronDown, ChevronLeft, ChevronRight, CirclePlay, ExternalLink, Eye, 
 import type { PostCard } from '@/lib/content';
 import type { Question } from '@/lib/faq';
 import type { DocSection, Profile, StoreEntry, Theme } from '@/lib/types';
-import { asset, countOf, liveStores, marketUrl, pick, PLATFORMS, priceText, SECTIONS, whatsappLink } from '@/lib/site';
+import { asset, countOf, liveStores, marketUrl, offerText, pick, PLATFORMS, SECTIONS, whatsappLink } from '@/lib/site';
+import { PriceTag } from './PriceTag';
 import { tutorialsOf } from '@/lib/tutorials';
 import { Annotated, MarkerLegend } from './Annotated';
 import { dayText, PostCardLink } from './BlogViews';
@@ -122,7 +123,7 @@ function Body({ profile, theme, stores, posts, questions }: Props) {
           {theme.summary && <p className="mt-4 leading-relaxed text-white/65">{pick(theme.summary, locale)}</p>}
           {buy && theme.price ? (
             <p className="mt-5 flex flex-wrap items-baseline gap-x-2 gap-y-1">
-              <span className="text-2xl font-black text-white">{priceText(theme.price, locale)}</span>
+              <PriceTag theme={theme} locale={locale} big />
               <span className="text-sm text-white/50">{isAr ? `في ${market} الرسمي` : `on ${market}`}</span>
             </p>
           ) : null}
@@ -198,7 +199,7 @@ function Body({ profile, theme, stores, posts, questions }: Props) {
                   <a href={buy} target="_blank" rel="noopener" className="btn btn-primary" title={isAr ? `اشترِ الثيم من ${market}` : `Buy the theme on ${market}`}>
                     <ShoppingCart className="h-4 w-4" />
                     {isAr ? 'اشترِ الثيم' : 'Buy the theme'}
-                    {theme.price ? ` · ${priceText(theme.price, locale)}` : ''}
+                    {theme.price ? ` · ${offerText(theme, locale)}` : ''}
                   </a>
                 )}
                 <a href={filmed.url} target="_blank" rel="noopener" className="btn btn-ghost">
