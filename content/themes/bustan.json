@@ -1,0 +1,3602 @@
+{
+  "slug": "bustan",
+  "platform": "zid",
+  "name": {
+    "ar": "بستان",
+    "en": "Bustan"
+  },
+  "tagline": {
+    "ar": "ثيم البقالة والخضار والأطعمة الطازجة على زد",
+    "en": "A theme for grocery and fresh food stores on Zid"
+  },
+  "summary": {
+    "ar": "بستان ثيم لمتاجر زد التي تبيع البقالة والخضار والفواكه واللحوم والمخبوزات والقهوة. قائمة كبيرة تقرأ أقسامك حتى المستوى الثالث، و«كوّن سلتك» بخصم يكبر مع عدد المنتجات، ووصفة «اطبخها الليلة» يضيف زرها المقادير كلها إلى السلة، وعدّاد عروض داخل البطاقة، و27 قسمًا للصفحة الرئيسية، وخمسة أشكال جاهزة.",
+    "en": "Bustan is a Zid theme for stores that sell groceries, vegetables, fruit, meat, bakery and coffee. A mega menu reads your categories down to the third level, «Build your basket» gives a discount that grows with the number of products, a «cook it tonight» recipe adds all its ingredients to the cart in one click, an offer countdown sits in the product card, and there are 27 home sections and five ready looks."
+  },
+  "seo": {
+    "title": {
+      "ar": "ثيم بستان لمتاجر البقالة والأطعمة الطازجة على زد",
+      "en": "Bustan: grocery and fresh food theme for Zid stores"
+    },
+    "description": {
+      "ar": "ثيم زد لمتاجر البقالة والخضار واللحوم والمخبوزات، بخمسة أشكال جاهزة و27 قسمًا. طريقة تركيب وتثبيت ثيم على متجر زد مع شرح مصوّر لكل قسم.",
+      "en": "A Zid theme for grocery, produce, meat and bakery stores, with five ready looks and 27 sections. How to install a theme on a Zid store, with an illustrated guide to every section."
+    }
+  },
+  "cover": "/docs/bustan/cover.webp",
+  "demos": [
+    {
+      "label": {
+        "ar": "بستان: بقالة وأطعمة طازجة",
+        "en": "BUSTAN: grocery and fresh food"
+      },
+      "url": "https://bftkqf.zid.store",
+      "image": "/docs/bustan/look-bustan.webp"
+    }
+  ],
+  "highlights": [
+    {
+      "ar": "خمسة أشكال جاهزة: بستان، توت، مرسى، محمصة، ليل",
+      "en": "Five ready looks: Bustan, Toot, Marsa, Mahmasa and Layl"
+    },
+    {
+      "ar": "قائمة كبيرة تقرأ أقسام زد حتى المستوى الثالث، مع الأكثر مبيعًا",
+      "en": "A mega menu that reads Zid categories down to the third level, with best sellers"
+    },
+    {
+      "ar": "قائمة «كل الأقسام» بتبويبات جانبية وصور، ومربعات بالصور على الجوال",
+      "en": "«All categories» with side tabs and pictures, and picture tiles on phones"
+    },
+    {
+      "ar": "«كوّن سلتك» بخصم يكبر مع عدد المنتجات",
+      "en": "«Build your basket» with a discount that grows with the count"
+    },
+    {
+      "ar": "وصفة «اطبخها الليلة» يضيف زرها المقادير كلها",
+      "en": "A «cook it tonight» recipe whose button adds every ingredient"
+    },
+    {
+      "ar": "عدّاد عروض داخل البطاقة يقرأ مدة التخفيض من زد",
+      "en": "An offer countdown in the card that reads the sale period from Zid"
+    },
+    {
+      "ar": "زر «عروض لك» العائم ونافذة ترحيب بكود خصم يُنسخ",
+      "en": "A floating «offers for you» button and a welcome window with a code to copy"
+    },
+    {
+      "ar": "سلايدر فيديوهات وتحت كل فيديو منتجه",
+      "en": "A video slider with a product under every video"
+    },
+    {
+      "ar": "خيارات الوزن والتقطيع والطحن، ودليل الكميات، والإجمالي في صفحة المنتج",
+      "en": "Weight, cut and grind options, a quantity guide and the total on the product page"
+    },
+    {
+      "ar": "عربي وإنجليزي كاملان، وتحكم منفصل في الكمبيوتر والجوال",
+      "en": "Full Arabic and English, with separate control for computer and phone"
+    }
+  ],
+  "groups": [
+    {
+      "id": "start",
+      "title": {
+        "ar": "البداية",
+        "en": "Getting started"
+      },
+      "sections": [
+        {
+          "id": "install",
+          "title": {
+            "ar": "طريقة تركيب ثيم بستان وتثبيته على متجرك في زد",
+            "en": "How to install Bustan on your Zid store"
+          },
+          "image": "/docs/bustan/install.webp",
+          "image_mobile": "/docs/bustan/install-m.webp",
+          "text": {
+            "ar": "بعد إضافة ثيم بستان إلى متجرك في زد، فعّله ثم افتح محرر التخصيص. كل ما في هذا الدليل يُضبط من المحرر دون أي كود.",
+            "en": "After adding Bustan to your Zid store, activate it and open the customiser. Everything in this guide is set there, with no code."
+          },
+          "steps": {
+            "ar": [
+              "من لوحة التحكم ← المتجر الإلكتروني ← تصميم المتجر.",
+              "اختر ثيم بستان من ثيماتك ثم فعّله.",
+              "افتح محرر التخصيص.",
+              "اختر أحد التصميمات الجاهزة، ثم ابدأ بالشعار والبانر الرئيسي."
+            ],
+            "en": [
+              "In the dashboard, go to Online Store → Store design.",
+              "Pick Bustan from your themes and activate it.",
+              "Open the customiser.",
+              "Choose one of the ready designs, then start with the logo and the main banner."
+            ]
+          },
+          "tip": {
+            "ar": "جهّز قبل البدء: الشعار، وصور البانر الرئيسي، وصورة لكل قسم ولكل قسم فرعي في زد.",
+            "en": "Have these ready first: your logo, the main banner pictures and a picture for every category and sub-category in Zid."
+          }
+        },
+        {
+          "id": "looks",
+          "title": {
+            "ar": "الأشكال الخمسة الجاهزة",
+            "en": "The five ready looks"
+          },
+          "image": "/docs/bustan/looks.webp",
+          "text": {
+            "ar": "يأتي بستان بخمسة أشكال: بستان بالكريمي وأخضر الورق، وتوت بالوردي والعنّابي، ومرسى بأزرق البحر والمرجاني، ومحمصة ببنّي القهوة، وليل بالأخضر الداكن. كل شكل يغيّر الألوان وترتيب أقسام الصفحة الرئيسية.",
+            "en": "Bustan comes with five looks: Bustan in cream and leaf green, Toot in berry tones, Marsa in sea blue and coral, Mahmasa in roasted-coffee brown and Layl in dark green. Each changes the colours and the order of the home sections."
+          },
+          "steps": {
+            "ar": [
+              "اختر الشكل من التصميمات الجاهزة للثيم في زد.",
+              "لتغيير الألوان فقط: إعدادات الثيم ← «ستايل الثيم».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Pick the look from the theme's ready designs on Zid.",
+              "To change colours only: theme settings → «ستايل الثيم» (Theme style).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "اختر الستايل",
+              "label_en": "Choose a style",
+              "note": {
+                "ar": "يبدّل ألوان المتجر كله مع بقاء أقسامك كما هي.",
+                "en": "Switches the colours of the whole store and keeps your sections."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "اختر الشكل في البداية، قبل أن ترتب الأقسام بنفسك.",
+            "en": "Choose the look first, before arranging sections yourself."
+          }
+        },
+        {
+          "id": "colors",
+          "title": {
+            "ar": "الألوان وألوان الرفوف",
+            "en": "Colours and shelf tints"
+          },
+          "image": "/docs/bustan/colors.webp",
+          "image_mobile": "/docs/bustan/colors-m.webp",
+          "text": {
+            "ar": "لون واحد هنا يظهر في المتجر كله، وما تتركه فارغًا يأخذ لون الستايل الذي اخترته. وفي بستان خمسة ألوان هادئة للرفوف تظهر خلف المنتجات والأقسام بالتناوب.",
+            "en": "One colour here shows across the store; what you leave empty follows the style you chose. Bustan also has five soft shelf tints that alternate behind products and categories."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «ألوان المتجر».",
+              "غيّر اللون الذي تريده، واترك الباقي فارغًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «ألوان المتجر» (Store colours).",
+              "Change the colour you want and leave the rest empty.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "اللون الرئيسي",
+              "label_en": "Main colour",
+              "note": {
+                "ar": "للأزرار والعناصر المحددة والأيقونات.",
+                "en": "For buttons, selected items and icons."
+              }
+            },
+            {
+              "label": "لون اللمسة",
+              "label_en": "Highlight colour",
+              "note": {
+                "ar": "لون الإبراز، مثل الشارات والأشرطة.",
+                "en": "The highlight colour, such as badges and bars."
+              }
+            },
+            {
+              "label": "لون التخفيض",
+              "label_en": "Sale colour",
+              "note": {
+                "ar": "للسعر بعد الخصم وشارة الخصم.",
+                "en": "For sale prices and the discount badge."
+              }
+            },
+            {
+              "label": "لون الرف 1",
+              "label_en": "Shelf tint 1",
+              "note": {
+                "ar": "ومعه أربعة ألوان أخرى للرفوف.",
+                "en": "With four more shelf tints."
+              }
+            },
+            {
+              "label": "خلفية الأشرطة الداكنة",
+              "label_en": "Dark bands background",
+              "note": {
+                "ar": "لأشرطة مثل شريط كود الخصم.",
+                "en": "For bands such as the discount code strip."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "لكل قسم في الصفحة الرئيسية ألوانه الخاصة أيضًا إن أردت قسمًا مختلفًا.",
+            "en": "Every home section has its own colours too, if you want one to stand out."
+          }
+        },
+        {
+          "id": "awning",
+          "title": {
+            "ar": "المظلة المخططة",
+            "en": "The striped awning"
+          },
+          "image": "/docs/bustan/awning.webp",
+          "image_mobile": "/docs/bustan/awning-m.webp",
+          "text": {
+            "ar": "خطوط ملونة بحافة مموّجة مثل مظلة البقالة، تحت الهيدر وفوق الفوتر. تختار ألوانها وعرض خطوطها، وتخفيها من الجوال إن أردت.",
+            "en": "Coloured stripes with a scalloped edge, like a grocer’s awning, under the header and above the footer. Choose its colours and stripe width, and hide it on phones if you like."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «المظلة المخططة».",
+              "فعّل المظلة تحت الهيدر أو فوق الفوتر أو في المكانين.",
+              "اختر اللونين وعرض الخط.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «المظلة المخططة» (Striped awning).",
+              "Switch the awning on under the header, above the footer or both.",
+              "Choose the two colours and the stripe width.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "إظهارها تحت الهيدر",
+              "label_en": "Show it under the header",
+              "note": {
+                "ar": "أسفل أعلى الصفحة مباشرة.",
+                "en": "Right under the header."
+              }
+            },
+            {
+              "label": "الحافة المموّجة فوق الفوتر",
+              "label_en": "Scalloped edge above the footer",
+              "note": {
+                "ar": "تفصل آخر الصفحة عما فوقها.",
+                "en": "Separates the footer from the page."
+              }
+            },
+            {
+              "label": "إظهارها على الجوال",
+              "label_en": "Show it on phones",
+              "note": {
+                "ar": "يمكن إخفاؤها عن الشاشات الصغيرة.",
+                "en": "Can be hidden on small screens."
+              }
+            },
+            {
+              "label": "عرض الخط",
+              "label_en": "Stripe width",
+              "note": {
+                "ar": "عرض كل خط من خطوط المظلة.",
+                "en": "The width of each stripe."
+              }
+            },
+            {
+              "label": "اللون الأول",
+              "label_en": "First colour",
+              "note": {
+                "ar": "ومعه اللون الثاني للخطوط.",
+                "en": "With the second colour of the stripes."
+              }
+            }
+          ]
+        },
+        {
+          "id": "fonts",
+          "title": {
+            "ar": "الخطوط والمقاسات",
+            "en": "Fonts and sizes"
+          },
+          "image": "/docs/bustan/fonts.webp",
+          "image_mobile": "/docs/bustan/fonts-m.webp",
+          "text": {
+            "ar": "اختر خطًا للعناوين وآخر للنصوص، ومن «المقاسات» عرض المحتوى واستدارة الزوايا. خط بستان الأصلي هو «بالو» بحروفه المستديرة.",
+            "en": "Choose one font for titles and one for text; under «المقاسات» set the content width and the corner radius. Bustan’s own font is Baloo, with its rounded letters."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «الخطوط».",
+              "اختر «خط العناوين» و«خط النصوص».",
+              "انتقل إلى «المقاسات» لضبط العرض والزوايا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «الخطوط» (Fonts).",
+              "Choose «خط العناوين» and «خط النصوص».",
+              "Go to «المقاسات» for the width and corners.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "خط العناوين",
+              "label_en": "Title font",
+              "note": {
+                "ar": "ستة خطوط، منها خمسة عربية.",
+                "en": "Six fonts, five of them Arabic."
+              }
+            },
+            {
+              "label": "خط النصوص",
+              "label_en": "Text font",
+              "note": {
+                "ar": "يمكن أن يختلف عن خط العناوين.",
+                "en": "Can differ from the title font."
+              }
+            },
+            {
+              "label": "أقصى عرض للمحتوى",
+              "label_en": "Widest content",
+              "note": {
+                "ar": "أوسع مساحة يأخذها المحتوى على الشاشات الكبيرة.",
+                "en": "The widest the content gets on large screens."
+              }
+            },
+            {
+              "label": "استدارة الزوايا",
+              "label_en": "Corner radius",
+              "note": {
+                "ar": "من زوايا حادة إلى دائرية.",
+                "en": "From sharp to round corners."
+              }
+            }
+          ]
+        },
+        {
+          "id": "buttons",
+          "title": {
+            "ar": "الأزرار وحركة امتلائها",
+            "en": "Buttons and their fill motion"
+          },
+          "image": "/docs/bustan/buttons.webp",
+          "text": {
+            "ar": "عند المرور على الزر يمتلئ بلون ثانٍ بحركة تختارها أنت: كالسائل، أو دائرة من مكان المؤشر، أو طبقتين بلونين، وغيرها.",
+            "en": "When the mouse passes over a button it fills with a second colour in a motion you choose: like a liquid, a drop from the pointer, two layers in two colours and more."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «الأزرار».",
+              "اختر «حركة الزر عند المرور» وجرّبها بالمرور على أي زر.",
+              "حدّد من أين يبدأ الامتلاء ومدته وإحساسه.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «الأزرار» (Buttons).",
+              "Choose «حركة الزر عند المرور» and try it on any button.",
+              "Set where the fill starts, how long it takes and how it feels.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "حركة الزر عند المرور",
+              "label_en": "Button motion on hover",
+              "note": {
+                "ar": "تسع طرق، منها «بدون حركة».",
+                "en": "Nine ways, including «no motion»."
+              }
+            },
+            {
+              "label": "يبدأ الامتلاء من",
+              "label_en": "The fill starts from",
+              "note": {
+                "ar": "الأسفل أو الأعلى أو أحد الجانبين.",
+                "en": "Bottom, top or either side."
+              }
+            },
+            {
+              "label": "مدة الحركة",
+              "label_en": "Length of the motion",
+              "note": {
+                "ar": "كلما قلّ الرقم كانت أسرع.",
+                "en": "A smaller number is faster."
+              }
+            },
+            {
+              "label": "إحساس الحركة",
+              "label_en": "Feel of the motion",
+              "note": {
+                "ar": "ناعمة أو مرنة أو قوية أو ثابتة السرعة.",
+                "en": "Smooth, springy, strong or constant."
+              }
+            },
+            {
+              "label": "حركة جسم الزر",
+              "label_en": "Movement of the button itself",
+              "note": {
+                "ar": "يرتفع أو يكبر أو ينضغط قليلًا.",
+                "en": "Lifts, grows or presses in a little."
+              }
+            },
+            {
+              "label": "الحركة على زر الإضافة والأسهم أيضًا",
+              "label_en": "Also on the plus button and the arrows",
+              "note": {
+                "ar": "تشمل الأزرار الصغيرة.",
+                "en": "Covers the small buttons too."
+              }
+            }
+          ]
+        },
+        {
+          "id": "shared",
+          "title": {
+            "ar": "إعدادات موجودة في كل قسم",
+            "en": "Settings found in every section"
+          },
+          "image": "/docs/bustan/shared.webp",
+          "image_mobile": "/docs/bustan/shared-m.webp",
+          "text": {
+            "ar": "كل أقسام الصفحة الرئيسية تشترك في الإعدادات نفسها للألوان والمسافات والأحجام والحركة، ومنها ما هو للكمبيوتر وما هو للجوال، فتضبط كل جهاز وحده.",
+            "en": "All home sections share the same settings for colours, spacing, sizes and motion, with separate values for computer and phone, so each device is set on its own."
+          },
+          "steps": {
+            "ar": [
+              "اضغط على أي قسم في المحرر.",
+              "انزل إلى الألوان ثم المسافات ثم الأحجام.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Click any section in the customiser.",
+              "Scroll to colours, then spacing, then sizes.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "يظهر على",
+              "label_en": "Show on",
+              "note": {
+                "ar": "كل الأجهزة، أو الكمبيوتر فقط، أو الجوال فقط.",
+                "en": "All devices, computer only or phone only."
+              }
+            },
+            {
+              "label": "بعرض الشاشة كاملًا",
+              "label_en": "Full screen width",
+              "note": {
+                "ar": "يمد القسم من حافة إلى حافة.",
+                "en": "Stretches the section edge to edge."
+              }
+            },
+            {
+              "label": "مسافة فوق (كمبيوتر)",
+              "label_en": "Space top (computer)",
+              "note": {
+                "ar": "ولها مثيل للجوال.",
+                "en": "There is one for phones too."
+              }
+            },
+            {
+              "label": "حركة الظهور",
+              "label_en": "Entrance motion",
+              "note": {
+                "ar": "كيف يظهر القسم أثناء النزول.",
+                "en": "How the section appears while scrolling."
+              }
+            },
+            {
+              "label": "حركة الصف",
+              "label_en": "How the row moves",
+              "note": {
+                "ar": "أسهم يحرّكها الزائر، أو تقدّم وحده كل بضع ثوانٍ، أو حركة مستمرة.",
+                "en": "Arrows for the visitor, a step every few seconds, or a continuous glide."
+              }
+            },
+            {
+              "label": "مكان الصورة أو الصندوق",
+              "label_en": "Side of the picture or box",
+              "note": {
+                "ar": "يبدّل جهة الصورة أو الصندوق يمينًا أو يسارًا.",
+                "en": "Swaps the picture or box to the left or the right."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "إذا أخفيت قسمًا عن الجوال فلن يظهر لزوار الجوال أبدًا، فتأكد من ذلك قبل الحفظ.",
+            "en": "A section hidden on phones never shows to phone visitors, so check before saving."
+          }
+        }
+      ]
+    },
+    {
+      "id": "header-group",
+      "title": {
+        "ar": "أعلى الصفحة",
+        "en": "Header"
+      },
+      "sections": [
+        {
+          "id": "header",
+          "title": {
+            "ar": "أعلى الصفحة",
+            "en": "Header"
+          },
+          "image": "/docs/bustan/header.webp",
+          "image_mobile": "/docs/bustan/header-m.webp",
+          "text": {
+            "ar": "فيه الشعار والبحث والحساب والسلة، وتحته صف الأقسام. عند النزول يختفي صف الأقسام وتظهر أيقونة القائمة مكانه.",
+            "en": "It holds the logo, search, account and cart, with the category row under it. On scroll the row folds and a menu icon takes its place."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم «الهيدر».",
+              "اضبط الثبات والألوان والمسافات.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then «الهيدر» (Header).",
+              "Set whether it stays on top, its colours and spacing.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "ثابت أعلى الصفحة",
+              "label_en": "Stays at the top",
+              "note": {
+                "ar": "يبقى ظاهرًا أثناء النزول.",
+                "en": "Stays visible while scrolling."
+              }
+            },
+            {
+              "label": "إخفاء صف القائمة عند النزول وإظهار الأيقونة",
+              "label_en": "Hide the menu row on the way down and show the icon",
+              "note": {
+                "ar": "يعطي المنتجات مساحة أكبر.",
+                "en": "Gives products more room."
+              }
+            },
+            {
+              "label": "السلة تفتح من الجانب",
+              "label_en": "Cart opens from the side",
+              "note": {
+                "ar": "تفتح السلة بجانب الصفحة بدل الانتقال إليها.",
+                "en": "The cart opens at the side instead of a new page."
+              }
+            },
+            {
+              "label": "رابط أيقونة الفروع",
+              "label_en": "Link of the branches icon",
+              "note": {
+                "ar": "يأخذ العميل إلى فروعك أو خريطتها.",
+                "en": "Takes shoppers to your branches or their map."
+              }
+            },
+            {
+              "label": "إخفاء اختيار اللغة",
+              "label_en": "Hide the language choice",
+              "note": {
+                "ar": "إن كان متجرك بلغة واحدة.",
+                "en": "If your store has one language."
+              }
+            }
+          ]
+        },
+        {
+          "id": "logo",
+          "title": {
+            "ar": "الشعار",
+            "en": "Logo"
+          },
+          "image": "/docs/bustan/logo.webp",
+          "image_mobile": "/docs/bustan/logo-m.webp",
+          "text": {
+            "ar": "ارفع شعارًا للكمبيوتر وآخر للجوال، ونسخة إنجليزية إن وُجدت. دون شعار يظهر اسم المتجر مكتوبًا.",
+            "en": "Upload a logo for computer and one for phones, with English versions if you have them. Without a logo the store name shows in text."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم «الشعار».",
+              "ارفع الشعار بخلفية شفافة.",
+              "اضبط ارتفاعه للكمبيوتر والجوال.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then «الشعار» (Logo).",
+              "Upload the logo with a transparent background.",
+              "Set its height for computer and phone.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "مكان الشعار",
+              "label_en": "Logo position",
+              "note": {
+                "ar": "بداية السطر أو الوسط.",
+                "en": "Start of the line or centre."
+              }
+            },
+            {
+              "label": "ارتفاع الشعار (جوال)",
+              "label_en": "Logo height (phone)",
+              "note": {
+                "ar": "حجم منفصل للجوال.",
+                "en": "A separate size for phones."
+              }
+            },
+            {
+              "label": "الشعار بالإنجليزية",
+              "label_en": "English logo",
+              "note": {
+                "ar": "يظهر عندما يتصفح العميل بالإنجليزية.",
+                "en": "Shown when shoppers browse in English."
+              }
+            }
+          ]
+        },
+        {
+          "id": "menu",
+          "title": {
+            "ar": "القائمة الكبيرة للأقسام",
+            "en": "The mega menu"
+          },
+          "image": "/docs/bustan/menu.webp",
+          "image_mobile": "/docs/bustan/menu-m.webp",
+          "text": {
+            "ar": "تقرأ القائمة أقسامك من زد حتى المستوى الثالث تلقائيًا: كل قسم فرعي يصبح عنوان عمود وتحته كل أقسامه الفرعية، وبجانبها المنتجات الأكثر مبيعًا. وعلى الجوال تفتح القائمة بمربعات بصور الأقسام.",
+            "en": "The menu reads your Zid categories down to the third level by itself: each sub-category becomes a column heading with all of its own sub-categories under it, beside the best-selling products. On phones the menu opens with picture tiles of the categories."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم «القائمة».",
+              "رتّب أقسامك في زد أولًا وأضف صورة لكل قسم.",
+              "لتغيير شكل قسم واحد: أضفه في «شكل كل تصنيف» واختر شكل محتواه.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then «القائمة» (Menu).",
+              "Arrange your categories in Zid first and add a picture to each.",
+              "To change the look of one category, add it under «شكل كل تصنيف» and choose the look of its content.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل كل تصنيف",
+              "label_en": "Look of each category",
+              "note": {
+                "ar": "تختار تصنيفًا ثم شكل قائمته وما يظهر بجانبه وصورته.",
+                "en": "Pick a category, then its menu look, what shows beside it and its picture."
+              }
+            },
+            {
+              "label": "شكل محتواه عند فتحه",
+              "label_en": "Look of its content when opened",
+              "note": {
+                "ar": "تلقائي، أو صور، أو أعمدة روابط، أو قائمة جانبية، أو منتجاته.",
+                "en": "Automatic, pictures, link columns, a side list or its products."
+              }
+            },
+            {
+              "label": "إظهار منتجات داخل القوائم المفتوحة",
+              "label_en": "Show products inside the open menus",
+              "note": {
+                "ar": "منتجات من القسم نفسه داخل القائمة.",
+                "en": "Products of the same category inside the menu."
+              }
+            },
+            {
+              "label": "تغيير المنتجات بجانب القائمة عند المرور على كل تصنيف فرعي",
+              "label_en": "Change the products beside the menu on passing over each sub-category",
+              "note": {
+                "ar": "يمكن إيقافه لتبقى المنتجات ثابتة.",
+                "en": "Switch it off to keep the products still."
+              }
+            },
+            {
+              "label": "رابط العروض في آخر القائمة",
+              "label_en": "Offers link at the end of the menu",
+              "note": {
+                "ar": "رابط بلون التخفيض في آخر السطر.",
+                "en": "A link in the sale colour at the end of the row."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "صورة لكل قسم فرعي في زد تجعل القوائم ومربعات الجوال أجمل دون أي ضبط إضافي.",
+            "en": "A picture on each sub-category in Zid makes the menus and the phone tiles better with no extra work."
+          }
+        },
+        {
+          "id": "all-categories",
+          "title": {
+            "ar": "قائمة «كل الأقسام»",
+            "en": "The «All categories» menu"
+          },
+          "image": "/docs/bustan/all-categories.webp",
+          "text": {
+            "ar": "زر في أول صف الأقسام يفتح كل أقسام المتجر في مكان واحد: الأقسام الرئيسية في تبويبات جانبية، وعند المرور على أحدها تظهر أقسامه الفرعية بصورها.",
+            "en": "A button at the start of the category row opens every category in one place: the main categories as side tabs, and passing over one shows its sub-categories with their pictures."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم «القائمة».",
+              "فعّل «قائمة كل الأقسام» واكتب اسمها إن أردت اسمًا آخر.",
+              "اختر ألوان الزر.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then «القائمة» (Menu).",
+              "Switch on the «All categories» menu and give it another name if you like.",
+              "Choose the button colours.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "قائمة «كل الأقسام» في أول السطر",
+              "label_en": "«All categories» menu first in the row",
+              "note": {
+                "ar": "تظهر قبل أسماء الأقسام.",
+                "en": "Shown before the category names."
+              }
+            },
+            {
+              "label": "اسمها",
+              "label_en": "Its name",
+              "note": {
+                "ar": "مثل: تسوّق حسب القسم.",
+                "en": "For example: shop by department."
+              }
+            },
+            {
+              "label": "خلفية زر «كل الأقسام»",
+              "label_en": "«All categories» background",
+              "note": {
+                "ar": "لون يميّز الزر عن باقي الصف.",
+                "en": "A colour that sets the button apart."
+              }
+            }
+          ]
+        },
+        {
+          "id": "search",
+          "title": {
+            "ar": "البحث",
+            "en": "Search"
+          },
+          "image": "/docs/bustan/search.webp",
+          "image_mobile": "/docs/bustan/search-m.webp",
+          "text": {
+            "ar": "يقترح البحث المنتجات أثناء الكتابة، ويمكن للعميل اختيار القسم الذي يبحث فيه.",
+            "en": "The search suggests products while typing, and shoppers can choose the category to search in."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم «البحث».",
+              "اكتب نصًا يناسب منتجاتك داخل مربع البحث.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then «البحث» (Search).",
+              "Write a hint that fits your products inside the search box.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "اختيار القسم داخل البحث",
+              "label_en": "Category choice inside the search",
+              "note": {
+                "ar": "قائمة الأقسام داخل مربع البحث.",
+                "en": "A category list inside the box."
+              }
+            },
+            {
+              "label": "النص داخل البحث",
+              "label_en": "Text inside the search",
+              "note": {
+                "ar": "مثل: ابحث عن خضار، لحوم، قهوة.",
+                "en": "For example: search for vegetables, meat, coffee."
+              }
+            }
+          ]
+        },
+        {
+          "id": "announcement",
+          "title": {
+            "ar": "شريط الإعلانات",
+            "en": "Announcement bar"
+          },
+          "image": "/docs/bustan/announcement.webp",
+          "image_mobile": "/docs/bustan/announcement-m.webp",
+          "text": {
+            "ar": "شريط أعلى المتجر لجمل قصيرة مثل التوصيل في اليوم نفسه وأقل مبلغ للطلب.",
+            "en": "A bar at the top for short lines such as same-day delivery and the minimum order."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم «شريط الإعلانات».",
+              "أضف الجمل واحدة واحدة، ومع كل جملة رمز ورابط إن أردت.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then «شريط الإعلانات» (Announcement bar).",
+              "Add the lines one by one, each with a symbol and a link if you like.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شريط متحرك",
+              "label_en": "Moving bar",
+              "note": {
+                "ar": "تتحرك الجمل باستمرار، أو تبقى ثابتة.",
+                "en": "Lines keep moving, or stay still."
+              }
+            },
+            {
+              "label": "زمن الدورة (الأقل أسرع)",
+              "label_en": "Loop time (less is faster)",
+              "note": {
+                "ar": "سرعة الحركة.",
+                "en": "The speed."
+              }
+            },
+            {
+              "label": "رمز قبل الجملة (اختياري)",
+              "label_en": "Symbol before the line (optional)",
+              "note": {
+                "ar": "رمز صغير يسبق الجملة.",
+                "en": "A small symbol before the line."
+              }
+            },
+            {
+              "label": "مكان الظهور",
+              "label_en": "Where it shows",
+              "note": {
+                "ar": "كل الصفحات أو الرئيسية فقط.",
+                "en": "All pages or the home page only."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "title": {
+        "ar": "أقسام الصفحة الرئيسية",
+        "en": "Home page sections"
+      },
+      "sections": [
+        {
+          "id": "market-hero",
+          "title": {
+            "ar": "بانر السوق",
+            "en": "Market banner"
+          },
+          "image": "/docs/bustan/market-hero.webp",
+          "image_mobile": "/docs/bustan/market-hero-m.webp",
+          "text": {
+            "ar": "بانر السوق: شرائح كبيرة بصورة أو فيديو، وبجانبها مربع «تسوّق سريعًا» بأقسامك، وتحتها بطاقات صغيرة. ولكل شريحة شكل لصورتها: حافة مموّجة كالمظلة، أو مستقيمة، أو صورة تملأ البانر.",
+            "en": "The market banner: large slides with a picture or a video, a «quick shop» box of your categories beside them, and small cards underneath. Each slide has its own picture shape: a scalloped awning edge, a straight edge or a full picture."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «بانر السوق»، أو اضغط عليه إن كان موجودًا.",
+              "افتح «الشرائح الكبيرة» واختر نوع كل شريحة: صورة أو فيديو.",
+              "اختر أقسام المربع السريع، ثم البطاقات تحت البانر.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «بانر السوق» (Market banner), or click it if it is already there.",
+              "Open «الشرائح الكبيرة» and choose each slide’s type: picture or video.",
+              "Choose the categories of the quick box, then the cards under the banner.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الشرائح الكبيرة",
+              "label_en": "Large slides",
+              "note": {
+                "ar": "صورة للكمبيوتر وأخرى للجوال إن أردت.",
+                "en": "A picture for computer and another for phones if you like."
+              }
+            },
+            {
+              "label": "شكل الصورة",
+              "label_en": "Shape of the picture",
+              "note": {
+                "ar": "حافة مموّجة، أو مستقيمة، أو تملأ البانر والنص فوقها.",
+                "en": "Scalloped, straight, or filling the banner with the text on top."
+              }
+            },
+            {
+              "label": "إظهار مربع «تسوّق سريعًا»",
+              "label_en": "Show the quick shop box",
+              "note": {
+                "ar": "مربع أقسام بجانب الشرائح.",
+                "en": "A box of categories beside the slides."
+              }
+            },
+            {
+              "label": "تبديل تلقائي",
+              "label_en": "Autoplay",
+              "note": {
+                "ar": "تنتقل الشرائح وحدها.",
+                "en": "Slides change by themselves."
+              }
+            },
+            {
+              "label": "البطاقات تحت البانر",
+              "label_en": "Cards under the banner",
+              "note": {
+                "ar": "بطاقات ملونة بعنوان ورابط.",
+                "en": "Coloured cards with a title and a link."
+              }
+            },
+            {
+              "label": "مكان الصورة أو الصندوق",
+              "label_en": "Side of the picture or box",
+              "note": {
+                "ar": "يبدّل جهة الصورة أو الصندوق يمينًا أو يسارًا.",
+                "en": "Swaps the picture or box to the left or the right."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "اجعل الفيديو قصيرًا وبلا صوت، وارفع معه صورة تظهر حتى يبدأ.",
+            "en": "Keep the video short and silent, and add a picture that shows until it starts."
+          }
+        },
+        {
+          "id": "shelves",
+          "title": {
+            "ar": "رفوف ملوّنة",
+            "en": "Tinted shelves"
+          },
+          "image": "/docs/bustan/shelves.webp",
+          "image_mobile": "/docs/bustan/shelves-m.webp",
+          "text": {
+            "ar": "أقسامك كرفوف ملونة، لكل رف لون خلفية وصورة واسم.",
+            "en": "Your categories as tinted shelves, each with a background colour, a picture and a name."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «رفوف ملوّنة»، أو اضغط عليه إن كان موجودًا.",
+              "أضف الرفوف: الصورة والاسم والرابط.",
+              "اترك لون الخلفية فارغًا ليأخذ ألوان الرفوف من إعدادات الثيم.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «رفوف ملوّنة» (Tinted shelves), or click it if it is already there.",
+              "Add the shelves: picture, name and link.",
+              "Leave the background colour empty to use the shelf tints from the theme settings.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الرفوف",
+              "label_en": "Shelves",
+              "note": {
+                "ar": "رف لكل قسم.",
+                "en": "One shelf per category."
+              }
+            },
+            {
+              "label": "لون الخلفية",
+              "label_en": "Background colour",
+              "note": {
+                "ar": "لون رف بعينه.",
+                "en": "The colour of one shelf."
+              }
+            },
+            {
+              "label": "السطر الصغير",
+              "label_en": "Small line",
+              "note": {
+                "ar": "مثل: يصل اليوم.",
+                "en": "For example: arrives today."
+              }
+            }
+          ]
+        },
+        {
+          "id": "products",
+          "title": {
+            "ar": "منتجات بتبويبات",
+            "en": "Products with tabs"
+          },
+          "image": "/docs/bustan/products.webp",
+          "image_mobile": "/docs/bustan/products-m.webp",
+          "text": {
+            "ar": "منتجات في صف يتحرك أو شبكة ثابتة، بحتى أربعة تبويبات، ومعها صورة ترويجية إن أردت.",
+            "en": "Products in a moving row or a fixed grid, with up to four tabs and an optional promo picture."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «منتجات بتبويبات»، أو اضغط عليه إن كان موجودًا.",
+              "اكتب اسم القائمة الأولى واختر منتجاتها أو تصنيفًا كاملًا.",
+              "كرّر ذلك للقوائم الأخرى إن أردت تبويبات.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «منتجات بتبويبات» (Products with tabs), or click it if it is already there.",
+              "Name the first list and choose its products or a whole category.",
+              "Repeat for the other lists if you want tabs.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "القائمة الأولى: الاسم",
+              "label_en": "First list: name",
+              "note": {
+                "ar": "مثل: خضار اليوم.",
+                "en": "For example: today’s vegetables."
+              }
+            },
+            {
+              "label": "طريقة العرض",
+              "label_en": "Layout",
+              "note": {
+                "ar": "صف يتحرك أو شبكة ثابتة.",
+                "en": "Moving row or fixed grid."
+              }
+            },
+            {
+              "label": "حركة الصف",
+              "label_en": "How the row moves",
+              "note": {
+                "ar": "أسهم يحرّكها الزائر، أو تقدّم وحده كل بضع ثوانٍ، أو حركة مستمرة.",
+                "en": "Arrows for the visitor, a step every few seconds, or a continuous glide."
+              }
+            },
+            {
+              "label": "صورة ترويجية بجانب المنتجات",
+              "label_en": "Promo picture beside the products",
+              "note": {
+                "ar": "صورة بعنوان وزر.",
+                "en": "A picture with a title and a button."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "يمكنك إضافة القسم أكثر من مرة: مرة للجديد ومرة للعروض.",
+            "en": "You can add the section more than once: one for new items and one for offers."
+          }
+        },
+        {
+          "id": "recipe",
+          "title": {
+            "ar": "وصفة بمقاديرها",
+            "en": "Recipe with its products"
+          },
+          "image": "/docs/bustan/recipe.webp",
+          "image_mobile": "/docs/bustan/recipe-m.webp",
+          "text": {
+            "ar": "وصفة «اطبخها الليلة»: صور الطبق ونص قصير وقائمة المقادير من منتجاتك، وزر واحد يضيف المقادير كلها إلى السلة.",
+            "en": "A «cook it tonight» recipe: pictures of the dish, a short text and the ingredients from your products, with one button that adds all of them to the cart."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «وصفة بمقاديرها»، أو اضغط عليه إن كان موجودًا.",
+              "اكتب العنوان والنص وارفع صور الطبق.",
+              "اختر المقادير من منتجاتك.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «وصفة بمقاديرها» (Recipe with its products), or click it if it is already there.",
+              "Write the title and text and upload the dish pictures.",
+              "Choose the ingredients from your products.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "المقادير من منتجاتك",
+              "label_en": "Ingredients from your products",
+              "note": {
+                "ar": "هذه ما يضيفه الزر إلى السلة.",
+                "en": "These are what the button adds to the cart."
+              }
+            },
+            {
+              "label": "أو مقادير مكتوبة",
+              "label_en": "Or typed ingredients",
+              "note": {
+                "ar": "لمقادير لا تبيعها، تظهر نصًا فقط.",
+                "en": "For ingredients you do not sell; shown as text only."
+              }
+            },
+            {
+              "label": "الصورة 1",
+              "label_en": "Picture 1",
+              "note": {
+                "ar": "حتى أربع صور للطبق.",
+                "en": "Up to four pictures of the dish."
+              }
+            },
+            {
+              "label": "حركة الصور (طلوع ونزول بنعومة)",
+              "label_en": "Floating pictures (gently up and down)",
+              "note": {
+                "ar": "تتحرك الصور بهدوء.",
+                "en": "The pictures float gently."
+              }
+            },
+            {
+              "label": "مكان الصورة أو الصندوق",
+              "label_en": "Side of the picture or box",
+              "note": {
+                "ar": "يبدّل جهة الصورة أو الصندوق يمينًا أو يسارًا.",
+                "en": "Swaps the picture or box to the left or the right."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "اختر مقادير متوفرة في المخزون، حتى يضيفها الزر كلها.",
+            "en": "Pick ingredients that are in stock, so the button can add them all."
+          }
+        },
+        {
+          "id": "basket-builder",
+          "title": {
+            "ar": "كوّن سلتك",
+            "en": "Build your basket"
+          },
+          "image": "/docs/bustan/basket-builder.webp",
+          "image_mobile": "/docs/bustan/basket-builder-m.webp",
+          "text": {
+            "ar": "«كوّن سلتك»: يختار العميل منتجات من مجموعات، فتمتلئ خانات السلة، ومع كل درجة يصلها يظهر له خصم أكبر.",
+            "en": "«Build your basket»: shoppers pick products from groups, the basket slots fill, and each step they reach shows a bigger discount."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «كوّن سلتك»، أو اضغط عليه إن كان موجودًا.",
+              "أنشئ أكواد الخصم في زد أولًا.",
+              "أضف درجات الخصم: العدد، والخصم المكتوب، والكود.",
+              "أضف المجموعات واختر لكل واحدة تصنيفًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «كوّن سلتك» (Build your basket), or click it if it is already there.",
+              "Create the discount codes in Zid first.",
+              "Add the discount steps: the count, the shown discount and the code.",
+              "Add the groups and choose a category for each.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "عدد الخانات في السلة",
+              "label_en": "Places in the basket",
+              "note": {
+                "ar": "عدد المنتجات التي تتسع لها السلة.",
+                "en": "How many products the basket holds."
+              }
+            },
+            {
+              "label": "درجات الخصم",
+              "label_en": "Discount steps",
+              "note": {
+                "ar": "خصم أكبر كلما زاد عدد المنتجات.",
+                "en": "A bigger discount as the count grows."
+              }
+            },
+            {
+              "label": "عند هذا العدد من المنتجات",
+              "label_en": "From this many products",
+              "note": {
+                "ar": "تبدأ الدرجة من هذا العدد.",
+                "en": "The step starts at this count."
+              }
+            },
+            {
+              "label": "كود الخصم",
+              "label_en": "Discount code",
+              "note": {
+                "ar": "يظهر للعميل لينسخه عند بلوغ الدرجة.",
+                "en": "Shown for shoppers to copy when they reach the step."
+              }
+            },
+            {
+              "label": "المجموعات",
+              "label_en": "Groups",
+              "note": {
+                "ar": "تبويبات مثل: خضار، فواكه، ألبان.",
+                "en": "Tabs such as vegetables, fruit, dairy."
+              }
+            },
+            {
+              "label": "مكان الصورة أو الصندوق",
+              "label_en": "Side of the picture or box",
+              "note": {
+                "ar": "يبدّل جهة الصورة أو الصندوق يمينًا أو يسارًا.",
+                "en": "Swaps the picture or box to the left or the right."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "اكتب الكود كما أنشأته في زد تمامًا، فالخصم يُطبَّق عند الدفع.",
+            "en": "Write the code exactly as created in Zid; the discount applies at checkout."
+          }
+        },
+        {
+          "id": "offer-grid",
+          "title": {
+            "ar": "عرض بعدّاد مع الأقسام",
+            "en": "Countdown offer with categories"
+          },
+          "image": "/docs/bustan/offer-grid.webp",
+          "image_mobile": "/docs/bustan/offer-grid-m.webp",
+          "text": {
+            "ar": "عرض كبير بعدّاد تنازلي وصورة، وبجانبه أقسامك بصورها.",
+            "en": "A large offer with a countdown and a picture, beside your categories with their pictures."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «عرض بعدّاد مع الأقسام»، أو اضغط عليه إن كان موجودًا.",
+              "اكتب عنوان العرض وتاريخ الانتهاء وساعته.",
+              "اختر الأقسام التي تظهر بجانبه.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «عرض بعدّاد مع الأقسام» (Countdown offer with categories), or click it if it is already there.",
+              "Write the offer title, the end date and the time.",
+              "Choose the categories beside it.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "العنوان الكبير",
+              "label_en": "Large title",
+              "note": {
+                "ar": "كل سطر في سطر.",
+                "en": "One line per row."
+              }
+            },
+            {
+              "label": "كلمات تحته",
+              "label_en": "Words under it",
+              "note": {
+                "ar": "كلمات قصيرة في شارات.",
+                "en": "Short words in chips."
+              }
+            },
+            {
+              "label": "ينتهي في (مثال: 2027-03-31)",
+              "label_en": "Ends on (e.g. 2027-03-31)",
+              "note": {
+                "ar": "بهذه الصيغة: السنة ثم الشهر ثم اليوم.",
+                "en": "In this form: year, month, day."
+              }
+            },
+            {
+              "label": "إخفاء القسم بعد الانتهاء",
+              "label_en": "Hide the section when it ends",
+              "note": {
+                "ar": "يختفي وحده عند انتهاء العرض.",
+                "en": "Hides itself when the offer ends."
+              }
+            },
+            {
+              "label": "الأقسام",
+              "label_en": "Categories",
+              "note": {
+                "ar": "تصنيف أو رابط لكل مربع.",
+                "en": "A category or a link for each tile."
+              }
+            },
+            {
+              "label": "مكان الصورة أو الصندوق",
+              "label_en": "Side of the picture or box",
+              "note": {
+                "ar": "يبدّل جهة الصورة أو الصندوق يمينًا أو يسارًا.",
+                "en": "Swaps the picture or box to the left or the right."
+              }
+            }
+          ]
+        },
+        {
+          "id": "coupon",
+          "title": {
+            "ar": "شريط كود الخصم",
+            "en": "Discount code strip"
+          },
+          "image": "/docs/bustan/coupon.webp",
+          "image_mobile": "/docs/bustan/coupon-m.webp",
+          "text": {
+            "ar": "شريط بكود خصم ينسخه العميل بضغطة.",
+            "en": "A strip with a discount code copied in one click."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «شريط كود الخصم»، أو اضغط عليه إن كان موجودًا.",
+              "أنشئ كود الخصم في زد أولًا.",
+              "اكتب الكود والعنوان والسطر تحته.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «شريط كود الخصم» (Discount code strip), or click it if it is already there.",
+              "Create the discount code in Zid first.",
+              "Write the code, the title and the line under it.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "كود الخصم",
+              "label_en": "Discount code",
+              "note": {
+                "ar": "كما كتبته في زد تمامًا.",
+                "en": "Exactly as written in Zid."
+              }
+            },
+            {
+              "label": "نص زر النسخ",
+              "label_en": "Copy button text",
+              "note": {
+                "ar": "مثل: انسخ الكود.",
+                "en": "For example: copy the code."
+              }
+            },
+            {
+              "label": "مكان الصورة أو الصندوق",
+              "label_en": "Side of the picture or box",
+              "note": {
+                "ar": "يبدّل جهة الصورة أو الصندوق يمينًا أو يسارًا.",
+                "en": "Swaps the picture or box to the left or the right."
+              }
+            }
+          ]
+        },
+        {
+          "id": "product-list",
+          "title": {
+            "ar": "قائمة منتجات مختصرة",
+            "en": "Compact product list"
+          },
+          "image": "/docs/bustan/product-list.webp",
+          "image_mobile": "/docs/bustan/product-list-m.webp",
+          "text": {
+            "ar": "قائمة منتجات مختصرة بصور صغيرة في شبكة، تناسب المنتجات اليومية.",
+            "en": "A compact list of products with small pictures in a grid, good for everyday items."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «قائمة منتجات مختصرة»، أو اضغط عليه إن كان موجودًا.",
+              "اختر المنتجات أو تصنيفًا كاملًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «قائمة منتجات مختصرة» (Compact product list), or click it if it is already there.",
+              "Choose the products or a whole category.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "ماذا يعرض؟",
+              "label_en": "What does it show?",
+              "note": {
+                "ar": "منتجات تختارها، أو الجديد، أو الأكثر طلبًا.",
+                "en": "Products you pick, new arrivals or best sellers."
+              }
+            },
+            {
+              "label": "أو تصنيف كامل",
+              "label_en": "Or a whole category",
+              "note": {
+                "ar": "يعرض منتجات التصنيف.",
+                "en": "Shows the category’s products."
+              }
+            },
+            {
+              "label": "عدد المنتجات",
+              "label_en": "Products",
+              "note": {
+                "ar": "عدد ما يظهر في القائمة.",
+                "en": "How many show in the list."
+              }
+            }
+          ]
+        },
+        {
+          "id": "video-slider",
+          "title": {
+            "ar": "سلايدر فيديوهات",
+            "en": "Video slider"
+          },
+          "image": "/docs/bustan/video-slider.webp",
+          "image_mobile": "/docs/bustan/video-slider-m.webp",
+          "text": {
+            "ar": "فيديوهات قصيرة في صف، وتحت كل فيديو منتجه بزر إضافة.",
+            "en": "Short videos in a row, with the product under each video and an add button."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «سلايدر فيديوهات»، أو اضغط عليه إن كان موجودًا.",
+              "أضف الفيديو: رابط يوتيوب أو تيك توك، أو ملفًا من جهازك.",
+              "اختر المنتج الذي يظهر تحته وصورة الغلاف.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «سلايدر فيديوهات» (Video slider), or click it if it is already there.",
+              "Add a video: a YouTube or TikTok link, or a file of your own.",
+              "Choose the product under it and the cover picture.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "رابط الفيديو من يوتيوب أو تيك توك",
+              "label_en": "YouTube or TikTok link",
+              "note": {
+                "ar": "يُفتح داخل المتجر.",
+                "en": "Opens inside the store."
+              }
+            },
+            {
+              "label": "أو ملف فيديو من جهازك",
+              "label_en": "Or a video file of yours",
+              "note": {
+                "ar": "ملف قصير بلا صوت أفضل.",
+                "en": "A short silent file works best."
+              }
+            },
+            {
+              "label": "المنتج",
+              "label_en": "Product",
+              "note": {
+                "ar": "يظهر تحت الفيديو بزر إضافة.",
+                "en": "Shown under the video with an add button."
+              }
+            },
+            {
+              "label": "تشغيل الملفات بلا صوت عند المرور عليها",
+              "label_en": "Play files silently on hover",
+              "note": {
+                "ar": "يبدأ الفيديو عند المرور.",
+                "en": "The video starts on hover."
+              }
+            },
+            {
+              "label": "شكل البطاقة",
+              "label_en": "Card shape",
+              "note": {
+                "ar": "طولي أو مربع أو عرضي.",
+                "en": "Upright, square or wide."
+              }
+            },
+            {
+              "label": "حركة الصف",
+              "label_en": "How the row moves",
+              "note": {
+                "ar": "أسهم يحرّكها الزائر، أو تقدّم وحده كل بضع ثوانٍ، أو حركة مستمرة.",
+                "en": "Arrows for the visitor, a step every few seconds, or a continuous glide."
+              }
+            }
+          ]
+        },
+        {
+          "id": "banners",
+          "title": {
+            "ar": "بانرات جنب بعض",
+            "en": "Side by side banners"
+          },
+          "image": "/docs/bustan/banners.webp",
+          "image_mobile": "/docs/bustan/banners-m.webp",
+          "text": {
+            "ar": "بانرات ملونة متجاورة، عليها ختم مثل «وفّر 20%».",
+            "en": "Coloured banners side by side, with a seal such as “save 20%”."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «بانرات جنب بعض»، أو اضغط عليه إن كان موجودًا.",
+              "أضف البانرات واختر طريقة عرض الصورة ولون كل بانر.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «بانرات جنب بعض» (Side by side banners), or click it if it is already there.",
+              "Add the banners and choose how the picture fits and each colour.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "طريقة الصورة",
+              "label_en": "Picture mode",
+              "note": {
+                "ar": "منتج مقصوص، أو صورة بحافة مموّجة، أو تغطي البانر.",
+                "en": "A cut-out product, a scalloped photo or a full cover."
+              }
+            },
+            {
+              "label": "الختم: الكلمة",
+              "label_en": "Seal: word",
+              "note": {
+                "ar": "مثل: وفّر.",
+                "en": "For example: save."
+              }
+            },
+            {
+              "label": "الختم: الرقم",
+              "label_en": "Seal: number",
+              "note": {
+                "ar": "مثل: 20%.",
+                "en": "For example: 20%."
+              }
+            },
+            {
+              "label": "لون البانر",
+              "label_en": "Banner colour",
+              "note": {
+                "ar": "لكل بانر لونه.",
+                "en": "Each banner has its own colour."
+              }
+            },
+            {
+              "label": "مكان الصورة أو الصندوق",
+              "label_en": "Side of the picture or box",
+              "note": {
+                "ar": "يبدّل جهة الصورة أو الصندوق يمينًا أو يسارًا.",
+                "en": "Swaps the picture or box to the left or the right."
+              }
+            }
+          ]
+        },
+        {
+          "id": "opinions",
+          "title": {
+            "ar": "رأي مع المنتج",
+            "en": "Opinion with its product"
+          },
+          "image": "/docs/bustan/opinions.webp",
+          "image_mobile": "/docs/bustan/opinions-m.webp",
+          "text": {
+            "ar": "رأي عميل بجانب صورة والمنتج الذي يتحدث عنه، ويضيفه العميل من مكانه.",
+            "en": "A customer’s opinion beside a picture and the product it is about, ready to add to the cart."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «رأي مع المنتج»، أو اضغط عليه إن كان موجودًا.",
+              "أضف الرأي وصاحبه وصورته ثم اختر المنتج.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «رأي مع المنتج» (Opinion with its product), or click it if it is already there.",
+              "Add the opinion, its author and picture, then choose the product.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "صاحب الرأي",
+              "label_en": "Who said it",
+              "note": {
+                "ar": "الاسم الأول والمدينة يكفيان.",
+                "en": "First name and city are enough."
+              }
+            },
+            {
+              "label": "المنتج",
+              "label_en": "Product",
+              "note": {
+                "ar": "يظهر بجانب الرأي.",
+                "en": "Shown beside the opinion."
+              }
+            },
+            {
+              "label": "لون الخلفية",
+              "label_en": "Background colour",
+              "note": {
+                "ar": "لون خلف الرأي.",
+                "en": "The colour behind the opinion."
+              }
+            },
+            {
+              "label": "مكان الصورة أو الصندوق",
+              "label_en": "Side of the picture or box",
+              "note": {
+                "ar": "يبدّل جهة الصورة أو الصندوق يمينًا أو يسارًا.",
+                "en": "Swaps the picture or box to the left or the right."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "النصوص في المتجر التجريبي أمثلة فقط؛ استخدم آراء حقيقية وبإذن أصحابها.",
+            "en": "The texts in the demo store are only examples; use real opinions, with their authors’ permission."
+          }
+        },
+        {
+          "id": "brand-cards",
+          "title": {
+            "ar": "بطاقات الماركات",
+            "en": "Brand cards"
+          },
+          "image": "/docs/bustan/brand-cards.webp",
+          "image_mobile": "/docs/bustan/brand-cards-m.webp",
+          "text": {
+            "ar": "بطاقات للماركات التي تبيعها: صورة وشعار واسم وسطر صغير.",
+            "en": "Cards for the brands you sell: picture, logo, name and a small line."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «بطاقات الماركات»، أو اضغط عليه إن كان موجودًا.",
+              "أضف الماركات بصورها وشعاراتها.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «بطاقات الماركات» (Brand cards), or click it if it is already there.",
+              "Add the brands with their pictures and logos.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الماركات",
+              "label_en": "Brands",
+              "note": {
+                "ar": "بطاقة لكل ماركة برابطها.",
+                "en": "One card per brand with its link."
+              }
+            },
+            {
+              "label": "الشعار (اختياري)",
+              "label_en": "Logo (optional)",
+              "note": {
+                "ar": "يظهر فوق الصورة.",
+                "en": "Shown on the picture."
+              }
+            },
+            {
+              "label": "حركة الصف",
+              "label_en": "How the row moves",
+              "note": {
+                "ar": "أسهم يحرّكها الزائر، أو تقدّم وحده كل بضع ثوانٍ، أو حركة مستمرة.",
+                "en": "Arrows for the visitor, a step every few seconds, or a continuous glide."
+              }
+            }
+          ]
+        },
+        {
+          "id": "feature-cards",
+          "title": {
+            "ar": "بطاقات المميزات",
+            "en": "Feature cards"
+          },
+          "image": "/docs/bustan/feature-cards.webp",
+          "image_mobile": "/docs/bustan/feature-cards-m.webp",
+          "text": {
+            "ar": "بطاقات تعرض مميزات متجرك، بصورة أو أيقونة.",
+            "en": "Cards that show your store’s strengths, with a picture or an icon."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «بطاقات المميزات»، أو اضغط عليه إن كان موجودًا.",
+              "أضف البطاقات: صورة أو أيقونة، وعنوان، ونص.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «بطاقات المميزات» (Feature cards), or click it if it is already there.",
+              "Add the cards: a picture or icon, a title and a text.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "البطاقات",
+              "label_en": "Cards",
+              "note": {
+                "ar": "من ثلاث إلى أربع بطاقات تبدو أفضل.",
+                "en": "Three or four cards look best."
+              }
+            },
+            {
+              "label": "أو أيقونة",
+              "label_en": "Or an icon",
+              "note": {
+                "ar": "ورقة، شاحنة، إرجاع، درع، وغيرها.",
+                "en": "Leaf, truck, returns, shield and more."
+              }
+            }
+          ]
+        },
+        {
+          "id": "chips",
+          "title": {
+            "ar": "وعد المتجر",
+            "en": "Store promise"
+          },
+          "image": "/docs/bustan/chips.webp",
+          "image_mobile": "/docs/bustan/chips-m.webp",
+          "text": {
+            "ar": "وعود المتجر مثل الطزاجة والتوصيل السريع، بثلاثة أشكال.",
+            "en": "Your store promises, such as freshness and fast delivery, in three shapes."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «وعد المتجر»، أو اضغط عليه إن كان موجودًا.",
+              "اختر الشكل ثم أضف البنود وأيقوناتها.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «وعد المتجر» (Store promise), or click it if it is already there.",
+              "Choose the shape, then add the items and icons.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الشكل",
+              "label_en": "Layout",
+              "note": {
+                "ar": "عنوان وصورة وقائمة، أو بطاقات بأيقونات، أو شارات صغيرة.",
+                "en": "Title with picture and list, icon cards, or small chips."
+              }
+            },
+            {
+              "label": "كلمات تُميَّز من العنوان",
+              "label_en": "Words to highlight in the title",
+              "note": {
+                "ar": "تظهر بخلفية ملونة.",
+                "en": "Shown on a coloured mark."
+              }
+            },
+            {
+              "label": "أيقونتك أنت",
+              "label_en": "Your own icon",
+              "note": {
+                "ar": "ترفع أيقونة بدل الجاهزة.",
+                "en": "Upload your own icon."
+              }
+            },
+            {
+              "label": "مكان الصورة أو الصندوق",
+              "label_en": "Side of the picture or box",
+              "note": {
+                "ar": "يبدّل جهة الصورة أو الصندوق يمينًا أو يسارًا.",
+                "en": "Swaps the picture or box to the left or the right."
+              }
+            }
+          ]
+        },
+        {
+          "id": "services",
+          "title": {
+            "ar": "شريط الخدمات",
+            "en": "Services strip"
+          },
+          "image": "/docs/bustan/services.webp",
+          "image_mobile": "/docs/bustan/services-m.webp",
+          "text": {
+            "ar": "شريط بأيقونات للتوصيل والإرجاع والدفع الآمن والدعم.",
+            "en": "A strip of icons for delivery, returns, secure payment and support."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «شريط الخدمات»، أو اضغط عليه إن كان موجودًا.",
+              "أضف الخدمات واختر أيقونة لكل واحدة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «شريط الخدمات» (Services strip), or click it if it is already there.",
+              "Add the services and choose an icon for each.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الخدمات",
+              "label_en": "Services",
+              "note": {
+                "ar": "أيقونة ونص لكل خدمة.",
+                "en": "An icon and a text for each."
+              }
+            },
+            {
+              "label": "الأيقونة",
+              "label_en": "Icon",
+              "note": {
+                "ar": "من الأيقونات الجاهزة.",
+                "en": "From the ready icons."
+              }
+            },
+            {
+              "label": "أيقونتك أنت",
+              "label_en": "Your own icon",
+              "note": {
+                "ar": "بدل الأيقونة الجاهزة.",
+                "en": "Instead of a ready icon."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "اكتب ما يقدمه متجرك فعلًا.",
+            "en": "Write what your store really offers."
+          }
+        },
+        {
+          "id": "story",
+          "title": {
+            "ar": "قصة المتجر",
+            "en": "Store story"
+          },
+          "image": "/docs/bustan/story.webp",
+          "image_mobile": "/docs/bustan/story-m.webp",
+          "text": {
+            "ar": "قصة المتجر بصورتين متداخلتين وخطوات قصيرة، مثل: من المزرعة إلى بابك.",
+            "en": "Your story with two overlapping pictures and short steps, such as: from the farm to your door."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «قصة المتجر»، أو اضغط عليه إن كان موجودًا.",
+              "ارفع الصورة الكبيرة والصغيرة.",
+              "اكتب النص والخطوات.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «قصة المتجر» (Store story), or click it if it is already there.",
+              "Upload the large and the small picture.",
+              "Write the text and the steps.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الخطوات",
+              "label_en": "Steps",
+              "note": {
+                "ar": "كلمة وشرح قصير لكل خطوة.",
+                "en": "A word and a short line for each step."
+              }
+            },
+            {
+              "label": "الصور في الجهة الأخرى",
+              "label_en": "Pictures on the other side",
+              "note": {
+                "ar": "يبدّل مكان الصور والنص.",
+                "en": "Swaps the pictures and the text."
+              }
+            }
+          ]
+        },
+        {
+          "id": "compare",
+          "title": {
+            "ar": "مقارنة المنتجات",
+            "en": "Comparison"
+          },
+          "image": "/docs/bustan/compare.webp",
+          "image_mobile": "/docs/bustan/compare-m.webp",
+          "text": {
+            "ar": "جدول يقارن حتى أربعة منتجات، ويميّز الأفضل في كل صف.",
+            "en": "A table that compares up to four products and marks the best in each row."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «مقارنة المنتجات»، أو اضغط عليه إن كان موجودًا.",
+              "اختر المنتجات.",
+              "أضف الصفوف: المنشأ، الوزن، طريقة الحفظ.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «مقارنة المنتجات» (Comparison), or click it if it is already there.",
+              "Choose the products.",
+              "Add the rows: origin, weight, how to store.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "المنتجات",
+              "label_en": "Products",
+              "note": {
+                "ar": "حتى أربعة منتجات.",
+                "en": "Up to four products."
+              }
+            },
+            {
+              "label": "الصفوف",
+              "label_en": "Rows",
+              "note": {
+                "ar": "اسم الصف وقيمة لكل منتج.",
+                "en": "A row name and a value per product."
+              }
+            },
+            {
+              "label": "الأفضل في الصف",
+              "label_en": "Best in the row",
+              "note": {
+                "ar": "تختار أي منتج يُميَّز.",
+                "en": "Choose which product is marked."
+              }
+            }
+          ]
+        },
+        {
+          "id": "reviews",
+          "title": {
+            "ar": "آراء العملاء",
+            "en": "Customer reviews"
+          },
+          "image": "/docs/bustan/reviews.webp",
+          "image_mobile": "/docs/bustan/reviews-m.webp",
+          "text": {
+            "ar": "آراء العملاء بنجوم، ومع كل رأي منتجه، في صف يتحرك.",
+            "en": "Customer reviews with stars, each with its product, in a moving row."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «آراء العملاء»، أو اضغط عليه إن كان موجودًا.",
+              "أضف الآراء بنفسك من عملائك الحقيقيين.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «آراء العملاء» (Customer reviews), or click it if it is already there.",
+              "Add the reviews yourself, from your real customers.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "النجوم",
+              "label_en": "Stars",
+              "note": {
+                "ar": "عدد النجوم لكل رأي.",
+                "en": "Stars for each review."
+              }
+            },
+            {
+              "label": "المنتج",
+              "label_en": "Product",
+              "note": {
+                "ar": "يظهر مع الرأي.",
+                "en": "Shown with the review."
+              }
+            },
+            {
+              "label": "حركة الصف",
+              "label_en": "How the row moves",
+              "note": {
+                "ar": "أسهم يحرّكها الزائر، أو تقدّم وحده كل بضع ثوانٍ، أو حركة مستمرة.",
+                "en": "Arrows for the visitor, a step every few seconds, or a continuous glide."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "هذا القسم تكتبه بنفسك، والنصوص في المتجر التجريبي أمثلة فقط. أما تقييمات المنتجات فتأتي من زد وتظهر في صفحة المنتج.",
+            "en": "You write this section yourself, and the texts in the demo store are only examples. Product ratings come from Zid and show on the product page."
+          }
+        },
+        {
+          "id": "instagram-strip",
+          "title": {
+            "ar": "إنستقرام: صور على حبل",
+            "en": "Instagram: photos on a rope"
+          },
+          "image": "/docs/bustan/instagram-strip.webp",
+          "image_mobile": "/docs/bustan/instagram-strip-m.webp",
+          "text": {
+            "ar": "صور من حسابك في إنستقرام معلقة على حبل بمشابك، وتحت كل صورة منتجاتها.",
+            "en": "Pictures from your Instagram hung on a rope with pegs, with each picture’s products under it."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «إنستقرام: صور على حبل»، أو اضغط عليه إن كان موجودًا.",
+              "ارفع الصور واكتب اسم الحساب.",
+              "اختر منتجات كل صورة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «إنستقرام: صور على حبل» (Instagram: photos on a rope), or click it if it is already there.",
+              "Upload the pictures and write the account name.",
+              "Choose the products of each picture.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "اسم الحساب (بدون @)",
+              "label_en": "Account name (without @)",
+              "note": {
+                "ar": "يظهر على زر المتابعة.",
+                "en": "Shown on the follow button."
+              }
+            },
+            {
+              "label": "منتجات الصورة",
+              "label_en": "Products in the photo",
+              "note": {
+                "ar": "تظهر تحت الصورة.",
+                "en": "Shown under the picture."
+              }
+            },
+            {
+              "label": "ميل الصور",
+              "label_en": "Tilted photos",
+              "note": {
+                "ar": "ميل خفيف كأنها معلقة.",
+                "en": "A slight tilt, as if hanging."
+              }
+            },
+            {
+              "label": "لون الحبل",
+              "label_en": "Rope colour",
+              "note": {
+                "ar": "ومعه لون المشابك.",
+                "en": "With the peg colour."
+              }
+            },
+            {
+              "label": "حركة الصف",
+              "label_en": "How the row moves",
+              "note": {
+                "ar": "أسهم يحرّكها الزائر، أو تقدّم وحده كل بضع ثوانٍ، أو حركة مستمرة.",
+                "en": "Arrows for the visitor, a step every few seconds, or a continuous glide."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "الصور تُرفع يدويًا، ولا تتحدث وحدها من إنستقرام.",
+            "en": "Pictures are uploaded by hand; they do not update from Instagram by themselves."
+          }
+        },
+        {
+          "id": "articles",
+          "title": {
+            "ar": "المدونة",
+            "en": "Blog"
+          },
+          "image": "/docs/bustan/articles.webp",
+          "image_mobile": "/docs/bustan/articles-m.webp",
+          "text": {
+            "ar": "آخر مقالات مدونتك، بخمسة أشكال، منها بطاقات ملونة بحافة مموّجة.",
+            "en": "Your latest blog posts in five shapes, including tinted cards with a scalloped edge."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «المدونة»، أو اضغط عليه إن كان موجودًا.",
+              "فعّل المدونة في زد وانشر مقالًا واحدًا على الأقل.",
+              "اختر شكل القسم وعدد المقالات.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «المدونة» (Blog), or click it if it is already there.",
+              "Turn on the blog in Zid and publish at least one post.",
+              "Choose the shape and number of posts.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل القسم",
+              "label_en": "Layout",
+              "note": {
+                "ar": "بطاقات ملونة، أو مجلة، أو بطاقات، أو شريط يُسحب، أو قائمة عريضة.",
+                "en": "Tinted cards, magazine, cards, a strip or a wide list."
+              }
+            },
+            {
+              "label": "عدد المقالات",
+              "label_en": "Number of articles",
+              "note": {
+                "ar": "عدد ما يظهر.",
+                "en": "How many show."
+              }
+            },
+            {
+              "label": "تصنيف واحد من المدونة",
+              "label_en": "One blog category",
+              "note": {
+                "ar": "لعرض مقالات تصنيف محدد.",
+                "en": "Posts of one category only."
+              }
+            },
+            {
+              "label": "مقالات تكتبها بنفسك",
+              "label_en": "Articles you write here",
+              "note": {
+                "ar": "بطاقات تكتبها هنا بدل المدونة.",
+                "en": "Cards you write here instead of the blog."
+              }
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "title": {
+            "ar": "الأسئلة الشائعة",
+            "en": "Questions"
+          },
+          "image": "/docs/bustan/faq.webp",
+          "image_mobile": "/docs/bustan/faq-m.webp",
+          "text": {
+            "ar": "أسئلة شائعة تُفتح بالضغط، لتجيب العميل قبل أن يسأل عن التوصيل والطزاجة والإرجاع.",
+            "en": "Questions that open on click and answer shoppers before they ask about delivery, freshness and returns."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «الأسئلة الشائعة»، أو اضغط عليه إن كان موجودًا.",
+              "أضف السؤال والإجابة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «الأسئلة الشائعة» (Questions), or click it if it is already there.",
+              "Add a question and its answer.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الأسئلة",
+              "label_en": "Questions",
+              "note": {
+                "ar": "سؤال وإجابة لكل بند.",
+                "en": "A question and an answer each."
+              }
+            },
+            {
+              "label": "أول سؤال مفتوح",
+              "label_en": "First question open",
+              "note": {
+                "ar": "يوضح للعميل أن الأسئلة تُفتح.",
+                "en": "Shows shoppers that questions open."
+              }
+            }
+          ]
+        },
+        {
+          "id": "help-cards",
+          "title": {
+            "ar": "بطاقات المساعدة",
+            "en": "Help cards"
+          },
+          "image": "/docs/bustan/help-cards.webp",
+          "image_mobile": "/docs/bustan/help-cards-m.webp",
+          "text": {
+            "ar": "بطاقات صغيرة تدل العميل على طرق المساعدة: المحادثة، والهاتف، والتوصيل، والإرجاع.",
+            "en": "Small cards that point shoppers to help: chat, phone, delivery and returns."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «بطاقات المساعدة»، أو اضغط عليه إن كان موجودًا.",
+              "أضف البطاقات: أيقونة وعنوان ونص ورابط.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «بطاقات المساعدة» (Help cards), or click it if it is already there.",
+              "Add the cards: icon, title, text and link.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "البطاقات",
+              "label_en": "Cards",
+              "note": {
+                "ar": "من ثلاث إلى أربع بطاقات.",
+                "en": "Three or four cards."
+              }
+            },
+            {
+              "label": "الأيقونة",
+              "label_en": "Icon",
+              "note": {
+                "ar": "محادثة، هاتف، بريد، موقع، شاحنة، إرجاع، دعم.",
+                "en": "Chat, phone, mail, pin, truck, returns, support."
+              }
+            }
+          ]
+        },
+        {
+          "id": "branches-map",
+          "title": {
+            "ar": "الخريطة والفروع",
+            "en": "Map and branches"
+          },
+          "image": "/docs/bustan/branches-map.webp",
+          "image_mobile": "/docs/bustan/branches-map-m.webp",
+          "text": {
+            "ar": "فروعك مع مواعيد العمل والاتجاهات وخريطة، ويظهر «مفتوح الآن» حسب الوقت.",
+            "en": "Your branches with hours, directions and a map; “open now” follows the time."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «الخريطة والفروع»، أو اضغط عليه إن كان موجودًا.",
+              "أضف الفرع والعنوان ومكانه على الخريطة.",
+              "اكتب وقت الفتح والإغلاق.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «الخريطة والفروع» (Map and branches), or click it if it is already there.",
+              "Add the branch, its address and place on the map.",
+              "Write the opening and closing times.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "المكان على الخريطة",
+              "label_en": "Place on the map",
+              "note": {
+                "ar": "الإحداثيات أو العنوان كما في خرائط جوجل.",
+                "en": "Coordinates or the address as in Google Maps."
+              }
+            },
+            {
+              "label": "يفتح (09:00)",
+              "label_en": "Opens (09:00)",
+              "note": {
+                "ar": "ومعه وقت الإغلاق.",
+                "en": "With the closing time."
+              }
+            },
+            {
+              "label": "الجمعة: يفتح",
+              "label_en": "Friday: opens",
+              "note": {
+                "ar": "موعد مختلف ليوم الجمعة.",
+                "en": "A different time for Friday."
+              }
+            },
+            {
+              "label": "قرب الخريطة",
+              "label_en": "Map zoom",
+              "note": {
+                "ar": "كم تقترب الخريطة من الفرع.",
+                "en": "How close the map zooms."
+              }
+            }
+          ]
+        },
+        {
+          "id": "recently-viewed",
+          "title": {
+            "ar": "شاهدتها مؤخرًا",
+            "en": "Recently viewed"
+          },
+          "image": "/docs/bustan/recently-viewed.webp",
+          "image_mobile": "/docs/bustan/recently-viewed-m.webp",
+          "text": {
+            "ar": "المنتجات التي فتحها العميل من قبل، على جهازه هو. يبقى مخفيًا لمن لم يفتح أي منتج.",
+            "en": "Products the shopper opened before, on their own device. It stays hidden until they open one."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «شاهدتها مؤخرًا»، أو اضغط عليه إن كان موجودًا.",
+              "حدّد أقصى عدد للمنتجات.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «شاهدتها مؤخرًا» (Recently viewed), or click it if it is already there.",
+              "Set the maximum number.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "أقصى عدد",
+              "label_en": "Maximum",
+              "note": {
+                "ar": "عدد المنتجات في الصف.",
+                "en": "Products in the row."
+              }
+            },
+            {
+              "label": "حركة الصف",
+              "label_en": "How the row moves",
+              "note": {
+                "ar": "أسهم يحرّكها الزائر، أو تقدّم وحده كل بضع ثوانٍ، أو حركة مستمرة.",
+                "en": "Arrows for the visitor, a step every few seconds, or a continuous glide."
+              }
+            }
+          ]
+        },
+        {
+          "id": "video",
+          "title": {
+            "ar": "فيديو",
+            "en": "Video"
+          },
+          "image": "/docs/bustan/video.webp",
+          "image_mobile": "/docs/bustan/video-m.webp",
+          "text": {
+            "ar": "فيديو من ملفك أو من يوتيوب، مع صورة غلاف ونص وزر.",
+            "en": "A video from your file or YouTube, with a cover picture, a text and a button."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «فيديو»، أو اضغط عليه إن كان موجودًا.",
+              "ارفع الملف أو الصق رابط يوتيوب.",
+              "ارفع صورة الغلاف.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «فيديو» (Video), or click it if it is already there.",
+              "Upload the file or paste a YouTube link.",
+              "Upload the cover picture.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "ملف الفيديو",
+              "label_en": "Video file",
+              "note": {
+                "ar": "ملف قصير يتكرر.",
+                "en": "A short looping file."
+              }
+            },
+            {
+              "label": "أو رابط يوتيوب",
+              "label_en": "Or a YouTube link",
+              "note": {
+                "ar": "بدل الملف.",
+                "en": "Instead of a file."
+              }
+            },
+            {
+              "label": "أزرار التحكم والصوت",
+              "label_en": "Controls and sound",
+              "note": {
+                "ar": "تظهر للعميل على الفيديو.",
+                "en": "Shown to shoppers on the video."
+              }
+            }
+          ]
+        },
+        {
+          "id": "text-block",
+          "title": {
+            "ar": "نص حر",
+            "en": "Text block"
+          },
+          "image": "/docs/bustan/text-block.webp",
+          "image_mobile": "/docs/bustan/text-block-m.webp",
+          "text": {
+            "ar": "نص حر بعنوان وسطر صغير وزر، تضعه بين أي قسمين.",
+            "en": "Free text with a title, a small line and a button, placed between any two sections."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «نص حر»، أو اضغط عليه إن كان موجودًا.",
+              "اكتب النص ونسّقه.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «نص حر» (Text block), or click it if it is already there.",
+              "Write and format the text.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "سطر صغير",
+              "label_en": "Small line",
+              "note": {
+                "ar": "فوق العنوان.",
+                "en": "Above the title."
+              }
+            },
+            {
+              "label": "النص",
+              "label_en": "Text",
+              "note": {
+                "ar": "نص منسق بالخط العريض والروابط.",
+                "en": "Formatted text with bold and links."
+              }
+            }
+          ]
+        },
+        {
+          "id": "offers-button",
+          "title": {
+            "ar": "زر «عروض لك» العائم",
+            "en": "Floating offers button"
+          },
+          "image": "/docs/bustan/offers-button.webp",
+          "image_mobile": "/docs/bustan/offers-button-m.webp",
+          "text": {
+            "ar": "زر «عروض لك» العائم يفتح نافذة بالمنتجات المخفّضة، ويضيف العميل منها مباشرة.",
+            "en": "The floating «offers for you» button opens a window of discounted products that shoppers add straight to the cart."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «زر «عروض لك» العائم»، أو اضغط عليه إن كان موجودًا.",
+              "اختر منتجات العرض، أو اتركها فارغة لتظهر منتجات المتجر المخفّضة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «زر «عروض لك» العائم» (Floating offers button), or click it if it is already there.",
+              "Choose the products, or leave it empty to show the store’s discounted ones.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "نص الزر",
+              "label_en": "Button text",
+              "note": {
+                "ar": "مثل: عروض لك.",
+                "en": "For example: offers for you."
+              }
+            },
+            {
+              "label": "منتجات العرض",
+              "label_en": "Offer products",
+              "note": {
+                "ar": "منتجات تختارها بنفسك.",
+                "en": "Products you choose."
+              }
+            },
+            {
+              "label": "إن لم تختر منتجات: اعرض منتجات المتجر المخفّضة",
+              "label_en": "With no chosen products: show the store's discounted products",
+              "note": {
+                "ar": "يختارها الثيم وحده.",
+                "en": "The theme picks them by itself."
+              }
+            },
+            {
+              "label": "المكان",
+              "label_en": "Side",
+              "note": {
+                "ar": "نهاية السطر أو بدايته.",
+                "en": "End or start of the line."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "products-group",
+      "title": {
+        "ar": "المنتج",
+        "en": "Products"
+      },
+      "sections": [
+        {
+          "id": "product-card",
+          "title": {
+            "ar": "بطاقة المنتج",
+            "en": "Product card"
+          },
+          "image": "/docs/bustan/product-card.webp",
+          "image_mobile": "/docs/bustan/product-card-m.webp",
+          "text": {
+            "ar": "البطاقة نفسها في كل الصفحات: الصورة على لون رف هادئ، والشارات، والسعر، وزر الإضافة.",
+            "en": "The same card on every page: the picture on a soft shelf tint, badges, price and the add button."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «بطاقة المنتج».",
+              "اختر ما يظهر على البطاقة وما يختفي.",
+              "لشارة «جديد» و«الأكثر طلبًا»: اكتب الكلمة المفتاحية نفسها في المنتج في زد.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «بطاقة المنتج» (Product card).",
+              "Choose what shows on the card.",
+              "For the “new” and “best seller” badges, write the same keyword on the product in Zid.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "لون رف مختلف خلف كل منتج",
+              "label_en": "A different shelf tint behind each product",
+              "note": {
+                "ar": "يتناوب لون الخلفية بين المنتجات.",
+                "en": "The background tint alternates between products."
+              }
+            },
+            {
+              "label": "دمج خلفية الصورة البيضاء مع لون البطاقة",
+              "label_en": "Blend white picture backgrounds with the card",
+              "note": {
+                "ar": "تختفي الخلفية البيضاء لصور المنتجات.",
+                "en": "White picture backgrounds blend into the card."
+              }
+            },
+            {
+              "label": "زر الإضافة",
+              "label_en": "Add button",
+              "note": {
+                "ar": "علامة زائد أو زر بعرض البطاقة.",
+                "en": "A plus sign or a full-width button."
+              }
+            },
+            {
+              "label": "شريط متحرك داخل صورة المنتج",
+              "label_en": "Moving strip inside the picture",
+              "note": {
+                "ar": "مثل «يُباع بسرعة» للمنتجات التي لها الكلمة المفتاحية.",
+                "en": "Such as “selling fast”, for products with the keyword."
+              }
+            },
+            {
+              "label": "الكلمة المفتاحية لشارة الجديد",
+              "label_en": "Keyword of the “new” badge",
+              "note": {
+                "ar": "الكلمة نفسها في المنتج في زد.",
+                "en": "The same word on the product in Zid."
+              }
+            },
+            {
+              "label": "رقم المنتج SKU على البطاقة",
+              "label_en": "Product number (SKU) on the card",
+              "note": {
+                "ar": "مغلق في البداية.",
+                "en": "Off at first."
+              }
+            }
+          ]
+        },
+        {
+          "id": "description",
+          "title": {
+            "ar": "وصف المنتج: أين يظهر؟",
+            "en": "Product description: where it shows"
+          },
+          "image": "/docs/bustan/description.webp",
+          "image_mobile": "/docs/bustan/description-m.webp",
+          "text": {
+            "ar": "تكتب الوصف المختصر والوصف الكامل في زد مرة واحدة، ثم تختار لكل مكان هل يظهر: البطاقة، وصفحة المنتج، والعرض السريع.",
+            "en": "You write the short and the full description once in Zid, then choose for each place whether it shows: card, product page and quick view."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «صفحة المنتج».",
+              "اكتب «الوصف المختصر» و«الوصف» في صفحة المنتج في لوحة زد.",
+              "للبطاقة: إعدادات الثيم ← «بطاقة المنتج» ← «وصف المنتج على البطاقة».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة المنتج» (Product page).",
+              "Write the short and the full description on the product in the Zid dashboard.",
+              "For the card: theme settings → «بطاقة المنتج» → «وصف المنتج على البطاقة».",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "وصف المنتج على البطاقة",
+              "label_en": "Product description on the card",
+              "note": {
+                "ar": "يظهر أو يختفي.",
+                "en": "Show or hide."
+              }
+            },
+            {
+              "label": "عدد أسطر الوصف",
+              "label_en": "Lines of the description",
+              "note": {
+                "ar": "من سطر إلى ثلاثة.",
+                "en": "One to three lines."
+              }
+            },
+            {
+              "label": "الوصف المختصر تحت السعر",
+              "label_en": "Short description under the price",
+              "note": {
+                "ar": "في صفحة المنتج.",
+                "en": "On the product page."
+              }
+            },
+            {
+              "label": "وصف المنتج الكامل في صفحة المنتج",
+              "label_en": "Full description on the product page",
+              "note": {
+                "ar": "مفتوح، أو مغلق يُفتح بالضغط، أو مخفي.",
+                "en": "Open, opens on click, or hidden."
+              }
+            },
+            {
+              "label": "الوصف في العرض السريع",
+              "label_en": "Description in the quick view",
+              "note": {
+                "ar": "المختصر والكامل، أو المختصر فقط، أو مخفي.",
+                "en": "Short and full, short only, or hidden."
+              }
+            }
+          ]
+        },
+        {
+          "id": "offer-clock",
+          "title": {
+            "ar": "عدّاد العروض داخل البطاقة",
+            "en": "The offer countdown in the card"
+          },
+          "image": "/docs/bustan/offer-clock.webp",
+          "image_mobile": "/docs/bustan/offer-clock-m.webp",
+          "text": {
+            "ar": "إذا حددت في زد مدة لسعر التخفيض ظهر العدّاد وحده على بطاقة المنتج وصفحته، واختفى بانتهاء المدة.",
+            "en": "If the sale price in Zid has a period, the countdown shows by itself on the card and the product page, and goes when the period ends."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «عدّاد العروض».",
+              "في زد: ضع للمنتج سعر تخفيض وحدد بداية المدة ونهايتها.",
+              "اختر مكان العدّاد وشكله وألوانه.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «عدّاد العروض» (Offer countdown).",
+              "In Zid: give the product a sale price with a start and an end.",
+              "Choose its place, shape and colours.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "العدّاد على بطاقة المنتج المخفّض",
+              "label_en": "Countdown on the card of a reduced product",
+              "note": {
+                "ar": "يظهر على البطاقة.",
+                "en": "Shown on the card."
+              }
+            },
+            {
+              "label": "العدّاد في صفحة المنتج والعرض السريع",
+              "label_en": "Countdown on the product page and quick view",
+              "note": {
+                "ar": "يظهر بجانب السعر.",
+                "en": "Shown beside the price."
+              }
+            },
+            {
+              "label": "مكانه في البطاقة",
+              "label_en": "Place on the card",
+              "note": {
+                "ar": "وسط الصورة، أو أسفلها، أو تحت السعر.",
+                "en": "Middle of the picture, its bottom, or under the price."
+              }
+            },
+            {
+              "label": "شكل العدّاد",
+              "label_en": "Look",
+              "note": {
+                "ar": "أربع خانات، أو شريط واحد، أو سطر نص.",
+                "en": "Four boxes, one bar or a text line."
+              }
+            },
+            {
+              "label": "يظهر عندما يتبقى (أيام) أو أقل",
+              "label_en": "Show when this many days or fewer are left",
+              "note": {
+                "ar": "حتى لا يظهر عدّاد بمدة طويلة.",
+                "en": "So long periods do not show a countdown."
+              }
+            },
+            {
+              "label": "لون الخصم في آخر 24 ساعة",
+              "label_en": "Sale colour in the last 24 hours",
+              "note": {
+                "ar": "يتغير لونه في اليوم الأخير.",
+                "en": "Changes colour on the last day."
+              }
+            },
+            {
+              "label": "موعد موحّد للمنتجات المخفّضة بلا مدة (اختياري)",
+              "label_en": "Shared date for reduced products with no period (optional)",
+              "note": {
+                "ar": "اكتبه فقط إذا كان العرض ينتهي فعلًا في هذا الموعد.",
+                "en": "Use it only if the offer really ends then."
+              }
+            }
+          ]
+        },
+        {
+          "id": "product-page",
+          "title": {
+            "ar": "صفحة المنتج: الوزن والتقطيع والكمية",
+            "en": "Product page: weight, cut and quantity"
+          },
+          "image": "/docs/bustan/product-page.webp",
+          "image_mobile": "/docs/bustan/product-page-m.webp",
+          "text": {
+            "ar": "الصور، ثم خيارات مثل الوزن أو طريقة التقطيع أو درجة الطحن، والكمية والإجمالي ورقم المنتج SKU، ثم المزايا والوصف والتقييمات والمنتجات ذات الصلة. يتغير الإجمالي مع الكمية والخيار.",
+            "en": "Pictures, then options such as weight, cut or grind, the quantity, the total and the SKU, then benefits, description, reviews and related products. The total follows the quantity and the chosen option."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «صفحة المنتج».",
+              "في زد: أضف للمنتج خيارات مثل الوزن أو التقطيع أو الطحن، فتظهر أزرارًا في صفحة المنتج.",
+              "في إعدادات الثيم: اضبط مكان الصور وشكل الخيارات والمزايا الأربع.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة المنتج» (Product page).",
+              "In Zid, add options to the product such as weight, cut or grind; they show as buttons on the product page.",
+              "In the theme settings, set where the pictures are, the shape of the choices and the four benefits.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "مكان الصور",
+              "label_en": "Where the pictures are",
+              "note": {
+                "ar": "بداية السطر أو نهايته.",
+                "en": "Start or end of the line."
+              }
+            },
+            {
+              "label": "شكل الخيارات",
+              "label_en": "Shape of the choices",
+              "note": {
+                "ar": "بيضاوي أو زوايا ناعمة أو حادة.",
+                "en": "Pill, soft or sharp corners."
+              }
+            },
+            {
+              "label": "رقم المنتج SKU",
+              "label_en": "Product number (SKU)",
+              "note": {
+                "ar": "يتغير مع الخيار المختار.",
+                "en": "Follows the chosen option."
+              }
+            },
+            {
+              "label": "شريط شراء ثابت أثناء التمرير",
+              "label_en": "Sticky buy bar",
+              "note": {
+                "ar": "يبقى زر الشراء أمام العميل.",
+                "en": "Keeps the buy button in view."
+              }
+            },
+            {
+              "label": "إظهار صف المزايا",
+              "label_en": "Show trust row",
+              "note": {
+                "ar": "أربع مزايا بأيقونات، مثل التوصيل والطزاجة.",
+                "en": "Four benefits with icons, such as delivery and freshness."
+              }
+            },
+            {
+              "label": "إظهار منتجات ذات صلة",
+              "label_en": "Show related products",
+              "note": {
+                "ar": "منتجات من القسم نفسه.",
+                "en": "Products of the same category."
+              }
+            }
+          ]
+        },
+        {
+          "id": "size-guide",
+          "title": {
+            "ar": "دليل الكميات «كم يكفي؟»",
+            "en": "The «how much is enough?» quantity guide"
+          },
+          "image": "/docs/bustan/size-guide.webp",
+          "image_mobile": "/docs/bustan/size-guide-m.webp",
+          "text": {
+            "ar": "رابط في صفحة المنتج والعرض السريع يفتح جدولًا يساعد العميل على اختيار الكمية، مثل كم كيلو يكفي لعدد من الأشخاص.",
+            "en": "A link on the product page and quick view that opens a table to help shoppers choose the quantity, such as how many kilos feed a number of people."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «دليل المقاسات».",
+              "فعّل الدليل، ثم اكتب الجدول أو اختر صفحة من صفحات متجرك.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «دليل المقاسات» (Size Guide).",
+              "Switch the guide on, then write the table or choose one of your store pages.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "إظهار دليل المقاسات (صفحة المنتج والعرض السريع)",
+              "label_en": "Show size guide (product page & quick view)",
+              "note": {
+                "ar": "يظهر الرابط «كم يكفي؟».",
+                "en": "Shows the «how much is enough?» link."
+              }
+            },
+            {
+              "label": "جدول المقاسات (CSV)",
+              "label_en": "Size table (CSV)",
+              "note": {
+                "ar": "كل صف في سطر، وبين الخانات فاصلة.",
+                "en": "One row per line, with commas between cells."
+              }
+            },
+            {
+              "label": "صفحة دليل المقاسات (رابط/معرّف)",
+              "label_en": "Size guide page (URL/handle)",
+              "note": {
+                "ar": "لدليل كامل في صفحة مستقلة.",
+                "en": "For a full guide on its own page."
+              }
+            },
+            {
+              "label": "ملاحظة دليل المقاسات",
+              "label_en": "Size guide note",
+              "note": {
+                "ar": "سطر تحت الجدول.",
+                "en": "A line under the table."
+              }
+            }
+          ]
+        },
+        {
+          "id": "product-reviews",
+          "title": {
+            "ar": "تقييمات المنتجات وأسئلة العملاء",
+            "en": "Product reviews and questions"
+          },
+          "image": "/docs/bustan/product-reviews.webp",
+          "image_mobile": "/docs/bustan/product-reviews-m.webp",
+          "text": {
+            "ar": "تأتي التقييمات والأسئلة من زد، ويكتبها عملاؤك. يعرض الثيم المتوسط وعدد كل نجمة وأحدث الآراء، ولا يعرض نجومًا لمنتج بلا تقييمات.",
+            "en": "Reviews and questions come from Zid and are written by your customers. The theme shows the average, the count of each star and the latest reviews, and shows no stars for a product without reviews."
+          },
+          "steps": {
+            "ar": [
+              "فعّل التقييمات والأسئلة من لوحة زد.",
+              "راجع ما يصلك ووافق عليه من اللوحة."
+            ],
+            "en": [
+              "Turn on reviews and questions in the Zid dashboard.",
+              "Check and approve what arrives there."
+            ]
+          },
+          "tip": {
+            "ar": "ما يظهر في المتجر التجريبي أمثلة فقط. اطلب التقييم من عميلك بعد الاستلام بأيام قليلة.",
+            "en": "What shows in the demo store is only an example. Ask your customers for a review a few days after delivery."
+          }
+        }
+      ]
+    },
+    {
+      "id": "pages-group",
+      "title": {
+        "ar": "الصفحات الداخلية",
+        "en": "Inner pages"
+      },
+      "sections": [
+        {
+          "id": "list-page",
+          "title": {
+            "ar": "صفحة المنتجات والأقسام",
+            "en": "Products and category pages"
+          },
+          "image": "/docs/bustan/list-page.webp",
+          "image_mobile": "/docs/bustan/list-page-m.webp",
+          "text": {
+            "ar": "شبكة المنتجات مع الفلاتر والترتيب، وفوقها الأقسام الفرعية.",
+            "en": "The product grid with filters and sorting, with sub-categories above it."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «صفحة المنتجات وصفحة القسم».",
+              "حدّد عدد المنتجات في الصف لكل جهاز.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة المنتجات وصفحة القسم» (Products and category pages).",
+              "Set the products per row for each device.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "العدد في الصف (كمبيوتر)",
+              "label_en": "Per row (computer)",
+              "note": {
+                "ar": "وله مثيل للتابلت والجوال.",
+                "en": "There is one for tablet and phone too."
+              }
+            },
+            {
+              "label": "مكان الفلاتر في صفحة القسم",
+              "label_en": "Where the filters are on a category page",
+              "note": {
+                "ar": "بداية السطر أو نهايته أو بدون فلاتر.",
+                "en": "Start, end or no filters."
+              }
+            },
+            {
+              "label": "الأقسام الفرعية أعلى المنتجات",
+              "label_en": "Sub-categories above the products",
+              "note": {
+                "ar": "تظهر بصورها.",
+                "en": "Shown with their pictures."
+              }
+            }
+          ]
+        },
+        {
+          "id": "categories-page",
+          "title": {
+            "ar": "صفحة كل الأقسام",
+            "en": "All categories page"
+          },
+          "image": "/docs/bustan/categories-page.webp",
+          "image_mobile": "/docs/bustan/categories-page-m.webp",
+          "text": {
+            "ar": "كل أقسام المتجر ببطاقات كبيرة وتحتها الأقسام الفرعية.",
+            "en": "Every category on large cards with the sub-categories under them."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «صفحة كل الأقسام».",
+              "اختر شكل الصورة والعدد في الصف.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة كل الأقسام» (All categories page).",
+              "Choose the picture shape and the number per row.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "أسماء الأقسام الفرعية",
+              "label_en": "Names of the sub-categories",
+              "note": {
+                "ar": "تظهر على البطاقة.",
+                "en": "Shown on the card."
+              }
+            },
+            {
+              "label": "رابط «تسوّق القسم»",
+              "label_en": "“Shop now” link",
+              "note": {
+                "ar": "رابط واضح في كل بطاقة.",
+                "en": "A clear link on each card."
+              }
+            },
+            {
+              "label": "حجم اسم القسم",
+              "label_en": "Category name size",
+              "note": {
+                "ar": "حجم الاسم على البطاقة.",
+                "en": "The size of the name on the card."
+              }
+            }
+          ]
+        },
+        {
+          "id": "page-head",
+          "title": {
+            "ar": "رأس الصفحات الداخلية",
+            "en": "Inner page header"
+          },
+          "image": "/docs/bustan/page-head.webp",
+          "image_mobile": "/docs/bustan/page-head-m.webp",
+          "text": {
+            "ar": "العنوان والمسار أعلى كل صفحة داخلية، فوق صورة بحافة مقوّسة أو كسطر بسيط.",
+            "en": "The title and path at the top of inner pages, with a scalloped picture or as a simple line."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «رأس الصفحات الداخلية».",
+              "اختر الشكل وارفع صورة لكل نوع صفحة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «رأس الصفحات الداخلية» (Inner page hero).",
+              "Choose the shape and upload a picture for each page type.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل رأس الصفحة",
+              "label_en": "Look of the page head",
+              "note": {
+                "ar": "لون هادئ وصورة بحافة مقوّسة، أو بطاقة، أو بعرض الشاشة، أو سطر بسيط.",
+                "en": "Soft colour with a scalloped picture, a card, full width or a simple line."
+              }
+            },
+            {
+              "label": "سطر بسيط في صفحة المنتج",
+              "label_en": "Simple line on the product page",
+              "note": {
+                "ar": "يعطي صفحة المنتج مساحة أكبر.",
+                "en": "Gives the product page more room."
+              }
+            },
+            {
+              "label": "صورة صفحة التصنيف",
+              "label_en": "Category page image",
+              "note": {
+                "ar": "ولكل نوع صفحة صورته.",
+                "en": "Each page type has its own picture."
+              }
+            },
+            {
+              "label": "شفافية الطبقة",
+              "label_en": "Overlay opacity",
+              "note": {
+                "ar": "تجعل العنوان أوضح.",
+                "en": "Makes the title clearer."
+              }
+            }
+          ]
+        },
+        {
+          "id": "cart",
+          "title": {
+            "ar": "السلة",
+            "en": "Cart"
+          },
+          "image": "/docs/bustan/cart.webp",
+          "image_mobile": "/docs/bustan/cart-m.webp",
+          "text": {
+            "ar": "سلة تفتح من الجانب عند الإضافة، وصفحة سلة بملخص الطلب وكود الخصم.",
+            "en": "A side cart that opens on adding, and a cart page with the order summary and discount code."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «صفحة السلة والسلة الجانبية».",
+              "اختر ألوان الملخص وزر إتمام الطلب.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة السلة والسلة الجانبية» (Cart page and side cart).",
+              "Choose the colours of the summary and the checkout button.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "عرض السلة الجانبية",
+              "label_en": "Side cart width",
+              "note": {
+                "ar": "على الكمبيوتر.",
+                "en": "On computers."
+              }
+            },
+            {
+              "label": "حجم صورة المنتج",
+              "label_en": "Product picture size",
+              "note": {
+                "ar": "في صفحة السلة.",
+                "en": "On the cart page."
+              }
+            },
+            {
+              "label": "خلفية زر إتمام الطلب",
+              "label_en": "Checkout button background",
+              "note": {
+                "ar": "ومعها لون نصه.",
+                "en": "With its text colour."
+              }
+            }
+          ]
+        },
+        {
+          "id": "blog-page",
+          "title": {
+            "ar": "المدونة والصفحات النصية",
+            "en": "Blog and text pages"
+          },
+          "image": "/docs/bustan/blog-page.webp",
+          "image_mobile": "/docs/bustan/blog-page-m.webp",
+          "text": {
+            "ar": "صفحة المدونة والمقال، وصفحات مثل من نحن وسياسة الخصوصية. تكتب محتواها في زد، ويرتبه الثيم.",
+            "en": "The blog, posts, and pages such as about us and privacy policy. You write them in Zid and the theme lays them out."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «المدونة والصفحات النصية».",
+              "أنشئ الصفحات والمقالات من لوحة زد.",
+              "اضبط عرض النص وحجمه.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «المدونة والصفحات النصية» (Blog and text pages).",
+              "Create pages and posts in the Zid dashboard.",
+              "Set the width and size of the text.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "أول مقال كبير",
+              "label_en": "First article is large",
+              "note": {
+                "ar": "يبرز أحدث مقال.",
+                "en": "Features the latest post."
+              }
+            },
+            {
+              "label": "عرض المقال",
+              "label_en": "Article width",
+              "note": {
+                "ar": "عرض النص في صفحة المقال.",
+                "en": "The text width on a post."
+              }
+            },
+            {
+              "label": "لون الروابط داخل النص",
+              "label_en": "Colour of links in the text",
+              "note": {
+                "ar": "للصفحات والمقالات.",
+                "en": "For pages and posts."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lost-page",
+          "title": {
+            "ar": "صفحة 404",
+            "en": "404 page"
+          },
+          "image": "/docs/bustan/lost-page.webp",
+          "image_mobile": "/docs/bustan/lost-page-m.webp",
+          "text": {
+            "ar": "تظهر عند فتح رابط غير موجود، وفيها بحث يعيد العميل إلى منتجاتك.",
+            "en": "Shown for a link that does not exist, with a search that brings shoppers back."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «صفحة 404».",
+              "اكتب العنوان والنص، أو ارفع صورة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة 404» (404 page).",
+              "Write the title and text, or upload a picture.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "صورة بدل رقم 404",
+              "label_en": "Picture instead of “404”",
+              "note": {
+                "ar": "اختياري.",
+                "en": "Optional."
+              }
+            },
+            {
+              "label": "مربع البحث",
+              "label_en": "Search box",
+              "note": {
+                "ar": "يظهر أو يختفي.",
+                "en": "Show or hide."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extra",
+      "title": {
+        "ar": "النوافذ والأزرار العائمة وآخر الصفحة",
+        "en": "Windows, floating buttons and footer"
+      },
+      "sections": [
+        {
+          "id": "popup",
+          "title": {
+            "ar": "نافذة الترحيب بكود الخصم",
+            "en": "The welcome window with a discount code"
+          },
+          "image": "/docs/bustan/popup.webp",
+          "image_mobile": "/docs/bustan/popup-m.webp",
+          "text": {
+            "ar": "نافذة ترحيب لها إعداداتها الخاصة: كود خصم ينسخه العميل بضغطة، أو خانة بريد، أو زر فقط، مع صورة أو فيديو. وتختار بعد كم يومًا تظهر للزائر نفسه مرة أخرى.",
+            "en": "A welcome window with its own settings: a discount code copied in one click, an e-mail field or just a button, with a picture or a video. You choose after how many days it shows again to the same visitor."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «نافذة الترحيب والعرض».",
+              "فعّلها واختر أين تظهر.",
+              "اختر ما يأخذه الزائر، واكتب العنوان والنص والكود.",
+              "حدّد بعد كم يومًا تظهر مرة أخرى.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «نافذة الترحيب والعرض» (Welcome window).",
+              "Switch it on and choose where it shows.",
+              "Choose what the visitor gets, and write the title, text and code.",
+              "Set after how many days it shows again.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "تفعيل النافذة المنبثقة",
+              "label_en": "Enable the pop-up",
+              "note": {
+                "ar": "تشغيل النافذة أو إيقافها.",
+                "en": "Turns the window on or off."
+              }
+            },
+            {
+              "label": "أين تظهر؟",
+              "label_en": "Where to show",
+              "note": {
+                "ar": "الصفحة الرئيسية فقط أو جميع الصفحات.",
+                "en": "Home page only or every page."
+              }
+            },
+            {
+              "label": "ما الذي يأخذه الزائر؟",
+              "label_en": "What does the visitor get?",
+              "note": {
+                "ar": "كود خصم يُنسخ، أو خانة بريد، أو زر فقط.",
+                "en": "A code to copy, an e-mail field or only a button."
+              }
+            },
+            {
+              "label": "كود الخصم",
+              "label_en": "Discount code",
+              "note": {
+                "ar": "أنشئه في زد أولًا واكتبه كما هو.",
+                "en": "Create it in Zid first and write it as it is."
+              }
+            },
+            {
+              "label": "بعد ظهورها مرة لا تظهر للزائر نفسه لمدة (أيام) — 0 = تظهر مع كل زيارة وتحديث",
+              "label_en": "Once shown, hide it from the same visitor for (days) — 0 = show on every visit and refresh",
+              "note": {
+                "ar": "الصفر يعني أنها تظهر في كل زيارة.",
+                "en": "Zero means it shows on every visit."
+              }
+            },
+            {
+              "label": "تأخير الظهور (جزء من الألف من الثانية)",
+              "label_en": "Delay before showing (ms)",
+              "note": {
+                "ar": "1000 تعني ثانية واحدة.",
+                "en": "1000 means one second."
+              }
+            },
+            {
+              "label": "المظلة المخططة أعلاها",
+              "label_en": "Striped awning at the top",
+              "note": {
+                "ar": "خطوط المظلة أعلى النافذة.",
+                "en": "Awning stripes along the top."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "اجعلها تظهر مرة كل بضعة أيام حتى لا تزعج العميل.",
+            "en": "Let it show once every few days, so it does not annoy shoppers."
+          }
+        },
+        {
+          "id": "whatsapp",
+          "title": {
+            "ar": "زر واتساب",
+            "en": "WhatsApp button"
+          },
+          "image": "/docs/bustan/whatsapp.webp",
+          "image_mobile": "/docs/bustan/whatsapp-m.webp",
+          "text": {
+            "ar": "زر عائم يفتح محادثة مع متجرك برسالة جاهزة.",
+            "en": "A floating button that opens a chat with your store, with a ready message."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «زر واتساب».",
+              "اكتب الرقم بمفتاح الدولة، ثم الرسالة الجاهزة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «زر واتساب» (WhatsApp button).",
+              "Write the number with the country code, then the ready message.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "إظهار زر واتساب",
+              "label_en": "Show the WhatsApp button",
+              "note": {
+                "ar": "كل الأجهزة أو جهاز واحد أو مخفي.",
+                "en": "All devices, one device or hidden."
+              }
+            },
+            {
+              "label": "رسالة جاهزة",
+              "label_en": "Ready message",
+              "note": {
+                "ar": "تُكتب في المحادثة وحدها.",
+                "en": "Typed into the chat by itself."
+              }
+            },
+            {
+              "label": "نص بجانب الزر",
+              "label_en": "Text next to the button",
+              "note": {
+                "ar": "مثل: اطلب عبر واتساب.",
+                "en": "For example: order on WhatsApp."
+              }
+            },
+            {
+              "label": "نبض خفيف حول الزر",
+              "label_en": "Soft pulse around the button",
+              "note": {
+                "ar": "يلفت النظر بهدوء.",
+                "en": "A gentle way to catch the eye."
+              }
+            }
+          ]
+        },
+        {
+          "id": "to-top",
+          "title": {
+            "ar": "زر العودة للأعلى",
+            "en": "Back-to-top button"
+          },
+          "image": "/docs/bustan/to-top.webp",
+          "image_mobile": "/docs/bustan/to-top-m.webp",
+          "text": {
+            "ar": "يظهر بعد النزول، وحوله حلقة تبيّن كم وصل العميل من الصفحة.",
+            "en": "Shows after scrolling, with a ring that marks how far down the page the shopper is."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «زر العودة للأعلى».",
+              "اختر الأيقونة والمكان والألوان.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «زر العودة للأعلى» (Back-to-top button).",
+              "Choose the icon, place and colours.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "حلقة تبيّن كم قرأ الزائر من الصفحة",
+              "label_en": "Ring showing how far the visitor has read",
+              "note": {
+                "ar": "تمتلئ أثناء النزول.",
+                "en": "Fills while scrolling."
+              }
+            },
+            {
+              "label": "يظهر بعد النزول",
+              "label_en": "Appears after scrolling",
+              "note": {
+                "ar": "المسافة التي يظهر بعدها.",
+                "en": "The distance after which it shows."
+              }
+            },
+            {
+              "label": "المسافة من أسفل الشاشة للزرين (كمبيوتر)",
+              "label_en": "Distance of both buttons from the bottom (computer)",
+              "note": {
+                "ar": "مكان زري واتساب والعودة معًا.",
+                "en": "The place of both the WhatsApp and the back-to-top buttons."
+              }
+            }
+          ]
+        },
+        {
+          "id": "footer",
+          "title": {
+            "ar": "آخر الصفحة",
+            "en": "Footer"
+          },
+          "image": "/docs/bustan/footer.webp",
+          "image_mobile": "/docs/bustan/footer-m.webp",
+          "text": {
+            "ar": "النشرة البريدية وبطاقات المساعدة وأعمدة الروابط وحسابات التواصل وشعارات الدفع، مع ألوان مستقلة.",
+            "en": "Newsletter, help cards, link columns, social accounts and payment logos, with their own colours."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم «أعمدة الروابط».",
+              "أضف أعمدة الروابط ثم حساباتك في «حسابات التواصل» بالرابط الكامل.",
+              "فعّل سياسة الخصوصية والشروط في زد، ثم ضع رابطيهما في «آخر سطر».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then «أعمدة الروابط» (Link columns).",
+              "Add link columns, then your accounts under «حسابات التواصل» with full links.",
+              "Turn on the privacy policy and terms in Zid, then add their links under «آخر سطر».",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الأعمدة",
+              "label_en": "Columns",
+              "note": {
+                "ar": "عنوان وروابط لكل عمود.",
+                "en": "A title and links for each column."
+              }
+            },
+            {
+              "label": "البطاقات",
+              "label_en": "Cards",
+              "note": {
+                "ar": "بطاقات المساعدة فوق الروابط.",
+                "en": "The help cards above the links."
+              }
+            },
+            {
+              "label": "إنستقرام (رابط كامل)",
+              "label_en": "Instagram (full link)",
+              "note": {
+                "ar": "ومثله باقي الحسابات.",
+                "en": "The same for the other accounts."
+              }
+            },
+            {
+              "label": "إخفاء شعارات الدفع",
+              "label_en": "Hide the payment marks",
+              "note": {
+                "ar": "إن لم تحتج إليها.",
+                "en": "If you do not need them."
+              }
+            },
+            {
+              "label": "إظهار اختيار الدولة والعملة",
+              "label_en": "Show the country and currency choice",
+              "note": {
+                "ar": "للمتاجر التي تبيع لأكثر من دولة.",
+                "en": "For stores that sell to more than one country."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "أيقونة الحساب تظهر فقط إذا وضعت رابطه.",
+            "en": "An account’s icon shows only when you add its link."
+          }
+        }
+      ]
+    },
+    {
+      "id": "faq-group",
+      "kind": "faq",
+      "title": {
+        "ar": "أسئلة شائعة",
+        "en": "Common questions"
+      },
+      "sections": [
+        {
+          "id": "q-menu-picture",
+          "title": {
+            "ar": "لا تظهر صور في قائمة الأقسام، لماذا؟",
+            "en": "Why do my category menus show no pictures?"
+          },
+          "image": "",
+          "text": {
+            "ar": "تأتي الصور من صور الأقسام في زد. أضف صورة لكل قسم وقسم فرعي من لوحة زد، أو اختر صورة بديلة من «شكل كل تصنيف».",
+            "en": "The pictures are the category pictures in Zid. Add one to each category and sub-category in the dashboard, or choose another under «شكل كل تصنيف»."
+          }
+        },
+        {
+          "id": "q-clock",
+          "title": {
+            "ar": "وضعت سعر تخفيض ولم يظهر العدّاد.",
+            "en": "I set a sale price but there is no countdown."
+          },
+          "image": "",
+          "text": {
+            "ar": "يظهر العدّاد عندما يكون لسعر التخفيض تاريخ انتهاء في زد، ويكون المنتج متوفرًا. وراجع «يظهر عندما يتبقى (أيام) أو أقل».",
+            "en": "It shows when the sale price has an end date in Zid and the product is in stock. Also check «يظهر عندما يتبقى (أيام) أو أقل»."
+          }
+        },
+        {
+          "id": "q-basket",
+          "title": {
+            "ar": "كيف يحصل العميل على خصم «كوّن سلتك»؟",
+            "en": "How does a shopper get the «Build your basket» discount?"
+          },
+          "image": "",
+          "text": {
+            "ar": "عند بلوغ كل درجة يظهر كود الخصم لينسخه العميل ويكتبه عند الدفع. أنشئ الأكواد في زد أولًا بالنسب نفسها.",
+            "en": "When a step is reached, its code shows for the shopper to copy and use at checkout. Create the codes in Zid first, with the same discounts."
+          }
+        },
+        {
+          "id": "q-recipe",
+          "title": {
+            "ar": "زر «أضف المقادير كلها» لا يضيف كل المقادير.",
+            "en": "The «add all the ingredients» button does not add every ingredient."
+          },
+          "image": "",
+          "text": {
+            "ar": "يضيف الزر المقادير المختارة من منتجاتك والمتوفرة فقط. أما «المقادير المكتوبة» فتظهر نصًا ولا تُضاف.",
+            "en": "The button adds only the ingredients chosen from your products that are in stock. Typed ingredients show as text and are not added."
+          }
+        },
+        {
+          "id": "q-popup",
+          "title": {
+            "ar": "نافذة الترحيب تظهر للعميل كل مرة.",
+            "en": "The welcome window shows every time."
+          },
+          "image": "",
+          "text": {
+            "ar": "ارفع رقم «بعد ظهورها مرة لا تظهر للزائر نفسه لمدة (أيام)». الصفر يعني أنها تظهر مع كل زيارة.",
+            "en": "Raise the number of days before it shows again to the same visitor. Zero means it shows on every visit."
+          }
+        },
+        {
+          "id": "q-english",
+          "title": {
+            "ar": "كيف أكتب النصوص بالإنجليزية؟",
+            "en": "How do I write the English texts?"
+          },
+          "image": "",
+          "text": {
+            "ar": "بدّل لغة المحرر إلى الإنجليزية واكتب نصوص كل قسم. لكل لغة نصوصها، والألوان والمسافات تُضبط لكل لغة كذلك.",
+            "en": "Switch the customiser to English and write each section’s texts. Each language keeps its own texts and settings."
+          }
+        }
+      ]
+    }
+  ]
+}

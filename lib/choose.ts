@@ -57,6 +57,12 @@ export const STORE_KINDS: StoreKind[] = [
     picks: [{ theme: 'diwan', look: 0 }],
   },
   {
+    id: 'grocery',
+    title: t('بقالة وخضار وفواكه وأغذية', 'Grocery, fresh produce and food'),
+    needs: t('قائمة أقسام كاملة حتى المستوى الثالث، و«كوّن سلتك» بخصم يزيد مع الأصناف، ووصفة تضيف مقاديرها للسلة، وخيارات الوزن والتقطيع.', 'A full category menu down to the third level, a build-your-basket discount that grows with each item, a recipe that adds its ingredients to the cart, and weight and cut options.'),
+    picks: [{ theme: 'bustan', look: 0 }],
+  },
+  {
     id: 'home-fragrance',
     title: t('معطّرات المنزل والشموع', 'Home fragrance and candles'),
     needs: t('هرم النوتات، وتسوّق الإطلالة بنقاط على صورة الغرفة، وتصميم سَكَن الجاهز لمعطّرات المنزل.', 'A notes pyramid, shop-the-look hotspots on a room picture, and the ready-made SAKAN design for home fragrance.'),
