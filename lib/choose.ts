@@ -63,6 +63,12 @@ export const STORE_KINDS: StoreKind[] = [
     picks: [{ theme: 'bustan', look: 0 }],
   },
   {
+    id: 'cars',
+    title: t('قطع غيار وإكسسوارات السيارات', 'Car parts and accessories'),
+    needs: t('اختيار السيارة بالشركة والطراز والسنة، وعلامة «يناسب سيارتك» على القطع، وباقة صيانة بخصم، وحجز موعد تركيب.', 'Choosing the car by make, model and year, a «Fits your car» mark on parts, a service kit with a discount and fitting appointments.'),
+    picks: [{ theme: 'darb', look: 0 }],
+  },
+  {
     id: 'home-fragrance',
     title: t('معطّرات المنزل والشموع', 'Home fragrance and candles'),
     needs: t('هرم النوتات، وتسوّق الإطلالة بنقاط على صورة الغرفة، وتصميم سَكَن الجاهز لمعطّرات المنزل.', 'A notes pyramid, shop-the-look hotspots on a room picture, and the ready-made SAKAN design for home fragrance.'),

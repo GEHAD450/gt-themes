@@ -1,0 +1,3460 @@
+{
+  "slug": "darb",
+  "platform": "zid",
+  "name": {
+    "ar": "درب",
+    "en": "Darb"
+  },
+  "tagline": {
+    "ar": "ثيم قطع غيار السيارات وإكسسواراتها على زد",
+    "en": "A theme for car parts and accessories stores on Zid"
+  },
+  "summary": {
+    "ar": "درب ثيم لمتاجر زد التي تبيع قطع غيار السيارات والزيوت والإطارات والإكسسوارات. يختار العميل سيارته مرة واحدة، فتظهر القطع التي تناسب شركتها وطرازها وسنتها، وتظهر علامة «يناسب سيارتك» على المنتجات. ومعه باقة صيانة بخصم يكبر مع عدد القطع، وجدول صيانة حسب المسافة، وحجز موعد تركيب، و29 قسمًا للصفحة الرئيسية، وخمسة أشكال جاهزة.",
+    "en": "Darb is a Zid theme for stores that sell car parts, oils, tyres and accessories. Shoppers choose their car once, then see the parts that fit its make, model and year, with a «Fits your car» mark on products. It also has a service kit with a discount that grows with the number of parts, a service plan by distance, fitting appointments, 29 home sections and five ready looks."
+  },
+  "seo": {
+    "title": {
+      "ar": "ثيم درب لمتاجر قطع غيار السيارات على زد",
+      "en": "Darb: car parts theme for Zid stores"
+    },
+    "description": {
+      "ar": "ثيم زد لمتاجر قطع غيار السيارات والزيوت والإطارات، بخمسة أشكال جاهزة و29 قسمًا. طريقة تركيب وتثبيت ثيم على متجر زد مع شرح مصوّر لكل قسم.",
+      "en": "A Zid theme for car parts, oil and tyre stores, with five ready looks and 29 sections. How to install a theme on a Zid store, with an illustrated guide to every section."
+    }
+  },
+  "cover": "/docs/darb/cover.webp",
+  "demos": [
+    {
+      "label": {
+        "ar": "درب: قطع غيار وإكسسوارات سيارات",
+        "en": "DARB: car parts and accessories"
+      },
+      "url": "https://ylefzd.zid.store",
+      "image": "/docs/darb/look-darb.webp"
+    },
+    {
+      "label": {
+        "ar": "صحراء: رملي دافئ",
+        "en": "Sahra: warm sand"
+      },
+      "url": "",
+      "image": "/docs/darb/look-sahra.webp",
+      "note": {
+        "ar": "شكل جاهز من أشكال الثيم، تختاره من التصاميم الجاهزة",
+        "en": "One of the theme’s ready looks, picked from its ready designs"
+      }
+    },
+    {
+      "label": {
+        "ar": "سباق: أحمر حاد",
+        "en": "Sibaq: sharp red"
+      },
+      "url": "",
+      "image": "/docs/darb/look-sibaq.webp",
+      "note": {
+        "ar": "شكل جاهز من أشكال الثيم، تختاره من التصاميم الجاهزة",
+        "en": "One of the theme’s ready looks, picked from its ready designs"
+      }
+    },
+    {
+      "label": {
+        "ar": "تيار: أزرق هادئ",
+        "en": "Tayyar: calm blue"
+      },
+      "url": "",
+      "image": "/docs/darb/look-tayyar.webp",
+      "note": {
+        "ar": "شكل جاهز من أشكال الثيم، تختاره من التصاميم الجاهزة",
+        "en": "One of the theme’s ready looks, picked from its ready designs"
+      }
+    },
+    {
+      "label": {
+        "ar": "سهيل: وضع داكن",
+        "en": "Suhail: dark mode"
+      },
+      "url": "",
+      "image": "/docs/darb/look-suhail.webp",
+      "note": {
+        "ar": "شكل جاهز من أشكال الثيم، تختاره من التصاميم الجاهزة",
+        "en": "One of the theme’s ready looks, picked from its ready designs"
+      }
+    }
+  ],
+  "highlights": [
+    {
+      "ar": "خمسة أشكال جاهزة: درب، صحراء، سباق، تيار، سهيل",
+      "en": "Five ready looks: Darb, Sahra, Sibaq, Tayyar and Suhail"
+    },
+    {
+      "ar": "«اختر سيارتك»: قطع تناسب الشركة والطراز وسنة الصنع",
+      "en": "Choose your car: parts that fit its make, model and year"
+    },
+    {
+      "ar": "علامة «يناسب سيارتك» على البطاقة وفي صفحة المنتج",
+      "en": "A «Fits your car» mark on the card and the product page"
+    },
+    {
+      "ar": "باقة صيانة بخصم يكبر مع عدد القطع",
+      "en": "A service kit with a discount that grows with the count"
+    },
+    {
+      "ar": "جدول صيانة حسب المسافة تتحرك معه القطع المطلوبة",
+      "en": "A service plan by distance with the parts it needs"
+    },
+    {
+      "ar": "حجز موعد تركيب يصل إلى واتساب المتجر",
+      "en": "Fitting appointments that reach the store’s WhatsApp"
+    },
+    {
+      "ar": "مقارنة المنتجات بالمواصفات",
+      "en": "Product comparison by specs"
+    },
+    {
+      "ar": "عدّاد عروض يقرأ مدة التخفيض من زد",
+      "en": "An offer countdown that reads the sale period from Zid"
+    },
+    {
+      "ar": "حساباتك على إنستجرام وتيك توك ويوتيوب في قسم واحد، والقطع الظاهرة فيها تُضاف إلى السلة",
+      "en": "Instagram, TikTok and YouTube in one section, with the parts they show ready to add"
+    },
+    {
+      "ar": "عربي وإنجليزي كاملان، وتحكم منفصل في الكمبيوتر والجوال",
+      "en": "Full Arabic and English, with separate control for computer and phone"
+    }
+  ],
+  "groups": [
+    {
+      "id": "start",
+      "title": {
+        "ar": "البداية",
+        "en": "Getting started"
+      },
+      "sections": [
+        {
+          "id": "install",
+          "title": {
+            "ar": "طريقة تركيب ثيم درب وتثبيته على متجرك في زد",
+            "en": "How to install Darb on your Zid store"
+          },
+          "image": "/docs/darb/install.webp",
+          "image_mobile": "/docs/darb/install-m.webp",
+          "text": {
+            "ar": "بعد إضافة ثيم درب إلى متجرك في زد، فعّله ثم افتح محرر التخصيص. كل ما في هذا الدليل يُضبط من المحرر دون أي كود.",
+            "en": "After adding Darb to your Zid store, activate it and open the customiser. Everything in this guide is set there, with no code."
+          },
+          "steps": {
+            "ar": [
+              "من لوحة التحكم ← المتجر الإلكتروني ← تصميم المتجر.",
+              "اختر ثيم درب من ثيماتك ثم فعّله.",
+              "افتح محرر التخصيص.",
+              "اختر أحد التصميمات الجاهزة، ثم ابدأ بالشعار والبانر الرئيسي وقائمة سيارات المتجر."
+            ],
+            "en": [
+              "In the dashboard, go to Online Store → Store design.",
+              "Pick Darb from your themes and activate it.",
+              "Open the customiser.",
+              "Choose one of the ready designs, then start with the logo, the main banner and the list of cars."
+            ]
+          },
+          "tip": {
+            "ar": "جهّز قبل البدء: الشعار، وصور البانر الرئيسي، وصورة لكل تصنيف في زد، وقائمة السيارات التي تبيع لها.",
+            "en": "Have these ready first: your logo, the banner pictures, a picture for every category in Zid and the list of cars you sell for."
+          }
+        },
+        {
+          "id": "looks",
+          "title": {
+            "ar": "الأشكال الخمسة الجاهزة",
+            "en": "The five ready looks"
+          },
+          "image": "/docs/darb/looks.webp",
+          "text": {
+            "ar": "يأتي درب بخمسة أشكال: درب بالأبيض والبرتقالي لقطع الغيار، وصحراء برملي دافئ لتجهيزات البر، وسباق بأحمر حاد للقطع الرياضية، وتيار بأزرق هادئ للسيارات الكهربائية ومراكز الخدمة، وسهيل بوضع داكن. كل شكل يغيّر الألوان والخطوط والزوايا وترتيب أقسام الصفحة الرئيسية.",
+            "en": "Darb comes with five looks: Darb in white and orange for spare parts, Sahra in warm sand for desert trips, Sibaq in sharp red for sport parts, Tayyar in calm blue for electric cars and service centres, and Suhail in dark mode. Each changes the colours, fonts, corners and the order of the home sections."
+          },
+          "steps": {
+            "ar": [
+              "اختر الشكل من التصميمات الجاهزة للثيم في زد.",
+              "لتغيير الألوان فقط: إعدادات الثيم ← «ستايل الثيم».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Pick the look from the theme's ready designs on Zid.",
+              "To change colours only: theme settings → «ستايل الثيم» (Theme style).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "اختر الستايل",
+              "label_en": "Choose a style",
+              "note": {
+                "ar": "يبدّل ألوان المتجر كله مع بقاء أقسامك كما هي.",
+                "en": "Switches the colours of the whole store and keeps your sections."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "اختر الشكل في البداية، قبل أن ترتب الأقسام بنفسك.",
+            "en": "Choose the look first, before arranging sections yourself."
+          }
+        },
+        {
+          "id": "cars",
+          "title": {
+            "ar": "سيارات المتجر و«يناسب سيارتك»",
+            "en": "Cars of the store and «Fits your car»"
+          },
+          "image": "/docs/darb/cars.webp",
+          "image_mobile": "/docs/darb/cars-m.webp",
+          "text": {
+            "ar": "هنا تكتب الشركات والطرازات والسنوات مرة واحدة، فتقرأها خانة «اختر سيارتك» وزر السيارة في الهيدر وصفحة قطع السيارة. وليعرف الثيم ما يناسب كل منتج، اكتب السيارات في الكلمات المفتاحية للمنتج في زد.",
+            "en": "Write the makes, models and years here once, and the car finder, the car button in the header and the page of the car all read them. To tell the theme what each product fits, write the cars in the keywords of the product in Zid."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «سيارات المتجر».",
+              "أضف كل شركة، وتحتها كل طراز في سطر: كامري | 2012-2026",
+              "في زد، افتح المنتج واكتب في كلماته المفتاحية: تويوتا كامري 2018-2024",
+              "للمنتج الذي يناسب الجميع اكتب: كل السيارات",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «سيارات المتجر» (Cars of the store).",
+              "Add each make, then one model per line: Camry | 2012-2026",
+              "In Zid, open the product and add to its keywords: Toyota Camry 2018-2024",
+              "For a product that fits everything write: all cars",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الشركات والطرازات",
+              "label_en": "Makes and models",
+              "note": {
+                "ar": "كل شركة بطرازاتها وسنواتها وشعارها إن أردت.",
+                "en": "Each make with its models, years and an optional logo."
+              }
+            },
+            {
+              "label": "العلامة على بطاقة المنتج",
+              "label_en": "The mark on the product card",
+              "note": {
+                "ar": "شارة «يناسب سيارتك» بعد اختيار السيارة.",
+                "en": "A «Fits your car» mark once a car is chosen."
+              }
+            },
+            {
+              "label": "الكلمة المفتاحية للمنتج الذي يناسب كل السيارات",
+              "label_en": "Keyword of a product that fits every car",
+              "note": {
+                "ar": "تُكتب في المنتجات العامة مثل المناشف.",
+                "en": "Used for general products such as towels."
+              }
+            },
+            {
+              "label": "بعد اختيار السيارة ينتقل العميل إلى",
+              "label_en": "After choosing a car the shopper goes to",
+              "note": {
+                "ar": "صفحة القطع التي تناسب الشركة والطراز والسنة، أو تصنيف الشركة، أو يبقى مكانه.",
+                "en": "The page of parts that fit the make, model and year, the category of the make, or the same page."
+              }
+            },
+            {
+              "label": "بعد قطع السيارة: عرض القطع التي تناسب كل السيارات",
+              "label_en": "After the parts of the car: show the parts that fit every car",
+              "note": {
+                "ar": "تظهر بعد القطع المخصّصة تحت عنوان مستقل.",
+                "en": "Shown after the parts of the car, under their own heading."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "المنتج الذي لا كلمات سيارات فيه لا تظهر عليه أي علامة، فلا يَعِد المتجر بما لم تكتبه.",
+            "en": "A product with no car keywords shows no mark at all, so the store never promises what you did not write."
+          }
+        },
+        {
+          "id": "colors",
+          "title": {
+            "ar": "ألوان المتجر",
+            "en": "Store colours"
+          },
+          "image": "/docs/darb/colors.webp",
+          "image_mobile": "/docs/darb/colors-m.webp",
+          "text": {
+            "ar": "لون واحد هنا يظهر في المتجر كله، وما تتركه فارغًا يأخذ لون الستايل الذي اخترته.",
+            "en": "One colour here shows across the store; what you leave empty follows the style you chose."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «ألوان المتجر».",
+              "غيّر اللون الذي تريده، واترك الباقي فارغًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «ألوان المتجر» (Store colours).",
+              "Change the colour you want and leave the rest empty.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "اللون الرئيسي",
+              "label_en": "Main colour",
+              "note": {
+                "ar": "للعناصر المحددة والأيقونات وخط الطريق.",
+                "en": "For selected items, icons and the road line."
+              }
+            },
+            {
+              "label": "لون اللمسة",
+              "label_en": "Highlight colour",
+              "note": {
+                "ar": "لون الإبراز، مثل شارة الأكثر طلبًا.",
+                "en": "The highlight colour, such as the best-seller badge."
+              }
+            },
+            {
+              "label": "لون التخفيض",
+              "label_en": "Sale colour",
+              "note": {
+                "ar": "للسعر بعد الخصم وشارة الخصم.",
+                "en": "For sale prices and the discount badge."
+              }
+            },
+            {
+              "label": "خلفية هادئة للصور والبطاقات",
+              "label_en": "Soft background of pictures and cards",
+              "note": {
+                "ar": "اللون خلف صور المنتجات.",
+                "en": "The colour behind product pictures."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "لكل قسم في الصفحة الرئيسية ألوانه الخاصة أيضًا إن أردت قسمًا مختلفًا.",
+            "en": "Every home section has its own colours too, if you want one to stand out."
+          }
+        },
+        {
+          "id": "fonts",
+          "title": {
+            "ar": "الخطوط والمقاسات",
+            "en": "Fonts and sizes"
+          },
+          "image": "/docs/darb/fonts.webp",
+          "image_mobile": "/docs/darb/fonts-m.webp",
+          "text": {
+            "ar": "اختر خطًا للعناوين وآخر للنصوص، ومن «المقاسات» عرض المحتوى واستدارة الزوايا.",
+            "en": "Choose one font for titles and one for text; under «المقاسات» set the content width and the corner radius."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «الخطوط».",
+              "اختر «خط العناوين» و«خط النصوص».",
+              "انتقل إلى «المقاسات» لضبط العرض والزوايا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «الخطوط» (Fonts).",
+              "Choose «خط العناوين» and «خط النصوص».",
+              "Go to «المقاسات» for the width and corners.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "خط العناوين",
+              "label_en": "Title font",
+              "note": {
+                "ar": "خطوط عربية تناسب العناوين الكبيرة.",
+                "en": "Arabic fonts that suit large titles."
+              }
+            },
+            {
+              "label": "خط النصوص",
+              "label_en": "Text font",
+              "note": {
+                "ar": "يمكن أن يختلف عن خط العناوين.",
+                "en": "Can differ from the title font."
+              }
+            },
+            {
+              "label": "أقصى عرض للمحتوى",
+              "label_en": "Widest content",
+              "note": {
+                "ar": "أوسع مساحة يأخذها المحتوى على الشاشات الكبيرة.",
+                "en": "The widest the content gets on large screens."
+              }
+            },
+            {
+              "label": "استدارة الزوايا",
+              "label_en": "Corner radius",
+              "note": {
+                "ar": "من زوايا حادة إلى دائرية.",
+                "en": "From sharp to round corners."
+              }
+            }
+          ]
+        },
+        {
+          "id": "buttons",
+          "title": {
+            "ar": "الأزرار وحركة امتلائها",
+            "en": "Buttons and their fill motion"
+          },
+          "image": "/docs/darb/buttons.webp",
+          "text": {
+            "ar": "عند المرور على الزر يمتلئ بلون ثانٍ بحركة تختارها أنت: دائرة من مكان المؤشر، أو ميل، أو طبقتان بلونين، وغيرها.",
+            "en": "When the mouse passes over a button it fills with a second colour in a motion you choose: a circle from the pointer, a slant, two layers in two colours and more."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «الأزرار».",
+              "اختر «حركة الزر عند المرور» وجرّبها بالمرور على أي زر.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «الأزرار» (Buttons).",
+              "Choose «حركة الزر عند المرور» and try it on any button.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "استدارة الزر",
+              "label_en": "Button corner radius",
+              "note": {
+                "ar": "من زوايا حادة إلى زر بيضاوي.",
+                "en": "From sharp corners to a pill."
+              }
+            },
+            {
+              "label": "حركة الزر عند المرور",
+              "label_en": "Button motion on hover",
+              "note": {
+                "ar": "منها «بدون حركة».",
+                "en": "Including «no motion»."
+              }
+            },
+            {
+              "label": "يبدأ الامتلاء من",
+              "label_en": "The fill starts from",
+              "note": {
+                "ar": "الأسفل أو الأعلى أو أحد الجانبين.",
+                "en": "Bottom, top or either side."
+              }
+            },
+            {
+              "label": "مدة الحركة",
+              "label_en": "Length of the motion",
+              "note": {
+                "ar": "كلما قلّ الرقم كانت أسرع.",
+                "en": "A smaller number is faster."
+              }
+            }
+          ]
+        },
+        {
+          "id": "shared",
+          "title": {
+            "ar": "إعدادات موجودة في كل قسم",
+            "en": "Settings found in every section"
+          },
+          "image": "/docs/darb/shared.webp",
+          "image_mobile": "/docs/darb/shared-m.webp",
+          "text": {
+            "ar": "كل أقسام الصفحة الرئيسية تشترك في الإعدادات نفسها للألوان والمسافات والأحجام والحركة، ومنها ما هو للكمبيوتر وما هو للجوال. ولكل عنوان كلمات تختارها يُرسم تحتها خط الطريق، وتغيّر شكله ولونه وسُمكه.",
+            "en": "All home sections share the same settings for colours, spacing, sizes and motion, with separate values for computer and phone. In each title you choose the words that get the road line under them, with its shape, colour and thickness."
+          },
+          "steps": {
+            "ar": [
+              "اضغط على أي قسم في المحرر.",
+              "انزل إلى الألوان ثم المسافات ثم الأحجام.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Click any section in the customiser.",
+              "Scroll to colours, then spacing, then sizes.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "يظهر على",
+              "label_en": "Show on",
+              "note": {
+                "ar": "كل الأجهزة، أو الكمبيوتر فقط، أو الجوال فقط.",
+                "en": "All devices, computer only or phone only."
+              }
+            },
+            {
+              "label": "بعرض الشاشة كاملًا",
+              "label_en": "Full screen width",
+              "note": {
+                "ar": "يمد القسم من حافة إلى حافة.",
+                "en": "Stretches the section edge to edge."
+              }
+            },
+            {
+              "label": "كلمات من العنوان يُرسم تحتها خط الطريق",
+              "label_en": "Words of the title with the road line under them",
+              "note": {
+                "ar": "اكتب الكلمات كما هي في العنوان.",
+                "en": "Write the words exactly as they are in the title."
+              }
+            },
+            {
+              "label": "حركة الظهور",
+              "label_en": "Entrance motion",
+              "note": {
+                "ar": "كيف يظهر القسم أثناء النزول.",
+                "en": "How the section appears while scrolling."
+              }
+            },
+            {
+              "label": "حركة الصف",
+              "label_en": "How the row moves",
+              "note": {
+                "ar": "أسهم يحرّكها الزائر، أو تقدّم وحده كل بضع ثوانٍ، أو حركة مستمرة.",
+                "en": "Arrows for the visitor, a step every few seconds, or a continuous glide."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "إذا أخفيت قسمًا عن الجوال فلن يظهر لزوار الجوال أبدًا، فتأكد من ذلك قبل الحفظ.",
+            "en": "A section hidden on phones never shows to phone visitors, so check before saving."
+          }
+        }
+      ]
+    },
+    {
+      "id": "header-group",
+      "title": {
+        "ar": "أعلى الصفحة",
+        "en": "Header"
+      },
+      "sections": [
+        {
+          "id": "header",
+          "title": {
+            "ar": "أعلى الصفحة",
+            "en": "Header"
+          },
+          "image": "/docs/darb/header.webp",
+          "image_mobile": "/docs/darb/header-m.webp",
+          "text": {
+            "ar": "شعار وأقسام وبحث وزر «اختر سيارتك» والسلة، في صف واحد أو صفين، وبزاويتين داخليتين تلتحمان بالبانر.",
+            "en": "Logo, categories, search, the «choose your car» button and the cart, in one row or two, with two inner corners that join the banner."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم «الهيدر».",
+              "اختر ترتيب الهيدر ثم اضبط ألوانه ومسافاته.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then «الهيدر» (Header).",
+              "Choose the header layout, then its colours and spacing.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "ترتيب الهيدر",
+              "label_en": "Arrangement",
+              "note": {
+                "ar": "صف واحد، أو صفان مع مربع بحث كبير.",
+                "en": "One row, or two rows with a large search box."
+              }
+            },
+            {
+              "label": "ثابت أعلى الصفحة",
+              "label_en": "Stays at the top",
+              "note": {
+                "ar": "يبقى ظاهرًا أثناء النزول.",
+                "en": "Stays visible while scrolling."
+              }
+            },
+            {
+              "label": "زر «اختر سيارتك»",
+              "label_en": "“Choose your car” button",
+              "note": {
+                "ar": "يعرض سيارة العميل بعد اختيارها، ومنه يغيّرها.",
+                "en": "Shows the shopper’s car once chosen, and lets them change it."
+              }
+            },
+            {
+              "label": "السلة تفتح من الجانب",
+              "label_en": "Cart opens from the side",
+              "note": {
+                "ar": "بدل الانتقال إلى صفحة السلة.",
+                "en": "Instead of going to the cart page."
+              }
+            },
+            {
+              "label": "رابط أيقونة الفروع",
+              "label_en": "Link of the branches icon",
+              "note": {
+                "ar": "اتركه فارغًا لإخفاء الأيقونة.",
+                "en": "Leave it empty to hide the icon."
+              }
+            }
+          ]
+        },
+        {
+          "id": "logo",
+          "title": {
+            "ar": "الشعار",
+            "en": "Logo"
+          },
+          "image": "/docs/darb/logo.webp",
+          "image_mobile": "/docs/darb/logo-m.webp",
+          "text": {
+            "ar": "ارفع شعارًا للكمبيوتر وآخر للجوال، ونسخة إنجليزية إن وُجدت. ودون شعار يظهر اسم المتجر مكتوبًا.",
+            "en": "Upload a logo for computer and one for phones, with English versions if you have them. Without a logo the store name shows in text."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم «الشعار».",
+              "ارفع الشعار بخلفية شفافة.",
+              "اضبط ارتفاعه للكمبيوتر والجوال.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then «الشعار» (Logo).",
+              "Upload the logo with a transparent background.",
+              "Set its height for computer and phone.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "ارتفاع الشعار (كمبيوتر)",
+              "label_en": "Logo height (computer)",
+              "note": {
+                "ar": "حجم الشعار على الشاشات الكبيرة.",
+                "en": "The logo size on large screens."
+              }
+            },
+            {
+              "label": "ارتفاع الشعار (جوال)",
+              "label_en": "Logo height (phone)",
+              "note": {
+                "ar": "حجم منفصل للجوال.",
+                "en": "A separate size for phones."
+              }
+            },
+            {
+              "label": "الشعار بالإنجليزية",
+              "label_en": "English logo",
+              "note": {
+                "ar": "يظهر عندما يتصفح العميل بالإنجليزية.",
+                "en": "Shown when shoppers browse in English."
+              }
+            }
+          ]
+        },
+        {
+          "id": "menu",
+          "title": {
+            "ar": "القائمة الكبيرة للأقسام",
+            "en": "The mega menu"
+          },
+          "image": "/docs/darb/menu.webp",
+          "image_mobile": "/docs/darb/menu-m.webp",
+          "text": {
+            "ar": "تقرأ القائمة أقسامك من زد حتى المستوى الثالث وحدها، وبجانبها منتجات من القسم نفسه. وعلى الجوال تفتح القائمة بصور الأقسام.",
+            "en": "The menu reads your Zid categories down to the third level by itself, beside products of the same category. On phones it opens with the category pictures."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم «القائمة».",
+              "رتّب أقسامك في زد أولًا وأضف صورة لكل قسم.",
+              "لتغيير شكل قسم واحد: أضفه في «شكل كل تصنيف».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then «القائمة» (Menu).",
+              "Arrange your categories in Zid first and add a picture to each.",
+              "To change the look of one category, add it under «شكل كل تصنيف».",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل كل تصنيف",
+              "label_en": "Look of each category",
+              "note": {
+                "ar": "تختار تصنيفًا ثم شكل قائمته وصورته.",
+                "en": "Pick a category, then the look of its menu and its picture."
+              }
+            },
+            {
+              "label": "إظهار منتجات داخل القوائم المفتوحة",
+              "label_en": "Show products inside the open menus",
+              "note": {
+                "ar": "منتجات من القسم نفسه.",
+                "en": "Products of the same category."
+              }
+            },
+            {
+              "label": "تغيير المنتجات بجانب القائمة عند المرور على كل تصنيف فرعي",
+              "label_en": "Change the products beside the menu on passing over each sub-category",
+              "note": {
+                "ar": "أوقفه لتبقى المنتجات ثابتة.",
+                "en": "Switch it off to keep the products still."
+              }
+            },
+            {
+              "label": "قائمة «كل الأقسام» في أول السطر",
+              "label_en": "«All categories» menu first in the row",
+              "note": {
+                "ar": "زر يفتح كل الأقسام في مكان واحد.",
+                "en": "A button that opens every category in one place."
+              }
+            },
+            {
+              "label": "رابط العروض في آخر القائمة",
+              "label_en": "Offers link at the end of the menu",
+              "note": {
+                "ar": "رابط بلون التخفيض في آخر السطر.",
+                "en": "A link in the sale colour at the end of the row."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "صورة لكل قسم فرعي في زد تجعل القوائم أوضح دون أي ضبط إضافي.",
+            "en": "A picture on each sub-category in Zid makes the menus clearer with no extra work."
+          }
+        },
+        {
+          "id": "search",
+          "title": {
+            "ar": "البحث",
+            "en": "Search"
+          },
+          "image": "/docs/darb/search.webp",
+          "image_mobile": "/docs/darb/search-m.webp",
+          "text": {
+            "ar": "يقترح البحث المنتجات أثناء الكتابة، وتحته كلمات مقترحة تختارها أنت.",
+            "en": "The search suggests products while typing, with words you choose under it."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم «البحث».",
+              "اكتب نصًا يناسب منتجاتك داخل خانة البحث.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then «البحث» (Search).",
+              "Write a hint that fits your products inside the box.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "النص داخل البحث",
+              "label_en": "Text inside the search",
+              "note": {
+                "ar": "مثل: ابحث باسم القطعة أو رقمها.",
+                "en": "For example: search by part name or number."
+              }
+            },
+            {
+              "label": "كلمات مقترحة تحت البحث (افصل بينها بفاصلة)",
+              "label_en": "Suggested words under the search (separate them with commas)",
+              "note": {
+                "ar": "مثل: فلتر زيت، فحمات، إطارات.",
+                "en": "For example: oil filter, brake pads, tyres."
+              }
+            },
+            {
+              "label": "اختيار القسم داخل البحث",
+              "label_en": "Category choice inside the search",
+              "note": {
+                "ar": "قائمة الأقسام داخل الخانة.",
+                "en": "A category list inside the box."
+              }
+            }
+          ]
+        },
+        {
+          "id": "announcement",
+          "title": {
+            "ar": "شريط الإعلانات",
+            "en": "Announcement bar"
+          },
+          "image": "/docs/darb/announcement.webp",
+          "image_mobile": "/docs/darb/announcement-m.webp",
+          "text": {
+            "ar": "شريط أعلى المتجر لجمل قصيرة، مع حسابات التواصل في طرف ورابط في الطرف الآخر.",
+            "en": "A bar at the top for short lines, with social accounts at one end and a link at the other."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم «شريط الإعلانات».",
+              "أضف الجمل واحدة واحدة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then «شريط الإعلانات» (Announcement bar).",
+              "Add the lines one by one.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الجمل",
+              "label_en": "Lines",
+              "note": {
+                "ar": "جملة قصيرة في كل بند.",
+                "en": "One short line per item."
+              }
+            },
+            {
+              "label": "شريط يتحرك بدل الجملة الواحدة",
+              "label_en": "Moving lines instead of one line at a time",
+              "note": {
+                "ar": "أو جملة واحدة تتبدّل كل ثوانٍ.",
+                "en": "Or one line that changes every few seconds."
+              }
+            },
+            {
+              "label": "حسابات التواصل في طرفه",
+              "label_en": "Social accounts at one end",
+              "note": {
+                "ar": "تأتي روابطها من إعدادات الفوتر.",
+                "en": "Their links come from the footer settings."
+              }
+            },
+            {
+              "label": "مكان الظهور",
+              "label_en": "Where it shows",
+              "note": {
+                "ar": "كل الصفحات أو الرئيسية فقط.",
+                "en": "All pages or the home page only."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "title": {
+        "ar": "أقسام الصفحة الرئيسية",
+        "en": "Home page sections"
+      },
+      "sections": [
+        {
+          "id": "hero",
+          "title": {
+            "ar": "البانر الرئيسي",
+            "en": "Main banner"
+          },
+          "image": "/docs/darb/hero.webp",
+          "image_mobile": "/docs/darb/hero-m.webp",
+          "text": {
+            "ar": "البانر الرئيسي: شرائح كبيرة بصورة أو فيديو، بأسهم ونقاط للتنقل، وبعرض الشاشة أو داخل إطار بزوايا دائرية.",
+            "en": "The main banner: large slides with a picture or a video, arrows and dots, full width or inside a frame with round corners."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «البانر الرئيسي»، أو اضغط عليه إن كان موجودًا.",
+              "افتح «الشرائح» واختر لكل شريحة صورتها أو فيديوها ونصها وزرها.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «البانر الرئيسي» (Main banner), or click it if it is already there.",
+              "Open «الشرائح» and set each slide’s picture or video, words and button.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "عرض البانر",
+              "label_en": "Width of the banner",
+              "note": {
+                "ar": "بعرض الشاشة، أو تظهر حواف الشريحتين المجاورتين، أو داخل إطار.",
+                "en": "Full width, with the edges of the next slides showing, or in a frame."
+              }
+            },
+            {
+              "label": "شكل أدوات التنقل",
+              "label_en": "Look of the controls",
+              "note": {
+                "ar": "أسهم وخط ونقاط، أو كبسولة صغيرة.",
+                "en": "Arrows with a line and dots, or a small pill."
+              }
+            },
+            {
+              "label": "ملف الفيديو",
+              "label_en": "Video file",
+              "note": {
+                "ar": "قصير وبلا صوت، وتظهر الصورة حتى يبدأ.",
+                "en": "Short and silent; the picture shows until it starts."
+              }
+            },
+            {
+              "label": "الصورة (جوال، اختياري)",
+              "label_en": "Picture (phone, optional)",
+              "note": {
+                "ar": "صورة طولية للجوال.",
+                "en": "An upright picture for phones."
+              }
+            }
+          ]
+        },
+        {
+          "id": "car-finder",
+          "title": {
+            "ar": "اختر سيارتك",
+            "en": "Car finder"
+          },
+          "image": "/docs/darb/car-finder.webp",
+          "image_mobile": "/docs/darb/car-finder-m.webp",
+          "text": {
+            "ar": "خانة «اختر سيارتك»: الشركة ثم الطراز ثم سنة الصنع، وتبويب ثانٍ للبحث بمقاس الإطار. بعد الاختيار تفتح صفحة القطع المناسبة لهذه السيارة.",
+            "en": "The car finder: make, then model, then year, with a second tab for tyre size. After choosing, the page of parts that fit the car opens."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «اختر سيارتك»، أو اضغط عليه إن كان موجودًا.",
+              "اكتب سيارات متجرك أولًا في إعدادات الثيم ← «سيارات المتجر».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «اختر سيارتك» (Car finder), or click it if it is already there.",
+              "First write the cars of your store in theme settings → «سيارات المتجر».",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "يطلع فوق حافة القسم السابق",
+              "label_en": "Climbs over the edge of the section above",
+              "note": {
+                "ar": "يتداخل مع أسفل البانر.",
+                "en": "Overlaps the bottom of the banner."
+              }
+            },
+            {
+              "label": "تبويب ثانٍ: البحث بمقاس الإطار",
+              "label_en": "Second tab: search by tyre size",
+              "note": {
+                "ar": "أوقفه إن كنت لا تبيع الإطارات.",
+                "en": "Switch it off if you do not sell tyres."
+              }
+            },
+            {
+              "label": "نص الزر",
+              "label_en": "Button text",
+              "note": {
+                "ar": "مثل: اعرض القطع.",
+                "en": "For example: show parts."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "صفحة القطع تقرأ السنوات أيضًا: المنتج المكتوب له 2018-2024 لا يظهر لسيارة 2013.",
+            "en": "The page reads the years too: a product written for 2018-2024 does not show for a 2013 car."
+          }
+        },
+        {
+          "id": "car-makes",
+          "title": {
+            "ar": "تسوّق حسب الشركة",
+            "en": "Shop by make"
+          },
+          "image": "/docs/darb/car-makes.webp",
+          "image_mobile": "/docs/darb/car-makes-m.webp",
+          "text": {
+            "ar": "شركات السيارات في مربعات أو شعارات، وكل شركة تفتح القطع التي تناسب سياراتها.",
+            "en": "Car makes as tiles or logos; each opens the parts that fit its cars."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «تسوّق حسب الشركة»، أو اضغط عليه إن كان موجودًا.",
+              "أضف الشركات، أو اترك القائمة فارغة لتأتي من «سيارات المتجر».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «تسوّق حسب الشركة» (Shop by make), or click it if it is already there.",
+              "Add the makes, or leave the list empty to use «سيارات المتجر».",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الشكل",
+              "label_en": "Shape",
+              "note": {
+                "ar": "مربعات بأسماء أو شعارات.",
+                "en": "Tiles with names, or logos."
+              }
+            },
+            {
+              "label": "الشركات أو الماركات",
+              "label_en": "Makes or brands",
+              "note": {
+                "ar": "اترك الرابط فارغًا ليفتح قطع الشركة.",
+                "en": "Leave the link empty to open the parts of the make."
+              }
+            },
+            {
+              "label": "الشعار (اختياري)",
+              "label_en": "Logo (optional)",
+              "note": {
+                "ar": "ارفع شعارًا تملك حق استخدامه.",
+                "en": "Upload a logo you have the right to use."
+              }
+            }
+          ]
+        },
+        {
+          "id": "category-cards",
+          "title": {
+            "ar": "بطاقات الأقسام",
+            "en": "Category cards"
+          },
+          "image": "/docs/darb/category-cards.webp",
+          "image_mobile": "/docs/darb/category-cards-m.webp",
+          "text": {
+            "ar": "أقسام المتجر ببطاقات كبيرة بصورها، في صف يتحرك أو شبكة.",
+            "en": "Your categories as large picture cards, in a moving row or a grid."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «بطاقات الأقسام»، أو اضغط عليه إن كان موجودًا.",
+              "اختر الأقسام، أو اتركها لتأتي من زد.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «بطاقات الأقسام» (Category cards), or click it if it is already there.",
+              "Choose the categories, or leave it to take them from Zid.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "طريقة العرض",
+              "label_en": "Layout",
+              "note": {
+                "ar": "صف يتحرك أو شبكة ثابتة.",
+                "en": "Moving row or fixed grid."
+              }
+            },
+            {
+              "label": "الأقسام",
+              "label_en": "Categories",
+              "note": {
+                "ar": "تصنيف أو رابط لكل بطاقة.",
+                "en": "A category or a link for each card."
+              }
+            },
+            {
+              "label": "حركة الصف",
+              "label_en": "How the row moves",
+              "note": {
+                "ar": "أسهم يحرّكها الزائر، أو تقدّم وحده كل بضع ثوانٍ، أو حركة مستمرة.",
+                "en": "Arrows for the visitor, a step every few seconds, or a continuous glide."
+              }
+            }
+          ]
+        },
+        {
+          "id": "products",
+          "title": {
+            "ar": "منتجات بتبويبات",
+            "en": "Products with tabs"
+          },
+          "image": "/docs/darb/products.webp",
+          "image_mobile": "/docs/darb/products-m.webp",
+          "text": {
+            "ar": "منتجات بتبويبات: الأكثر طلبًا، والأحدث، وأي تصنيف، مع خانة «ما يناسب سيارتي فقط».",
+            "en": "Products with tabs: best sellers, the newest or any category, with a «only what fits my car» box."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «منتجات بتبويبات»، أو اضغط عليه إن كان موجودًا.",
+              "اكتب اسم التبويب الأول واختر ما يعرض، وكرّر للباقي.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «منتجات بتبويبات» (Products with tabs), or click it if it is already there.",
+              "Name the first tab and choose what it shows; repeat for the others.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "التبويب 1: ماذا يعرض؟",
+              "label_en": "Tab 1: what does it show?",
+              "note": {
+                "ar": "الأحدث، أو الأكثر طلبًا، أو تصنيف، أو منتجات مختارة.",
+                "en": "The newest, best sellers, a category or chosen products."
+              }
+            },
+            {
+              "label": "التبويب 1: الاسم",
+              "label_en": "Tab 1: name",
+              "note": {
+                "ar": "مثل: الأكثر طلبًا.",
+                "en": "For example: best sellers."
+              }
+            },
+            {
+              "label": "حركة الصف",
+              "label_en": "How the row moves",
+              "note": {
+                "ar": "أسهم يحرّكها الزائر، أو تقدّم وحده كل بضع ثوانٍ، أو حركة مستمرة.",
+                "en": "Arrows for the visitor, a step every few seconds, or a continuous glide."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "يمكنك إضافة القسم أكثر من مرة.",
+            "en": "You can add the section more than once."
+          }
+        },
+        {
+          "id": "featured-product",
+          "title": {
+            "ar": "منتج مميز بمواصفاته",
+            "en": "Featured product with its specs"
+          },
+          "image": "/docs/darb/featured-product.webp",
+          "image_mobile": "/docs/darb/featured-product-m.webp",
+          "text": {
+            "ar": "منتج واحد بصورة كبيرة ومواصفاته السريعة وشارة دائرة.",
+            "en": "One product with a large picture, quick specs and a turning badge."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «منتج مميز بمواصفاته»، أو اضغط عليه إن كان موجودًا.",
+              "اختر المنتج، ثم اكتب نقاطه ومواصفاته.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «منتج مميز بمواصفاته» (Featured product with its specs), or click it if it is already there.",
+              "Choose the product, then write its points and specs.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "المنتج",
+              "label_en": "Product",
+              "note": {
+                "ar": "اسمه وسعره وصورته من زد.",
+                "en": "Its name, price and picture come from Zid."
+              }
+            },
+            {
+              "label": "المواصفات السريعة",
+              "label_en": "Quick specs",
+              "note": {
+                "ar": "أيقونة وقيمة واسم لكل مواصفة.",
+                "en": "An icon, a value and a name for each."
+              }
+            },
+            {
+              "label": "النص الدائر حول الشارة",
+              "label_en": "Text turning around the badge",
+              "note": {
+                "ar": "جملة قصيرة تدور حول الشارة.",
+                "en": "A short line that turns around the badge."
+              }
+            }
+          ]
+        },
+        {
+          "id": "kit-builder",
+          "title": {
+            "ar": "كوّن باقة الصيانة",
+            "en": "Build your maintenance kit"
+          },
+          "image": "/docs/darb/kit-builder.webp",
+          "image_mobile": "/docs/darb/kit-builder-m.webp",
+          "text": {
+            "ar": "«كوّن باقتك»: يختار العميل قطع الصيانة، ومع كل درجة يصلها يظهر خصم أكبر.",
+            "en": "«Build your kit»: shoppers pick service parts, and each step they reach shows a bigger discount."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «كوّن باقة الصيانة»، أو اضغط عليه إن كان موجودًا.",
+              "أنشئ أكواد الخصم في زد أولًا.",
+              "أضف درجات الخصم: العدد، والخصم، والكود.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «كوّن باقة الصيانة» (Build your maintenance kit), or click it if it is already there.",
+              "Create the discount codes in Zid first.",
+              "Add the discount steps: the count, the discount and the code.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "ماذا يعرض؟",
+              "label_en": "What does it show?",
+              "note": {
+                "ar": "منتجات تختارها، أو الأحدث، أو الأكثر طلبًا، أو تصنيف كامل.",
+                "en": "Products you pick, the newest, best sellers or a whole category."
+              }
+            },
+            {
+              "label": "درجات الخصم",
+              "label_en": "Discount steps",
+              "note": {
+                "ar": "خصم أكبر كلما زاد عدد القطع.",
+                "en": "A bigger discount as the count grows."
+              }
+            },
+            {
+              "label": "كود الخصم",
+              "label_en": "Discount code",
+              "note": {
+                "ar": "كما كتبته في زد تمامًا.",
+                "en": "Exactly as written in Zid."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "اكتب الكود كما أنشأته في زد، فالخصم يُطبَّق في السلة.",
+            "en": "Write the code exactly as created in Zid; the discount applies in the cart."
+          }
+        },
+        {
+          "id": "service-road",
+          "title": {
+            "ar": "جدول الصيانة على الطريق",
+            "en": "Service schedule on the road"
+          },
+          "image": "/docs/darb/service-road.webp",
+          "image_mobile": "/docs/darb/service-road-m.webp",
+          "text": {
+            "ar": "جدول الصيانة على طريق: يحرّك العميل عدّاد المسافة فتظهر له المحطة وما يُعمل عندها وقطعها.",
+            "en": "The service plan on a road: shoppers move the odometer and see the stop, the work due and its parts."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «جدول الصيانة على الطريق»، أو اضغط عليه إن كان موجودًا.",
+              "أضف المحطات: المسافة، وما يُعمل، والقطع المطلوبة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «جدول الصيانة على الطريق» (Service schedule on the road), or click it if it is already there.",
+              "Add the stops: the distance, the work and the parts.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "المحطات",
+              "label_en": "Stops",
+              "note": {
+                "ar": "مثل: 10 آلاف، 40 ألفًا، 90 ألفًا.",
+                "en": "For example: 10, 40 and 90 thousand."
+              }
+            },
+            {
+              "label": "القطع المطلوبة",
+              "label_en": "Parts needed",
+              "note": {
+                "ar": "منتجات من متجرك تظهر عند المحطة.",
+                "en": "Products of your store shown at the stop."
+              }
+            },
+            {
+              "label": "قراءة العدّاد في البداية (بالآلاف)",
+              "label_en": "Mileage at the start (in thousands)",
+              "note": {
+                "ar": "أول رقم يراه الزائر.",
+                "en": "The first reading the visitor sees."
+              }
+            }
+          ]
+        },
+        {
+          "id": "install-booking",
+          "title": {
+            "ar": "احجز موعد تركيب",
+            "en": "Book an installation"
+          },
+          "image": "/docs/darb/install-booking.webp",
+          "image_mobile": "/docs/darb/install-booking-m.webp",
+          "text": {
+            "ar": "حجز موعد تركيب: الخدمة والفرع واليوم والسيارة، ويصل الطلب إلى واتساب متجرك.",
+            "en": "Book a fitting: service, branch, day and car; the request reaches your WhatsApp."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «احجز موعد تركيب»، أو اضغط عليه إن كان موجودًا.",
+              "اكتب رقم واتساب، ثم أضف الخدمات والفروع.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «احجز موعد تركيب» (Book an installation), or click it if it is already there.",
+              "Write the WhatsApp number, then add the services and branches.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "رقم واتساب (بصيغة 9665xxxxxxxx)",
+              "label_en": "WhatsApp number (like 9665xxxxxxxx)",
+              "note": {
+                "ar": "يُفتح برسالة فيها تفاصيل الموعد.",
+                "en": "Opens with a message holding the appointment."
+              }
+            },
+            {
+              "label": "الخدمات",
+              "label_en": "Services",
+              "note": {
+                "ar": "مثل: تركيب إطارات، تغيير زيت.",
+                "en": "For example: tyre fitting, oil change."
+              }
+            },
+            {
+              "label": "الفروع",
+              "label_en": "Branches",
+              "note": {
+                "ar": "يختار منها العميل الأقرب إليه.",
+                "en": "Shoppers pick the nearest one."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "الموعد طلب يصل إليك وليس حجزًا مؤكدًا، فأكّده للعميل من واتساب.",
+            "en": "It is a request, not a confirmed booking, so confirm it on WhatsApp."
+          }
+        },
+        {
+          "id": "compare",
+          "title": {
+            "ar": "قارن بين منتجين",
+            "en": "Compare two products"
+          },
+          "image": "/docs/darb/compare.webp",
+          "image_mobile": "/docs/darb/compare-m.webp",
+          "text": {
+            "ar": "منتجان جنبًا إلى جنب بالسعر والماركة والتوفر والمواصفات.",
+            "en": "Two products side by side: price, brand, stock and specs."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «قارن بين منتجين»، أو اضغط عليه إن كان موجودًا.",
+              "اختر التصنيف أو المنتجات التي يقارن بينها العميل.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «قارن بين منتجين» (Compare two products), or click it if it is already there.",
+              "Choose the category or products to compare.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "ماذا يعرض؟",
+              "label_en": "What does it show?",
+              "note": {
+                "ar": "منتجات تختارها، أو الأحدث، أو الأكثر طلبًا، أو تصنيف كامل.",
+                "en": "Products you pick, the newest, best sellers or a whole category."
+              }
+            },
+            {
+              "label": "الكلمة بين المنتجين",
+              "label_en": "Word between the two",
+              "note": {
+                "ar": "مثل: أو.",
+                "en": "For example: or."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "المواصفات تأتي من الوصف المختصر للمنتج في زد، مثل: القطر: 330 مم | الضمان: سنتان",
+            "en": "The specs come from the product’s short description in Zid, like: Diameter: 330 mm | Warranty: 2 years"
+          }
+        },
+        {
+          "id": "shop-the-look",
+          "title": {
+            "ar": "تسوّق من الصورة",
+            "en": "Shop from the picture"
+          },
+          "image": "/docs/darb/shop-the-look.webp",
+          "image_mobile": "/docs/darb/shop-the-look-m.webp",
+          "text": {
+            "ar": "صورة عليها نقاط، وكل نقطة تفتح القطعة الظاهرة، وزر يضيف القطع كلها إلى السلة.",
+            "en": "A picture with dots; each opens the part it shows, and one button adds them all to the cart."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «تسوّق من الصورة»، أو اضغط عليه إن كان موجودًا.",
+              "ارفع الصورة، ثم أضف نقطة لكل قطعة وحدد مكانها.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «تسوّق من الصورة» (Shop from the picture), or click it if it is already there.",
+              "Upload the picture, then add a dot for each part and place it.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "النقاط على الصورة",
+              "label_en": "Points on the picture",
+              "note": {
+                "ar": "منتج ومكان لكل نقطة.",
+                "en": "A product and a place for each dot."
+              }
+            },
+            {
+              "label": "المكان من اليسار",
+              "label_en": "Place from the left",
+              "note": {
+                "ar": "نسبة من عرض الصورة.",
+                "en": "A share of the picture’s width."
+              }
+            },
+            {
+              "label": "نص زر إضافة كل القطع",
+              "label_en": "Text of the add-everything button",
+              "note": {
+                "ar": "مثل: أضف الكل إلى السلة.",
+                "en": "For example: add all to the cart."
+              }
+            }
+          ]
+        },
+        {
+          "id": "before-after",
+          "title": {
+            "ar": "قبل وبعد",
+            "en": "Before and after"
+          },
+          "image": "/docs/darb/before-after.webp",
+          "image_mobile": "/docs/darb/before-after-m.webp",
+          "text": {
+            "ar": "صورتان قبل وبعد، يسحب العميل الخط بينهما.",
+            "en": "Before and after pictures with a line the shopper drags."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «قبل وبعد»، أو اضغط عليه إن كان موجودًا.",
+              "ارفع صورة قبل وصورة بعد من الزاوية نفسها.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «قبل وبعد» (Before and after), or click it if it is already there.",
+              "Upload both pictures from the same angle.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الصور",
+              "label_en": "Pictures",
+              "note": {
+                "ar": "يمكنك إضافة أكثر من مثال.",
+                "en": "You can add more than one example."
+              }
+            },
+            {
+              "label": "بهتان خفيف على صورة «قبل»",
+              "label_en": "Soften the before picture",
+              "note": {
+                "ar": "يوضح الفرق.",
+                "en": "Makes the difference clearer."
+              }
+            },
+            {
+              "label": "مكان الخط في البداية",
+              "label_en": "Where the line starts",
+              "note": {
+                "ar": "من 0 إلى 100.",
+                "en": "From 0 to 100."
+              }
+            }
+          ]
+        },
+        {
+          "id": "countdown-banner",
+          "title": {
+            "ar": "بانر عرض بعدّاد",
+            "en": "Offer banner with countdown"
+          },
+          "image": "/docs/darb/countdown-banner.webp",
+          "image_mobile": "/docs/darb/countdown-banner-m.webp",
+          "text": {
+            "ar": "بانر عرض بعدّاد تنازلي، يختفي وحده بعد انتهائه.",
+            "en": "An offer banner with a countdown that hides itself when it ends."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «بانر عرض بعدّاد»، أو اضغط عليه إن كان موجودًا.",
+              "اكتب تاريخ الانتهاء وساعته.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «بانر عرض بعدّاد» (Offer banner with countdown), or click it if it is already there.",
+              "Write the end date and time.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "ينتهي في (مثال: 2027-03-31)",
+              "label_en": "Ends on (e.g. 2027-03-31)",
+              "note": {
+                "ar": "بهذه الصيغة: السنة ثم الشهر ثم اليوم.",
+                "en": "In this form: year, month, day."
+              }
+            },
+            {
+              "label": "الصورة (كمبيوتر)",
+              "label_en": "Picture (computer)",
+              "note": {
+                "ar": "صورة عريضة.",
+                "en": "A wide picture."
+              }
+            }
+          ]
+        },
+        {
+          "id": "wide-video",
+          "title": {
+            "ar": "صورة أو فيديو بعرض الشاشة",
+            "en": "Full width photo or video"
+          },
+          "image": "/docs/darb/wide-video.webp",
+          "image_mobile": "/docs/darb/wide-video-m.webp",
+          "text": {
+            "ar": "صورة أو فيديو بعرض الشاشة، مع زر تشغيل يفتح فيديو يوتيوب بالصوت.",
+            "en": "A picture or a video across the screen, with a play button that opens a YouTube video with sound."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «صورة أو فيديو بعرض الشاشة»، أو اضغط عليه إن كان موجودًا.",
+              "اختر صورة أو فيديو، واكتب النص إن أردت.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «صورة أو فيديو بعرض الشاشة» (Full width photo or video), or click it if it is already there.",
+              "Choose a picture or a video and add words if you like.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "ملف الفيديو",
+              "label_en": "Video file",
+              "note": {
+                "ar": "يعمل بلا صوت في الخلفية.",
+                "en": "Plays silently in the background."
+              }
+            },
+            {
+              "label": "أو رابط يوتيوب يفتح بالصوت",
+              "label_en": "Or a YouTube link that opens with sound",
+              "note": {
+                "ar": "يظهر معه زر التشغيل.",
+                "en": "Adds the play button."
+              }
+            }
+          ]
+        },
+        {
+          "id": "social-feed",
+          "title": {
+            "ar": "حساباتنا: إنستجرام وتيك توك ويوتيوب",
+            "en": "Our accounts: Instagram, TikTok, YouTube"
+          },
+          "image": "/docs/darb/social-feed.webp",
+          "image_mobile": "/docs/darb/social-feed-m.webp",
+          "text": {
+            "ar": "منشورات إنستجرام وفيديوهات تيك توك ويوتيوب في مكان واحد، والقطع الظاهرة فيها تُضاف إلى السلة.",
+            "en": "Instagram posts, TikTok and YouTube videos in one place, with the parts they show ready to add."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «حساباتنا: إنستجرام وتيك توك ويوتيوب»، أو اضغط عليه إن كان موجودًا.",
+              "أضف كل منشور: غلافه ورابطه ومصدره.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «حساباتنا: إنستجرام وتيك توك ويوتيوب» (Our accounts: Instagram, TikTok, YouTube), or click it if it is already there.",
+              "Add each post: its cover, link and source.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "اسم الحساب (بدون @)",
+              "label_en": "Account name (without @)",
+              "note": {
+                "ar": "يظهر فوق المنشورات.",
+                "en": "Shown above the posts."
+              }
+            },
+            {
+              "label": "الصور والفيديوهات",
+              "label_en": "Photos and videos",
+              "note": {
+                "ar": "الفيديو يُفتح داخل المتجر.",
+                "en": "Videos open inside the store."
+              }
+            },
+            {
+              "label": "من أين؟",
+              "label_en": "From where?",
+              "note": {
+                "ar": "إنستجرام أو تيك توك أو يوتيوب.",
+                "en": "Instagram, TikTok or YouTube."
+              }
+            }
+          ]
+        },
+        {
+          "id": "story",
+          "title": {
+            "ar": "قصة المتجر وأرقامه",
+            "en": "Store story and numbers"
+          },
+          "image": "/docs/darb/story.webp",
+          "image_mobile": "/docs/darb/story-m.webp",
+          "text": {
+            "ar": "قصة المتجر مع صورة أو فيديو وأرقام تعدّ لأعلى.",
+            "en": "Your story with a picture or video and numbers that count up."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «قصة المتجر وأرقامه»، أو اضغط عليه إن كان موجودًا.",
+              "اكتب القصة، ثم أضف الأرقام.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «قصة المتجر وأرقامه» (Store story and numbers), or click it if it is already there.",
+              "Write the story, then add the numbers.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل القسم",
+              "label_en": "Shape",
+              "note": {
+                "ar": "صورة بعرض الشاشة أو بجانب النص.",
+                "en": "A full-width picture or beside the text."
+              }
+            },
+            {
+              "label": "الأرقام",
+              "label_en": "Numbers",
+              "note": {
+                "ar": "اكتب أرقامًا حقيقية عن متجرك.",
+                "en": "Write real numbers about your store."
+              }
+            }
+          ]
+        },
+        {
+          "id": "services",
+          "title": {
+            "ar": "خدمات المتجر",
+            "en": "Store services"
+          },
+          "image": "/docs/darb/services.webp",
+          "image_mobile": "/docs/darb/services-m.webp",
+          "text": {
+            "ar": "خدمات المتجر بأيقونات: توصيل، ضمان، تركيب.",
+            "en": "Store services with icons: delivery, warranty, fitting."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «خدمات المتجر»، أو اضغط عليه إن كان موجودًا.",
+              "أضف الخدمات واختر أيقونة لكل واحدة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «خدمات المتجر» (Store services), or click it if it is already there.",
+              "Add the services and pick an icon for each.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الخدمات",
+              "label_en": "Services",
+              "note": {
+                "ar": "عنوان ونص قصير.",
+                "en": "A title and a short text."
+              }
+            },
+            {
+              "label": "أيقونتك أنت",
+              "label_en": "Your own icon",
+              "note": {
+                "ar": "ارفع أيقونة خاصة إن أردت.",
+                "en": "Upload your own icon if you like."
+              }
+            }
+          ]
+        },
+        {
+          "id": "banners",
+          "title": {
+            "ar": "بانرات جنب بعض",
+            "en": "Banners side by side"
+          },
+          "image": "/docs/darb/banners.webp",
+          "image_mobile": "/docs/darb/banners-m.webp",
+          "text": {
+            "ar": "بانران أو أكثر جنبًا إلى جنب، بصورة أو فيديو وزر لكل واحد.",
+            "en": "Two or more banners side by side, each with a picture or video and a button."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «بانرات جنب بعض»، أو اضغط عليه إن كان موجودًا.",
+              "أضف البانرات واختر رابط كل واحد.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «بانرات جنب بعض» (Banners side by side), or click it if it is already there.",
+              "Add the banners and choose each link.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "البانرات",
+              "label_en": "Banners",
+              "note": {
+                "ar": "صورة ونص وزر.",
+                "en": "Picture, words and button."
+              }
+            },
+            {
+              "label": "بعرض خانتين",
+              "label_en": "Two columns wide",
+              "note": {
+                "ar": "يكبّر بانرًا واحدًا.",
+                "en": "Makes one banner wider."
+              }
+            },
+            {
+              "label": "تعتيم الصورة",
+              "label_en": "Shade",
+              "note": {
+                "ar": "يوضّح النص فوقها.",
+                "en": "Makes the words clearer."
+              }
+            }
+          ]
+        },
+        {
+          "id": "crossed-bands",
+          "title": {
+            "ar": "شريطان متقاطعان",
+            "en": "Two crossed bands"
+          },
+          "image": "/docs/darb/crossed-bands.webp",
+          "image_mobile": "/docs/darb/crossed-bands-m.webp",
+          "text": {
+            "ar": "شريطان متقاطعان تتحرك كلماتهما في اتجاهين.",
+            "en": "Two crossed bands whose words move in opposite ways."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «شريطان متقاطعان»، أو اضغط عليه إن كان موجودًا.",
+              "اكتب كلمات كل شريط.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «شريطان متقاطعان» (Two crossed bands), or click it if it is already there.",
+              "Write the words of each band.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "كلمات الشريط الأول",
+              "label_en": "Words of the first band",
+              "note": {
+                "ar": "كلمات قصيرة أو شعارات.",
+                "en": "Short words or logos."
+              }
+            },
+            {
+              "label": "ميل الشريطين",
+              "label_en": "Tilt of the bands",
+              "note": {
+                "ar": "الصفر يجعلهما مستقيمين.",
+                "en": "Zero makes them straight."
+              }
+            }
+          ]
+        },
+        {
+          "id": "outline-words",
+          "title": {
+            "ar": "كلمات ضخمة متحركة",
+            "en": "Huge moving words"
+          },
+          "image": "/docs/darb/outline-words.webp",
+          "image_mobile": "/docs/darb/outline-words-m.webp",
+          "text": {
+            "ar": "كلمات ضخمة تعبر الشاشة، مفرّغة أو ممتلئة.",
+            "en": "Huge words crossing the screen, outlined or filled."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «كلمات ضخمة متحركة»، أو اضغط عليه إن كان موجودًا.",
+              "أضف الكلمات.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «كلمات ضخمة متحركة» (Huge moving words), or click it if it is already there.",
+              "Add the words.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الكلمات",
+              "label_en": "Words",
+              "note": {
+                "ar": "مثل: قطع أصلية.",
+                "en": "For example: genuine parts."
+              }
+            },
+            {
+              "label": "تتحرك أسرع مع نزول الصفحة",
+              "label_en": "Moves faster with the page scroll",
+              "note": {
+                "ar": "تتبع حركة الزائر.",
+                "en": "Follows the visitor’s scroll."
+              }
+            }
+          ]
+        },
+        {
+          "id": "photo-review",
+          "title": {
+            "ar": "رأي عميل على صورة",
+            "en": "Customer words over a photo"
+          },
+          "image": "/docs/darb/photo-review.webp",
+          "image_mobile": "/docs/darb/photo-review-m.webp",
+          "text": {
+            "ar": "رأي عميل كبير فوق صورة.",
+            "en": "A large customer review over a picture."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «رأي عميل على صورة»، أو اضغط عليه إن كان موجودًا.",
+              "أضف الآراء كما كتبها عملاؤك.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «رأي عميل على صورة» (Customer words over a photo), or click it if it is already there.",
+              "Add reviews as your customers wrote them.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الآراء",
+              "label_en": "Quotes",
+              "note": {
+                "ar": "الرأي واسم صاحبه وصورة الخلفية.",
+                "en": "The review, its writer and a background picture."
+              }
+            },
+            {
+              "label": "تتبدّل وحدها",
+              "label_en": "Changes by itself",
+              "note": {
+                "ar": "تنتقل الآراء تلقائيًا.",
+                "en": "Reviews change by themselves."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "انشر آراء حقيقية فقط وبإذن أصحابها.",
+            "en": "Publish only real reviews, with their writers’ permission."
+          }
+        },
+        {
+          "id": "reviews",
+          "title": {
+            "ar": "آراء العملاء",
+            "en": "Customer reviews"
+          },
+          "image": "/docs/darb/reviews.webp",
+          "image_mobile": "/docs/darb/reviews-m.webp",
+          "text": {
+            "ar": "آراء عملائك في بطاقات، مع سيارة العميل والمنتج إن أردت.",
+            "en": "Customer reviews in cards, with the car and the product if you like."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «آراء العملاء»، أو اضغط عليه إن كان موجودًا.",
+              "أضف الآراء الحقيقية.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «آراء العملاء» (Customer reviews), or click it if it is already there.",
+              "Add your real reviews.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "سيارته (اختياري)",
+              "label_en": "Their car (optional)",
+              "note": {
+                "ar": "مثل: كامري 2021.",
+                "en": "For example: Camry 2021."
+              }
+            },
+            {
+              "label": "المنتج",
+              "label_en": "Product",
+              "note": {
+                "ar": "يظهر تحت الرأي برابطه.",
+                "en": "Shown under the review with its link."
+              }
+            },
+            {
+              "label": "حركة الصف",
+              "label_en": "How the row moves",
+              "note": {
+                "ar": "أسهم يحرّكها الزائر، أو تقدّم وحده كل بضع ثوانٍ، أو حركة مستمرة.",
+                "en": "Arrows for the visitor, a step every few seconds, or a continuous glide."
+              }
+            }
+          ]
+        },
+        {
+          "id": "branches-map",
+          "title": {
+            "ar": "الفروع والخريطة",
+            "en": "Branches and map"
+          },
+          "image": "/docs/darb/branches-map.webp",
+          "image_mobile": "/docs/darb/branches-map-m.webp",
+          "text": {
+            "ar": "فروعك على الخريطة بمواعيدها، مع «مفتوح الآن» وزر الاتجاهات والاتصال.",
+            "en": "Your branches on the map with their hours, «open now», directions and call buttons."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «الفروع والخريطة»، أو اضغط عليه إن كان موجودًا.",
+              "أضف كل فرع: الاسم والمكان والمواعيد والهاتف.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «الفروع والخريطة» (Branches and map), or click it if it is already there.",
+              "Add each branch: name, place, hours and phone.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الفروع",
+              "label_en": "Branches",
+              "note": {
+                "ar": "فرع في كل بند.",
+                "en": "One branch per item."
+              }
+            },
+            {
+              "label": "المكان على الخريطة",
+              "label_en": "Place on the map",
+              "note": {
+                "ar": "العنوان كما يظهر في خرائط جوجل.",
+                "en": "The address as Google Maps shows it."
+              }
+            },
+            {
+              "label": "يفتح (09:00)",
+              "label_en": "Opens (09:00)",
+              "note": {
+                "ar": "بصيغة 24 ساعة.",
+                "en": "In 24-hour form."
+              }
+            },
+            {
+              "label": "خريطة رمادية",
+              "label_en": "Grey map",
+              "note": {
+                "ar": "تناسب ألوان الثيم.",
+                "en": "Suits the theme’s colours."
+              }
+            }
+          ]
+        },
+        {
+          "id": "articles",
+          "title": {
+            "ar": "من المدونة",
+            "en": "From the blog"
+          },
+          "image": "/docs/darb/articles.webp",
+          "image_mobile": "/docs/darb/articles-m.webp",
+          "text": {
+            "ar": "أحدث مقالات مدونتك بثلاثة أشكال: مجلة أو بطاقات أو شريط.",
+            "en": "Your latest blog articles as a magazine, cards or a strip."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «من المدونة»، أو اضغط عليه إن كان موجودًا.",
+              "اكتب مقالاتك في مدونة زد، فتظهر هنا وحدها.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «من المدونة» (From the blog), or click it if it is already there.",
+              "Write your articles in the Zid blog and they show here by themselves.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل القسم",
+              "label_en": "Layout",
+              "note": {
+                "ar": "مجلة أو بطاقات أو شريط.",
+                "en": "Magazine, cards or strip."
+              }
+            },
+            {
+              "label": "عدد المقالات",
+              "label_en": "Number of articles",
+              "note": {
+                "ar": "عدد ما يظهر.",
+                "en": "How many show."
+              }
+            },
+            {
+              "label": "تصنيف واحد من المدونة",
+              "label_en": "One blog category",
+              "note": {
+                "ar": "لعرض مقالات موضوع واحد.",
+                "en": "To show one topic only."
+              }
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "title": {
+            "ar": "الأسئلة الشائعة",
+            "en": "Questions"
+          },
+          "image": "/docs/darb/faq.webp",
+          "image_mobile": "/docs/darb/faq-m.webp",
+          "text": {
+            "ar": "أسئلة تُفتح وتُغلق بضغطة.",
+            "en": "Questions that open and close with a click."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «الأسئلة الشائعة»، أو اضغط عليه إن كان موجودًا.",
+              "أضف السؤال وإجابته.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «الأسئلة الشائعة» (Questions), or click it if it is already there.",
+              "Add each question and its answer.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الأسئلة",
+              "label_en": "Questions",
+              "note": {
+                "ar": "ابدأ بأكثر ما يسأل عنه عملاؤك.",
+                "en": "Start with what shoppers ask most."
+              }
+            },
+            {
+              "label": "أول سؤال مفتوح",
+              "label_en": "First question open",
+              "note": {
+                "ar": "يوضح للزائر أن الأسئلة تُفتح.",
+                "en": "Shows visitors that questions open."
+              }
+            }
+          ]
+        },
+        {
+          "id": "coupon",
+          "title": {
+            "ar": "كود خصم على لوحة سيارة",
+            "en": "Discount code on a number plate"
+          },
+          "image": "/docs/darb/coupon.webp",
+          "image_mobile": "/docs/darb/coupon-m.webp",
+          "text": {
+            "ar": "كود خصم على لوحة سيارة، ينسخه العميل بضغطة.",
+            "en": "A discount code on a car plate, copied in one click."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «كود خصم على لوحة سيارة»، أو اضغط عليه إن كان موجودًا.",
+              "أنشئ كود الخصم في زد أولًا، ثم اكتبه هنا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «كود خصم على لوحة سيارة» (Discount code on a number plate), or click it if it is already there.",
+              "Create the code in Zid first, then write it here.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "كود الخصم",
+              "label_en": "Discount code",
+              "note": {
+                "ar": "كما كتبته في زد تمامًا.",
+                "en": "Exactly as written in Zid."
+              }
+            },
+            {
+              "label": "نص زر النسخ",
+              "label_en": "Copy button text",
+              "note": {
+                "ar": "مثل: انسخ الكود.",
+                "en": "For example: copy the code."
+              }
+            }
+          ]
+        },
+        {
+          "id": "offers-button",
+          "title": {
+            "ar": "زر «عروض لك» العائم",
+            "en": "Floating offers button"
+          },
+          "image": "/docs/darb/offers-button.webp",
+          "image_mobile": "/docs/darb/offers-button-m.webp",
+          "text": {
+            "ar": "زر عائم يفتح نافذة بالمنتجات المخفّضة.",
+            "en": "A floating button that opens a window of reduced products."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «زر «عروض لك» العائم»، أو اضغط عليه إن كان موجودًا.",
+              "اختر منتجات العرض، أو اتركها لتظهر المنتجات المخفّضة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «زر «عروض لك» العائم» (Floating offers button), or click it if it is already there.",
+              "Choose the products, or leave it to show reduced ones.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "نص الزر",
+              "label_en": "Button text",
+              "note": {
+                "ar": "مثل: عروض لك.",
+                "en": "For example: offers for you."
+              }
+            },
+            {
+              "label": "المكان",
+              "label_en": "Side",
+              "note": {
+                "ar": "يمين الشاشة أو يسارها.",
+                "en": "Right or left of the screen."
+              }
+            }
+          ]
+        },
+        {
+          "id": "recently-viewed",
+          "title": {
+            "ar": "شاهدتها مؤخرًا",
+            "en": "Recently viewed"
+          },
+          "image": "/docs/darb/recently-viewed.webp",
+          "image_mobile": "/docs/darb/recently-viewed-m.webp",
+          "text": {
+            "ar": "المنتجات التي شاهدها العميل مؤخرًا. لا يظهر القسم حتى يشاهد منتجًا.",
+            "en": "Products the shopper has just viewed. Hidden until one is viewed."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «شاهدتها مؤخرًا»، أو اضغط عليه إن كان موجودًا.",
+              "ضعه قرب آخر الصفحة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «شاهدتها مؤخرًا» (Recently viewed), or click it if it is already there.",
+              "Place it near the end of the page.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "أقصى عدد",
+              "label_en": "Maximum",
+              "note": {
+                "ar": "عدد المنتجات في الصف.",
+                "en": "How many products in the row."
+              }
+            },
+            {
+              "label": "حركة الصف",
+              "label_en": "How the row moves",
+              "note": {
+                "ar": "أسهم يحرّكها الزائر، أو تقدّم وحده كل بضع ثوانٍ، أو حركة مستمرة.",
+                "en": "Arrows for the visitor, a step every few seconds, or a continuous glide."
+              }
+            }
+          ]
+        },
+        {
+          "id": "text-block",
+          "title": {
+            "ar": "نص حر",
+            "en": "Text block"
+          },
+          "image": "/docs/darb/text-block.webp",
+          "image_mobile": "/docs/darb/text-block-m.webp",
+          "text": {
+            "ar": "نص حر بعنوان وزر، لأي كلام تريد إضافته.",
+            "en": "Free text with a title and a button for anything you want to say."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «نص حر»، أو اضغط عليه إن كان موجودًا.",
+              "اكتب العنوان والنص.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «نص حر» (Text block), or click it if it is already there.",
+              "Write the title and the text.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "النص",
+              "label_en": "Text",
+              "note": {
+                "ar": "يدعم الروابط والقوائم.",
+                "en": "Takes links and lists."
+              }
+            },
+            {
+              "label": "نص الزر",
+              "label_en": "Button text",
+              "note": {
+                "ar": "اتركه فارغًا لإخفاء الزر.",
+                "en": "Leave it empty to hide the button."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "products-group",
+      "title": {
+        "ar": "المنتج",
+        "en": "Products"
+      },
+      "sections": [
+        {
+          "id": "product-card",
+          "title": {
+            "ar": "بطاقة المنتج",
+            "en": "Product card"
+          },
+          "image": "/docs/darb/product-card.webp",
+          "image_mobile": "/docs/darb/product-card-m.webp",
+          "text": {
+            "ar": "بطاقة واحدة في كل الصفحات: الصورة والشارات والمواصفات والسعر والعرض السريع والمقارنة و«يناسب سيارتك».",
+            "en": "One card on every page: picture, badges, specs, price, quick view, compare and «Fits your car»."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «بطاقة المنتج».",
+              "اختر ما يظهر على البطاقة.",
+              "لشارتي «جديد» و«الأكثر طلبًا»: اكتب الكلمة المفتاحية نفسها في المنتج في زد.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «بطاقة المنتج» (Product card).",
+              "Choose what shows on the card.",
+              "For the “new” and “best seller” badges, write the same keyword on the product in Zid.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "زر الإضافة",
+              "label_en": "Add button",
+              "note": {
+                "ar": "يظهر على الصورة عند المرور، أو ثابت بعرض البطاقة.",
+                "en": "Shows on hover, or stays full width."
+              }
+            },
+            {
+              "label": "المواصفات على البطاقة (اكتب الوصف المختصر للمنتج في زد هكذا: القطر: 330 مم | الضمان: سنتان)",
+              "label_en": "Specs on the card (write the short description of the product in Zid like this: Diameter: 330 mm | Warranty: 2 years)",
+              "note": {
+                "ar": "تظهر المواصفات تحت الاسم.",
+                "en": "Shows the specs under the name."
+              }
+            },
+            {
+              "label": "دمج خلفية الصورة البيضاء مع لون البطاقة",
+              "label_en": "Blend white picture backgrounds with the card",
+              "note": {
+                "ar": "تختفي الخلفية البيضاء لصور المنتجات.",
+                "en": "White picture backgrounds blend into the card."
+              }
+            },
+            {
+              "label": "شريط متحرك داخل صورة المنتج",
+              "label_en": "Moving strip inside the picture",
+              "note": {
+                "ar": "مثل «يُباع بسرعة» للمنتجات التي لها الكلمة المفتاحية.",
+                "en": "Such as “selling fast”, for products with the keyword."
+              }
+            },
+            {
+              "label": "زر المقارنة",
+              "label_en": "Compare button",
+              "note": {
+                "ar": "يقارن العميل حتى أربعة منتجات في جدول.",
+                "en": "Shoppers compare up to four products in a table."
+              }
+            }
+          ]
+        },
+        {
+          "id": "offer-clock",
+          "title": {
+            "ar": "عدّاد العروض على المنتجات",
+            "en": "The offer countdown on products"
+          },
+          "image": "/docs/darb/offer-clock.webp",
+          "image_mobile": "/docs/darb/offer-clock-m.webp",
+          "text": {
+            "ar": "إذا حددت في زد مدة لسعر التخفيض ظهر العدّاد وحده على بطاقة المنتج وصفحته، واختفى بانتهاء المدة.",
+            "en": "If the sale price in Zid has a period, the countdown shows by itself on the card and the product page, and goes when the period ends."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «عدّاد العروض».",
+              "في زد: ضع للمنتج سعر تخفيض وحدد بداية المدة ونهايتها.",
+              "اختر مكان العدّاد وشكله وألوانه.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «عدّاد العروض» (Offer countdown).",
+              "In Zid: give the product a sale price with a start and an end.",
+              "Choose its place, shape and colours.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "العدّاد على بطاقة المنتج المخفّض",
+              "label_en": "Countdown on the card of a reduced product",
+              "note": {
+                "ar": "يظهر على البطاقة.",
+                "en": "Shown on the card."
+              }
+            },
+            {
+              "label": "مكانه في البطاقة",
+              "label_en": "Place on the card",
+              "note": {
+                "ar": "وسط الصورة، أو أسفلها، أو تحت السعر.",
+                "en": "Middle of the picture, its bottom, or under the price."
+              }
+            },
+            {
+              "label": "شكل العدّاد",
+              "label_en": "Look",
+              "note": {
+                "ar": "أربع خانات، أو شريط واحد، أو سطر نص.",
+                "en": "Four boxes, one bar or a text line."
+              }
+            },
+            {
+              "label": "يظهر عندما يتبقى (أيام) أو أقل",
+              "label_en": "Show when this many days or fewer are left",
+              "note": {
+                "ar": "حتى لا يظهر عدّاد بمدة طويلة.",
+                "en": "So long periods do not show a countdown."
+              }
+            },
+            {
+              "label": "موعد موحّد للمنتجات المخفّضة بلا مدة (اختياري)",
+              "label_en": "Shared date for reduced products with no period (optional)",
+              "note": {
+                "ar": "اكتبه فقط إذا كان العرض ينتهي فعلًا في هذا الموعد.",
+                "en": "Use it only if the offer really ends then."
+              }
+            }
+          ]
+        },
+        {
+          "id": "product-page",
+          "title": {
+            "ar": "صفحة المنتج",
+            "en": "Product page"
+          },
+          "image": "/docs/darb/product-page.webp",
+          "image_mobile": "/docs/darb/product-page-m.webp",
+          "text": {
+            "ar": "الصور، والخيارات، والكمية والإجمالي ورقم القطعة، وسطر يوضح هل تناسب سيارة العميل، ثم المزايا والوصف والتقييمات والمنتجات ذات الصلة.",
+            "en": "Pictures, options, quantity, total and part number, a line that says whether it fits the shopper’s car, then benefits, description, reviews and related products."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «صفحة المنتج».",
+              "في زد: أضف خيارات المنتج مثل المقاس أو السعة، فتظهر أزرارًا.",
+              "في إعدادات الثيم: اضبط مكان الصور والمزايا الأربع.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة المنتج» (Product page).",
+              "In Zid, add options such as size or volume; they show as buttons.",
+              "In the theme settings, set the place of the pictures and the four benefits.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "مكان الصور",
+              "label_en": "Where the pictures are",
+              "note": {
+                "ar": "بداية السطر أو نهايته.",
+                "en": "Start or end of the line."
+              }
+            },
+            {
+              "label": "منصة بعرض الشاشة خلف المنتج",
+              "label_en": "Full width stage behind the product",
+              "note": {
+                "ar": "لون هادئ يبرز المنتج.",
+                "en": "A soft colour behind the product."
+              }
+            },
+            {
+              "label": "رقم المنتج SKU",
+              "label_en": "Product number (SKU)",
+              "note": {
+                "ar": "يتغير مع الخيار المختار.",
+                "en": "Follows the chosen option."
+              }
+            },
+            {
+              "label": "شريط شراء ثابت أثناء التمرير",
+              "label_en": "Sticky buy bar",
+              "note": {
+                "ar": "يبقى زر الشراء أمام العميل.",
+                "en": "Keeps the buy button in view."
+              }
+            },
+            {
+              "label": "إظهار صف المزايا",
+              "label_en": "Show trust row",
+              "note": {
+                "ar": "أربع مزايا بأيقونات تكتبها أنت.",
+                "en": "Four benefits with icons, in your words."
+              }
+            }
+          ]
+        },
+        {
+          "id": "description",
+          "title": {
+            "ar": "وصف المنتج: أين يظهر؟",
+            "en": "Product description: where it shows"
+          },
+          "image": "/docs/darb/description.webp",
+          "image_mobile": "/docs/darb/description-m.webp",
+          "text": {
+            "ar": "تكتب الوصف المختصر والوصف الكامل في زد مرة واحدة، ثم تختار هل يظهران في البطاقة وصفحة المنتج والعرض السريع.",
+            "en": "You write the short and the full description once in Zid, then choose whether they show on the card, the product page and the quick view."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «صفحة المنتج».",
+              "اكتب «الوصف المختصر» و«الوصف» في صفحة المنتج في لوحة زد.",
+              "للبطاقة: إعدادات الثيم ← «بطاقة المنتج» ← «وصف المنتج على البطاقة».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة المنتج» (Product page).",
+              "Write the short and the full description on the product in Zid.",
+              "For the card: theme settings → «بطاقة المنتج» → «وصف المنتج على البطاقة».",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "وصف المنتج على البطاقة",
+              "label_en": "Product description on the card",
+              "note": {
+                "ar": "يظهر أو يختفي.",
+                "en": "Show or hide."
+              }
+            },
+            {
+              "label": "الوصف المختصر تحت السعر",
+              "label_en": "Short description under the price",
+              "note": {
+                "ar": "في صفحة المنتج.",
+                "en": "On the product page."
+              }
+            },
+            {
+              "label": "وصف المنتج الكامل في صفحة المنتج",
+              "label_en": "Full description on the product page",
+              "note": {
+                "ar": "مفتوح، أو مغلق يُفتح بالضغط، أو مخفي.",
+                "en": "Open, opens on click, or hidden."
+              }
+            },
+            {
+              "label": "الوصف في العرض السريع",
+              "label_en": "Description in the quick view",
+              "note": {
+                "ar": "المختصر والكامل، أو المختصر فقط، أو مخفي.",
+                "en": "Short and full, short only, or hidden."
+              }
+            }
+          ]
+        },
+        {
+          "id": "size-guide",
+          "title": {
+            "ar": "دليل مقاس الإطار",
+            "en": "The tyre size guide"
+          },
+          "image": "/docs/darb/size-guide.webp",
+          "image_mobile": "/docs/darb/size-guide-m.webp",
+          "text": {
+            "ar": "رابط في صفحة المنتج يفتح جدولًا يشرح أرقام الإطار، ويظهر فقط على المنتجات التي تختارها. ويصلح لأي جدول آخر، مثل لزوجة الزيت.",
+            "en": "A link on the product page that opens a table explaining tyre numbers, shown only on the products you choose. It suits any other table, such as oil grades."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «دليل المقاسات».",
+              "فعّل الدليل واكتب الكلمة المفتاحية للمنتجات التي يظهر عليها.",
+              "اكتب الجدول، أو اختر صفحة من صفحات متجرك.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «دليل المقاسات» (Size Guide).",
+              "Switch it on and write the keyword of the products it shows on.",
+              "Write the table, or choose one of your store pages.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "إظهار دليل المقاسات (صفحة المنتج والعرض السريع)",
+              "label_en": "Show size guide (product page & quick view)",
+              "note": {
+                "ar": "يظهر الرابط بجانب الخيارات.",
+                "en": "Shows the link beside the options."
+              }
+            },
+            {
+              "label": "نص زر فتح الدليل في صفحة المنتج",
+              "label_en": "Button text on the product page",
+              "note": {
+                "ar": "مثل: كيف تقرأ مقاس الإطار؟",
+                "en": "For example: how to read a tyre size."
+              }
+            },
+            {
+              "label": "جدول المقاسات (CSV)",
+              "label_en": "Size table (CSV)",
+              "note": {
+                "ar": "كل صف في سطر، وبين الخانات فاصلة.",
+                "en": "One row per line, with commas between cells."
+              }
+            }
+          ]
+        },
+        {
+          "id": "product-reviews",
+          "title": {
+            "ar": "تقييمات المنتجات وأسئلة العملاء",
+            "en": "Product reviews and questions"
+          },
+          "image": "/docs/darb/product-reviews.webp",
+          "image_mobile": "/docs/darb/product-reviews-m.webp",
+          "text": {
+            "ar": "تأتي التقييمات والأسئلة من زد ويكتبها عملاؤك. يعرض الثيم المتوسط وعدد كل نجمة وأحدث الآراء، ولا يعرض نجومًا لمنتج بلا تقييمات.",
+            "en": "Reviews and questions come from Zid and are written by your customers. The theme shows the average, the count of each star and the latest reviews, and no stars for a product without reviews."
+          },
+          "steps": {
+            "ar": [
+              "فعّل التقييمات والأسئلة من لوحة زد.",
+              "راجع ما يصلك ووافق عليه من اللوحة."
+            ],
+            "en": [
+              "Turn on reviews and questions in the Zid dashboard.",
+              "Check and approve what arrives there."
+            ]
+          },
+          "tip": {
+            "ar": "اطلب التقييم من عميلك بعد الاستلام بأيام قليلة.",
+            "en": "Ask your customers for a review a few days after delivery."
+          }
+        }
+      ]
+    },
+    {
+      "id": "pages-group",
+      "title": {
+        "ar": "الصفحات الداخلية",
+        "en": "Inner pages"
+      },
+      "sections": [
+        {
+          "id": "list-page",
+          "title": {
+            "ar": "صفحة المنتجات والأقسام",
+            "en": "Products and category pages"
+          },
+          "image": "/docs/darb/list-page.webp",
+          "image_mobile": "/docs/darb/list-page-m.webp",
+          "text": {
+            "ar": "شبكة المنتجات بفلاتر وترتيب، وفوقها الأقسام الفرعية، وبينها لوحة كبيرة إن أردت.",
+            "en": "The product grid with filters and sorting, sub-categories above it and a large panel inside it if you like."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «صفحة المنتجات وصفحة القسم».",
+              "حدّد عدد المنتجات في الصف لكل جهاز.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة المنتجات وصفحة القسم» (Products and category pages).",
+              "Set the products per row for each device.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "العدد في الصف (كمبيوتر)",
+              "label_en": "Per row (computer)",
+              "note": {
+                "ar": "وله مثيل للتابلت والجوال.",
+                "en": "There is one for tablet and phone too."
+              }
+            },
+            {
+              "label": "مكان الفلاتر في صفحة القسم",
+              "label_en": "Where the filters are on a category page",
+              "note": {
+                "ar": "بداية السطر أو نهايته أو بدون فلاتر.",
+                "en": "Start, end or no filters."
+              }
+            },
+            {
+              "label": "لوحة كبيرة بين المنتجات",
+              "label_en": "A large panel between the products",
+              "note": {
+                "ar": "صورة وعنوان ورابط لعرض أو خدمة.",
+                "en": "A picture, a title and a link for an offer or a service."
+              }
+            },
+            {
+              "label": "الأقسام الفرعية أعلى المنتجات",
+              "label_en": "Sub-categories above the products",
+              "note": {
+                "ar": "تظهر بصورها.",
+                "en": "Shown with their pictures."
+              }
+            }
+          ]
+        },
+        {
+          "id": "categories-page",
+          "title": {
+            "ar": "صفحة كل الأقسام",
+            "en": "All categories page"
+          },
+          "image": "/docs/darb/categories-page.webp",
+          "image_mobile": "/docs/darb/categories-page-m.webp",
+          "text": {
+            "ar": "كل أقسام المتجر بصورها، وتحت كل قسم أقسامه الفرعية.",
+            "en": "Every category with its picture and its sub-categories."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «صفحة كل الأقسام».",
+              "اختر شكل الصفحة والعدد في الصف.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة كل الأقسام» (All categories page).",
+              "Choose the page look and the number per row.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل الصفحة",
+              "label_en": "Look of the page",
+              "note": {
+                "ar": "أكثر من ترتيب للبطاقات.",
+                "en": "More than one arrangement of the cards."
+              }
+            },
+            {
+              "label": "أسماء الأقسام الفرعية",
+              "label_en": "Names of the sub-categories",
+              "note": {
+                "ar": "تظهر مع القسم.",
+                "en": "Shown with the category."
+              }
+            },
+            {
+              "label": "رابط «تسوّق القسم»",
+              "label_en": "“Shop now” link",
+              "note": {
+                "ar": "رابط واضح في كل بطاقة.",
+                "en": "A clear link on each card."
+              }
+            }
+          ]
+        },
+        {
+          "id": "page-head",
+          "title": {
+            "ar": "رأس الصفحات الداخلية",
+            "en": "Inner page header"
+          },
+          "image": "/docs/darb/page-head.webp",
+          "image_mobile": "/docs/darb/page-head-m.webp",
+          "text": {
+            "ar": "العنوان والمسار أعلى كل صفحة داخلية، بصورة كبيرة يمتد تحتها خط الطريق أو بشكل أبسط.",
+            "en": "The title and path at the top of inner pages, with a large picture and the road line or in a simpler shape."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «رأس الصفحات الداخلية».",
+              "اختر الشكل وارفع صورة لكل نوع صفحة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «رأس الصفحات الداخلية» (Inner page hero).",
+              "Choose the shape and upload a picture for each page type.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل رأس الصفحة",
+              "label_en": "Look of the page head",
+              "note": {
+                "ar": "خمسة أشكال، منها عنوان بلا صورة.",
+                "en": "Five shapes, one of them without a picture."
+              }
+            },
+            {
+              "label": "سطر بسيط في صفحة المنتج",
+              "label_en": "Simple line on the product page",
+              "note": {
+                "ar": "يعطي صفحة المنتج مساحة أكبر.",
+                "en": "Gives the product page more room."
+              }
+            },
+            {
+              "label": "صورة صفحة التصنيف",
+              "label_en": "Category page image",
+              "note": {
+                "ar": "ولكل نوع صفحة صورته.",
+                "en": "Each page type has its own picture."
+              }
+            },
+            {
+              "label": "شفافية الطبقة",
+              "label_en": "Overlay opacity",
+              "note": {
+                "ar": "تجعل العنوان أوضح.",
+                "en": "Makes the title clearer."
+              }
+            }
+          ]
+        },
+        {
+          "id": "cart",
+          "title": {
+            "ar": "السلة",
+            "en": "Cart"
+          },
+          "image": "/docs/darb/cart.webp",
+          "image_mobile": "/docs/darb/cart-m.webp",
+          "text": {
+            "ar": "سلة تفتح من الجانب عند الإضافة، وصفحة سلة بملخص الطلب وكود الخصم.",
+            "en": "A side cart that opens on adding, and a cart page with the order summary and discount code."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «صفحة السلة والسلة الجانبية».",
+              "اختر ألوان الملخص وزر إتمام الطلب.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة السلة والسلة الجانبية» (Cart page and side cart).",
+              "Choose the colours of the summary and the checkout button.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "عرض السلة الجانبية",
+              "label_en": "Side cart width",
+              "note": {
+                "ar": "على الكمبيوتر.",
+                "en": "On computers."
+              }
+            },
+            {
+              "label": "حجم صورة المنتج",
+              "label_en": "Product picture size",
+              "note": {
+                "ar": "في صفحة السلة.",
+                "en": "On the cart page."
+              }
+            },
+            {
+              "label": "خلفية زر إتمام الطلب",
+              "label_en": "Checkout button background",
+              "note": {
+                "ar": "ومعها لون نصه.",
+                "en": "With its text colour."
+              }
+            }
+          ]
+        },
+        {
+          "id": "blog-page",
+          "title": {
+            "ar": "المدونة والصفحات النصية",
+            "en": "Blog and text pages"
+          },
+          "image": "/docs/darb/blog-page.webp",
+          "image_mobile": "/docs/darb/blog-page-m.webp",
+          "text": {
+            "ar": "صفحة المدونة والمقال، وصفحات مثل من نحن وسياسة الخصوصية. تكتب محتواها في زد ويرتبه الثيم، وفي المقال الطويل قائمة محتويات.",
+            "en": "The blog, posts, and pages such as about us and privacy policy. You write them in Zid and the theme lays them out, with a contents list in long posts."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «المدونة والصفحات النصية».",
+              "أنشئ الصفحات والمقالات من لوحة زد.",
+              "اضبط عرض النص وحجمه.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «المدونة والصفحات النصية» (Blog and text pages).",
+              "Create pages and posts in the Zid dashboard.",
+              "Set the width and size of the text.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "أول مقال كبير",
+              "label_en": "First article is large",
+              "note": {
+                "ar": "يبرز أحدث مقال.",
+                "en": "Features the latest post."
+              }
+            },
+            {
+              "label": "عرض المقال",
+              "label_en": "Article width",
+              "note": {
+                "ar": "عرض النص في صفحة المقال.",
+                "en": "The text width on a post."
+              }
+            },
+            {
+              "label": "لون الروابط داخل النص",
+              "label_en": "Colour of links in the text",
+              "note": {
+                "ar": "للصفحات والمقالات.",
+                "en": "For pages and posts."
+              }
+            }
+          ]
+        },
+        {
+          "id": "store-texts",
+          "title": {
+            "ar": "نصوص المتجر الصغيرة",
+            "en": "The small texts of the store"
+          },
+          "image": "/docs/darb/store-texts.webp",
+          "image_mobile": "/docs/darb/store-texts-m.webp",
+          "text": {
+            "ar": "كل جملة يراها العميل في الصفحات الداخلية تُكتب من هنا: السلة الفارغة، ونتائج البحث، ورسائل الإضافة والنسخ، وجدول المقارنة.",
+            "en": "Every line shoppers see on inner pages is written here: the empty cart, search results, the add and copy messages and the compare table."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «نصوص المتجر».",
+              "غيّر الجملة التي تريدها، واترك الباقي كما هو.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «نصوص المتجر» (Store texts).",
+              "Change the line you want and leave the rest.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "صفحة السلة الفارغة: النص",
+              "label_en": "Empty cart page: text",
+              "note": {
+                "ar": "ما يقرؤه العميل قبل أن يضيف شيئًا.",
+                "en": "What shoppers read before adding anything."
+              }
+            },
+            {
+              "label": "صفحة البحث: لا توجد نتائج ({q} كلمة البحث)",
+              "label_en": "Search page: no results ({q} = the searched words)",
+              "note": {
+                "ar": "أبقِ {q} مكانها لتظهر كلمة البحث.",
+                "en": "Keep {q} so the search word shows."
+              }
+            },
+            {
+              "label": "المقارنة: عنوان الجدول",
+              "label_en": "Compare: title of the table",
+              "note": {
+                "ar": "يظهر أعلى جدول المقارنة.",
+                "en": "Shown above the compare table."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lost-page",
+          "title": {
+            "ar": "صفحة 404",
+            "en": "404 page"
+          },
+          "image": "/docs/darb/lost-page.webp",
+          "image_mobile": "/docs/darb/lost-page-m.webp",
+          "text": {
+            "ar": "تظهر عند فتح رابط غير موجود، وفيها بحث يعيد العميل إلى منتجاتك.",
+            "en": "Shown for a link that does not exist, with a search that brings shoppers back."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «صفحة 404».",
+              "اكتب العنوان والنص، أو ارفع صورة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة 404» (404 page).",
+              "Write the title and text, or upload a picture.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "صورة بدل رقم 404",
+              "label_en": "Picture instead of “404”",
+              "note": {
+                "ar": "اختياري.",
+                "en": "Optional."
+              }
+            },
+            {
+              "label": "مربع البحث",
+              "label_en": "Search box",
+              "note": {
+                "ar": "يظهر أو يختفي.",
+                "en": "Show or hide."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extra",
+      "title": {
+        "ar": "النوافذ والأزرار العائمة وآخر الصفحة",
+        "en": "Windows, floating buttons and footer"
+      },
+      "sections": [
+        {
+          "id": "popup",
+          "title": {
+            "ar": "نافذة الترحيب بكود الخصم",
+            "en": "The welcome window with a discount code"
+          },
+          "image": "/docs/darb/popup.webp",
+          "image_mobile": "/docs/darb/popup-m.webp",
+          "text": {
+            "ar": "نافذة بصورة أو فيديو، وكود خصم على لوحة سيارة ينسخه العميل بضغطة، أو خانة بريد، أو زر فقط.",
+            "en": "A window with a picture or a video, and a discount code on a car plate copied in one click, an e-mail field or just a button."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «نافذة الترحيب والعرض».",
+              "فعّلها واختر أين تظهر.",
+              "اكتب العنوان والنص والكود.",
+              "حدّد بعد كم يومًا تظهر مرة أخرى.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «نافذة الترحيب والعرض» (Welcome window).",
+              "Switch it on and choose where it shows.",
+              "Write the title, text and code.",
+              "Set after how many days it shows again.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "أين تظهر؟",
+              "label_en": "Where to show",
+              "note": {
+                "ar": "الصفحة الرئيسية فقط أو جميع الصفحات.",
+                "en": "Home page only or every page."
+              }
+            },
+            {
+              "label": "ما الذي يأخذه الزائر؟",
+              "label_en": "What does the visitor get?",
+              "note": {
+                "ar": "كود خصم يُنسخ، أو خانة بريد، أو زر فقط.",
+                "en": "A code to copy, an e-mail field or only a button."
+              }
+            },
+            {
+              "label": "كود الخصم",
+              "label_en": "Discount code",
+              "note": {
+                "ar": "أنشئه في زد أولًا واكتبه كما هو.",
+                "en": "Create it in Zid first and write it as it is."
+              }
+            },
+            {
+              "label": "بعد ظهورها مرة لا تظهر للزائر نفسه لمدة (أيام) — 0 = تظهر مع كل زيارة وتحديث",
+              "label_en": "Once shown, hide it from the same visitor for (days) — 0 = show on every visit and refresh",
+              "note": {
+                "ar": "الصفر يعني أنها تظهر في كل زيارة.",
+                "en": "Zero means it shows on every visit."
+              }
+            },
+            {
+              "label": "تأخير الظهور (جزء من الألف من الثانية)",
+              "label_en": "Delay before showing (ms)",
+              "note": {
+                "ar": "1000 تعني ثانية واحدة.",
+                "en": "1000 means one second."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "اجعلها تظهر مرة كل بضعة أيام حتى لا تزعج العميل.",
+            "en": "Let it show once every few days, so it does not annoy shoppers."
+          }
+        },
+        {
+          "id": "phone-bar",
+          "title": {
+            "ar": "شريط الجوال السفلي",
+            "en": "Phone bottom bar"
+          },
+          "image": "/docs/darb/phone-bar.webp",
+          "image_mobile": "/docs/darb/phone-bar-m.webp",
+          "text": {
+            "ar": "شريط ثابت أسفل شاشة الجوال فيه من 3 إلى 5 أزرار، مثل الأقسام وسيارتي والسلة.",
+            "en": "A bar fixed at the bottom of phone screens with 3 to 5 buttons, such as categories, my car and the cart."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «شريط الجوال السفلي».",
+              "اختر الأزرار ورتّبها.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «شريط الجوال السفلي» (Phone bottom bar).",
+              "Choose the buttons and their order.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "إظهار الشريط أسفل شاشة الجوال",
+              "label_en": "Show the bar at the bottom of phones",
+              "note": {
+                "ar": "تشغيله أو إيقافه.",
+                "en": "Turns it on or off."
+              }
+            },
+            {
+              "label": "أزرار الشريط (من 3 إلى 5)",
+              "label_en": "Buttons of the bar (3 to 5)",
+              "note": {
+                "ar": "اسم وأيقونة لكل زر.",
+                "en": "A name and an icon for each button."
+              }
+            },
+            {
+              "label": "خلفية الشريط",
+              "label_en": "Strip background",
+              "note": {
+                "ar": "ومعها لون الأيقونات والنص.",
+                "en": "With the colour of its icons and text."
+              }
+            }
+          ]
+        },
+        {
+          "id": "whatsapp",
+          "title": {
+            "ar": "زر واتساب",
+            "en": "WhatsApp button"
+          },
+          "image": "/docs/darb/whatsapp.webp",
+          "image_mobile": "/docs/darb/whatsapp-m.webp",
+          "text": {
+            "ar": "زر عائم يفتح محادثة مع متجرك برسالة جاهزة.",
+            "en": "A floating button that opens a chat with your store, with a ready message."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «زر واتساب».",
+              "اكتب الرقم بمفتاح الدولة، ثم الرسالة الجاهزة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «زر واتساب» (WhatsApp button).",
+              "Write the number with the country code, then the ready message.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "إظهار زر واتساب",
+              "label_en": "Show the WhatsApp button",
+              "note": {
+                "ar": "كل الأجهزة أو جهاز واحد أو مخفي.",
+                "en": "All devices, one device or hidden."
+              }
+            },
+            {
+              "label": "رسالة جاهزة",
+              "label_en": "Ready message",
+              "note": {
+                "ar": "تُكتب في المحادثة وحدها.",
+                "en": "Typed into the chat by itself."
+              }
+            },
+            {
+              "label": "نص بجانب الزر",
+              "label_en": "Text next to the button",
+              "note": {
+                "ar": "مثل: اسأل عن قطعتك.",
+                "en": "For example: ask about your part."
+              }
+            }
+          ]
+        },
+        {
+          "id": "to-top",
+          "title": {
+            "ar": "زر العودة للأعلى",
+            "en": "Back-to-top button"
+          },
+          "image": "/docs/darb/to-top.webp",
+          "image_mobile": "/docs/darb/to-top-m.webp",
+          "text": {
+            "ar": "يظهر بعد النزول، وحوله حلقة تبيّن كم وصل العميل من الصفحة.",
+            "en": "Shows after scrolling, with a ring that marks how far down the page the shopper is."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «زر العودة للأعلى».",
+              "اختر الأيقونة والمكان والألوان.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «زر العودة للأعلى» (Back-to-top button).",
+              "Choose the icon, place and colours.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "حلقة تبيّن كم قرأ الزائر من الصفحة",
+              "label_en": "Ring showing how far the visitor has read",
+              "note": {
+                "ar": "تمتلئ أثناء النزول.",
+                "en": "Fills while scrolling."
+              }
+            },
+            {
+              "label": "يظهر بعد النزول",
+              "label_en": "Appears after scrolling",
+              "note": {
+                "ar": "المسافة التي يظهر بعدها.",
+                "en": "The distance after which it shows."
+              }
+            }
+          ]
+        },
+        {
+          "id": "footer",
+          "title": {
+            "ar": "آخر الصفحة",
+            "en": "Footer"
+          },
+          "image": "/docs/darb/footer.webp",
+          "image_mobile": "/docs/darb/footer-m.webp",
+          "text": {
+            "ar": "يخرج الفوتر من تحت الصفحة بزوايا دائرية، وفيه النشرة البريدية وأعمدة الروابط والتواصل وشعارات الدفع، واسم المتجر بحروف ضخمة.",
+            "en": "The footer comes out from under the page with round corners: newsletter, link columns, contact, payment logos and the store name in huge letters."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم «شكل الفوتر وألوانه».",
+              "أضف أعمدة الروابط، ثم حساباتك بالرابط الكامل.",
+              "فعّل سياسة الخصوصية والشروط في زد، ثم ضع رابطيهما في «آخر سطر».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then «شكل الفوتر وألوانه» (Footer look and colours).",
+              "Add link columns, then your accounts with full links.",
+              "Turn on the privacy policy and terms in Zid, then add their links under «آخر سطر».",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "يخرج الفوتر من تحت الصفحة عند النزول",
+              "label_en": "The footer comes out from under the page",
+              "note": {
+                "ar": "أوقفه ليبقى الفوتر عاديًا.",
+                "en": "Switch it off for a normal footer."
+              }
+            },
+            {
+              "label": "مقدار استدارة آخر الصفحة",
+              "label_en": "How round the end of the page is",
+              "note": {
+                "ar": "الصفر يلغي الزوايا الدائرية.",
+                "en": "Zero removes the round corners."
+              }
+            },
+            {
+              "label": "اسم المتجر بحروف ضخمة في آخره",
+              "label_en": "The store name in huge letters at the end",
+              "note": {
+                "ar": "ويمكن كتابة كلمة أخرى مكانه.",
+                "en": "Another word can take its place."
+              }
+            },
+            {
+              "label": "إنستقرام (رابط كامل)",
+              "label_en": "Instagram (full link)",
+              "note": {
+                "ar": "ومثله باقي الحسابات.",
+                "en": "The same for the other accounts."
+              }
+            },
+            {
+              "label": "إظهار اختيار الدولة والعملة",
+              "label_en": "Show the country and currency choice",
+              "note": {
+                "ar": "للمتاجر التي تبيع لأكثر من دولة.",
+                "en": "For stores that sell to more than one country."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "أيقونة الحساب تظهر فقط إذا وضعت رابطه.",
+            "en": "An account’s icon shows only when you add its link."
+          }
+        }
+      ]
+    },
+    {
+      "id": "faq-group",
+      "kind": "faq",
+      "title": {
+        "ar": "أسئلة شائعة",
+        "en": "Common questions"
+      },
+      "sections": [
+        {
+          "id": "q-fits",
+          "title": {
+            "ar": "لماذا لا تظهر علامة «يناسب سيارتك» على منتجاتي؟",
+            "en": "Why does «Fits your car» not show on my products?"
+          },
+          "image": "",
+          "text": {
+            "ar": "تظهر بعد أن يختار العميل سيارته، وعلى المنتجات التي كتبت سياراتها في الكلمات المفتاحية في زد، مثل: تويوتا كامري 2018-2024. راجع «سيارات المتجر».",
+            "en": "It shows once the shopper has chosen a car, on products whose cars are written in their Zid keywords, like: Toyota Camry 2018-2024. See «سيارات المتجر»."
+          }
+        },
+        {
+          "id": "q-year",
+          "title": {
+            "ar": "ظهر منتج لسيارة لا يناسب سنتها.",
+            "en": "A product shows for a car of the wrong year."
+          },
+          "image": "",
+          "text": {
+            "ar": "اكتب مدى السنوات بعد اسم الطراز في الكلمات المفتاحية للمنتج، مثل: كامري 2018-2024. الطراز المكتوب دون سنوات يناسب كل سنواته.",
+            "en": "Write the year range after the model in the keywords of the product, like: Camry 2018-2024. A model with no years fits all its years."
+          }
+        },
+        {
+          "id": "q-clock",
+          "title": {
+            "ar": "وضعت سعر تخفيض ولم يظهر العدّاد.",
+            "en": "I set a sale price but there is no countdown."
+          },
+          "image": "",
+          "text": {
+            "ar": "يظهر العدّاد عندما يكون لسعر التخفيض تاريخ انتهاء في زد، ويكون المنتج متوفرًا. وراجع «يظهر عندما يتبقى (أيام) أو أقل».",
+            "en": "It shows when the sale price has an end date in Zid and the product is in stock. Also check «يظهر عندما يتبقى (أيام) أو أقل»."
+          }
+        },
+        {
+          "id": "q-kit",
+          "title": {
+            "ar": "كيف يحصل العميل على خصم «كوّن باقتك»؟",
+            "en": "How does a shopper get the «Build your kit» discount?"
+          },
+          "image": "",
+          "text": {
+            "ar": "عند بلوغ كل درجة يظهر كود الخصم لينسخه العميل ويكتبه في السلة. أنشئ الأكواد في زد أولًا بالنسب نفسها.",
+            "en": "When a step is reached, its code shows for the shopper to copy and use in the cart. Create the codes in Zid first, with the same discounts."
+          }
+        },
+        {
+          "id": "q-menu-picture",
+          "title": {
+            "ar": "لا تظهر صور في قائمة الأقسام، لماذا؟",
+            "en": "Why do my category menus show no pictures?"
+          },
+          "image": "",
+          "text": {
+            "ar": "تأتي الصور من صور الأقسام في زد. أضف صورة لكل قسم وقسم فرعي من لوحة زد، أو اختر صورة بديلة من «شكل كل تصنيف».",
+            "en": "The pictures are the category pictures in Zid. Add one to each category and sub-category in the dashboard, or choose another under «شكل كل تصنيف»."
+          }
+        },
+        {
+          "id": "q-popup",
+          "title": {
+            "ar": "نافذة الترحيب تظهر للعميل كل مرة.",
+            "en": "The welcome window shows every time."
+          },
+          "image": "",
+          "text": {
+            "ar": "ارفع رقم «بعد ظهورها مرة لا تظهر للزائر نفسه لمدة (أيام)». الصفر يعني أنها تظهر مع كل زيارة.",
+            "en": "Raise the number of days before it shows again to the same visitor. Zero means it shows on every visit."
+          }
+        },
+        {
+          "id": "q-english",
+          "title": {
+            "ar": "كيف أكتب النصوص بالإنجليزية؟",
+            "en": "How do I write the English texts?"
+          },
+          "image": "",
+          "text": {
+            "ar": "بدّل لغة المحرر إلى الإنجليزية واكتب نصوص كل قسم. لكل لغة نصوصها، والألوان والمسافات تُضبط لكل لغة كذلك.",
+            "en": "Switch the customiser to English and write each section’s texts. Each language keeps its own texts and settings."
+          }
+        }
+      ]
+    }
+  ]
+}

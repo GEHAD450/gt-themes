@@ -1,7 +1,7 @@
 'use client';
 
 import Link from 'next/link';
-import { ArrowLeft, ArrowRight, Eye, LayoutTemplate } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Eye, LayoutTemplate, ShoppingBag } from 'lucide-react';
 import type { ThemeCard } from '@/lib/content';
 import { asset, countOf, pick, PLATFORMS, SECTIONS } from '@/lib/site';
 import { PriceTag } from './PriceTag';
@@ -59,14 +59,10 @@ export function ThemeCardLink({ theme }: { theme: ThemeCard }) {
         </div>
         {theme.tagline && <p className="mt-1 text-sm text-brand-300">{pick(theme.tagline, locale)}</p>}
         {theme.summary && <p className="mt-3 line-clamp-3 text-sm leading-relaxed text-white/55">{pick(theme.summary, locale)}</p>}
-        <div className="mt-auto flex flex-wrap items-center gap-2 pt-5">
-          <Link href={guide} className="btn btn-primary flex-1 whitespace-nowrap px-4 py-2.5">
-            {isAr ? 'الشرح' : 'Guide'} · {countOf(theme.sections, locale, SECTIONS)}
-            <Arrow className="h-4 w-4 transition group-hover:-translate-x-1 ltr:group-hover:translate-x-1" />
-          </Link>
+        <div className={theme.store_url ? 'mt-auto grid grid-cols-2 gap-2 pt-5' : 'mt-auto flex flex-wrap items-center gap-2 pt-5'}>
           {preview ? (
-            <a href={preview} target="_blank" rel="noreferrer" className="btn btn-ghost flex-1 whitespace-nowrap px-4 py-2.5">
-              <Eye className="h-4 w-4" />
+            <a href={preview} target="_blank" rel="noreferrer" className={`btn btn-ghost flex-1 whitespace-nowrap py-2.5 ${theme.store_url ? 'gap-1.5 px-1.5 text-[13px]' : 'px-4'}`}>
+              <Eye className="h-4 w-4 shrink-0" />
               {isAr ? 'معاينة حيّة' : 'Live preview'}
             </a>
           ) : (
@@ -74,6 +70,25 @@ export function ThemeCardLink({ theme }: { theme: ThemeCard }) {
               {isAr ? 'المعاينة قريباً' : 'Preview soon'}
             </span>
           )}
+          {theme.store_url ? (
+            <a
+              href={theme.store_url}
+              target="_blank"
+              rel="noreferrer"
+              aria-label={isAr ? `شراء ثيم ${name} من متجر ثيمات ${pick(platform.name, locale)}` : `Buy the ${name} theme from the ${pick(platform.name, locale)} theme store`}
+              className="btn btn-primary gap-1.5 whitespace-nowrap px-1.5 py-2.5 text-[13px]"
+            >
+              <ShoppingBag className="h-4 w-4 shrink-0" />
+              {isAr ? 'شراء الثيم' : 'Buy theme'}
+            </a>
+          ) : null}
+          <Link
+            href={guide}
+            className={theme.store_url ? 'col-span-2 flex items-center justify-center gap-1.5 pt-2 text-sm text-white/60 transition hover:text-white' : 'btn btn-primary flex-1 whitespace-nowrap px-4 py-2.5'}
+          >
+            {isAr ? 'الشرح' : 'Guide'} · {countOf(theme.sections, locale, SECTIONS)}
+            <Arrow className="h-4 w-4" />
+          </Link>
         </div>
       </div>
     </article>
