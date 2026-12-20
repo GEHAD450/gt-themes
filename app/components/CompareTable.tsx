@@ -38,7 +38,7 @@ export function CompareTable({ themes }: { themes: ThemeCard[] }) {
                   <Link href={`/theme/${theme.slug}/`} className="font-bold text-white hover:text-brand-200">
                     {pick(theme.name, locale)}
                   </Link>
-                  <span className="ms-2 rounded-full px-2 py-0.5 text-[10px] font-bold text-[#0a0a0f]" style={{ background: platform.color }}>
+                  <span className="ms-2 inline-block rounded-full px-2 py-0.5 text-[10px] font-bold text-[#0a0a0f]" style={{ background: platform.color }}>
                     {pick(platform.name, locale)}
                   </span>
                 </th>

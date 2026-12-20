@@ -84,7 +84,7 @@ export const PLATFORMS: Record<Platform, { name: Text; color: string; desc: Text
     desc: { ar: 'ثيمات زد مع شرح كل قسم وطريقة إعداده', en: 'Zid themes, every section explained' },
     seo: {
       title: 'ثيمات زد وقوالب جاهزة لمتجرك',
-      description: 'ثيمات زد من GT-THEMES لمتاجر الأزياء والعبايات والعطور والإلكترونيات: لكل ثيم شرح مصوّر لأقسامه وإعداداته ومعاينة حيّة على متجر تجريبي.',
+      description: 'ثيمات زد من GT-THEMES لمتاجر الأزياء والعطور والإلكترونيات والأثاث والبقالة: لكل ثيم شرح مصوّر لأقسامه وإعداداته ومعاينة حيّة على متجر تجريبي.',
     },
   },
 };

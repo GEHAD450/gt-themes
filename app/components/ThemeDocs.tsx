@@ -232,8 +232,8 @@ function Body({ profile, theme, stores, posts, questions }: Props) {
           {demos.length > 0 && (
             <p className="mb-5 max-w-3xl text-sm leading-relaxed text-white/60">
               {isAr
-                ? `متاجر حقيقية على ${pick(platform.name, 'ar')} تعمل بثيم ${name}${demos.length > 1 ? '، كل متجر لنشاط مختلف' : ''}. افتحها من جوالك أو الكمبيوتر، وتصفّح الأقسام وصفحات المنتجات كما سيراها عملاؤك.`
-                : `Real ${pick(platform.name, 'en')} stores running ${name}${demos.length > 1 ? ', each for a different kind of store' : ''}. Open them on your phone or computer and browse the sections and product pages as your customers will.`}
+                ? `${demos.length > 1 ? `متاجر حقيقية على ${pick(platform.name, 'ar')} تعمل بثيم ${name}، كل متجر لنشاط مختلف. افتحها` : `متجر حقيقي على ${pick(platform.name, 'ar')} يعمل بثيم ${name}. افتحه`} من جوالك أو الكمبيوتر، وتصفّح الأقسام وصفحات المنتجات كما سيراها عملاؤك.`
+                : `${demos.length > 1 ? `Real ${pick(platform.name, 'en')} stores running ${name}, each for a different kind of store. Open them` : `A real ${pick(platform.name, 'en')} store running ${name}. Open it`} on your phone or computer and browse the sections and product pages as your customers will.`}
             </p>
           )}
           <ul className={`grid gap-5 ${demos.length === 0 ? 'mt-5' : ''} ${looks.length >= 3 ? 'md:grid-cols-3' : looks.length === 2 ? 'md:grid-cols-2' : ''}`}>

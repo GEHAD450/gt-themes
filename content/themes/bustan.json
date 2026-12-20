@@ -23,6 +23,13 @@
       "en": "A Zid theme for grocery, produce, meat and bakery stores, with five ready looks and 27 sections. How to install a theme on a Zid store, with an illustrated guide to every section."
     }
   },
+  "store_url": "https://themes.zid.sa/ar-sa/theme/d61c17b9-c894-444f-bbd4-f10d3b61e42a",
+  "price": 250,
+  "price_was": 690,
+  "price_label": {
+    "ar": "عرض إطلاق",
+    "en": "Launch offer"
+  },
   "cover": "/docs/bustan/cover.webp",
   "demos": [
     {
@@ -32,6 +39,54 @@
       },
       "url": "https://bftkqf.zid.store",
       "image": "/docs/bustan/look-bustan.webp"
+    },
+    {
+      "label": {
+        "ar": "توت: درجات التوت",
+        "en": "Toot: berry tones"
+      },
+      "url": "",
+      "image": "/docs/bustan/look-toot.webp",
+      "note": {
+        "ar": "شكل جاهز من أشكال الثيم، تختاره من التصاميم الجاهزة",
+        "en": "One of the theme’s ready looks, picked from its ready designs"
+      }
+    },
+    {
+      "label": {
+        "ar": "مرسى: أزرق البحر والمرجان",
+        "en": "Marsa: sea blue and coral"
+      },
+      "url": "",
+      "image": "/docs/bustan/look-marsa.webp",
+      "note": {
+        "ar": "شكل جاهز من أشكال الثيم، تختاره من التصاميم الجاهزة",
+        "en": "One of the theme’s ready looks, picked from its ready designs"
+      }
+    },
+    {
+      "label": {
+        "ar": "محمصة: بنّي القهوة",
+        "en": "Mahmasa: roasted coffee brown"
+      },
+      "url": "",
+      "image": "/docs/bustan/look-mahmasa.webp",
+      "note": {
+        "ar": "شكل جاهز من أشكال الثيم، تختاره من التصاميم الجاهزة",
+        "en": "One of the theme’s ready looks, picked from its ready designs"
+      }
+    },
+    {
+      "label": {
+        "ar": "ليل: أخضر داكن",
+        "en": "Layl: dark green"
+      },
+      "url": "",
+      "image": "/docs/bustan/look-layl.webp",
+      "note": {
+        "ar": "شكل جاهز من أشكال الثيم، تختاره من التصاميم الجاهزة",
+        "en": "One of the theme’s ready looks, picked from its ready designs"
+      }
     }
   ],
   "highlights": [

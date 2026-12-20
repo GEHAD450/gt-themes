@@ -23,6 +23,13 @@
       "en": "A Zid theme for furniture, décor and large stores, with five ready looks and 30 sections. How to install it on your store, with an illustrated guide to every section."
     }
   },
+  "store_url": "https://themes.zid.sa/ar-sa/theme/1d51258b-d167-46c9-9737-7daf7a8825df",
+  "price": 250,
+  "price_was": 690,
+  "price_label": {
+    "ar": "عرض إطلاق",
+    "en": "Launch offer"
+  },
   "cover": "/docs/diwan/cover.webp",
   "demos": [
     {
@@ -32,6 +39,54 @@
       },
       "url": "https://fjefxp.zid.store",
       "image": "/docs/diwan/look-diwan.webp"
+    },
+    {
+      "label": {
+        "ar": "نخيل: أبيض وأخضر",
+        "en": "Nakheel: white and green"
+      },
+      "url": "",
+      "image": "/docs/diwan/look-nakheel.webp",
+      "note": {
+        "ar": "شكل جاهز من أشكال الثيم، تختاره من التصاميم الجاهزة",
+        "en": "One of the theme’s ready looks, picked from its ready designs"
+      }
+    },
+    {
+      "label": {
+        "ar": "رمال: ألوان الطين",
+        "en": "Rimal: clay tones"
+      },
+      "url": "",
+      "image": "/docs/diwan/look-rimal.webp",
+      "note": {
+        "ar": "شكل جاهز من أشكال الثيم، تختاره من التصاميم الجاهزة",
+        "en": "One of the theme’s ready looks, picked from its ready designs"
+      }
+    },
+    {
+      "label": {
+        "ar": "ورد: وردي هادئ",
+        "en": "Ward: soft pink"
+      },
+      "url": "",
+      "image": "/docs/diwan/look-ward.webp",
+      "note": {
+        "ar": "شكل جاهز من أشكال الثيم، تختاره من التصاميم الجاهزة",
+        "en": "One of the theme’s ready looks, picked from its ready designs"
+      }
+    },
+    {
+      "label": {
+        "ar": "ليل: داكن",
+        "en": "Layl: dark"
+      },
+      "url": "",
+      "image": "/docs/diwan/look-layl.webp",
+      "note": {
+        "ar": "شكل جاهز من أشكال الثيم، تختاره من التصاميم الجاهزة",
+        "en": "One of the theme’s ready looks, picked from its ready designs"
+      }
     }
   ],
   "highlights": [

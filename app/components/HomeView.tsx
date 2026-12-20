@@ -130,7 +130,7 @@ function HomeBody({ profile, themes, posts }: { profile: Profile; themes: ThemeC
             </span>
             {status}
           </span>
-          <h1 className="mt-6 text-4xl font-black leading-[1.35] sm:text-6xl">
+          <h1 className="mt-6 text-4xl font-black leading-[1.35] sm:text-6xl sm:leading-[1.35]">
             {pick(profile.hero_title, locale)
               .split(/[،,]/)
               .map((part, index) => (
@@ -161,7 +161,7 @@ function HomeBody({ profile, themes, posts }: { profile: Profile; themes: ThemeC
             </ul>
           )}
           <div className="anim-up mt-8 flex flex-wrap items-center justify-center gap-3 lg:justify-start" style={{ animationDelay: '0.65s' }}>
-            <a href="#platforms" className="btn btn-primary">
+            <a href="#themes" className="btn btn-primary">
               {isAr ? 'تصفّح الثيمات وشروحها' : 'Browse the themes and guides'}
             </a>
             <a href={whatsapp} target="_blank" rel="noreferrer" className="btn btn-ghost">
@@ -209,6 +209,49 @@ function HomeBody({ profile, themes, posts }: { profile: Profile; themes: ThemeC
           </div>
         </div>
       </header>
+
+      {/* themes */}
+      {themes.length > 0 && (
+        <section id="themes" className="container-px scroll-mt-28 py-14">
+          <SectionHeader
+            tag={isAr ? 'الثيمات' : 'Themes'}
+            title={isAr ? 'ثيمات سلة وزد في مكان واحد' : 'Salla and Zid themes in one place'}
+            sub={isAr ? 'لكل ثيم شرح مصوّر لأقسامه وإعداداته، تقرؤه قبل أن تشتري.' : 'Each theme has an illustrated guide to its sections and options, to read before buying.'}
+          />
+          <ThemesSlider themes={themes} isAr={isAr} />
+        </section>
+      )}
+
+      {/* platforms */}
+      <section id="platforms" className="container-px scroll-mt-28 py-14">
+        <SectionHeader
+          tag={isAr ? 'المنصات' : 'Platforms'}
+          title={isAr ? 'اختر منصة متجرك' : 'Pick your store’s platform'}
+          sub={isAr ? 'في كل منصة تجد ثيماتها، ولكل ثيم شرح مصوّر لأقسامه وإعداداته.' : 'Each platform lists its themes, and each theme has an illustrated guide.'}
+        />
+        <div className="mx-auto grid max-w-3xl gap-6 sm:grid-cols-2">
+          {(Object.keys(PLATFORMS) as Platform[]).map((key) => {
+            const platform = PLATFORMS[key];
+            return (
+              <Link
+                key={key}
+                href={`/platform/${key}/`}
+                className="reveal card group flex flex-col items-center p-8 text-center transition hover:-translate-y-1 hover:border-white/25"
+              >
+                <div className="grid h-16 w-16 place-items-center rounded-2xl" style={{ background: `${platform.color}22`, color: platform.color }}>
+                  <Store className="h-8 w-8" />
+                </div>
+                <h3 className="mt-4 text-xl font-bold text-white">{pick(platform.name, locale)}</h3>
+                <p className="mt-1 text-sm text-white/55">{pick(platform.desc, locale)}</p>
+                <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold" style={{ color: platform.color }}>
+                  {countOf(count(key), locale, THEMES)}
+                  <Arrow className="h-4 w-4 transition group-hover:-translate-x-1 ltr:group-hover:translate-x-1" />
+                </span>
+              </Link>
+            );
+          })}
+        </div>
+      </section>
 
       {/* services */}
       {services.length > 0 && (
@@ -269,47 +312,14 @@ function HomeBody({ profile, themes, posts }: { profile: Profile; themes: ThemeC
         </section>
       )}
 
-      {/* platforms */}
-      <section id="platforms" className="container-px scroll-mt-28 py-14">
-        <SectionHeader
-          tag={isAr ? 'المنصات' : 'Platforms'}
-          title={isAr ? 'اختر منصة متجرك' : 'Pick your store’s platform'}
-          sub={isAr ? 'في كل منصة تجد ثيماتها، ولكل ثيم شرح مصوّر لأقسامه وإعداداته.' : 'Each platform lists its themes, and each theme has an illustrated guide.'}
-        />
-        <div className="mx-auto grid max-w-3xl gap-6 sm:grid-cols-2">
-          {(Object.keys(PLATFORMS) as Platform[]).map((key) => {
-            const platform = PLATFORMS[key];
-            return (
-              <Link
-                key={key}
-                href={`/platform/${key}/`}
-                className="reveal card group flex flex-col items-center p-8 text-center transition hover:-translate-y-1 hover:border-white/25"
-              >
-                <div className="grid h-16 w-16 place-items-center rounded-2xl" style={{ background: `${platform.color}22`, color: platform.color }}>
-                  <Store className="h-8 w-8" />
-                </div>
-                <h3 className="mt-4 text-xl font-bold text-white">{pick(platform.name, locale)}</h3>
-                <p className="mt-1 text-sm text-white/55">{pick(platform.desc, locale)}</p>
-                <span className="mt-4 inline-flex items-center gap-1.5 text-sm font-semibold" style={{ color: platform.color }}>
-                  {countOf(count(key), locale, THEMES)}
-                  <Arrow className="h-4 w-4 transition group-hover:-translate-x-1 ltr:group-hover:translate-x-1" />
-                </span>
-              </Link>
-            );
-          })}
-        </div>
-      </section>
-
-      {/* themes */}
+      {/* the themes side by side */}
       {themes.length > 0 && (
-        <section id="themes" className="container-px scroll-mt-28 py-14">
+        <section id="compare" className="container-px scroll-mt-28 py-14">
           <SectionHeader
-            tag={isAr ? 'الثيمات' : 'Themes'}
-            title={isAr ? 'ثيمات سلة وزد في مكان واحد' : 'Salla and Zid themes in one place'}
-            sub={isAr ? 'لكل ثيم شرح مصوّر لأقسامه وإعداداته، تقرؤه قبل أن تشتري.' : 'Each theme has an illustrated guide to its sections and options, to read before buying.'}
+            tag={isAr ? 'المقارنة' : 'Compare'}
+            title={isAr ? 'قارن بين الثيمات وأسعارها' : 'Compare the themes and their prices'}
+            sub={isAr ? 'لمن يناسب كل ثيم، وكم تصميماً جاهزاً فيه، وكم سعره.' : 'Who each theme suits, how many ready designs it has, and what it costs.'}
           />
-          <ThemesSlider themes={themes} isAr={isAr} />
-          <h3 id="compare" className="mb-5 mt-14 scroll-mt-28 text-center text-2xl font-black">{isAr ? 'قارن بين الثيمات وأسعارها' : 'Compare the themes and their prices'}</h3>
           <CompareTable themes={themes} />
           <div className="mt-8 flex flex-wrap justify-center gap-3">
             <Link href="/demos/" className="btn btn-ghost">

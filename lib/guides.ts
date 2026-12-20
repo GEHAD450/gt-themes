@@ -35,15 +35,15 @@ export const HOME_FAQ: Answer[] = [
   {
     q: t('كم سعر ثيمات سلة وزد؟', 'How much do Salla and Zid themes cost?'),
     a: t(
-      'يحدد كل مطوّر سعر ثيمه. ثيماتنا على زد: ماركو وفيوز وعبق بسعر 250 ر.س لكل منها، عرض إطلاق بدل 690 ر.س. أما نسختا سلة فلم تُعرضا للبيع بعد، وسنعلن السعر حين تعتمدهما سلة.',
-      'Each developer sets the price. Ours on Zid: MARCO, FUSE and Abaq at SAR 250 each, a launch offer instead of SAR 690. The Salla versions are not on sale yet; we will announce the price once Salla approves them.',
+      'يحدد كل مطوّر سعر ثيمه. ثيماتنا على زد: ماركو وفيوز وعبق وديوان وبستان بسعر 250 ر.س لكل منها، عرض إطلاق بدل 690 ر.س. أما نسختا سلة فلم تُعرضا للبيع بعد، وسنعلن السعر حين تعتمدهما سلة.',
+      'Each developer sets the price. Ours on Zid: MARCO, FUSE, Abaq, Diwan and Bustan at SAR 250 each, a launch offer instead of SAR 690. The Salla versions are not on sale yet; we will announce the price once Salla approves them.',
     ),
   },
   {
     q: t('هل أستطيع تجربة الثيم قبل شرائه؟', 'Can I try a theme before buying it?'),
     a: t(
-      'نعم. لكل ثيم من ثيماتنا على زد ثلاثة متاجر تجريبية حيّة، تفتحها من جوالك وتتصفح المنتجات والسلة كما سيفعل عميلك.',
-      'Yes. Each of our Zid themes has three live demo stores: open them on your phone and browse the products and the cart as your customer would.',
+      'نعم. لكل ثيم من ثيماتنا على زد متجر تجريبي حيّ أو أكثر، تفتحه من جوالك وتتصفح فيه المنتجات والسلة كما سيفعل عميلك.',
+      'Yes. Each of our Zid themes has at least one live demo store: open it on your phone and browse the products and the cart as your customer would.',
     ),
     more: { href: '/demos/', label: t('المتاجر التجريبية الحيّة', 'The live demo stores') },
   },
@@ -67,8 +67,8 @@ export const HOME_FAQ: Answer[] = [
 export const PLATFORM_GUIDES: Record<Platform, PlatformGuide> = {
   zid: {
     intro: t(
-      'ثلاثة ثيمات متاحة الآن في سوق ثيمات زد، كل منها مصمم لنوع من المتاجر: ماركو للأزياء والعبايات، وعبق للعطور والتجميل ومعطّرات المنزل، وفيوز للإلكترونيات والمنتجات الرقمية.',
-      'Three themes on sale now in Zid’s theme market, each made for a kind of store: MARCO for fashion and abayas, Abaq for perfume, beauty and home fragrance, FUSE for electronics and digital products.',
+      'خمسة ثيمات متاحة الآن في سوق ثيمات زد، كل منها مصمم لنوع من المتاجر: ماركو للأزياء والعبايات، وعبق للعطور والتجميل ومعطّرات المنزل، وفيوز للإلكترونيات والمنتجات الرقمية، وديوان للأثاث والمتاجر كثيرة الأقسام، وبستان للبقالة والأطعمة الطازجة.',
+      'Five themes on sale now in Zid’s theme market, each made for a kind of store: MARCO for fashion and abayas, Abaq for perfume, beauty and home fragrance, FUSE for electronics and digital products, Diwan for furniture and large catalogues, Bustan for grocery and fresh food.',
     ),
     choose: {
       title: t('كيف تختار من ثيمات زد؟', 'How to choose a Zid theme'),
@@ -82,7 +82,7 @@ export const PLATFORM_GUIDES: Record<Platform, PlatformGuide> = {
     price: {
       title: t('أسعار ثيمات زد', 'What Zid themes cost'),
       paragraphs: [
-        t('المطوّر هو من يحدد السعر، ويظهر بالريال في بطاقة الثيم وصفحته. أسعار ثيماتنا: ماركو وفيوز وعبق 250 ر.س لكل منها، عرض إطلاق بدل 690 ر.س.', 'The developer sets the price, shown in riyals on the theme’s card and page. Ours: MARCO, FUSE and Abaq at SAR 250 each, a launch offer instead of SAR 690.'),
+        t('المطوّر هو من يحدد السعر، ويظهر بالريال في بطاقة الثيم وصفحته. أسعار ثيماتنا: ماركو وفيوز وعبق وديوان وبستان 250 ر.س لكل منها، عرض إطلاق بدل 690 ر.س.', 'The developer sets the price, shown in riyals on the theme’s card and page. Ours: MARCO, FUSE, Abaq, Diwan and Bustan at SAR 250 each, a launch offer instead of SAR 690.'),
         t('والثيم منفصل عن باقتك: حسب صفحة أسعار زد في ديسمبر 2026، الوصول إلى متجر الثيمات من مزايا باقة الانطلاقة وما فوقها. وفي السوق ثيمات مجانية أيضاً إن كنت في البداية.', 'The theme is separate from your plan: according to Zid’s pricing page in December 2026, access to the theme store comes with the الانطلاقة plan and above. The market has free themes too, if you are just starting.'),
       ],
     },
@@ -90,7 +90,7 @@ export const PLATFORM_GUIDES: Record<Platform, PlatformGuide> = {
       title: t('طريقة تثبيت ثيم من سوق ثيمات زد', 'How to install a theme from Zid’s market'),
       steps: [
         t('خذ نسخة من ثيمك الحالي بزر «تصدير» في محرر الثيم.', 'Keep a copy of your current theme with the «تصدير» button in the theme editor.'),
-        t('افتح «المتجر الإلكتروني» ثم «الثيمات» ثم «اكتشاف جميع الثيمات»، وابحث عن MARCO أو abaq أو FUSE.', 'Open «المتجر الإلكتروني», then «الثيمات», then «اكتشاف جميع الثيمات», and search for MARCO, abaq or FUSE.'),
+        t('افتح «المتجر الإلكتروني» ثم «الثيمات» ثم «اكتشاف جميع الثيمات»، وابحث باسم الثيم: MARCO أو abaq أو FUSE أو ديوان أو بستان.', 'Open «المتجر الإلكتروني», then «الثيمات», then «اكتشاف جميع الثيمات», and search by the theme’s name: MARCO, abaq, FUSE, ديوان or بستان.'),
         t('اضغط «معاينة» وجرّبه، ثم «شراء الثيم».', 'Press «معاينة» to try it, then «شراء الثيم».'),
         t('جهّزه من «تخصيص» بصورك ونصوصك، واضغط «نشر».', 'Prepare it under «تخصيص» with your pictures and texts, then press «نشر».'),
         t('اضغط «تفعيل» في ساعة هادئة، وراجع متجرك من الجوال.', 'Press «تفعيل» at a quiet hour, and check your store on a phone.'),
