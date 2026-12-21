@@ -20,7 +20,11 @@ export const metadata: Metadata = {
   },
   twitter: { card: 'summary_large_image' },
   // the owner's proof to Google Search Console that the site is hers (set from the control panel)
-  verification: { google: getProfile().google_verification || undefined },
+  verification: {
+    google: getProfile().google_verification || undefined,
+    // Bing Webmaster Tools (ChatGPT search reads Bing)
+    other: getProfile().bing_verification ? { 'msvalidate.01': getProfile().bing_verification as string } : undefined,
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

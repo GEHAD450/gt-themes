@@ -61,6 +61,8 @@ export interface Profile {
   whatsapp_message: Text;
   /** The code Google Search Console gives to prove the site is the owner's (the `content` of its meta tag). */
   google_verification?: string;
+  /** Bing Webmaster Tools' code for the msvalidate.01 meta tag */
+  bing_verification?: string;
   /**
    * The Google Analytics 4 measurement ID ("G-…"). Without it the site loads no analytics and sets
    * no cookies; with it, the privacy page says so.
