@@ -18,7 +18,8 @@ import { ThemesSlider } from './ThemesSlider';
 
 function Counter({ target, label }: { target: number; label: string }) {
   const ref = useRef<HTMLDivElement>(null);
-  const [value, setValue] = useState(0);
+  // the real number first: it is what the page's HTML says to search engines and AI readers
+  const [value, setValue] = useState(target);
 
   useEffect(() => {
     const node = ref.current;
@@ -27,6 +28,8 @@ function Counter({ target, label }: { target: number; label: string }) {
       setValue(target);
       return;
     }
+    // visitors still see it count up (the row fades in late, so the swap to 0 is not seen)
+    setValue(0);
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (!entry.isIntersecting) return;
@@ -98,7 +101,10 @@ function HomeBody({ profile, themes, posts }: { profile: Profile; themes: ThemeC
   const count = (platform: Platform) => themes.filter((theme) => theme.platform === platform).length;
   const services = profile.services ?? [];
   // the number of ready themes as she states it in her numbers (some themes have no guide page yet)
-  const readyThemes = profile.stats.find((stat) => stat.label.en === 'Ready themes')?.value ?? themes.length;
+  const readyThemes = themes.length;
+  // «ثيمات جاهزة» and «خدمات» follow the site itself, so they never fall behind a new theme or service
+  const statValue = (stat: { value: number; label: { en?: string } }) =>
+    stat.label.en === 'Ready themes' ? themes.length : stat.label.en === 'Services' && services.length > 0 ? services.length : stat.value;
   const features = profile.features ?? [];
   const points = profile.bio_points ?? [];
   const open = useOpenNow(profile.hours);
@@ -171,7 +177,7 @@ function HomeBody({ profile, themes, posts }: { profile: Profile; themes: ThemeC
           </div>
           <div className="anim-up mt-12 flex flex-wrap items-start justify-center gap-8 lg:justify-start" style={{ animationDelay: '0.8s' }}>
             {profile.stats.map((stat, index) => (
-              <Counter key={index} target={stat.value} label={pick(stat.label, locale)} />
+              <Counter key={index} target={statValue(stat)} label={pick(stat.label, locale)} />
             ))}
           </div>
         </div>

@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { getProfile, getStores, getTheme, getThemes, postsForTheme, toPostCard } from '@/lib/content';
 import { buyerQuestions, plainAnswer, siblingOf } from '@/lib/faq';
-import { breadcrumbData, faqData, themeDescription, themeGuideData, themeTitle, videoData } from '@/lib/seo';
+import { breadcrumbData, faqData, themeDescription, themeAppData, themeGuideData, themeTitle, videoData } from '@/lib/seo';
 import { absolute, PLATFORMS } from '@/lib/site';
 import { tutorialsOf } from '@/lib/tutorials';
 import { JsonLd } from '../../components/JsonLd';
@@ -47,6 +47,7 @@ export default async function ThemePage({ params }: { params: Promise<{ slug: st
       <JsonLd
         items={[
           themeGuideData(theme, profile),
+          themeAppData(theme),
           breadcrumbData(trail),
           ...tutorialsOf(theme.slug).map((tutorial) => videoData(tutorial, profile, false)),
           ...(asked.length > 0 ? [faqData(asked)] : []),

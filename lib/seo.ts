@@ -41,6 +41,21 @@ export const organizationData = (profile: Profile) => ({
   logo: brandLogo(),
   description: SITE_DESCRIPTION,
   sameAs: SOCIAL_LINKS.map((social) => social.href),
+  slogan: 'ثيمات سلة وزد مع شرح مصوّر لكل قسم',
+  knowsAbout: ['ثيمات سلة', 'ثيمات زد', 'Salla themes', 'Zid themes', 'Salla Twilight', 'Zid Vitrin', 'تجهيز المتاجر الإلكترونية'],
+  areaServed: 'SA',
+  ...(profile.services && profile.services.length > 0
+    ? {
+        hasOfferCatalog: {
+          '@type': 'OfferCatalog',
+          name: 'خدمات GT-THEMES',
+          itemListElement: profile.services.map((service) => ({
+            '@type': 'Offer',
+            itemOffered: { '@type': 'Service', name: service.title.ar, alternateName: service.title.en, description: service.text.ar },
+          })),
+        },
+      }
+    : {}),
   email: profile.email || undefined,
   telephone: profile.phone || undefined,
   contactPoint: [
@@ -60,6 +75,55 @@ export const websiteData = (profile: Profile) => ({
   url: absolute('/'),
   inLanguage: 'ar',
   publisher: { '@id': absolute('/#organization') },
+});
+
+/**
+ * A theme as what it is to a merchant: an app for a Salla or Zid store, made by GT-THEMES, with its price
+ * when it is on sale in the platform's theme market (the site's price is before VAT, as Zid lists it).
+ */
+export const themeAppData = (theme: Theme) => ({
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  '@id': absolute(`/theme/${theme.slug}/#theme`),
+  name: `${theme.name.ar} (${theme.name.en})`,
+  alternateName: theme.name.en,
+  description: themeDescription(theme),
+  url: absolute(`/theme/${theme.slug}/`),
+  image: theme.cover ? absolute(theme.cover) : undefined,
+  applicationCategory: 'BusinessApplication',
+  applicationSubCategory: `ثيم ${PLATFORMS[theme.platform].name.ar} (${PLATFORMS[theme.platform].name.en} theme)`,
+  operatingSystem: `${PLATFORMS[theme.platform].name.en} (${PLATFORMS[theme.platform].name.ar})`,
+  inLanguage: ['ar', 'en'],
+  author: { '@id': absolute('/#organization') },
+  publisher: { '@id': absolute('/#organization') },
+  ...(theme.store_url && theme.price
+    ? {
+        offers: {
+          '@type': 'Offer',
+          price: theme.price,
+          priceCurrency: 'SAR',
+          priceSpecification: { '@type': 'PriceSpecification', price: theme.price, priceCurrency: 'SAR', valueAddedTaxIncluded: false },
+          availability: 'https://schema.org/InStock',
+          url: theme.store_url,
+          seller: { '@id': absolute('/#organization') },
+        },
+      }
+    : {}),
+});
+
+/** All the themes on the site, in the site's order: what search engines and AI readers learn from the home page. */
+export const themesListData = (themes: Theme[]) => ({
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  '@id': absolute('/#themes'),
+  name: 'ثيمات GT-THEMES لمتاجر سلة وزد',
+  numberOfItems: themes.length,
+  itemListElement: themes.map((theme, index) => ({
+    '@type': 'ListItem',
+    position: index + 1,
+    url: absolute(`/theme/${theme.slug}/`),
+    name: `${theme.name.ar} (${theme.name.en}): ثيم ${PLATFORMS[theme.platform].name.ar}`,
+  })),
 });
 
 /** A theme's page: a guide to the theme, written by GT-THEMES. */
