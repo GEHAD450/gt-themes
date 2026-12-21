@@ -24,6 +24,12 @@
     }
   },
   "cover": "/docs/kashta/cover.webp",
+  "price": 450,
+  "price_was": 890,
+  "price_label": {
+    "ar": "عرض إطلاق",
+    "en": "Launch offer"
+  },
   "demos": [
     {
       "label": {
