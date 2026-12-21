@@ -88,7 +88,7 @@ const sized = (theme: Theme): Theme => ({
 });
 
 /** The order themes are listed in, the newest first; a theme file not named here comes after, by name. */
-const ORDER = ['darb', 'diwan', 'bustan', 'marco', 'abaq', 'fuse', 'marc', 'fuse-salla'];
+const ORDER = ['kashta', 'darb', 'diwan', 'bustan', 'marco', 'abaq', 'fuse', 'marc', 'fuse-salla'];
 
 export function getThemes(): Theme[] {
   const dir = path.join(CONTENT, 'themes');

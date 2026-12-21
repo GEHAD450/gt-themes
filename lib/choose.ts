@@ -69,6 +69,12 @@ export const STORE_KINDS: StoreKind[] = [
     picks: [{ theme: 'darb', look: 0 }],
   },
   {
+    id: 'camping',
+    title: t('خيام وأدوات التخييم والرحلات', 'Tents, camping and trip gear'),
+    needs: t('قائمة تجهيز تحسب ما تحتاجه الرحلة وتضيف الناقص للسلة، وتسوّق من صورة المخيم، ووضع نهاري وليلي للمتجر، ودليل مقاسات للخيام.', 'A packing list that works out what the trip needs and adds what is missing to the cart, shopping from a camp picture, a day and night mode for the store, and a tent size guide.'),
+    picks: [{ theme: 'kashta', look: 0 }],
+  },
+  {
     id: 'home-fragrance',
     title: t('معطّرات المنزل والشموع', 'Home fragrance and candles'),
     needs: t('هرم النوتات، وتسوّق الإطلالة بنقاط على صورة الغرفة، وتصميم سَكَن الجاهز لمعطّرات المنزل.', 'A notes pyramid, shop-the-look hotspots on a room picture, and the ready-made SAKAN design for home fragrance.'),

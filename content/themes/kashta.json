@@ -1,0 +1,2350 @@
+{
+  "slug": "kashta",
+  "platform": "zid",
+  "name": {
+    "ar": "كشتة",
+    "en": "Kashta"
+  },
+  "tagline": {
+    "ar": "ثيم الخيام وأدوات التخييم والرحلات على زد",
+    "en": "A theme for tents, camping and trip gear stores on Zid"
+  },
+  "summary": {
+    "ar": "كشتة ثيم لمتاجر زد التي تبيع الخيام وأدوات التخييم والرحلات: الجلسات والإنارة والطاقة والقهوة والطبخ والتبريد. فيه «جهّز كشتتك» الذي يحسب قائمة التجهيز بعدد الأشخاص والليالي ويضيف الناقص إلى السلة بزر واحد، و«تسوّق من المخيم» بنقاط على الصورة، ووضع نهاري وليلي يبدّل ألوان المتجر وصوره، و19 قسمًا للصفحة الرئيسية، وخمسة أشكال جاهزة.",
+    "en": "Kashta is a Zid theme for stores that sell tents and camping and trip gear: seating, lights, power, coffee, cooking and cooling. It has «Pack for the trip», which counts the packing list by people and nights and adds what is missing to the cart in one press, «Shop the camp» with points on a picture, a day and night mode that switches the store’s colours and pictures, 19 home sections and five ready looks."
+  },
+  "seo": {
+    "title": {
+      "ar": "ثيم كشتة لمتاجر التخييم والرحلات على زد",
+      "en": "Kashta: camping and outdoor theme for Zid stores"
+    },
+    "description": {
+      "ar": "ثيم زد لمتاجر الخيام وأدوات التخييم والرحلات، بخمسة أشكال جاهزة و19 قسمًا. طريقة تركيب وتثبيت ثيم على متجر زد مع شرح مصوّر لكل قسم.",
+      "en": "A Zid theme for tent, camping and trip gear stores, with five ready looks and 19 sections. How to install a theme on a Zid store, with an illustrated guide to every section."
+    }
+  },
+  "cover": "/docs/kashta/cover.webp",
+  "demos": [
+    {
+      "label": {
+        "ar": "كشتة: خيام وأدوات تخييم ورحلات",
+        "en": "Kashta: tents, camping and trip gear"
+      },
+      "url": "https://nkdthz.zid.store",
+      "image": "/docs/kashta/look-kashta.webp"
+    },
+    {
+      "label": {
+        "ar": "النفود: رمل أحمر وزوايا دائرية",
+        "en": "Nufud: red sand and round corners"
+      },
+      "url": "",
+      "image": "/docs/kashta/look-nufud.webp",
+      "note": {
+        "ar": "شكل جاهز من أشكال الثيم، تختاره من التصاميم الجاهزة",
+        "en": "One of the theme’s ready looks, picked from its ready designs"
+      }
+    },
+    {
+      "label": {
+        "ar": "الجبل: أخضر هادئ",
+        "en": "Jabal: calm green"
+      },
+      "url": "",
+      "image": "/docs/kashta/look-jabal.webp",
+      "note": {
+        "ar": "شكل جاهز من أشكال الثيم، تختاره من التصاميم الجاهزة",
+        "en": "One of the theme’s ready looks, picked from its ready designs"
+      }
+    },
+    {
+      "label": {
+        "ar": "البحر: أزرق خفيف",
+        "en": "Bahr: light blue"
+      },
+      "url": "",
+      "image": "/docs/kashta/look-bahr.webp",
+      "note": {
+        "ar": "شكل جاهز من أشكال الثيم، تختاره من التصاميم الجاهزة",
+        "en": "One of the theme’s ready looks, picked from its ready designs"
+      }
+    },
+    {
+      "label": {
+        "ar": "رياضة: لون حاد للمعدات الرياضية",
+        "en": "Riyada: a sharp colour for sports gear"
+      },
+      "url": "",
+      "image": "/docs/kashta/look-riyada.webp",
+      "note": {
+        "ar": "شكل جاهز من أشكال الثيم، تختاره من التصاميم الجاهزة",
+        "en": "One of the theme’s ready looks, picked from its ready designs"
+      }
+    }
+  ],
+  "highlights": [
+    {
+      "ar": "خمسة أشكال جاهزة: كشتة، النفود، الجبل، البحر، رياضة",
+      "en": "Five ready looks: Kashta, Nufud, Jabal, Bahr and Riyada"
+    },
+    {
+      "ar": "«جهّز كشتتك»: قائمة تجهيز تُحسب بعدد الأشخاص والليالي والمكان",
+      "en": "«Pack for the trip»: a packing list counted by people, nights and place"
+    },
+    {
+      "ar": "زر واحد يضيف الناقص من القائمة إلى السلة",
+      "en": "One press adds what is missing to the cart"
+    },
+    {
+      "ar": "«تسوّق من المخيم»: نقاط على الصورة تفتح كل قطعة",
+      "en": "«Shop the camp»: points on a picture open every piece"
+    },
+    {
+      "ar": "وضع نهاري وليلي يبدّل ألوان المتجر وصوره",
+      "en": "A day and night mode that switches the store’s colours and pictures"
+    },
+    {
+      "ar": "«نهار وليل»: صورتان لمكان واحد يسحب العميل بينهما",
+      "en": "«Day and night»: two pictures of one place the shopper drags between"
+    },
+    {
+      "ar": "عدّاد عروض يقرأ مدة التخفيض من زد",
+      "en": "An offer countdown that reads the sale period from Zid"
+    },
+    {
+      "ar": "دليل مقاسات الخيام في صفحة المنتج",
+      "en": "A tent size guide on the product page"
+    },
+    {
+      "ar": "قائمة كبيرة بصور الأقسام حتى المستوى الثالث",
+      "en": "A big menu with category pictures down to the third level"
+    },
+    {
+      "ar": "عربي وإنجليزي كاملان، وتحكم منفصل في الكمبيوتر والجوال",
+      "en": "Full Arabic and English, with separate control for computers and phones"
+    }
+  ],
+  "groups": [
+    {
+      "id": "start",
+      "title": {
+        "ar": "البداية",
+        "en": "Getting started"
+      },
+      "sections": [
+        {
+          "id": "install",
+          "title": {
+            "ar": "طريقة تركيب ثيم كشتة وتثبيته على متجرك في زد",
+            "en": "How to install Kashta on your Zid store"
+          },
+          "image": "/docs/kashta/install.webp",
+          "image_mobile": "/docs/kashta/install-m.webp",
+          "text": {
+            "ar": "بعد إضافة ثيم كشتة إلى متجرك في زد، فعّله ثم افتح محرر التخصيص. كل ما في هذا الدليل يُضبط من المحرر دون أي كود.",
+            "en": "After adding Kashta to your Zid store, activate it and open the customiser. Everything in this guide is set there, with no code."
+          },
+          "steps": {
+            "ar": [
+              "من لوحة التحكم ← المتجر الإلكتروني ← تصميم المتجر.",
+              "اختر ثيم كشتة من ثيماتك ثم فعّله.",
+              "افتح محرر التخصيص.",
+              "اختر أحد التصميمات الجاهزة، ثم ابدأ بتغيير الصور والنصوص."
+            ],
+            "en": [
+              "In the dashboard, go to Online Store → Store design.",
+              "Pick Kashta from your themes and activate it.",
+              "Open the customiser.",
+              "Pick one of the ready designs, then start changing pictures and texts."
+            ]
+          },
+          "tip": {
+            "ar": "جهّز قبل البدء: الشعار، وصور الواجهة، وصورة لكل تصنيف في زد، وصورة لمخيم فيه منتجاتك.",
+            "en": "Have these ready first: your logo, the first-screen pictures, a picture for every category in Zid and a camp photo with your products in it."
+          }
+        },
+        {
+          "id": "looks",
+          "title": {
+            "ar": "الأشكال الخمسة الجاهزة",
+            "en": "The five ready looks"
+          },
+          "image": "/docs/kashta/looks.webp",
+          "text": {
+            "ar": "يأتي كشتة بخمسة أشكال: كشتة بالرملي والبرتقالي، والنفود بألوان الرمل الأحمر وزوايا دائرية، والجبل بأخضر هادئ، والبحر بأزرق خفيف، ورياضة بلون حاد للمعدات الرياضية. لكل شكل ألوانه وخطوطه وترتيب أقسامه.",
+            "en": "Kashta comes with five looks: Kashta in sand and orange, Nufud in red-sand colours with round corners, Jabal in calm green, Bahr in light blue, and Riyada with a sharp colour for sports gear. Each has its colours, fonts and order of sections."
+          },
+          "steps": {
+            "ar": [
+              "اختر الشكل من التصميمات الجاهزة للثيم في زد.",
+              "لتغيير الألوان فقط: إعدادات الثيم ← «ستايل الثيم».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Pick the look from the theme's ready designs on Zid.",
+              "To change colours only: theme settings → «ستايل الثيم» (Theme style).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "اختر الستايل",
+              "label_en": "Choose a style",
+              "note": {
+                "ar": "يبدّل ألوان المتجر كله مع بقاء أقسامك كما هي.",
+                "en": "Switches the colours of the whole store and keeps your sections."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "اختر الشكل في البداية، قبل أن ترتب الأقسام بنفسك.",
+            "en": "Choose the look first, before arranging sections yourself."
+          }
+        }
+      ]
+    },
+    {
+      "id": "header-group",
+      "title": {
+        "ar": "أعلى الصفحة",
+        "en": "Header"
+      },
+      "sections": [
+        {
+          "id": "header",
+          "title": {
+            "ar": "أعلى الصفحة",
+            "en": "Header"
+          },
+          "image": "/docs/kashta/header.webp",
+          "image_mobile": "/docs/kashta/header-m.webp",
+          "text": {
+            "ar": "الشعار في الوسط، والأقسام في جهة، والبحث والحساب والسلة وزر النهار والليل في الجهة الأخرى. يكون الهيدر شفافًا فوق الصورة الأولى ثم يأخذ لونه عند النزول.",
+            "en": "The logo in the middle, the categories on one side, and search, account, cart and the day/night switch on the other. The header is see-through over the first picture and takes its colour as you scroll."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم «الهيدر».",
+              "غيّر الألوان والارتفاع، وقرّر هل يختفي الهيدر عند النزول.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then «الهيدر» (Header).",
+              "Change the colours and height, and choose whether it hides on the way down.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شفاف فوق القسم الأول إذا كان صورة كبيرة",
+              "label_en": "See-through over a first section with a large picture",
+              "note": {
+                "ar": "يظهر الكلام فوق الصورة بلون فاتح.",
+                "en": "Light words over the picture."
+              }
+            },
+            {
+              "label": "يختفي عند النزول ويعود عند الصعود",
+              "label_en": "Hides on the way down, comes back on the way up",
+              "note": {
+                "ar": "مساحة أكبر للمنتجات.",
+                "en": "More room for products."
+              }
+            },
+            {
+              "label": "السلة تفتح من الجانب",
+              "label_en": "Cart opens from the side",
+              "note": {
+                "ar": "أو تذهب إلى صفحة السلة.",
+                "en": "Or go to the cart page."
+              }
+            },
+            {
+              "label": "زر النهار والليل",
+              "label_en": "Day and night button",
+              "note": {
+                "ar": "يبدّل العميل ألوان المتجر كله.",
+                "en": "The shopper switches the colours of the whole store."
+              }
+            }
+          ]
+        },
+        {
+          "id": "logo",
+          "title": {
+            "ar": "الشعار",
+            "en": "Logo"
+          },
+          "image": "/docs/kashta/logo.webp",
+          "image_mobile": "/docs/kashta/logo-m.webp",
+          "text": {
+            "ar": "ارفع شعارًا للكمبيوتر وآخر للجوال، ونسخة فاتحة تظهر فوق الصورة الأولى. ودون صورة يُكتب اسم متجرك بخط الرقعة.",
+            "en": "Upload a logo for computer and one for phones, plus a light one for over the first picture. With no picture, your store name is written in Ruqaa lettering."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم «الشعار».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then «الشعار» (Logo).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شعار فاتح فوق الصورة (اختياري)",
+              "label_en": "Light logo over the picture (optional)",
+              "note": {
+                "ar": "يظهر والهيدر شفاف.",
+                "en": "Shown while the header is see-through."
+              }
+            },
+            {
+              "label": "اسم الشعار بالخط (بدل الصورة)",
+              "label_en": "Logo name in lettering (instead of a picture)",
+              "note": {
+                "ar": "اسم يظهر بخط الشعار، وفارغ = اسم المتجر.",
+                "en": "A name in the logo lettering; empty = the store name."
+              }
+            },
+            {
+              "label": "ارتفاع الشعار (كمبيوتر)",
+              "label_en": "Logo height (computer)",
+              "note": {
+                "ar": "حجم الشعار على الشاشات الكبيرة.",
+                "en": "The logo size on large screens."
+              }
+            },
+            {
+              "label": "ارتفاع الشعار (جوال)",
+              "label_en": "Logo height (phone)",
+              "note": {
+                "ar": "حجم منفصل للجوال.",
+                "en": "A separate size for phones."
+              }
+            }
+          ]
+        },
+        {
+          "id": "menu",
+          "title": {
+            "ar": "القوائم: الكبيرة والكاملة",
+            "en": "The menus: big and full"
+          },
+          "image": "/docs/kashta/menu.webp",
+          "image_mobile": "/docs/kashta/menu-m.webp",
+          "text": {
+            "ar": "تقرأ القائمة أقسامك من زد حتى المستوى الثالث وحدها، مع صور الأقسام. والقسم الذي له أقسام فرعية يفتح قائمة كبيرة بالصور، وإذا طالت القائمة ظهرت «المزيد» لتفتح القائمة الكاملة. وزر القائمة يفتح قائمة بعرض الشاشة فيها كل الأقسام ومنتج تختاره.",
+            "en": "The menu reads your Zid categories down to the third level with their pictures. A category with sub-categories opens a big menu with pictures, and when the menu is long «More» shows and opens the full menu. The menu button opens a full-screen menu with every category and a product you choose."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم «القائمة».",
+              "رتّب القائمة الرئيسية من لوحة زد، ثم اختر الألوان والمنتج من هنا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then «القائمة» (Menu).",
+              "Arrange the main menu in the Zid dashboard, then pick the colours and the product here.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "منتج في القائمة الكاملة (زر القائمة)",
+              "label_en": "A product in the full menu (the menu button)",
+              "note": {
+                "ar": "منتج يظهر بجانب الأعمدة.",
+                "en": "A product beside the columns."
+              }
+            },
+            {
+              "label": "عنوان عمود الروابط المفردة في القائمة الكاملة",
+              "label_en": "Title of the single links column in the full menu",
+              "note": {
+                "ar": "مثل: المزيد.",
+                "en": "For example: More."
+              }
+            },
+            {
+              "label": "حجم الخط",
+              "label_en": "Font size",
+              "note": {
+                "ar": "حجم أسماء القائمة.",
+                "en": "The size of the menu names."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "أضف صورة لكل قسم في زد لتظهر في القائمة الكبيرة.",
+            "en": "Add a picture to every category in Zid so it shows in the big menu."
+          }
+        },
+        {
+          "id": "search",
+          "title": {
+            "ar": "البحث",
+            "en": "Search"
+          },
+          "image": "/docs/kashta/search.webp",
+          "image_mobile": "/docs/kashta/search-m.webp",
+          "text": {
+            "ar": "يفتح البحث لوحة تقترح المنتجات أثناء الكتابة، وتحتها كلمات مقترحة تختارها أنت.",
+            "en": "Search opens a panel that suggests products while typing, with words you choose under it."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم «البحث».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then «البحث» (Search).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "النص داخل البحث",
+              "label_en": "Text inside the search",
+              "note": {
+                "ar": "مثل: ابحث عن خيمة أو كشاف.",
+                "en": "For example: search for a tent or a light."
+              }
+            },
+            {
+              "label": "كلمات مقترحة تحت البحث (افصل بينها بفاصلة)",
+              "label_en": "Suggested words under the search (separate them with commas)",
+              "note": {
+                "ar": "مثل: خيمة، دلة، كرسي.",
+                "en": "For example: tent, coffee pot, chair."
+              }
+            }
+          ]
+        },
+        {
+          "id": "announcement",
+          "title": {
+            "ar": "شريط الإعلانات",
+            "en": "Announcement bar"
+          },
+          "image": "/docs/kashta/announcement.webp",
+          "image_mobile": "/docs/kashta/announcement-m.webp",
+          "text": {
+            "ar": "شريط أعلى المتجر بجملة تتبدّل كل ثوانٍ مع أسهم، أو جمل تتحرك، مع حسابات التواصل في طرف ورابط في الطرف الآخر.",
+            "en": "A bar at the top with one line that changes every few seconds with arrows, or moving lines, with social accounts at one end and a link at the other."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم «شريط الإعلانات».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then «شريط الإعلانات» (Announcement bar).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الجمل",
+              "label_en": "Lines",
+              "note": {
+                "ar": "جملة قصيرة في كل بند.",
+                "en": "One short line per item."
+              }
+            },
+            {
+              "label": "شريط يتحرك بدل الجملة الواحدة",
+              "label_en": "Moving lines instead of one line at a time",
+              "note": {
+                "ar": "حركة مستمرة بدل التبديل.",
+                "en": "A continuous glide instead of changing lines."
+              }
+            },
+            {
+              "label": "تتبدّل الجملة كل",
+              "label_en": "The line changes every",
+              "note": {
+                "ar": "عدد الثواني.",
+                "en": "The seconds between lines."
+              }
+            },
+            {
+              "label": "رابط في الطرف الآخر: النص",
+              "label_en": "Link at the other end: text",
+              "note": {
+                "ar": "مثل: جهّز كشتتك.",
+                "en": "For example: Pack for the trip."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "title": {
+        "ar": "أقسام الصفحة الرئيسية",
+        "en": "Home page sections"
+      },
+      "sections": [
+        {
+          "id": "hero",
+          "title": {
+            "ar": "الواجهة",
+            "en": "First screen"
+          },
+          "image": "/docs/kashta/hero.webp",
+          "image_mobile": "/docs/kashta/hero-m.webp",
+          "text": {
+            "ar": "الشاشة الأولى: شرائح بصورة أو فيديو. في الشكل الأول تخرج الصورة من خلف مربع الكلام مثل ورقة من خلف ورقة، ولكل شريحة صورة نهار وصورة ليل.",
+            "en": "The first screen: slides with a picture or a video. In form 1 the picture slides out from behind the text box like a sheet from behind a sheet, and every slide has a day and a night picture."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «الواجهة»، أو اضغط عليه إن كان موجودًا.",
+              "اختر شكل القسم، ثم أضف الشرائح.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «الواجهة» (First screen), or click it if it is already there.",
+              "Pick the form, then add the slides.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الصورة (كمبيوتر)",
+              "label_en": "Picture (computer)",
+              "note": {
+                "ar": "صورة عريضة للشاشات الكبيرة.",
+                "en": "A wide picture for large screens."
+              }
+            },
+            {
+              "label": "صورة الليل (اختياري)",
+              "label_en": "Night picture (optional)",
+              "note": {
+                "ar": "تظهر حين يختار العميل الوضع الليلي.",
+                "en": "Shown when the shopper picks night mode."
+              }
+            },
+            {
+              "label": "مكان الكلام",
+              "label_en": "Place of the words",
+              "note": {
+                "ar": "جانب الصورة، أو أسفلها، أو في الوسط.",
+                "en": "Beside, under or over the middle of the picture."
+              }
+            },
+            {
+              "label": "الاسم الضخم (الشكل 2)",
+              "label_en": "Giant name (look 2)",
+              "note": {
+                "ar": "كلمة كبيرة بخط الرقعة أعلى الصورة، وفارغة = اسم المتجر.",
+                "en": "A big Ruqaa word over the picture; empty = the store name."
+              }
+            },
+            {
+              "label": "زمن الانتقال",
+              "label_en": "Time of the slide move",
+              "note": {
+                "ar": "سرعة خروج الصورة من خلف المربع.",
+                "en": "How fast the picture slides out."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ticker",
+          "title": {
+            "ar": "الشريط المتحرك",
+            "en": "Moving strip"
+          },
+          "image": "/docs/kashta/ticker.webp",
+          "image_mobile": "/docs/kashta/ticker-m.webp",
+          "text": {
+            "ar": "شريط تتحرك فيه جمل قصيرة، أو شريطان متقاطعان.",
+            "en": "A strip of short moving lines, or two crossing strips."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «الشريط المتحرك»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «الشريط المتحرك» (Moving strip), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الجمل",
+              "label_en": "Lines",
+              "note": {
+                "ar": "جملة قصيرة في كل بند، ولها رابط إن أردت.",
+                "en": "One short line per item, with a link if you like."
+              }
+            },
+            {
+              "label": "زمن دورة الشريط (أكبر = أبطأ)",
+              "label_en": "Strip cycle time (higher = slower)",
+              "note": {
+                "ar": "سرعة الحركة.",
+                "en": "The speed of the strip."
+              }
+            }
+          ]
+        },
+        {
+          "id": "places",
+          "title": {
+            "ar": "وين الكشتة؟",
+            "en": "Where to camp"
+          },
+          "image": "/docs/kashta/places.webp",
+          "image_mobile": "/docs/kashta/places-m.webp",
+          "text": {
+            "ar": "«وين الكشتة؟»: صور كبيرة لأماكن الرحلة أو لتصنيفاتك، تتسع الصورة عند المرور عليها.",
+            "en": "«Where to camp?»: big pictures of trip places or of your categories; a picture widens on hover."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «وين الكشتة؟»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «وين الكشتة؟» (Where to camp), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الأقسام",
+              "label_en": "Categories",
+              "note": {
+                "ar": "كل بند تصنيف من زد أو رابط.",
+                "en": "Every item is a Zid category or a link."
+              }
+            },
+            {
+              "label": "الصورة (اختياري)",
+              "label_en": "Picture (optional)",
+              "note": {
+                "ar": "وبدونها تُؤخذ صورة التصنيف من زد.",
+                "en": "Without one, the category picture from Zid is used."
+              }
+            },
+            {
+              "label": "سطر صغير",
+              "label_en": "Small line",
+              "note": {
+                "ar": "سطر تحت الاسم.",
+                "en": "A line under the name."
+              }
+            }
+          ]
+        },
+        {
+          "id": "products",
+          "title": {
+            "ar": "صف المنتجات",
+            "en": "Product row"
+          },
+          "image": "/docs/kashta/products.webp",
+          "image_mobile": "/docs/kashta/products-m.webp",
+          "text": {
+            "ar": "صف منتجات يتحرك بالأسهم أو وحده، من كل المنتجات أو الأحدث أو الأكثر طلبًا أو تصنيف تختاره.",
+            "en": "A product row that moves by arrows or by itself, from all products, the newest, the best sellers or a category you pick."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «صف المنتجات»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «صف المنتجات» (Product row), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "ماذا يعرض؟",
+              "label_en": "What does it show?",
+              "note": {
+                "ar": "المصدر الذي تأتي منه المنتجات.",
+                "en": "Where the products come from."
+              }
+            },
+            {
+              "label": "عدد المنتجات",
+              "label_en": "Number of products",
+              "note": {
+                "ar": "كم منتجًا في الصف.",
+                "en": "How many products."
+              }
+            },
+            {
+              "label": "حركة الصف",
+              "label_en": "How the row moves",
+              "note": {
+                "ar": "أسهم يحرّكها الزائر، أو تقدّم وحده كل بضع ثوانٍ، أو حركة مستمرة.",
+                "en": "Arrows for the visitor, a step every few seconds, or a continuous glide."
+              }
+            }
+          ]
+        },
+        {
+          "id": "planner",
+          "title": {
+            "ar": "جهّز كشتتك",
+            "en": "Pack for the trip"
+          },
+          "image": "/docs/kashta/planner.webp",
+          "image_mobile": "/docs/kashta/planner-m.webp",
+          "text": {
+            "ar": "«جهّز كشتتك»: يختار العميل عدد الأشخاص والليالي والمكان، فتظهر قائمة التجهيز بكمياتها، ويعلّم على الموجود عنده، ثم يضيف الناقص كله بزر واحد.",
+            "en": "«Pack for the trip»: the shopper picks the people, the nights and the place, the packing list shows with quantities, they tick what they have, and one button adds the rest."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «جهّز كشتتك»، أو اضغط عليه إن كان موجودًا.",
+              "أضف منتجات قائمة التجهيز وحدد لكل منتج كيف تُحسب كميته.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «جهّز كشتتك» (Pack for the trip), or click it if it is already there.",
+              "Add the packing-list products and set how each quantity is counted.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "قائمة التجهيز",
+              "label_en": "Packing list",
+              "note": {
+                "ar": "حتى 20 منتجًا.",
+                "en": "Up to 20 products."
+              }
+            },
+            {
+              "label": "الكمية",
+              "label_en": "Quantity",
+              "note": {
+                "ar": "قطعة واحدة، أو لكل شخص، أو لكل أربعة أو ستة أشخاص، أو ماء حسب الأشخاص والليالي.",
+                "en": "One piece, per person, per four or six people, or water by people and nights."
+              }
+            },
+            {
+              "label": "المكان",
+              "label_en": "Place",
+              "note": {
+                "ar": "يظهر في كل الأماكن أو في البر أو البحر أو الجبل فقط.",
+                "en": "Shows everywhere or only for desert, sea or mountain."
+              }
+            },
+            {
+              "label": "يظهر من عدد ليالٍ",
+              "label_en": "Shows from nights",
+              "note": {
+                "ar": "مثل الشواية من ليلتين.",
+                "en": "For example a grill from two nights."
+              }
+            },
+            {
+              "label": "رسالة منتج له خيارات",
+              "label_en": "Message for a product with options",
+              "note": {
+                "ar": "تذكر اسم المنتج الذي يحتاج اختيار مقاس أو لون.",
+                "en": "Names the product that needs a size or colour."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "ضع المنتجات بترتيب التجهيز: الخيمة أولًا ثم النوم ثم الإنارة ثم الطبخ.",
+            "en": "List the products in packing order: the tent, then sleeping, lights, then cooking."
+          }
+        },
+        {
+          "id": "countdown",
+          "title": {
+            "ar": "العدّاد",
+            "en": "Countdown"
+          },
+          "image": "/docs/kashta/countdown.webp",
+          "image_mobile": "/docs/kashta/countdown-m.webp",
+          "text": {
+            "ar": "عدّاد لموعد عرض، مع شريط كلمات وصف منتجات العرض.",
+            "en": "A countdown to an offer date, with a word strip and the offer products."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «العدّاد»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «العدّاد» (Countdown), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "ينتهي في (مثال: 2027-03-31)",
+              "label_en": "Ends on (e.g. 2027-03-31)",
+              "note": {
+                "ar": "تاريخ نهاية العرض.",
+                "en": "The end date of the offer."
+              }
+            },
+            {
+              "label": "إخفاء القسم بعد الانتهاء",
+              "label_en": "Hide the section when it ends",
+              "note": {
+                "ar": "يختفي وحده بعد الموعد.",
+                "en": "Hides itself after the date."
+              }
+            },
+            {
+              "label": "كلمات الشريط (افصل بفاصلة)",
+              "label_en": "Strip words (comma between them)",
+              "note": {
+                "ar": "مثل: خصم حتى 25%، كمية محدودة.",
+                "en": "For example: up to 25% off, limited stock."
+              }
+            }
+          ]
+        },
+        {
+          "id": "shop-camp",
+          "title": {
+            "ar": "تسوّق من المخيم",
+            "en": "Shop the camp"
+          },
+          "image": "/docs/kashta/shop-camp.webp",
+          "image_mobile": "/docs/kashta/shop-camp-m.webp",
+          "text": {
+            "ar": "«تسوّق من المخيم»: صورة مخيم عليها نقاط، كل نقطة تفتح منتجها بجانب الصورة.",
+            "en": "«Shop the camp»: a camp photo with points; each point opens its product beside the picture."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «تسوّق من المخيم»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «تسوّق من المخيم» (Shop the camp), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "النقاط",
+              "label_en": "Points",
+              "note": {
+                "ar": "منتج لكل نقطة.",
+                "en": "A product for every point."
+              }
+            },
+            {
+              "label": "المكان من اليسار",
+              "label_en": "From the left",
+              "note": {
+                "ar": "مكان النقطة على عرض الصورة.",
+                "en": "Where the point sits across the picture."
+              }
+            },
+            {
+              "label": "المكان من الأعلى",
+              "label_en": "From the top",
+              "note": {
+                "ar": "مكانها على ارتفاع الصورة.",
+                "en": "Where it sits down the picture."
+              }
+            },
+            {
+              "label": "مكان الجزء الأول",
+              "label_en": "Side of the first part",
+              "note": {
+                "ar": "يبدّل جهة الصورة والكلام يمينًا أو يسارًا.",
+                "en": "Swaps the picture and the words to the left or the right."
+              }
+            }
+          ]
+        },
+        {
+          "id": "week",
+          "title": {
+            "ar": "منتج الأسبوع",
+            "en": "Product of the week"
+          },
+          "image": "/docs/kashta/week.webp",
+          "image_mobile": "/docs/kashta/week-m.webp",
+          "text": {
+            "ar": "«منتج الأسبوع»: منتج واحد بصوره ومواصفات مرسومة بأشرطة، وزر للإضافة وآخر للشراء الآن.",
+            "en": "«Product of the week»: one product with its pictures and specs drawn as bars, an add button and a buy-now button."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «منتج الأسبوع»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «منتج الأسبوع» (Product of the week), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "المنتج",
+              "label_en": "Product",
+              "note": {
+                "ar": "المنتج المعروض.",
+                "en": "The product shown."
+              }
+            },
+            {
+              "label": "المواصفات",
+              "label_en": "Specs",
+              "note": {
+                "ar": "اسم وقيمة وطول شريط لكل مواصفة.",
+                "en": "A name, a value and a bar length for each spec."
+              }
+            }
+          ]
+        },
+        {
+          "id": "day-night",
+          "title": {
+            "ar": "نهار وليل",
+            "en": "Day and night"
+          },
+          "image": "/docs/kashta/day-night.webp",
+          "image_mobile": "/docs/kashta/day-night-m.webp",
+          "text": {
+            "ar": "«نهار وليل»: صورتان لمكان واحد يسحب العميل بينهما، وبجانبهما كلام ومنتج.",
+            "en": "«Day and night»: two pictures of one place the shopper drags between, with words and a product beside them."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «نهار وليل»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «نهار وليل» (Day and night), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "صورة النهار",
+              "label_en": "Day picture",
+              "note": {
+                "ar": "الصورة الأولى.",
+                "en": "The first picture."
+              }
+            },
+            {
+              "label": "صورة الليل",
+              "label_en": "Night picture",
+              "note": {
+                "ar": "الصورة الثانية.",
+                "en": "The second picture."
+              }
+            },
+            {
+              "label": "الكلام الكبير",
+              "label_en": "Large words",
+              "note": {
+                "ar": "جملة بجانب الصورتين.",
+                "en": "A line beside the pictures."
+              }
+            },
+            {
+              "label": "مكان الجزء الأول",
+              "label_en": "Side of the first part",
+              "note": {
+                "ar": "يبدّل جهة الصورة والكلام يمينًا أو يسارًا.",
+                "en": "Swaps the picture and the words to the left or the right."
+              }
+            }
+          ]
+        },
+        {
+          "id": "story",
+          "title": {
+            "ar": "حكايتنا",
+            "en": "Our story"
+          },
+          "image": "/docs/kashta/story.webp",
+          "image_mobile": "/docs/kashta/story-m.webp",
+          "text": {
+            "ar": "«حكايتنا»: صورة وحكاية المتجر بخط كبير، وزر.",
+            "en": "«Our story»: a picture and the story of the store in large type, with a button."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «حكايتنا»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «حكايتنا» (Our story), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الحكاية",
+              "label_en": "The story",
+              "note": {
+                "ar": "نص الحكاية.",
+                "en": "The story text."
+              }
+            },
+            {
+              "label": "كلمات منها بخط الرقعة (افصل بفاصلة)",
+              "label_en": "Words of it in Ruqaa (comma between them)",
+              "note": {
+                "ar": "كلمات تبرز بخط مختلف.",
+                "en": "Words shown in a different lettering."
+              }
+            },
+            {
+              "label": "التوقيع (الشكل 3)",
+              "label_en": "Signature (look 3)",
+              "note": {
+                "ar": "اسم في آخر الحكاية.",
+                "en": "A name at the end."
+              }
+            },
+            {
+              "label": "مكان الجزء الأول",
+              "label_en": "Side of the first part",
+              "note": {
+                "ar": "يبدّل جهة الصورة والكلام يمينًا أو يسارًا.",
+                "en": "Swaps the picture and the words to the left or the right."
+              }
+            }
+          ]
+        },
+        {
+          "id": "features",
+          "title": {
+            "ar": "المميزات",
+            "en": "Features"
+          },
+          "image": "/docs/kashta/features.webp",
+          "image_mobile": "/docs/kashta/features-m.webp",
+          "text": {
+            "ar": "مميزات المتجر بأيقونات: الشحن والضمان وغيرها.",
+            "en": "Store features with icons: shipping, warranty and more."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «المميزات»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «المميزات» (Features), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "المميزات",
+              "label_en": "Features",
+              "note": {
+                "ar": "أيقونة وعنوان وشرح لكل ميزة.",
+                "en": "An icon, a title and a line for each."
+              }
+            },
+            {
+              "label": "أيقونتك أنت (اختياري)",
+              "label_en": "Your own icon (optional)",
+              "note": {
+                "ar": "صورة بدل الأيقونة.",
+                "en": "A picture instead of the icon."
+              }
+            }
+          ]
+        },
+        {
+          "id": "banner",
+          "title": {
+            "ar": "العبارة",
+            "en": "Statement"
+          },
+          "image": "/docs/kashta/banner.webp",
+          "image_mobile": "/docs/kashta/banner-m.webp",
+          "text": {
+            "ar": "عبارة كبيرة على صورة أو فيديو، مع زر.",
+            "en": "A big statement over a picture or a video, with a button."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «العبارة»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «العبارة» (Statement), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الصورة",
+              "label_en": "Picture",
+              "note": {
+                "ar": "صورة الخلفية.",
+                "en": "The background picture."
+              }
+            },
+            {
+              "label": "ملف الفيديو (الشكل 2)",
+              "label_en": "Video file (look 2)",
+              "note": {
+                "ar": "فيديو بدل الصورة.",
+                "en": "A video instead of the picture."
+              }
+            },
+            {
+              "label": "الصورة تتحرك أبطأ من الصفحة",
+              "label_en": "The picture moves slower than the page",
+              "note": {
+                "ar": "حركة عمق خفيفة.",
+                "en": "A light depth motion."
+              }
+            }
+          ]
+        },
+        {
+          "id": "album",
+          "title": {
+            "ar": "ألبوم الرحلات",
+            "en": "Trip album"
+          },
+          "image": "/docs/kashta/album.webp",
+          "image_mobile": "/docs/kashta/album-m.webp",
+          "text": {
+            "ar": "«ألبوم الرحلات»: صور عملائك ورحلاتهم في شبكة.",
+            "en": "«Trip album»: pictures of your customers and their trips in a grid."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «ألبوم الرحلات»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «ألبوم الرحلات» (Trip album), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الصور",
+              "label_en": "Photos",
+              "note": {
+                "ar": "صورة وسطر ورابط لكل صورة.",
+                "en": "A picture, a line and a link for each."
+              }
+            }
+          ]
+        },
+        {
+          "id": "journal",
+          "title": {
+            "ar": "المدونة",
+            "en": "Journal"
+          },
+          "image": "/docs/kashta/journal.webp",
+          "image_mobile": "/docs/kashta/journal-m.webp",
+          "text": {
+            "ar": "المدونة: أحدث مقالاتك أو مقالات تختارها.",
+            "en": "The journal: your latest articles or ones you pick."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «المدونة»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «المدونة» (Journal), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "عدد المقالات",
+              "label_en": "Number of articles",
+              "note": {
+                "ar": "كم مقالًا يظهر.",
+                "en": "How many articles."
+              }
+            },
+            {
+              "label": "تصنيف واحد من المدونة",
+              "label_en": "One blog category",
+              "note": {
+                "ar": "مقالات تصنيف واحد فقط.",
+                "en": "Articles of one category only."
+              }
+            },
+            {
+              "label": "حركة الصف",
+              "label_en": "How the row moves",
+              "note": {
+                "ar": "أسهم يحرّكها الزائر، أو تقدّم وحده كل بضع ثوانٍ، أو حركة مستمرة.",
+                "en": "Arrows for the visitor, a step every few seconds, or a continuous glide."
+              }
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "title": {
+            "ar": "الأسئلة",
+            "en": "Questions"
+          },
+          "image": "/docs/kashta/faq.webp",
+          "image_mobile": "/docs/kashta/faq-m.webp",
+          "text": {
+            "ar": "الأسئلة الشائعة بإجابات تُفتح بالضغط.",
+            "en": "Frequent questions with answers that open on click."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «الأسئلة»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «الأسئلة» (Questions), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الأسئلة",
+              "label_en": "Questions",
+              "note": {
+                "ar": "سؤال وجواب في كل بند.",
+                "en": "A question and an answer per item."
+              }
+            },
+            {
+              "label": "السؤال الأول مفتوح",
+              "label_en": "First question open",
+              "note": {
+                "ar": "يبدأ أول سؤال مفتوحًا.",
+                "en": "The first one starts open."
+              }
+            }
+          ]
+        },
+        {
+          "id": "instagram",
+          "title": {
+            "ar": "إنستجرام",
+            "en": "Instagram"
+          },
+          "image": "/docs/kashta/instagram.webp",
+          "image_mobile": "/docs/kashta/instagram-m.webp",
+          "text": {
+            "ar": "إنستجرام: صور حسابك مع رابط المتابعة.",
+            "en": "Instagram: your account pictures with a follow link."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «إنستجرام»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «إنستجرام» (Instagram), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "اسم الحساب (بدون @)",
+              "label_en": "Account name (without @)",
+              "note": {
+                "ar": "اسم حسابك.",
+                "en": "Your account name."
+              }
+            },
+            {
+              "label": "الصور",
+              "label_en": "Photos",
+              "note": {
+                "ar": "صورة ورابط منشور لكل بند.",
+                "en": "A picture and a post link for each."
+              }
+            }
+          ]
+        },
+        {
+          "id": "pair",
+          "title": {
+            "ar": "المنتج وصورته",
+            "en": "Product with its picture"
+          },
+          "image": "/docs/kashta/pair.webp",
+          "image_mobile": "/docs/kashta/pair-m.webp",
+          "text": {
+            "ar": "منتج بجانب صورة كبيرة له، في شرائح.",
+            "en": "A product beside a big picture of it, in slides."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «المنتج وصورته»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «المنتج وصورته» (Product with its picture), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الشرائح",
+              "label_en": "Slides",
+              "note": {
+                "ar": "صورة كبيرة ومنتج لكل شريحة.",
+                "en": "A big picture and a product per slide."
+              }
+            },
+            {
+              "label": "مكان الجزء الأول",
+              "label_en": "Side of the first part",
+              "note": {
+                "ar": "يبدّل جهة الصورة والكلام يمينًا أو يسارًا.",
+                "en": "Swaps the picture and the words to the left or the right."
+              }
+            }
+          ]
+        },
+        {
+          "id": "wide-product",
+          "title": {
+            "ar": "منتج بعرض الشاشة",
+            "en": "Product across the screen"
+          },
+          "image": "/docs/kashta/wide-product.webp",
+          "image_mobile": "/docs/kashta/wide-product-m.webp",
+          "text": {
+            "ar": "منتج واحد بعرض الشاشة بصورتين.",
+            "en": "One product across the screen with two pictures."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «منتج بعرض الشاشة»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «منتج بعرض الشاشة» (Product across the screen), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الصورة",
+              "label_en": "Picture",
+              "note": {
+                "ar": "الصورة الأولى.",
+                "en": "The first picture."
+              }
+            },
+            {
+              "label": "الصورة الثانية",
+              "label_en": "Second picture",
+              "note": {
+                "ar": "تظهر عند المرور.",
+                "en": "Shown on hover."
+              }
+            },
+            {
+              "label": "المنتج",
+              "label_en": "Product",
+              "note": {
+                "ar": "المنتج المعروض.",
+                "en": "The product shown."
+              }
+            }
+          ]
+        },
+        {
+          "id": "recently-viewed",
+          "title": {
+            "ar": "شاهدتها مؤخرًا",
+            "en": "Recently viewed"
+          },
+          "image": "/docs/kashta/recently-viewed.webp",
+          "image_mobile": "/docs/kashta/recently-viewed-m.webp",
+          "text": {
+            "ar": "المنتجات التي شاهدها العميل مؤخرًا.",
+            "en": "The products the shopper viewed lately."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «شاهدتها مؤخرًا»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «شاهدتها مؤخرًا» (Recently viewed), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "أقصى عدد",
+              "label_en": "Maximum",
+              "note": {
+                "ar": "كم منتجًا يظهر.",
+                "en": "How many show."
+              }
+            },
+            {
+              "label": "حركة الصف",
+              "label_en": "How the row moves",
+              "note": {
+                "ar": "أسهم يحرّكها الزائر، أو تقدّم وحده كل بضع ثوانٍ، أو حركة مستمرة.",
+                "en": "Arrows for the visitor, a step every few seconds, or a continuous glide."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "products-group",
+      "title": {
+        "ar": "المنتج",
+        "en": "Products"
+      },
+      "sections": [
+        {
+          "id": "product-card",
+          "title": {
+            "ar": "بطاقة المنتج",
+            "en": "Product card"
+          },
+          "image": "/docs/kashta/product-card.webp",
+          "image_mobile": "/docs/kashta/product-card-m.webp",
+          "text": {
+            "ar": "بطاقة واحدة في كل الصفحات: الصورة والشارات والسعر والعرض السريع، ونقاط الألوان، والمواصفات إن كتبتها.",
+            "en": "One card on every page: the picture, badges, price, quick view, colour dots and specs if you write them."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «بطاقة المنتج».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «بطاقة المنتج» (Product card).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "زر الإضافة",
+              "label_en": "Add button",
+              "note": {
+                "ar": "دائرة على الصورة، أو زر بعرض البطاقة.",
+                "en": "A circle on the picture, or a full-width button."
+              }
+            },
+            {
+              "label": "نسبة الصورة",
+              "label_en": "Picture shape",
+              "note": {
+                "ar": "مربعة أو طولية.",
+                "en": "Square or tall."
+              }
+            },
+            {
+              "label": "دوائر الألوان",
+              "label_en": "Colour dots",
+              "note": {
+                "ar": "تبدّل الصورة عند المرور.",
+                "en": "Change the picture on hover."
+              }
+            },
+            {
+              "label": "زر العرض السريع",
+              "label_en": "Quick view button",
+              "note": {
+                "ar": "يفتح المنتج في نافذة.",
+                "en": "Opens the product in a window."
+              }
+            }
+          ]
+        },
+        {
+          "id": "offer-clock",
+          "title": {
+            "ar": "عدّاد العروض على المنتجات",
+            "en": "The offer countdown on products"
+          },
+          "image": "/docs/kashta/offer-clock.webp",
+          "image_mobile": "/docs/kashta/offer-clock-m.webp",
+          "text": {
+            "ar": "إذا حددت في زد مدة لسعر التخفيض ظهر العدّاد وحده على بطاقة المنتج وصفحته، واختفى بانتهاء المدة.",
+            "en": "If you set a period for the sale price in Zid, the countdown shows by itself on the card and the product page, and goes when the period ends."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «عدّاد العروض».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «عدّاد العروض» (Offer countdown).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "العدّاد على بطاقة المنتج المخفّض",
+              "label_en": "Countdown on the card of a reduced product",
+              "note": {
+                "ar": "يظهر على البطاقة.",
+                "en": "Shown on the card."
+              }
+            },
+            {
+              "label": "مكانه في البطاقة",
+              "label_en": "Place on the card",
+              "note": {
+                "ar": "على الصورة أو تحت السعر.",
+                "en": "On the picture or under the price."
+              }
+            },
+            {
+              "label": "يظهر عندما يتبقى (أيام) أو أقل",
+              "label_en": "Show when this many days or fewer are left",
+              "note": {
+                "ar": "يخفي العدّاد في العروض الطويلة.",
+                "en": "Hides it on long offers."
+              }
+            }
+          ]
+        },
+        {
+          "id": "product-page",
+          "title": {
+            "ar": "صفحة المنتج",
+            "en": "Product page"
+          },
+          "image": "/docs/kashta/product-page.webp",
+          "image_mobile": "/docs/kashta/product-page-m.webp",
+          "text": {
+            "ar": "الصور، والخيارات، والكمية والإجمالي ورقم المنتج، ثم المزايا والوصف والتقييمات والمنتجات ذات الصلة، وشريط شراء ثابت.",
+            "en": "Pictures, options, quantity, total and SKU, then the features, description, reviews and related products, with a sticky buy bar."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «صفحة المنتج».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة المنتج» (Product page).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "مكان الصور",
+              "label_en": "Where the pictures are",
+              "note": {
+                "ar": "بداية السطر أو نهايته.",
+                "en": "Start or end of the line."
+              }
+            },
+            {
+              "label": "شريط شراء ثابت أثناء التمرير",
+              "label_en": "Sticky buy bar",
+              "note": {
+                "ar": "يبقى زر الإضافة ظاهرًا.",
+                "en": "Keeps the add button in view."
+              }
+            },
+            {
+              "label": "إظهار صف المزايا",
+              "label_en": "Show trust row",
+              "note": {
+                "ar": "أربع مزايا بأيقونات تكتبها أنت.",
+                "en": "Four features with icons you write."
+              }
+            },
+            {
+              "label": "إظهار منتجات ذات صلة",
+              "label_en": "Show related products",
+              "note": {
+                "ar": "منتجات من القسم نفسه.",
+                "en": "Products of the same category."
+              }
+            }
+          ]
+        },
+        {
+          "id": "size-guide",
+          "title": {
+            "ar": "دليل مقاسات الخيام",
+            "en": "The tent size guide"
+          },
+          "image": "/docs/kashta/size-guide.webp",
+          "image_mobile": "/docs/kashta/size-guide-m.webp",
+          "text": {
+            "ar": "رابط في صفحة المنتج يفتح جدول مقاسات الخيام وعدد الأشخاص، ويظهر على المنتجات التي تختارها بكلمة مفتاحية. ويصلح لأي جدول آخر.",
+            "en": "A link on the product page that opens a table of tent sizes and people, shown on the products you pick with a keyword. It works for any other table too."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «دليل المقاسات».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «دليل المقاسات» (Size Guide).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "إظهار دليل المقاسات (صفحة المنتج والعرض السريع)",
+              "label_en": "Show size guide (product page & quick view)",
+              "note": {
+                "ar": "يظهر الرابط بجانب الخيارات.",
+                "en": "Shows the link beside the options."
+              }
+            },
+            {
+              "label": "يظهر الزر على المنتجات التي لها هذه الكلمة المفتاحية (اتركها فارغة ليظهر على كل المنتجات)",
+              "label_en": "The button shows on products that have this keyword (leave it empty for every product)",
+              "note": {
+                "ar": "مثل: خيمة.",
+                "en": "For example: tent."
+              }
+            },
+            {
+              "label": "جدول المقاسات (CSV)",
+              "label_en": "Size table (CSV)",
+              "note": {
+                "ar": "كل سطر صف، وافصل الخانات بفاصلة.",
+                "en": "One line per row, cells split by commas."
+              }
+            }
+          ]
+        },
+        {
+          "id": "product-reviews",
+          "title": {
+            "ar": "تقييمات المنتجات وأسئلة العملاء",
+            "en": "Product reviews and questions"
+          },
+          "image": "/docs/kashta/product-reviews.webp",
+          "image_mobile": "/docs/kashta/product-reviews-m.webp",
+          "text": {
+            "ar": "تأتي التقييمات والأسئلة من زد ويكتبها عملاؤك. يعرض الثيم المتوسط وأحدث الآراء، ولا يعرض نجومًا لمنتج لم يُقيَّم.",
+            "en": "Reviews and questions come from Zid and are written by your customers. The theme shows the average and the latest reviews, and no stars for a product with no reviews."
+          },
+          "steps": {
+            "ar": [
+              "فعّل التقييمات والأسئلة من لوحة زد.",
+              "راجع ما يصلك ووافق عليه من اللوحة."
+            ],
+            "en": [
+              "Turn on reviews and questions in the Zid dashboard.",
+              "Check and approve what arrives there."
+            ]
+          },
+          "tip": {
+            "ar": "اطلب التقييم من عميلك بعد رحلته الأولى بأيام قليلة.",
+            "en": "Ask for a review a few days after their first trip."
+          }
+        }
+      ]
+    },
+    {
+      "id": "pages-group",
+      "title": {
+        "ar": "الصفحات الداخلية",
+        "en": "Inner pages"
+      },
+      "sections": [
+        {
+          "id": "list-page",
+          "title": {
+            "ar": "صفحة المنتجات والأقسام",
+            "en": "Products and category pages"
+          },
+          "image": "/docs/kashta/list-page.webp",
+          "image_mobile": "/docs/kashta/list-page-m.webp",
+          "text": {
+            "ar": "شبكة المنتجات بفلاتر وترتيب، وفوقها الأقسام الفرعية بالصور، وبينها لوحة كبيرة إن أردت.",
+            "en": "The product grid with filters and sorting, the sub-categories with pictures above it, and a big panel among the products if you like."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «صفحة المنتجات وصفحة القسم».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة المنتجات وصفحة القسم» (Products and category pages).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "مكان الفلاتر في صفحة القسم",
+              "label_en": "Where the filters are on a category page",
+              "note": {
+                "ar": "جانب أو فوق.",
+                "en": "Side or top."
+              }
+            },
+            {
+              "label": "الأقسام الفرعية أعلى المنتجات",
+              "label_en": "Sub-categories above the products",
+              "note": {
+                "ar": "تظهر بصورها.",
+                "en": "Shown with their pictures."
+              }
+            },
+            {
+              "label": "لوحة كبيرة بين المنتجات",
+              "label_en": "A large panel between the products",
+              "note": {
+                "ar": "صورة وعنوان وزر بين البطاقات.",
+                "en": "A picture, a title and a button among the cards."
+              }
+            }
+          ]
+        },
+        {
+          "id": "categories-page",
+          "title": {
+            "ar": "صفحة كل الأقسام",
+            "en": "All categories page"
+          },
+          "image": "/docs/kashta/categories-page.webp",
+          "image_mobile": "/docs/kashta/categories-page-m.webp",
+          "text": {
+            "ar": "كل أقسام المتجر بصورها، وتحت كل قسم أقسامه الفرعية.",
+            "en": "Every category with its picture and its sub-categories."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «صفحة كل الأقسام».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة كل الأقسام» (All categories page).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل الصفحة",
+              "label_en": "Look of the page",
+              "note": {
+                "ar": "شبكة أو صفوف.",
+                "en": "A grid or rows."
+              }
+            },
+            {
+              "label": "أسماء الأقسام الفرعية",
+              "label_en": "Names of the sub-categories",
+              "note": {
+                "ar": "تظهر تحت كل قسم.",
+                "en": "Shown under each category."
+              }
+            }
+          ]
+        },
+        {
+          "id": "page-head",
+          "title": {
+            "ar": "رأس الصفحات الداخلية",
+            "en": "Inner page header"
+          },
+          "image": "/docs/kashta/page-head.webp",
+          "image_mobile": "/docs/kashta/page-head-m.webp",
+          "text": {
+            "ar": "العنوان والمسار أعلى كل صفحة داخلية، بصورة كبيرة أو بشكل أبسط، ولكل صفحة صورتها.",
+            "en": "The title and path at the top of every inner page, with a big picture or a simpler look, and a picture for each page."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «رأس الصفحات الداخلية».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «رأس الصفحات الداخلية» (Inner page hero).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل رأس الصفحة",
+              "label_en": "Look of the page head",
+              "note": {
+                "ar": "بصورة أو بسيط.",
+                "en": "With a picture or simple."
+              }
+            },
+            {
+              "label": "صورة افتراضية",
+              "label_en": "Default image",
+              "note": {
+                "ar": "لكل الصفحات التي ليس لها صورة.",
+                "en": "For pages with no picture of their own."
+              }
+            }
+          ]
+        },
+        {
+          "id": "cart",
+          "title": {
+            "ar": "السلة",
+            "en": "Cart"
+          },
+          "image": "/docs/kashta/cart.webp",
+          "image_mobile": "/docs/kashta/cart-m.webp",
+          "text": {
+            "ar": "سلة تفتح من الجانب عند الإضافة، وصفحة سلة بملخص الطلب وكود الخصم.",
+            "en": "A side cart that opens on adding, and a cart page with the order summary and discount code."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «صفحة السلة والسلة الجانبية».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة السلة والسلة الجانبية» (Cart page and side cart).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "عرض السلة الجانبية",
+              "label_en": "Side cart width",
+              "note": {
+                "ar": "عرضها على الكمبيوتر.",
+                "en": "Its width on computers."
+              }
+            },
+            {
+              "label": "خلفية زر إتمام الطلب",
+              "label_en": "Checkout button background",
+              "note": {
+                "ar": "لون زر الدفع.",
+                "en": "The colour of the checkout button."
+              }
+            }
+          ]
+        },
+        {
+          "id": "blog-page",
+          "title": {
+            "ar": "المدونة والصفحات النصية",
+            "en": "Blog and text pages"
+          },
+          "image": "/docs/kashta/blog-page.webp",
+          "image_mobile": "/docs/kashta/blog-page-m.webp",
+          "text": {
+            "ar": "صفحة المدونة والمقال، وصفحات مثل من نحن والشحن. تكتب محتواها في زد ويرتبه الثيم.",
+            "en": "The blog and article pages, and pages such as About and Shipping. You write them in Zid and the theme lays them out."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «المدونة والصفحات النصية».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «المدونة والصفحات النصية» (Blog and text pages).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "أول مقال كبير",
+              "label_en": "First article is large",
+              "note": {
+                "ar": "يبرز أحدث مقال.",
+                "en": "Puts the latest article first and big."
+              }
+            },
+            {
+              "label": "حجم نص المقال والصفحات",
+              "label_en": "Text size of articles and pages",
+              "note": {
+                "ar": "لقراءة مريحة.",
+                "en": "For easy reading."
+              }
+            }
+          ]
+        },
+        {
+          "id": "store-texts",
+          "title": {
+            "ar": "نصوص المتجر الصغيرة",
+            "en": "The small texts of the store"
+          },
+          "image": "/docs/kashta/store-texts.webp",
+          "image_mobile": "/docs/kashta/store-texts-m.webp",
+          "text": {
+            "ar": "كل جملة يراها العميل في الصفحات الداخلية تُكتب من هنا بالعربية والإنجليزية: السلة الفارغة، ونتائج البحث، ورسائل الإضافة.",
+            "en": "Every line shoppers see on the inner pages is written here in Arabic and English: the empty cart, search results and add messages."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «نصوص المتجر».",
+              "اكتب الجملة باللغة التي تعرضها في المحرر.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «نصوص المتجر» (Store texts).",
+              "Write each line in the language shown in the editor.",
+              "Save your changes."
+            ]
+          }
+        },
+        {
+          "id": "lost-page",
+          "title": {
+            "ar": "صفحة 404",
+            "en": "404 page"
+          },
+          "image": "/docs/kashta/lost-page.webp",
+          "image_mobile": "/docs/kashta/lost-page-m.webp",
+          "text": {
+            "ar": "تظهر عند فتح رابط غير موجود، وفيها بحث يعيد العميل إلى منتجاتك.",
+            "en": "Shown for a link that does not exist, with a search that brings shoppers back."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «صفحة 404».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة 404» (404 page).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "العنوان",
+              "label_en": "Title",
+              "note": {
+                "ar": "جملة الصفحة.",
+                "en": "The line of the page."
+              }
+            },
+            {
+              "label": "مربع البحث",
+              "label_en": "Search box",
+              "note": {
+                "ar": "يظهر أو يختفي.",
+                "en": "Show or hide."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extra",
+      "title": {
+        "ar": "النوافذ والأزرار العائمة وآخر الصفحة",
+        "en": "Windows, floating buttons and footer"
+      },
+      "sections": [
+        {
+          "id": "daynight",
+          "title": {
+            "ar": "النهار والليل",
+            "en": "Day and night"
+          },
+          "image": "/docs/kashta/daynight.webp",
+          "image_mobile": "/docs/kashta/daynight-m.webp",
+          "text": {
+            "ar": "زر في الهيدر يبدّل ألوان المتجر كله إلى الليل، وتتبدّل صور الأقسام التي لها صورة ليل. ويُحفظ اختيار العميل لزيارته القادمة.",
+            "en": "A header switch turns the whole store to night colours, and sections with a night picture swap it. The shopper's choice is kept for the next visit."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «النهار والليل».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «النهار والليل» (Day and night).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "كيف يفتح المتجر أول مرة",
+              "label_en": "How the store opens the first time",
+              "note": {
+                "ar": "نهار أو ليل.",
+                "en": "Day or night."
+              }
+            },
+            {
+              "label": "خلفية الليل",
+              "label_en": "Night background",
+              "note": {
+                "ar": "لون الصفحات ليلًا.",
+                "en": "The page colour at night."
+              }
+            }
+          ]
+        },
+        {
+          "id": "popup",
+          "title": {
+            "ar": "نافذة الترحيب بكود الخصم",
+            "en": "The welcome window with a discount code"
+          },
+          "image": "/docs/kashta/popup.webp",
+          "image_mobile": "/docs/kashta/popup-m.webp",
+          "text": {
+            "ar": "نافذة بصورة أو فيديو، وكود خصم ينسخه العميل بضغطة، أو خانة بريد، أو زر.",
+            "en": "A window with a picture or video and a discount code shoppers copy in one tap, an e-mail field or a button."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «نافذة الترحيب والعرض».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «نافذة الترحيب والعرض» (Welcome window).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "أين تظهر؟",
+              "label_en": "Where to show",
+              "note": {
+                "ar": "الصفحة الرئيسية فقط أو جميع الصفحات.",
+                "en": "Home page only or every page."
+              }
+            },
+            {
+              "label": "ما الذي يأخذه الزائر؟",
+              "label_en": "What does the visitor get?",
+              "note": {
+                "ar": "كود خصم يُنسخ، أو خانة بريد، أو زر فقط.",
+                "en": "A code to copy, an e-mail field or only a button."
+              }
+            },
+            {
+              "label": "كود الخصم",
+              "label_en": "Discount code",
+              "note": {
+                "ar": "أنشئ الكود في زد أولًا.",
+                "en": "Create the code in Zid first."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "اجعلها تظهر مرة كل بضعة أيام حتى لا تزعج العميل.",
+            "en": "Let it show once every few days, so it does not annoy shoppers."
+          }
+        },
+        {
+          "id": "phone-bar",
+          "title": {
+            "ar": "شريط الجوال السفلي",
+            "en": "Phone bottom bar"
+          },
+          "image": "/docs/kashta/phone-bar.webp",
+          "image_mobile": "/docs/kashta/phone-bar-m.webp",
+          "text": {
+            "ar": "شريط ثابت أسفل شاشة الجوال فيه من 3 إلى 5 أزرار، مثل الرئيسية والأقسام والبحث والسلة.",
+            "en": "A bar fixed at the bottom of phone screens with 3 to 5 buttons, such as home, categories, search and cart."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «شريط الجوال السفلي».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «شريط الجوال السفلي» (Phone bottom bar).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "أزرار الشريط (من 3 إلى 5)",
+              "label_en": "Buttons of the bar (3 to 5)",
+              "note": {
+                "ar": "اختر الأزرار وترتيبها.",
+                "en": "Pick the buttons and their order."
+              }
+            }
+          ]
+        },
+        {
+          "id": "whatsapp",
+          "title": {
+            "ar": "زر واتساب",
+            "en": "WhatsApp button"
+          },
+          "image": "/docs/kashta/whatsapp.webp",
+          "image_mobile": "/docs/kashta/whatsapp-m.webp",
+          "text": {
+            "ar": "زر عائم يفتح محادثة مع متجرك برسالة جاهزة.",
+            "en": "A floating button that opens a chat with your store, with a ready message."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «زر واتساب».",
+              "اكتب الرقم بمفتاح الدولة، ثم الرسالة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «زر واتساب» (WhatsApp button).",
+              "Write the number with the country code, then the message.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "رقم واتساب",
+              "label_en": "WhatsApp number",
+              "note": {
+                "ar": "بمفتاح الدولة ودون أصفار في أوله.",
+                "en": "With the country code and no leading zeros."
+              }
+            },
+            {
+              "label": "رسالة جاهزة",
+              "label_en": "Ready message",
+              "note": {
+                "ar": "تُكتب في المحادثة وحدها.",
+                "en": "Written into the chat by itself."
+              }
+            }
+          ]
+        },
+        {
+          "id": "to-top",
+          "title": {
+            "ar": "زر العودة للأعلى",
+            "en": "Back-to-top button"
+          },
+          "image": "/docs/kashta/to-top.webp",
+          "image_mobile": "/docs/kashta/to-top-m.webp",
+          "text": {
+            "ar": "يظهر بعد النزول، وحوله حلقة تبيّن كم وصل العميل من الصفحة.",
+            "en": "Shows after scrolling, with a ring that marks how far down the page the shopper is."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «زر العودة للأعلى».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «زر العودة للأعلى» (Back-to-top button).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "حلقة تبيّن كم قرأ الزائر من الصفحة",
+              "label_en": "Ring showing how far the visitor has read",
+              "note": {
+                "ar": "تظهر أو تختفي.",
+                "en": "Show or hide."
+              }
+            }
+          ]
+        },
+        {
+          "id": "footer",
+          "title": {
+            "ar": "آخر الصفحة",
+            "en": "Footer"
+          },
+          "image": "/docs/kashta/footer.webp",
+          "image_mobile": "/docs/kashta/footer-m.webp",
+          "text": {
+            "ar": "النشرة أو قناة التواصل، وأعمدة الروابط والتواصل وشعارات الدفع، واسم متجرك بحروف رقعة ضخمة يصغر وحده ليتسع.",
+            "en": "The newsletter or a channel link, link columns, contact and payment logos, and your store name in huge Ruqaa letters that shrink by themselves to fit."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم «شكل الفوتر وألوانه».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then «شكل الفوتر وألوانه» (Footer look and colours).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "اسم المتجر بحروف ضخمة أعلى الفوتر",
+              "label_en": "The store name in huge letters at the top",
+              "note": {
+                "ar": "يظهر أو يختفي.",
+                "en": "Show or hide."
+              }
+            },
+            {
+              "label": "كلمة أخرى بدل اسم المتجر (اختياري)",
+              "label_en": "Another word instead of the store name (optional)",
+              "note": {
+                "ar": "كلمة تختارها بدل الاسم.",
+                "en": "A word of your choice instead of the name."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faq-group",
+      "kind": "faq",
+      "title": {
+        "ar": "أسئلة شائعة",
+        "en": "Common questions"
+      },
+      "sections": [
+        {
+          "id": "q-plan",
+          "title": {
+            "ar": "لماذا لا يضيف «جهّز كشتتك» بعض المنتجات إلى السلة؟",
+            "en": "Why does «Pack for the trip» not add some products to the cart?"
+          },
+          "image": "",
+          "text": {
+            "ar": "المنتج الذي له خيارات، مثل المقاس أو اللون، يُذكر باسمه في رسالة ولا يُضاف قبل أن يختار العميل الخيار من صفحته. والمنتج غير المتوفر لا يُضاف كذلك.",
+            "en": "A product with options, such as a size or a colour, is named in a message and is not added until the shopper picks the option on its page. A product that is out of stock is not added either."
+          }
+        },
+        {
+          "id": "q-night",
+          "title": {
+            "ar": "كيف أضع صورًا للوضع الليلي؟",
+            "en": "How do I add pictures for the night mode?"
+          },
+          "image": "",
+          "text": {
+            "ar": "لكل شريحة في الواجهة خانة «صورة الليل (اختياري)»، ولقسم «نهار وليل» صورة نهار وصورة ليل. إذا تركت صورة الليل فارغة بقيت صورة النهار، وتتبدّل الألوان وحدها.",
+            "en": "Every first-screen slide has a «Night picture (optional)» field, and the «Day and night» section has a day and a night picture. With no night picture the day one stays, and the colours change by themselves."
+          }
+        },
+        {
+          "id": "q-clock",
+          "title": {
+            "ar": "وضعت سعر تخفيض ولم يظهر العدّاد.",
+            "en": "I set a sale price but there is no countdown."
+          },
+          "image": "",
+          "text": {
+            "ar": "يظهر العدّاد عندما يكون لسعر التخفيض تاريخ انتهاء في زد، ويكون المنتج متوفرًا. وراجع «يظهر عندما يتبقى (أيام) أو أقل» في إعدادات الثيم ← «عدّاد العروض».",
+            "en": "It shows when the sale price has an end date in Zid and the product is in stock. Also check how many days are left before it shows, in theme settings → «Offer countdown»."
+          }
+        },
+        {
+          "id": "q-size",
+          "title": {
+            "ar": "كيف أجعل دليل المقاسات يظهر على الخيام فقط؟",
+            "en": "How do I show the size guide on tents only?"
+          },
+          "image": "",
+          "text": {
+            "ar": "اكتب كلمة مثل «خيمة» في الكلمات المفتاحية لكل خيمة في زد، ثم اكتب الكلمة نفسها في إعدادات الثيم ← «دليل المقاسات».",
+            "en": "Write a word such as «tent» in the keywords of every tent in Zid, then write the same word in theme settings → «Size Guide»."
+          }
+        },
+        {
+          "id": "q-menu-picture",
+          "title": {
+            "ar": "لا تظهر صور في قائمة الأقسام، لماذا؟",
+            "en": "Why do my category menus show no pictures?"
+          },
+          "image": "",
+          "text": {
+            "ar": "تأتي الصور من صور الأقسام في زد. أضف صورة لكل قسم وقسم فرعي من لوحة زد.",
+            "en": "The pictures are the category pictures in Zid. Add one to each category and sub-category in the Zid dashboard."
+          }
+        },
+        {
+          "id": "q-motion",
+          "title": {
+            "ar": "كيف أبطّئ ظهور الأقسام أو أوقفه؟",
+            "en": "How do I slow down or stop the way sections appear?"
+          },
+          "image": "",
+          "text": {
+            "ar": "لكل قسم «سرعة الظهور» في إعداداته. ولإيقاف الحركة في المتجر كله: إعدادات الثيم ← «الحركات» ← «تفعيل حركات الظهور».",
+            "en": "Every section has its own reveal speed in its settings. To stop it in the whole store: theme settings → «Animations» → turn the reveal off."
+          }
+        },
+        {
+          "id": "q-popup",
+          "title": {
+            "ar": "نافذة الترحيب تظهر للعميل كل مرة.",
+            "en": "The welcome window shows every time."
+          },
+          "image": "",
+          "text": {
+            "ar": "ارفع رقم «بعد ظهورها مرة لا تظهر للزائر نفسه لمدة (أيام)». الصفر يعني أنها تظهر مع كل زيارة.",
+            "en": "Raise the number of days before it shows again to the same visitor. Zero means it shows on every visit."
+          }
+        },
+        {
+          "id": "q-english",
+          "title": {
+            "ar": "كيف أكتب النصوص بالإنجليزية؟",
+            "en": "How do I write the English texts?"
+          },
+          "image": "",
+          "text": {
+            "ar": "بدّل لغة المحرر إلى الإنجليزية واكتب نصوص كل قسم. لكل لغة نصوصها، والألوان والمسافات تُضبط لكل لغة كذلك.",
+            "en": "Switch the customiser to English and write each section’s texts. Each language keeps its own texts, and colours and spacing are set per language too."
+          }
+        }
+      ]
+    }
+  ]
+}
