@@ -19,8 +19,12 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      urls: ${{ steps.changed.outputs.urls }}
     steps:
       - uses: actions/checkout@v4
+      # the live sitemap before this build replaces it: what is new after the build goes to Bing (job «indexnow»)
+      - run: curl -sf -m 30 https://gt-themes.com/sitemap.xml -o "$RUNNER_TEMP/old-sitemap.xml" || true
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -37,6 +41,20 @@ jobs:
           NEXT_PUBLIC_REPO: ${{ github.repository }}
           NEXT_PUBLIC_BRANCH: ${{ github.ref_name }}
       - run: touch out/.nojekyll
+      - id: changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BEFORE: ${{ github.event.before }}
+          REPO: ${{ github.repository }}
+          SHA: ${{ github.sha }}
+        run: |
+          files=""
+          if [ -n "$BEFORE" ] && [ "$BEFORE" != "0000000000000000000000000000000000000000" ]; then
+            files=$(gh api "repos/$REPO/compare/$BEFORE...$SHA" --jq '.files[].filename' 2>/dev/null | tr '\n' ' ' || true)
+          fi
+          urls=$(node scripts/indexnow-list.mjs "$RUNNER_TEMP/old-sitemap.xml" out/sitemap.xml $files)
+          echo "Changed pages: ${urls:-none}"
+          echo "urls=$urls" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: out
@@ -50,3 +68,20 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # Bing (which ChatGPT search reads) and the other IndexNow engines hear about the new and changed pages at once,
+  # instead of waiting for their next visit. Runs after the pages are live; a refusal never fails the deploy.
+  indexnow:
+    needs: [build, deploy]
+    if: needs.build.outputs.urls != ''
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - env:
+          URLS: ${{ needs.build.outputs.urls }}
+        run: node scripts/indexnow-send.mjs $URLS
