@@ -1,9 +1,9 @@
 import type { Metadata } from 'next';
 import './globals.css';
-import { getProfile } from '@/lib/content';
+import { getProfile, getThemes } from '@/lib/content';
 import { SITE_DESCRIPTION as description } from '@/lib/seo';
 import { absolute, ga4IdOf, SITE_URL } from '@/lib/site';
-import { Analytics } from './components/Analytics';
+import { Analytics, type ThemeLinks } from './components/Analytics';
 import { LocaleProvider } from './components/Shell';
 
 export const metadata: Metadata = {
@@ -30,6 +30,16 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   // the Google Analytics 4 ID from the control panel
   const ga4 = ga4IdOf(getProfile().ga4_id);
+  // demo store hosts and Zid market theme ids → theme, so a click on «معاينة حيّة» or «شراء الثيم» names its theme
+  const links: ThemeLinks = {};
+  for (const theme of getThemes()) {
+    for (const demo of theme.demos ?? []) {
+      if (!demo.url) continue;
+      try { links[new URL(demo.url).hostname] = theme.slug; } catch { /* not a link */ }
+    }
+    const market = theme.store_url?.match(/\/theme\/([0-9a-f-]{36})/i)?.[1];
+    if (market) links[market.toLowerCase()] = theme.slug;
+  }
   return (
     <html lang="ar" dir="rtl">
       <head>
@@ -43,7 +53,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         <LocaleProvider>{children}</LocaleProvider>
         {/* visits are counted only once an ID is set in the control panel; the privacy page then says so */}
-        {ga4 && <Analytics id={ga4} />}
+        {ga4 && <Analytics id={ga4} links={links} />}
       </body>
     </html>
   );
