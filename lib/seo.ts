@@ -19,7 +19,7 @@ export const themeTitle = (theme: Theme): string =>
 export const themeDescription = (theme: Theme): string | undefined => theme.seo?.description?.ar || theme.summary?.ar;
 
 /** The title and description of a platform's page («ثيمات زد»). */
-export const platformSeo = (platform: Platform): { title: string; description: string } => PLATFORMS[platform].seo;
+export const platformSeo = (platform: Platform): { title: string; description: string; full?: string } => PLATFORMS[platform].seo;
 
 const brandLogo = () => absolute('/brand/gt-themes-avatar.png');
 

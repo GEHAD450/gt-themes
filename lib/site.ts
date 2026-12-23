@@ -68,7 +68,7 @@ export const pick = (text: Text | undefined | null, locale: Locale): string =>
  * The two platforms. `seo`: the title and description search engines show for the platform's
  * page — keep the kinds of stores in the description in step with the platform's themes.
  */
-export const PLATFORMS: Record<Platform, { name: Text; color: string; desc: Text; seo: { title: string; description: string } }> = {
+export const PLATFORMS: Record<Platform, { name: Text; color: string; desc: Text; seo: { title: string; description: string; full?: string } }> = {
   salla: {
     name: { ar: 'سلة', en: 'Salla' },
     color: '#1ec08b',
@@ -83,8 +83,10 @@ export const PLATFORMS: Record<Platform, { name: Text; color: string; desc: Text
     color: '#a78bfa',
     desc: { ar: 'ثيمات زد مع شرح كل قسم وطريقة إعداده', en: 'Zid themes, every section explained' },
     seo: {
-      title: 'ثيمات زد وقوالب جاهزة لمتجرك',
-      description: 'ثيمات زد من GT-THEMES لمتاجر الأزياء والعطور والإلكترونيات والأثاث والبقالة: لكل ثيم شرح مصوّر لأقسامه وإعداداته ومعاينة حيّة على متجر تجريبي.',
+      title: 'ثيمات زد احترافية بمعاينة حيّة',
+      // the whole title in Google, without the site's «— GT-THEMES» ending: this page owns the phrase «ثيمات زد»
+      full: 'ثيمات زد احترافية بمعاينة حيّة | GT-THEMES',
+      description: 'ثيمات زد من GT-THEMES لكل نوع متجر: أزياء وعطور وإلكترونيات وأثاث وبقالة. جرّب كل ثيم على متجر تجريبي حقيقي قبل الشراء، بأسعار إطلاق تبدأ من 250 ريال.',
     },
   },
 };

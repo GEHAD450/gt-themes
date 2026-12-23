@@ -67,8 +67,8 @@ export const HOME_FAQ: Answer[] = [
 export const PLATFORM_GUIDES: Record<Platform, PlatformGuide> = {
   zid: {
     intro: t(
-      'خمسة ثيمات متاحة الآن في سوق ثيمات زد، كل منها مصمم لنوع من المتاجر: ماركو للأزياء والعبايات، وعبق للعطور والتجميل ومعطّرات المنزل، وفيوز للإلكترونيات والمنتجات الرقمية، وديوان للأثاث والمتاجر كثيرة الأقسام، وبستان للبقالة والأطعمة الطازجة.',
-      'Five themes on sale now in Zid’s theme market, each made for a kind of store: MARCO for fashion and abayas, Abaq for perfume, beauty and home fragrance, FUSE for electronics and digital products, Diwan for furniture and large catalogues, Bustan for grocery and fresh food.',
+      'خمسة ثيمات متاحة الآن في سوق ثيمات زد، كل منها مصمم لنوع من المتاجر: ماركو للأزياء والعبايات، وعبق للعطور والتجميل ومعطّرات المنزل، وفيوز للإلكترونيات والمنتجات الرقمية، وديوان للأثاث والمتاجر كثيرة الأقسام، وبستان للبقالة والأطعمة الطازجة. ودرب لقطع غيار السيارات وكشتة للتخييم والرحلات قريبًا بعد اعتماد زد. جرّب أي ثيم على متجره التجريبي قبل الشراء.',
+      'Five themes on sale now in Zid’s theme market, each made for a kind of store: MARCO for fashion and abayas, Abaq for perfume, beauty and home fragrance, FUSE for electronics and digital products, Diwan for furniture and large catalogues, Bustan for grocery and fresh food. Darb for car parts and Kashta for camping and trips are coming once Zid approves them. Try any theme on its demo store before you buy.',
     ),
     choose: {
       title: t('كيف تختار من ثيمات زد؟', 'How to choose a Zid theme'),

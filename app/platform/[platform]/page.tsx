@@ -14,9 +14,9 @@ export const generateStaticParams = () => Object.keys(PLATFORMS).map((platform) 
 export async function generateMetadata({ params }: { params: Promise<{ platform: string }> }): Promise<Metadata> {
   const { platform } = await params;
   if (!isPlatform(platform)) return {};
-  const { title, description } = platformSeo(platform);
+  const { title, description, full } = platformSeo(platform);
   const url = absolute(`/platform/${platform}/`);
-  return { title, description, alternates: { canonical: url }, openGraph: { title, description, url } };
+  return { title: full ? { absolute: full } : title, description, alternates: { canonical: url }, openGraph: { title: full || title, description, url } };
 }
 
 export default async function PlatformPage({ params }: { params: Promise<{ platform: string }> }) {
