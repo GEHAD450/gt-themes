@@ -126,6 +126,11 @@ export interface ThemeSeo {
 
 export interface Theme {
   slug: string;
+  /**
+   * A theme that waits for the owner's word: its page opens by its address only (the guide link of its Zid listing),
+   * it is in no list, menu, sitemap or llms.txt, and search engines are told not to index it.
+   */
+  hidden?: boolean;
   platform: Platform;
   name: Text;
   tagline?: Text;

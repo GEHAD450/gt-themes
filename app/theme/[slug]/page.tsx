@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import { getProfile, getStores, getTheme, getThemes, postsForTheme, toPostCard } from '@/lib/content';
+import { getAllThemes, getProfile, getStores, getTheme, getThemes, postsForTheme, toPostCard } from '@/lib/content';
 import { buyerQuestions, plainAnswer, siblingOf } from '@/lib/faq';
 import { breadcrumbData, faqData, themeDescription, themeAppData, themeGuideData, themeTitle, videoData } from '@/lib/seo';
 import { absolute, PLATFORMS } from '@/lib/site';
@@ -10,7 +10,7 @@ import { ThemeDocs } from '../../components/ThemeDocs';
 
 export const dynamicParams = false;
 
-export const generateStaticParams = () => getThemes().map((theme) => ({ slug: theme.slug }));
+export const generateStaticParams = () => getAllThemes().map((theme) => ({ slug: theme.slug }));
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
@@ -20,7 +20,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const description = themeDescription(theme);
   const url = absolute(`/theme/${theme.slug}/`);
   const images = theme.cover ? [{ url: absolute(theme.cover), width: theme.cover_size?.[0], height: theme.cover_size?.[1] }] : undefined;
-  return { title, description, alternates: { canonical: url }, openGraph: { title, description, url, images } };
+  const robots = theme.hidden ? { index: false, follow: false } : undefined;
+  return { title, description, alternates: { canonical: url }, openGraph: { title, description, url, images }, robots };
 }
 
 export default async function ThemePage({ params }: { params: Promise<{ slug: string }> }) {

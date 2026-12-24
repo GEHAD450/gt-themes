@@ -1,0 +1,3279 @@
+{
+  "slug": "juman",
+  "platform": "zid",
+  "hidden": true,
+  "name": {
+    "ar": "جُمان",
+    "en": "Juman"
+  },
+  "tagline": {
+    "ar": "ثيم التجميل والمجوهرات والعطور والعبايات على زد",
+    "en": "A theme for beauty, jewellery, perfume and abaya stores on Zid"
+  },
+  "summary": {
+    "ar": "جُمان ثيم لمتاجر زد التي تبيع مستحضرات التجميل والعناية، والمجوهرات والذهب واللؤلؤ، والعطور والعود، والعبايات. يأتي بخمسة متاجر جاهزة لكل منها صوره وألوانه وترتيب أقسامه، و26 قسمًا للصفحة الرئيسية بـ51 شكلًا، منها «تسوّق من الصورة» وفيديوهات تيك توك بالمنتج الظاهر فيها و«زورونا» بالخريطة، وعرض سريع يضيف إلى السلة، ودليل مقاسات للخواتم والعبايات.",
+    "en": "Juman is a Zid theme for stores that sell beauty and care products, jewellery, gold and pearls, perfume and oud, and abayas. It comes with five ready stores, each with its own pictures, colours and order of sections, and 26 home sections in 51 forms, including «Shop the picture», TikTok films with the product they show and «Visit us» with a map, a quick view that adds to the cart, and a size guide for rings and abayas."
+  },
+  "seo": {
+    "title": {
+      "ar": "ثيم جُمان لمتاجر التجميل والمجوهرات والعطور على زد",
+      "en": "Juman: beauty, jewellery and perfume theme for Zid stores"
+    },
+    "description": {
+      "ar": "ثيم زد لمتاجر التجميل والمجوهرات واللؤلؤ والعطور والعبايات، بخمسة متاجر تجريبية و26 قسمًا. طريقة تركيب وتثبيت ثيم على متجر زد مع شرح مصوّر لكل قسم.",
+      "en": "A Zid theme for beauty, jewellery, pearl, perfume and abaya stores, with five demo stores and 26 sections. How to install a theme on a Zid store, with an illustrated guide to every section."
+    }
+  },
+  "cover": "/docs/juman/cover.webp",
+  "price": 450,
+  "price_was": 890,
+  "price_label": {
+    "ar": "عرض إطلاق",
+    "en": "Launch offer"
+  },
+  "demos": [
+    {
+      "label": {
+        "ar": "ورد: مستحضرات التجميل والعناية",
+        "en": "Ward: beauty and care"
+      },
+      "url": "https://anxbth.zid.store",
+      "image": "/docs/juman/look-ward.webp"
+    },
+    {
+      "label": {
+        "ar": "ذهب: المجوهرات والذهب",
+        "en": "Dhahab: jewellery and gold"
+      },
+      "url": "https://nw0aaq.zid.store",
+      "image": "/docs/juman/look-dhahab.webp"
+    },
+    {
+      "label": {
+        "ar": "لؤلؤ: مجوهرات اللؤلؤ",
+        "en": "Lulu: pearl jewellery"
+      },
+      "url": "https://ghaxe2.zid.store",
+      "image": "/docs/juman/look-lulu.webp"
+    },
+    {
+      "label": {
+        "ar": "عود: العطور والعود والبخور",
+        "en": "Oud: perfume, oud and incense"
+      },
+      "url": "https://a4meok.zid.store",
+      "image": "/docs/juman/look-oud.webp"
+    },
+    {
+      "label": {
+        "ar": "مسك: العبايات والأزياء المحتشمة",
+        "en": "Misk: abayas and modest fashion"
+      },
+      "url": "https://g4kbvm.zid.store",
+      "image": "/docs/juman/look-misk.webp"
+    }
+  ],
+  "highlights": [
+    {
+      "ar": "خمسة متاجر تجريبية، لكل متجر صوره وألوانه وترتيب أقسامه: تجميل، مجوهرات، لؤلؤ، عطور، عبايات",
+      "en": "Five demo stores, each with its own pictures, colours and order: beauty, jewellery, pearls, perfume, abayas"
+    },
+    {
+      "ar": "26 قسمًا للصفحة الرئيسية بـ51 شكلًا",
+      "en": "26 home sections in 51 forms"
+    },
+    {
+      "ar": "واجهة بخمسة أشكال، منها خط اللؤلؤ والقوس وغلاف المجلة",
+      "en": "A first screen in five forms, including the pearl line, the arch and the magazine cover"
+    },
+    {
+      "ar": "«تسوّق من الصورة» وصور بنقاط تفتح المنتجات",
+      "en": "«Shop the picture» and pictures with points that open products"
+    },
+    {
+      "ar": "فيديوهات تيك توك ويوتيوب بالمنتج الظاهر فيها",
+      "en": "TikTok and YouTube films with the product they show"
+    },
+    {
+      "ar": "عرض سريع يضيف إلى السلة ويُظهر رسالة الإضافة",
+      "en": "A quick view that adds to the cart and shows the add message"
+    },
+    {
+      "ar": "صفحة منتج بصور كبيرة وصف «أكمل اللوك» وشريط شراء ثابت",
+      "en": "A product page with big pictures, a «complete the look» row and a sticky buy bar"
+    },
+    {
+      "ar": "دليل مقاسات للخواتم والعبايات بجدول تكتبه أنت",
+      "en": "A size guide for rings and abayas from a table you write"
+    },
+    {
+      "ar": "«زورونا»: الفروع على الخريطة ومواعيد العمل و«مفتوح الآن»",
+      "en": "«Visit us»: branches on a map, opening hours and «open now»"
+    },
+    {
+      "ar": "عربي وإنجليزي كاملان، وكل جملة في المتجر تُكتب من الإعدادات",
+      "en": "Full Arabic and English, and every line of the store is written in the settings"
+    }
+  ],
+  "groups": [
+    {
+      "id": "start",
+      "title": {
+        "ar": "البداية",
+        "en": "Getting started"
+      },
+      "sections": [
+        {
+          "id": "install",
+          "title": {
+            "ar": "طريقة تركيب ثيم جُمان وتثبيته على متجرك في زد",
+            "en": "How to install Juman on your Zid store"
+          },
+          "image": "/docs/juman/install.webp",
+          "image_mobile": "/docs/juman/install-m.webp",
+          "text": {
+            "ar": "بعد إضافة ثيم جُمان إلى متجرك في زد، فعّله ثم افتح محرر التخصيص. كل ما في هذا الدليل يُضبط من المحرر دون أي كود.",
+            "en": "After adding Juman to your Zid store, activate it and open the customiser. Everything in this guide is set there, with no code."
+          },
+          "steps": {
+            "ar": [
+              "من لوحة التحكم ← المتجر الإلكتروني ← تصميم المتجر.",
+              "اختر ثيم جُمان من ثيماتك ثم فعّله.",
+              "افتح محرر التخصيص.",
+              "اختر أحد التصميمات الجاهزة الخمسة، ثم ابدأ بتغيير الصور والنصوص."
+            ],
+            "en": [
+              "In the dashboard, go to Online Store → Store design.",
+              "Pick Juman from your themes and activate it.",
+              "Open the customiser.",
+              "Pick one of the five ready designs, then start changing pictures and texts."
+            ]
+          },
+          "tip": {
+            "ar": "جهّز قبل البدء: الشعار، وصور الواجهة، وصورة لكل تصنيف في زد، وصورًا لمنتجاتك على خلفية هادئة.",
+            "en": "Have these ready first: your logo, the first-screen pictures, a picture for every category in Zid and product photos on a calm background."
+          }
+        },
+        {
+          "id": "looks",
+          "title": {
+            "ar": "الأشكال الخمسة الجاهزة",
+            "en": "The five ready looks"
+          },
+          "image": "/docs/juman/looks.webp",
+          "text": {
+            "ar": "يأتي جُمان بخمسة أشكال، لكل شكل ألوانه وخطوطه وصوره وترتيب أقسامه، فيبدو كل متجر كأنه ثيم آخر: ورد للتجميل والعناية بالأبيض والرمادي الفاتح ولمسة حمراء، وذهب للمجوهرات بالكريمي والبني ولون نحاسي، ولؤلؤ بالأبيض اللؤلؤي والرمادي الأزرق، وعود للعطور بالعنّابي الداكن والذهبي، ومسك للعبايات بالخوخي الدافئ والكريمي.",
+            "en": "Juman comes with five looks, each with its own colours, fonts, pictures and order of sections, so every store feels like another theme: Ward for beauty and care in white, light grey and a touch of red; Dhahab for jewellery in cream, brown and copper; Lulu in pearl white and blue grey; Oud for perfume in deep maroon and gold; and Misk for abayas in warm peach and cream."
+          },
+          "steps": {
+            "ar": [
+              "اختر الشكل من التصميمات الجاهزة للثيم في زد.",
+              "لتغيير الألوان فقط: إعدادات الثيم ← «ستايل الثيم».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Pick the look from the theme's ready designs on Zid.",
+              "To change colours only: theme settings → «ستايل الثيم» (Theme style).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "اختر الستايل",
+              "label_en": "Choose a style",
+              "note": {
+                "ar": "يبدّل ألوان المتجر كله مع بقاء أقسامك كما هي.",
+                "en": "Switches the colours of the whole store and keeps your sections."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "اختر الشكل في البداية، قبل أن ترتّب الأقسام بنفسك.",
+            "en": "Choose the look first, before arranging sections yourself."
+          }
+        },
+        {
+          "id": "common",
+          "title": {
+            "ar": "إعدادات موجودة في كل قسم",
+            "en": "Settings every section has"
+          },
+          "image": "",
+          "text": {
+            "ar": "لكل قسم في الصفحة الرئيسية إعدادات تتكرر: أين يظهر، وعرضه، وألوانه، ومسافاته على الكمبيوتر والجوال كلٌّ على حدة، وخط تحت كلمات العنوان إن أردت.",
+            "en": "Every home section has the same set of settings: where it shows, its width, its colours, and its spacing on computers and phones, each on its own, plus a line under the title words if you like."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "اضغط على أي قسم، ثم انزل إلى آخر إعداداته.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Click any section, then scroll to the end of its settings.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "يظهر على",
+              "label_en": "Show on",
+              "note": {
+                "ar": "الكمبيوتر والجوال، أو أحدهما فقط.",
+                "en": "Computers and phones, or only one of them."
+              }
+            },
+            {
+              "label": "بعرض الشاشة كاملًا",
+              "label_en": "Full screen width",
+              "note": {
+                "ar": "يمتد القسم من طرف الشاشة إلى طرفها.",
+                "en": "The section runs from edge to edge."
+              }
+            },
+            {
+              "label": "خلفية القسم",
+              "label_en": "Background of the section",
+              "note": {
+                "ar": "لون الثيم أو لون تختاره للقسم وحده.",
+                "en": "The theme colour or one you pick for this section."
+              }
+            },
+            {
+              "label": "الخط تحت كلمات العنوان: شكله",
+              "label_en": "Line under the title words: shape",
+              "note": {
+                "ar": "خط مرسوم تحت كلمة من العنوان.",
+                "en": "A drawn line under a word of the title."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "header-group",
+      "title": {
+        "ar": "أعلى الصفحة",
+        "en": "Header"
+      },
+      "sections": [
+        {
+          "id": "header",
+          "title": {
+            "ar": "أعلى الصفحة",
+            "en": "Header"
+          },
+          "image": "/docs/juman/header.webp",
+          "image_mobile": "/docs/juman/header-m.webp",
+          "text": {
+            "ar": "الشعار والقائمة، والبحث والحساب والسلة، بأربعة أشكال على الكمبيوتر. يكون الهيدر شفافًا فوق الواجهة إذا كانت صورة كبيرة، ثم يأخذ لونه عند النزول.",
+            "en": "The logo and menu, with search, account and cart, in four forms on computers. The header is see-through over a big first picture and takes its colour as you scroll."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم «الهيدر».",
+              "اختر شكل الهيدر وألوانه وارتفاعه.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then «الهيدر» (Header).",
+              "Pick the header form, colours and height.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل الهيدر على الكمبيوتر",
+              "label_en": "Header layout on computers",
+              "note": {
+                "ar": "الشعار في الوسط والقائمة في البداية، أو الشعار في البداية والقائمة بجانبه، أو الشعار فوق والقائمة تحته، أو الشعار وزر القائمة فقط.",
+                "en": "Logo in the middle and menu at the start, logo at the start with the menu beside it, logo on top with the menu under it, or only the logo and a menu button."
+              }
+            },
+            {
+              "label": "شفاف فوق الواجهة إذا كانت صورة كبيرة (الشكلان 1 و3)",
+              "label_en": "See-through over a first screen with a large picture (looks 1 and 3)",
+              "note": {
+                "ar": "يظهر الكلام فوق الصورة بلون فاتح.",
+                "en": "Light words over the picture."
+              }
+            },
+            {
+              "label": "يختفي عند النزول ويعود عند الصعود",
+              "label_en": "Hides on the way down, comes back on the way up",
+              "note": {
+                "ar": "مساحة أكبر للمنتجات.",
+                "en": "More room for products."
+              }
+            },
+            {
+              "label": "السلة تفتح من الجانب",
+              "label_en": "Cart opens from the side",
+              "note": {
+                "ar": "أو تذهب إلى صفحة السلة.",
+                "en": "Or go to the cart page."
+              }
+            }
+          ]
+        },
+        {
+          "id": "logo",
+          "title": {
+            "ar": "الشعار",
+            "en": "Logo"
+          },
+          "image": "/docs/juman/logo.webp",
+          "image_mobile": "/docs/juman/logo-m.webp",
+          "text": {
+            "ar": "ارفع شعارًا للكمبيوتر وآخر للجوال، ونسخة إنجليزية، ونسخة فاتحة تظهر فوق الواجهة. ودون صورة يُكتب اسم متجرك بخط الشعار.",
+            "en": "Upload a logo for computers and one for phones, an English one, and a light one for over the first picture. With no picture, your store name is written in the logo lettering."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم «الشعار».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then «الشعار» (Logo).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شعار فاتح فوق الصورة (اختياري)",
+              "label_en": "Light logo over the picture (optional)",
+              "note": {
+                "ar": "يظهر والهيدر شفاف.",
+                "en": "Shown while the header is see-through."
+              }
+            },
+            {
+              "label": "الشعار بالإنجليزية",
+              "label_en": "English logo",
+              "note": {
+                "ar": "للنسخة الإنجليزية من المتجر.",
+                "en": "For the English store."
+              }
+            },
+            {
+              "label": "اسم الشعار بالخط (بدل الصورة)",
+              "label_en": "Logo name in lettering (instead of a picture)",
+              "note": {
+                "ar": "اسم يظهر بخط الشعار.",
+                "en": "A name in the logo lettering."
+              }
+            },
+            {
+              "label": "ارتفاع الشعار (كمبيوتر)",
+              "label_en": "Logo height (computer)",
+              "note": {
+                "ar": "حجم الشعار على الشاشات الكبيرة.",
+                "en": "The logo size on large screens."
+              }
+            },
+            {
+              "label": "ارتفاع الشعار (جوال)",
+              "label_en": "Logo height (phone)",
+              "note": {
+                "ar": "حجم منفصل للجوال.",
+                "en": "A separate size for phones."
+              }
+            }
+          ]
+        },
+        {
+          "id": "menu",
+          "title": {
+            "ar": "القائمة الكبيرة بالصور",
+            "en": "The big menu with pictures"
+          },
+          "image": "/docs/juman/menu.webp",
+          "image_mobile": "/docs/juman/menu-m.webp",
+          "text": {
+            "ar": "تقرأ القائمة أقسامك من لوحة زد. والقسم الذي له أقسام فرعية يفتح قائمة كبيرة فيها أسماء الأقسام وصور تختارها بجملة ورابط. وعلى الجوال تفتح القائمة من الجانب.",
+            "en": "The menu reads your categories from the Zid dashboard. A category with sub-categories opens a big menu with their names and pictures you choose, each with a line and a link. On phones the menu opens from the side."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم «القائمة».",
+              "رتّب القائمة الرئيسية من لوحة زد، ثم أضف صور القوائم الكبيرة من هنا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then «القائمة» (Menu).",
+              "Arrange the main menu in the Zid dashboard, then add the big-menu pictures here.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "صور القوائم الكبيرة",
+              "label_en": "Pictures in the wide menus",
+              "note": {
+                "ar": "اكتب اسم القسم كما يظهر في القائمة، ثم صورته وجملة تحتها ورابطًا.",
+                "en": "Write the menu name as it shows, then its picture, a line and a link."
+              }
+            },
+            {
+              "label": "إخفاء رابط الصفحة الرئيسية من القائمة (الشعار يؤدي إليها)",
+              "label_en": "Leave the home link out of the menu (the logo leads there)",
+              "note": {
+                "ar": "قائمة أقصر.",
+                "en": "A shorter menu."
+              }
+            },
+            {
+              "label": "حجم الخط",
+              "label_en": "Font size",
+              "note": {
+                "ar": "حجم أسماء القائمة.",
+                "en": "The size of the menu names."
+              }
+            }
+          ]
+        },
+        {
+          "id": "search",
+          "title": {
+            "ar": "البحث",
+            "en": "Search"
+          },
+          "image": "/docs/juman/search.webp",
+          "image_mobile": "/docs/juman/search-m.webp",
+          "text": {
+            "ar": "يفتح البحث لوحة تقترح المنتجات أثناء الكتابة، وتحتها كلمات مقترحة تختارها أنت.",
+            "en": "Search opens a panel that suggests products while typing, with words you choose under it."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم «البحث».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then «البحث» (Search).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "النص داخل البحث",
+              "label_en": "Text inside the search",
+              "note": {
+                "ar": "مثل: ابحث عن عطر أو أحمر شفاه.",
+                "en": "For example: search for a perfume or a lipstick."
+              }
+            },
+            {
+              "label": "كلمات مقترحة تحت البحث (افصل بينها بفاصلة)",
+              "label_en": "Suggested words under the search (separate them with commas)",
+              "note": {
+                "ar": "مثل: سيروم، عطر، خاتم.",
+                "en": "For example: serum, perfume, ring."
+              }
+            },
+            {
+              "label": "جملة الاقتراحات حين لا توجد نتائج",
+              "label_en": "Suggestions line when nothing is found",
+              "note": {
+                "ar": "جملة تقترح كلمات أخرى.",
+                "en": "A line that suggests other words."
+              }
+            }
+          ]
+        },
+        {
+          "id": "announcement",
+          "title": {
+            "ar": "شريط الإعلانات",
+            "en": "Announcement bar"
+          },
+          "image": "/docs/juman/announcement.webp",
+          "image_mobile": "/docs/juman/announcement-m.webp",
+          "text": {
+            "ar": "شريط أعلى المتجر بجملة تتبدّل كل ثوانٍ، أو جمل تتحرك، مع حسابات التواصل في طرف ورابط في الطرف الآخر.",
+            "en": "A bar at the top with one line that changes every few seconds, or moving lines, with social accounts at one end and a link at the other."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم «شريط الإعلانات».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then «شريط الإعلانات» (Announcement bar).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الجمل",
+              "label_en": "Lines",
+              "note": {
+                "ar": "جملة قصيرة في كل بند، مثل عرض أو شحن مجاني.",
+                "en": "One short line per item, such as an offer or free shipping."
+              }
+            },
+            {
+              "label": "شريط يتحرك بدل الجملة الواحدة",
+              "label_en": "Moving lines instead of one line at a time",
+              "note": {
+                "ar": "حركة مستمرة بدل التبديل.",
+                "en": "A continuous glide instead of changing lines."
+              }
+            },
+            {
+              "label": "حسابات التواصل في طرفه",
+              "label_en": "Social accounts at one end",
+              "note": {
+                "ar": "أيقونات حساباتك.",
+                "en": "Your account icons."
+              }
+            },
+            {
+              "label": "اختيار اللغة والدولة في الشريط",
+              "label_en": "Language and country choice in the bar",
+              "note": {
+                "ar": "ينقلها من الهيدر إلى الشريط.",
+                "en": "Moves them from the header to the bar."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "title": {
+        "ar": "أقسام الصفحة الرئيسية",
+        "en": "Home page sections"
+      },
+      "sections": [
+        {
+          "id": "hero",
+          "title": {
+            "ar": "الواجهة",
+            "en": "First screen"
+          },
+          "image": "/docs/juman/hero.webp",
+          "image_mobile": "/docs/juman/hero-m.webp",
+          "text": {
+            "ar": "الشاشة الأولى بخمسة أشكال: صورة كاملة وحولها بطاقات طائرة لتصنيف ومنتج، أو نصفان يُرسم بينهما خط من اللؤلؤ، أو شرائح تتبدّل، أو قوس تنفتح فيه الصورة، أو غلاف مجلة بثلاث صور. ولكل شريحة صورة أو فيديو.",
+            "en": "The first screen in five forms: a full picture with floating cards for a category and a product, two halves with a line of pearls drawn between them, changing slides, an arch the picture opens in, or a magazine cover with three pictures. Every slide takes a picture or a video."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «الواجهة»، أو اضغط عليه إن كان موجودًا.",
+              "اختر شكل القسم، ثم أضف الشرائح.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «الواجهة» (First screen), or click it if it is already there.",
+              "Pick the form, then add the slides.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل القسم",
+              "label_en": "Look of the section",
+              "note": {
+                "ar": "خمسة أشكال، ولكل متجر من المتاجر التجريبية شكله.",
+                "en": "Five forms; each demo store uses another one."
+              }
+            },
+            {
+              "label": "نوع الخلفية",
+              "label_en": "Background",
+              "note": {
+                "ar": "صورة أو فيديو.",
+                "en": "A picture or a video."
+              }
+            },
+            {
+              "label": "الصورة (جوال، اختياري)",
+              "label_en": "Picture (phone, optional)",
+              "note": {
+                "ar": "صورة طولية للجوال، وبدونها تُقصّ صورة الكمبيوتر.",
+                "en": "A tall picture for phones; without it the computer picture is cropped."
+              }
+            },
+            {
+              "label": "بطاقة منتج طائرة (الشكل 1)",
+              "label_en": "Floating product card (look 1)",
+              "note": {
+                "ar": "منتج يطفو بجانب العنوان ويفتح صفحته.",
+                "en": "A product that floats beside the title and opens its page."
+              }
+            },
+            {
+              "label": "خط اللؤلؤ يُرسم فوق الواجهة (الشكل 2)",
+              "label_en": "The pearl line draws over the screen (look 2)",
+              "note": {
+                "ar": "خط من حبات اللؤلؤ يُرسم عند فتح الصفحة.",
+                "en": "A line of pearls drawn as the page opens."
+              }
+            },
+            {
+              "label": "زمن كل شريحة",
+              "label_en": "Time of each slide",
+              "note": {
+                "ar": "الثواني قبل الشريحة التالية.",
+                "en": "The seconds before the next slide."
+              }
+            },
+            {
+              "label": "تعتيم الصورة خلف الكلام",
+              "label_en": "Shade behind the words",
+              "note": {
+                "ar": "ليُقرأ الكلام فوق الصور الفاتحة.",
+                "en": "So the words read well over light pictures."
+              }
+            }
+          ]
+        },
+        {
+          "id": "fan",
+          "title": {
+            "ar": "مروحة المنتجات",
+            "en": "Fan of products"
+          },
+          "image": "/docs/juman/fan.webp",
+          "image_mobile": "/docs/juman/fan-m.webp",
+          "text": {
+            "ar": "بطاقات منتجات مفرودة مثل المروحة، يلفّها العميل بالسحب، أو صف مستقيم.",
+            "en": "Product cards spread like a fan that shoppers turn by dragging, or a straight row."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «مروحة المنتجات»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «مروحة المنتجات» (Fan of products), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل القسم",
+              "label_en": "Look of the section",
+              "note": {
+                "ar": "مروحة فوق صورة، أو مروحة على لون، أو صف مستقيم.",
+                "en": "A fan over a picture, a fan on a colour, or a straight row."
+              }
+            },
+            {
+              "label": "ماذا يعرض؟",
+              "label_en": "What does it show?",
+              "note": {
+                "ar": "منتجات تختارها أو تصنيفًا كاملًا.",
+                "en": "Products you pick or a whole category."
+              }
+            },
+            {
+              "label": "عدد المنتجات",
+              "label_en": "Number of products",
+              "note": {
+                "ar": "كم بطاقة في المروحة.",
+                "en": "How many cards."
+              }
+            },
+            {
+              "label": "ميل البطاقات",
+              "label_en": "Tilt of the cards",
+              "note": {
+                "ar": "كم تميل البطاقات عن بعضها.",
+                "en": "How far the cards lean apart."
+              }
+            },
+            {
+              "label": "السحب يلف المروحة",
+              "label_en": "Dragging turns the fan",
+              "note": {
+                "ar": "يلفّها العميل بإصبعه أو بالفأرة.",
+                "en": "Shoppers turn it with a finger or the mouse."
+              }
+            }
+          ]
+        },
+        {
+          "id": "story",
+          "title": {
+            "ar": "نص وصور",
+            "en": "Words and pictures"
+          },
+          "image": "/docs/juman/story.webp",
+          "image_mobile": "/docs/juman/story-m.webp",
+          "text": {
+            "ar": "كلام وصور عن متجرك أو منتج مميز: بطاقة فيها نص وزر وصورتان، أو نص وحده على جانب، أو بطاقة ملوّنة تحت صورة.",
+            "en": "Words and pictures about your store or a special product: a card with text, a button and two pictures, text alone on one side, or a coloured card under a picture."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «نص وصور»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «نص وصور» (Words and pictures), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل القسم",
+              "label_en": "Look of the section",
+              "note": {
+                "ar": "ثلاثة أشكال.",
+                "en": "Three forms."
+              }
+            },
+            {
+              "label": "كلمة من العنوان تُكتب بلون الإبراز",
+              "label_en": "A word of the title in the highlight colour",
+              "note": {
+                "ar": "كلمة تبرز بلون مختلف.",
+                "en": "A word shown in the highlight colour."
+              }
+            },
+            {
+              "label": "الصورة الأولى (الشكلان 1 و3)",
+              "label_en": "First picture (looks 1 and 3)",
+              "note": {
+                "ar": "الصورة الكبيرة.",
+                "en": "The big picture."
+              }
+            },
+            {
+              "label": "نقاط قصيرة تحت النص (الشكل 3)",
+              "label_en": "Short points under the text (look 3)",
+              "note": {
+                "ar": "نقاط بأيقونات، مثل: مكونات طبيعية.",
+                "en": "Points with icons, such as: natural ingredients."
+              }
+            }
+          ]
+        },
+        {
+          "id": "cats",
+          "title": {
+            "ar": "التصنيفات",
+            "en": "Categories"
+          },
+          "image": "/docs/juman/cats.webp",
+          "image_mobile": "/docs/juman/cats-m.webp",
+          "text": {
+            "ar": "تصنيفاتك بخمسة أشكال: بطاقات بسطر وصف، أو صور طويلة، أو دوائر، أو مربعات عريضة مثل «هدايا حسب السعر»، أو عنوان ضخم يتحرك وتحته صور مدرّجة.",
+            "en": "Your categories in five forms: cards with a line, tall pictures, circles, wide squares such as «gifts by price», or a huge moving title over stepped pictures."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «التصنيفات»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «التصنيفات» (Categories), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل القسم",
+              "label_en": "Look of the section",
+              "note": {
+                "ar": "خمسة أشكال.",
+                "en": "Five forms."
+              }
+            },
+            {
+              "label": "الأقسام",
+              "label_en": "Categories",
+              "note": {
+                "ar": "كل بند تصنيف من زد أو رابط.",
+                "en": "Every item is a Zid category or a link."
+              }
+            },
+            {
+              "label": "الصورة (اختياري)",
+              "label_en": "Picture (optional)",
+              "note": {
+                "ar": "وبدونها تُؤخذ صورة التصنيف من زد.",
+                "en": "Without one, the category picture from Zid is used."
+              }
+            },
+            {
+              "label": "بعرض خانتين",
+              "label_en": "Two columns wide",
+              "note": {
+                "ar": "بطاقة أعرض من غيرها.",
+                "en": "A card twice as wide."
+              }
+            },
+            {
+              "label": "كلمة على المربع العريض (الشكل 4)",
+              "label_en": "Word on a wide tile (look 4)",
+              "note": {
+                "ar": "مثل: أقل من 200 ريال.",
+                "en": "For example: under 200 SAR."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "أضف صورة لكل تصنيف في زد، فتظهر هنا وفي القائمة وصفحة الأقسام.",
+            "en": "Add a picture to every category in Zid; it shows here, in the menu and on the categories page."
+          }
+        },
+        {
+          "id": "words",
+          "title": {
+            "ar": "كلمات وصور",
+            "en": "Words with pictures"
+          },
+          "image": "/docs/juman/words.webp",
+          "image_mobile": "/docs/juman/words-m.webp",
+          "text": {
+            "ar": "جملة كبيرة تضيء كلماتها مع النزول، أو شريط كلمات يتحرك، أو شريط يتحرك فوق صورة كاملة. ويمكن وضع صور صغيرة بين الكلمات.",
+            "en": "A big sentence whose words light up as you scroll, a moving strip of words, or a strip moving over a full picture. Small pictures can sit between the words."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «كلمات وصور»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «كلمات وصور» (Words with pictures), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل القسم",
+              "label_en": "Look of the section",
+              "note": {
+                "ar": "ثلاثة أشكال.",
+                "en": "Three forms."
+              }
+            },
+            {
+              "label": "أجزاء الجملة",
+              "label_en": "Parts of the line",
+              "note": {
+                "ar": "كلمات، أو صورة صغيرة بين الكلمات.",
+                "en": "Words, or a small picture between them."
+              }
+            },
+            {
+              "label": "عكس اتجاه حركة الشريط",
+              "label_en": "Reverse the direction of the strip",
+              "note": {
+                "ar": "يتحرك الشريط إلى الجهة الأخرى.",
+                "en": "The strip moves the other way."
+              }
+            },
+            {
+              "label": "يستمر الشريط في الحركة عند مرور الفأرة",
+              "label_en": "The strip keeps moving under the mouse",
+              "note": {
+                "ar": "أو يقف ليقرأ العميل.",
+                "en": "Or it stops so shoppers can read."
+              }
+            }
+          ]
+        },
+        {
+          "id": "still",
+          "title": {
+            "ar": "الصورة الثابتة",
+            "en": "The still picture"
+          },
+          "image": "/docs/juman/still.webp",
+          "image_mobile": "/docs/juman/still-m.webp",
+          "text": {
+            "ar": "منتج يقف ثابتًا بين كلمتين كبيرتين وحوله ختم يدور، أو صورة ثابتة تمرّ فوقها مربعات الكلام مع النزول.",
+            "en": "A product standing still between two big words with a turning stamp, or a still picture that boxes of words pass over as you scroll."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «الصورة الثابتة»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «الصورة الثابتة» (The still picture), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل القسم",
+              "label_en": "Look of the section",
+              "note": {
+                "ar": "شكلان.",
+                "en": "Two forms."
+              }
+            },
+            {
+              "label": "المنتج (الشكل 1)",
+              "label_en": "Product (look 1)",
+              "note": {
+                "ar": "يُضاف إلى السلة من القسم نفسه.",
+                "en": "Added to the cart from the section itself."
+              }
+            },
+            {
+              "label": "كلام الختم الدائري",
+              "label_en": "Words of the round seal",
+              "note": {
+                "ar": "كلام يدور حول الختم.",
+                "en": "Words that turn around the stamp."
+              }
+            },
+            {
+              "label": "الصورة الثابتة (الشكل 2)",
+              "label_en": "The still picture (look 2)",
+              "note": {
+                "ar": "صورة تبقى ثابتة والصفحة تمرّ فوقها.",
+                "en": "A picture that stays while the page passes over it."
+              }
+            },
+            {
+              "label": "المربعات المارّة (الشكل 2)",
+              "label_en": "Passing boxes (look 2)",
+              "note": {
+                "ar": "عنوان ونص لكل مربع.",
+                "en": "A title and a line for each box."
+              }
+            }
+          ]
+        },
+        {
+          "id": "products",
+          "title": {
+            "ar": "منتجات بتبويبات",
+            "en": "Products with tabs"
+          },
+          "image": "/docs/juman/products.webp",
+          "image_mobile": "/docs/juman/products-m.webp",
+          "text": {
+            "ar": "منتجات بتبويبات: حتى أربع قوائم، مثل الأحدث والأكثر طلبًا وتصنيف تختاره، في صف يتحرك أو شبكة ثابتة، ومعها صورة ترويجية إن أردت.",
+            "en": "Products in tabs: up to four lists, such as the newest, the best sellers and a category you pick, in a moving row or a fixed grid, with a promo picture if you like."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «منتجات بتبويبات»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «منتجات بتبويبات» (Products with tabs), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "القائمة الأولى: الاسم",
+              "label_en": "First list: name",
+              "note": {
+                "ar": "اسم التبويب، وفارغ يُخفيه.",
+                "en": "The tab name; empty hides it."
+              }
+            },
+            {
+              "label": "القائمة الأولى: ماذا تعرض؟",
+              "label_en": "First list: what does it show?",
+              "note": {
+                "ar": "كل المنتجات أو الأحدث أو الأكثر طلبًا أو منتجات أو تصنيف.",
+                "en": "All, newest, best sellers, picked products or a category."
+              }
+            },
+            {
+              "label": "طريقة العرض",
+              "label_en": "Layout",
+              "note": {
+                "ar": "صف يتحرك أو شبكة ثابتة.",
+                "en": "A moving row or a fixed grid."
+              }
+            },
+            {
+              "label": "صورة ترويجية بجانب المنتجات",
+              "label_en": "Promo picture beside the products",
+              "note": {
+                "ar": "صورة بعنوان وزر بجانب الصف.",
+                "en": "A picture with a title and a button beside the row."
+              }
+            },
+            {
+              "label": "حركة الصف",
+              "label_en": "How the row moves",
+              "note": {
+                "ar": "أسهم يحرّكها الزائر، أو تقدّم وحده كل بضع ثوانٍ، أو حركة مستمرة.",
+                "en": "Arrows for the visitor, a step every few seconds, or a continuous glide."
+              }
+            }
+          ]
+        },
+        {
+          "id": "compare",
+          "title": {
+            "ar": "قارن بين صورتين",
+            "en": "Compare two pictures"
+          },
+          "image": "/docs/juman/compare.webp",
+          "image_mobile": "/docs/juman/compare-m.webp",
+          "text": {
+            "ar": "صورتان يسحب العميل الخط بينهما، مثل قبل وبعد.",
+            "en": "Two pictures shoppers drag a line between, such as before and after."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «قارن بين صورتين»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «قارن بين صورتين» (Compare two pictures), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل القسم",
+              "label_en": "Look of the section",
+              "note": {
+                "ar": "العنوان فوق الصورتين، أو بطاقة والكلام تحتهما.",
+                "en": "The title over the pictures, or a card with the words under them."
+              }
+            },
+            {
+              "label": "الصورة الأولى",
+              "label_en": "First picture",
+              "note": {
+                "ar": "مثل: قبل.",
+                "en": "For example: before."
+              }
+            },
+            {
+              "label": "الصورة الثانية",
+              "label_en": "Second picture",
+              "note": {
+                "ar": "مثل: بعد.",
+                "en": "For example: after."
+              }
+            },
+            {
+              "label": "اسم الأولى",
+              "label_en": "Name of the first",
+              "note": {
+                "ar": "كلمة صغيرة على الصورة.",
+                "en": "A small word on the picture."
+              }
+            },
+            {
+              "label": "الجزء الظاهر من الصورتين",
+              "label_en": "Visible part of both",
+              "note": {
+                "ar": "الوسط أو الأعلى أو الأسفل.",
+                "en": "The middle, top or bottom."
+              }
+            }
+          ]
+        },
+        {
+          "id": "countdown",
+          "title": {
+            "ar": "العدّاد",
+            "en": "Countdown"
+          },
+          "image": "/docs/juman/countdown.webp",
+          "image_mobile": "/docs/juman/countdown-m.webp",
+          "text": {
+            "ar": "عدّاد لموعد عرض فوق صورة، أو على لون داكن ومعه منتجات العرض.",
+            "en": "A countdown to an offer over a picture, or on a dark colour with the offer products."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «العدّاد»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «العدّاد» (Countdown), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل القسم",
+              "label_en": "Look of the section",
+              "note": {
+                "ar": "شكلان.",
+                "en": "Two forms."
+              }
+            },
+            {
+              "label": "ينتهي في (مثال: 2027-03-31)",
+              "label_en": "Ends on (e.g. 2027-03-31)",
+              "note": {
+                "ar": "تاريخ نهاية العرض.",
+                "en": "The end date of the offer."
+              }
+            },
+            {
+              "label": "الساعة (مثال: 23:59)",
+              "label_en": "Time (e.g. 23:59)",
+              "note": {
+                "ar": "ساعة النهاية.",
+                "en": "The end time."
+              }
+            },
+            {
+              "label": "إخفاء القسم بعد الانتهاء",
+              "label_en": "Hide the section when it ends",
+              "note": {
+                "ar": "يختفي وحده بعد الموعد.",
+                "en": "Hides itself after the date."
+              }
+            },
+            {
+              "label": "ماذا يعرض؟",
+              "label_en": "What does it show?",
+              "note": {
+                "ar": "منتجات العرض في الشكل الثاني.",
+                "en": "The offer products in form 2."
+              }
+            }
+          ]
+        },
+        {
+          "id": "duo",
+          "title": {
+            "ar": "تصنيفان بصور طائرة",
+            "en": "Two categories with floating pictures"
+          },
+          "image": "/docs/juman/duo.webp",
+          "image_mobile": "/docs/juman/duo-m.webp",
+          "text": {
+            "ar": "تصنيفان متجاوران، لكل واحد صورة كبيرة وصورة صغيرة تطير فوقها مع النزول.",
+            "en": "Two categories side by side, each with a big picture and a small one that floats over it as you scroll."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «تصنيفان بصور طائرة»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «تصنيفان بصور طائرة» (Two categories with floating pictures), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "التصنيفات",
+              "label_en": "Categories",
+              "note": {
+                "ar": "تصنيفان بصورهما وأسمائهما.",
+                "en": "Two categories with their pictures and names."
+              }
+            },
+            {
+              "label": "صورة صغيرة طائرة",
+              "label_en": "Small floating picture",
+              "note": {
+                "ar": "صورة تتحرك فوق الكبيرة.",
+                "en": "A picture that moves over the big one."
+              }
+            },
+            {
+              "label": "سطر تحت الاسم",
+              "label_en": "Line under the name",
+              "note": {
+                "ar": "مثل: 24 منتجًا.",
+                "en": "For example: 24 products."
+              }
+            }
+          ]
+        },
+        {
+          "id": "film",
+          "title": {
+            "ar": "الفيديو",
+            "en": "Film"
+          },
+          "image": "/docs/juman/film.webp",
+          "image_mobile": "/docs/juman/film-m.webp",
+          "text": {
+            "ar": "فيديو يتفتّح من شقّ في النص مع النزول، أو في بطاقة مدوّرة، ويمكن أن يفتح فيديو أطول بالصوت.",
+            "en": "A film that opens from a slit in the text as you scroll, or in a rounded card, and it can open a longer film with sound."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «الفيديو»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «الفيديو» (Film), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل القسم",
+              "label_en": "Look of the section",
+              "note": {
+                "ar": "شكلان.",
+                "en": "Two forms."
+              }
+            },
+            {
+              "label": "ملف الفيديو",
+              "label_en": "Video file",
+              "note": {
+                "ar": "فيديو قصير بلا صوت يعمل وحده.",
+                "en": "A short silent film that plays by itself."
+              }
+            },
+            {
+              "label": "فيديو يعمل بالصوت عند الضغط (اختياري)",
+              "label_en": "Film that plays with sound on a click (optional)",
+              "note": {
+                "ar": "فيديو أطول يفتح بزر التشغيل.",
+                "en": "A longer film opened by the play button."
+              }
+            },
+            {
+              "label": "أو رابط يوتيوب",
+              "label_en": "Or a YouTube link",
+              "note": {
+                "ar": "بدل رفع الملف.",
+                "en": "Instead of uploading the file."
+              }
+            }
+          ]
+        },
+        {
+          "id": "shop-look",
+          "title": {
+            "ar": "تسوّق من الصورة",
+            "en": "Shop the picture"
+          },
+          "image": "/docs/juman/shop-look.webp",
+          "image_mobile": "/docs/juman/shop-look-m.webp",
+          "text": {
+            "ar": "«تسوّق من الصورة»: صورة عليها نقاط، كل نقطة تفتح منتجها، والمنتجات بجانب الصورة أو في بطاقة عائمة.",
+            "en": "«Shop the picture»: a picture with points, each opening its product, with the products beside it or in a floating card."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «تسوّق من الصورة»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «تسوّق من الصورة» (Shop the picture), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل القسم",
+              "label_en": "Look of the section",
+              "note": {
+                "ar": "صورة وقائمة المنتجات بجانبها، أو صورة كاملة وبطاقة عائمة.",
+                "en": "A picture with the product list beside it, or a full picture with a floating card."
+              }
+            },
+            {
+              "label": "النقاط",
+              "label_en": "Points",
+              "note": {
+                "ar": "منتج لكل نقطة.",
+                "en": "A product for every point."
+              }
+            },
+            {
+              "label": "المكان من اليسار",
+              "label_en": "From the left",
+              "note": {
+                "ar": "مكان النقطة على عرض الصورة.",
+                "en": "Where the point sits across the picture."
+              }
+            },
+            {
+              "label": "المكان من الأعلى",
+              "label_en": "From the top",
+              "note": {
+                "ar": "مكانها على ارتفاع الصورة.",
+                "en": "Where it sits down the picture."
+              }
+            },
+            {
+              "label": "مكان الصورة أو الصندوق",
+              "label_en": "Side of the picture or box",
+              "note": {
+                "ar": "الصورة في الجهة الأولى أو الأخرى.",
+                "en": "The picture on one side or the other."
+              }
+            }
+          ]
+        },
+        {
+          "id": "look",
+          "title": {
+            "ar": "اللوك بالتبويب",
+            "en": "The look, by tabs"
+          },
+          "image": "/docs/juman/look.webp",
+          "image_mobile": "/docs/juman/look-m.webp",
+          "text": {
+            "ar": "«اللوك بالتبويب»: تبويبات، لكل تبويب صورة لوك ومنتجاته في صف.",
+            "en": "«The look, by tabs»: tabs, each with a picture of a look and its products in a row."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «اللوك بالتبويب»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «اللوك بالتبويب» (The look, by tabs), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "التبويبات",
+              "label_en": "Tabs",
+              "note": {
+                "ar": "اسم وسطر وصورة ومنتجات لكل تبويب.",
+                "en": "A name, a line, a picture and products for each tab."
+              }
+            },
+            {
+              "label": "عدد المنتجات في كل تبويب",
+              "label_en": "Products in each tab",
+              "note": {
+                "ar": "كم منتجًا في الصف.",
+                "en": "How many products in the row."
+              }
+            },
+            {
+              "label": "حركة الصف",
+              "label_en": "How the row moves",
+              "note": {
+                "ar": "أسهم يحرّكها الزائر، أو تقدّم وحده كل بضع ثوانٍ، أو حركة مستمرة.",
+                "en": "Arrows for the visitor, a step every few seconds, or a continuous glide."
+              }
+            }
+          ]
+        },
+        {
+          "id": "trends",
+          "title": {
+            "ar": "شريط صور بنقاط المنتجات",
+            "en": "A row of pictures with product points"
+          },
+          "image": "/docs/juman/trends.webp",
+          "image_mobile": "/docs/juman/trends-m.webp",
+          "text": {
+            "ar": "صف صور، على كل صورة نقطتان لمنتجين تفتحان المنتج.",
+            "en": "A row of pictures, each with two points that open their products."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «شريط صور بنقاط المنتجات»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «شريط صور بنقاط المنتجات» (A row of pictures with product points), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الصور",
+              "label_en": "Pictures",
+              "note": {
+                "ar": "صورة ومنتجان لكل بند.",
+                "en": "A picture and two products per item."
+              }
+            },
+            {
+              "label": "المنتج الأول",
+              "label_en": "First product",
+              "note": {
+                "ar": "النقطة الأولى.",
+                "en": "The first point."
+              }
+            },
+            {
+              "label": "مكانه من اليسار",
+              "label_en": "Its place from the left",
+              "note": {
+                "ar": "مكان النقطة على عرض الصورة.",
+                "en": "Where the point sits across the picture."
+              }
+            },
+            {
+              "label": "المنتج الثاني",
+              "label_en": "Second product",
+              "note": {
+                "ar": "النقطة الثانية.",
+                "en": "The second point."
+              }
+            },
+            {
+              "label": "حركة الصف",
+              "label_en": "How the row moves",
+              "note": {
+                "ar": "أسهم يحرّكها الزائر، أو تقدّم وحده كل بضع ثوانٍ، أو حركة مستمرة.",
+                "en": "Arrows for the visitor, a step every few seconds, or a continuous glide."
+              }
+            }
+          ]
+        },
+        {
+          "id": "reels",
+          "title": {
+            "ar": "فيديوهات تيك توك ويوتيوب",
+            "en": "TikTok and YouTube films"
+          },
+          "image": "/docs/juman/reels.webp",
+          "image_mobile": "/docs/juman/reels-m.webp",
+          "text": {
+            "ar": "فيديوهات طولية مثل تيك توك ويوتيوب شورتس، وعلى كل فيديو المنتج الظاهر فيه يُضاف إلى السلة، مع أزرار حساباتك.",
+            "en": "Tall films like TikTok and YouTube Shorts, each with the product it shows, ready to add to the cart, with buttons to your accounts."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «فيديوهات تيك توك ويوتيوب»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «فيديوهات تيك توك ويوتيوب» (TikTok and YouTube films), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل القسم",
+              "label_en": "Look of the section",
+              "note": {
+                "ar": "بطاقات طولية والمنتج على الفيديو، أو الفيديو وتحته المنتج.",
+                "en": "Tall cards with the product on the film, or the film with the product under it."
+              }
+            },
+            {
+              "label": "ملف الفيديو (طولي 9:16)",
+              "label_en": "Video file (tall 9:16)",
+              "note": {
+                "ar": "فيديو قصير بلا صوت.",
+                "en": "A short silent film."
+              }
+            },
+            {
+              "label": "أو رابط الفيديو على تيك توك أو يوتيوب",
+              "label_en": "Or the film link on TikTok or YouTube",
+              "note": {
+                "ar": "يفتح الفيديو الأصلي.",
+                "en": "Opens the original film."
+              }
+            },
+            {
+              "label": "المنتج الظاهر في الفيديو",
+              "label_en": "Product in the film",
+              "note": {
+                "ar": "يظهر على الفيديو بسعره.",
+                "en": "Shown on the film with its price."
+              }
+            },
+            {
+              "label": "رابط حسابك على تيك توك",
+              "label_en": "Your TikTok account link",
+              "note": {
+                "ar": "زر متابعة.",
+                "en": "A follow button."
+              }
+            }
+          ]
+        },
+        {
+          "id": "voices",
+          "title": {
+            "ar": "آراء العملاء",
+            "en": "Customers’ words"
+          },
+          "image": "/docs/juman/voices.webp",
+          "image_mobile": "/docs/juman/voices-m.webp",
+          "text": {
+            "ar": "آراء العملاء بالتقييم العام، في بطاقات بصور أو كلام فقط.",
+            "en": "Customers’ words with the overall rating, in cards with pictures or words only."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «آراء العملاء»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «آراء العملاء» (Customers’ words), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل القسم",
+              "label_en": "Look of the section",
+              "note": {
+                "ar": "شكلان.",
+                "en": "Two forms."
+              }
+            },
+            {
+              "label": "التقييم العام (مثال: 4.9)",
+              "label_en": "Overall rating (e.g. 4.9)",
+              "note": {
+                "ar": "متوسط تقييماتك.",
+                "en": "Your average rating."
+              }
+            },
+            {
+              "label": "الآراء",
+              "label_en": "Words",
+              "note": {
+                "ar": "رأي واسم ونجوم ومنتج لكل بند.",
+                "en": "A review, a name, stars and a product per item."
+              }
+            },
+            {
+              "label": "سطر صغير تحت الآراء (اختياري)",
+              "label_en": "Small line under the words (optional)",
+              "note": {
+                "ar": "مثل: من تقييمات عملائنا في زد.",
+                "en": "For example: from our customers on Zid."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "انقل آراء عملائك الحقيقية فقط، بأسمائهم كما كتبوها.",
+            "en": "Use only your real customers’ words, with their names as they wrote them."
+          }
+        },
+        {
+          "id": "journal",
+          "title": {
+            "ar": "المدونة",
+            "en": "Journal"
+          },
+          "image": "/docs/juman/journal.webp",
+          "image_mobile": "/docs/juman/journal-m.webp",
+          "text": {
+            "ar": "المدونة: أحدث مقالاتك، أو مقالات تصنيف واحد، أو بطاقات تكتبها بنفسك.",
+            "en": "The journal: your latest articles, one category of them, or cards you write yourself."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «المدونة»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «المدونة» (Journal), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "عدد المقالات",
+              "label_en": "Number of articles",
+              "note": {
+                "ar": "كم مقالًا يظهر.",
+                "en": "How many articles."
+              }
+            },
+            {
+              "label": "تصنيف واحد من المدونة",
+              "label_en": "One blog category",
+              "note": {
+                "ar": "مقالات تصنيف واحد فقط.",
+                "en": "Articles of one category only."
+              }
+            },
+            {
+              "label": "مقالات تكتبها بنفسك",
+              "label_en": "Articles you write here",
+              "note": {
+                "ar": "بطاقة بصورة ورابط لكل بند.",
+                "en": "A card with a picture and a link per item."
+              }
+            },
+            {
+              "label": "حركة الصف",
+              "label_en": "How the row moves",
+              "note": {
+                "ar": "أسهم يحرّكها الزائر، أو تقدّم وحده كل بضع ثوانٍ، أو حركة مستمرة.",
+                "en": "Arrows for the visitor, a step every few seconds, or a continuous glide."
+              }
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "title": {
+            "ar": "الأسئلة الشائعة",
+            "en": "Questions"
+          },
+          "image": "/docs/juman/faq.webp",
+          "image_mobile": "/docs/juman/faq-m.webp",
+          "text": {
+            "ar": "الأسئلة الشائعة بإجابات تُفتح بالضغط.",
+            "en": "Frequent questions with answers that open on click."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «الأسئلة الشائعة»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «الأسئلة الشائعة» (Questions), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل القسم",
+              "label_en": "Look of the section",
+              "note": {
+                "ar": "العنوان بجانب الأسئلة، أو في الوسط فوقها.",
+                "en": "The title beside the questions, or centred above them."
+              }
+            },
+            {
+              "label": "الأسئلة",
+              "label_en": "Questions",
+              "note": {
+                "ar": "سؤال وجواب في كل بند.",
+                "en": "A question and an answer per item."
+              }
+            },
+            {
+              "label": "أول سؤال مفتوح",
+              "label_en": "First question open",
+              "note": {
+                "ar": "يبدأ أول سؤال مفتوحًا.",
+                "en": "The first one starts open."
+              }
+            }
+          ]
+        },
+        {
+          "id": "visit",
+          "title": {
+            "ar": "زورونا: الفروع والخريطة",
+            "en": "Visit us: branches and map"
+          },
+          "image": "/docs/juman/visit.webp",
+          "image_mobile": "/docs/juman/visit-m.webp",
+          "text": {
+            "ar": "«زورونا»: فروعك على خريطة بألوان الثيم، ومواعيد العمل مع «مفتوح الآن» أو «مغلق الآن»، وأزرار الاتجاهات والاتصال وواتساب.",
+            "en": "«Visit us»: your branches on a map in the theme colours, opening hours with «open now» or «closed now», and buttons for directions, calling and WhatsApp."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «زورونا: الفروع والخريطة»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «زورونا: الفروع والخريطة» (Visit us: branches and map), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل القسم",
+              "label_en": "Look of the section",
+              "note": {
+                "ar": "البيانات بجانب الخريطة، أو خريطة بعرض الشاشة فوقها البطاقة.",
+                "en": "The details beside the map, or a full-width map with the card over it."
+              }
+            },
+            {
+              "label": "الفروع",
+              "label_en": "Branches",
+              "note": {
+                "ar": "فرع أو أكثر، ولكل فرع بطاقته.",
+                "en": "One branch or more, each with its card."
+              }
+            },
+            {
+              "label": "المكان على الخريطة",
+              "label_en": "Place on the map",
+              "note": {
+                "ar": "العنوان أو اسم المكان كما يُكتب في الخرائط.",
+                "en": "The address or place name as written in maps."
+              }
+            },
+            {
+              "label": "يفتح (مثل 10:00)",
+              "label_en": "Opens (like 10:00)",
+              "note": {
+                "ar": "مع «يغلق» يُحسب «مفتوح الآن» وحده.",
+                "en": "With the closing time, «open now» is worked out by itself."
+              }
+            },
+            {
+              "label": "الجمعة: يفتح",
+              "label_en": "Friday: opens",
+              "note": {
+                "ar": "موعد مختلف ليوم الجمعة.",
+                "en": "Different hours for Friday."
+              }
+            },
+            {
+              "label": "خريطة بألوان هادئة تناسب الثيم",
+              "label_en": "A calm map that suits the theme",
+              "note": {
+                "ar": "أو ألوان الخريطة العادية.",
+                "en": "Or the usual map colours."
+              }
+            }
+          ]
+        },
+        {
+          "id": "trust",
+          "title": {
+            "ar": "شريط الثقة",
+            "en": "Trust line"
+          },
+          "image": "/docs/juman/trust.webp",
+          "image_mobile": "/docs/juman/trust-m.webp",
+          "text": {
+            "ar": "شريط ثقة: الشحن والإرجاع والدفع الآمن وغيرها، في خط واحد أو في مربعات.",
+            "en": "A trust line: shipping, returns, safe payment and more, in one line or in boxes."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «شريط الثقة»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «شريط الثقة» (Trust line), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل القسم",
+              "label_en": "Look of the section",
+              "note": {
+                "ar": "خط واحد بأيقونات، أو مربعات.",
+                "en": "One line with icons, or boxes."
+              }
+            },
+            {
+              "label": "العناصر",
+              "label_en": "Items",
+              "note": {
+                "ar": "أيقونة وعنوان وسطر صغير لكل عنصر.",
+                "en": "An icon, a title and a small line for each."
+              }
+            },
+            {
+              "label": "أيقونتك أنت (اختياري)",
+              "label_en": "Your own icon (optional)",
+              "note": {
+                "ar": "صورة بدل الأيقونة.",
+                "en": "A picture instead of the icon."
+              }
+            }
+          ]
+        },
+        {
+          "id": "name",
+          "title": {
+            "ar": "معنى الاسم",
+            "en": "Meaning of the name"
+          },
+          "image": "/docs/juman/name.webp",
+          "image_mobile": "/docs/juman/name-m.webp",
+          "text": {
+            "ar": "«معنى الاسم»: حروف اسم متجرك، تحت كل حرف كلمة، بجانب صورة.",
+            "en": "«Meaning of the name»: the letters of your store name, a word under each, beside a picture."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «معنى الاسم»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «معنى الاسم» (Meaning of the name), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الحروف",
+              "label_en": "Letters",
+              "note": {
+                "ar": "حرف وكلمة تحته لكل بند.",
+                "en": "A letter and a word under it per item."
+              }
+            },
+            {
+              "label": "الصورة",
+              "label_en": "Picture",
+              "note": {
+                "ar": "صورة بجانب الحروف.",
+                "en": "A picture beside the letters."
+              }
+            },
+            {
+              "label": "مكان الصورة أو الصندوق",
+              "label_en": "Side of the picture or box",
+              "note": {
+                "ar": "الصورة في الجهة الأولى أو الأخرى.",
+                "en": "The picture on one side or the other."
+              }
+            }
+          ]
+        },
+        {
+          "id": "why",
+          "title": {
+            "ar": "لماذا نحن",
+            "en": "Why us"
+          },
+          "image": "/docs/juman/why.webp",
+          "image_mobile": "/docs/juman/why-m.webp",
+          "text": {
+            "ar": "«لماذا نحن»: أسباب الشراء من متجرك بأيقونات، بجانب صورة.",
+            "en": "«Why us»: the reasons to buy from you, with icons, beside a picture."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «لماذا نحن»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «لماذا نحن» (Why us), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الأسباب",
+              "label_en": "Reasons",
+              "note": {
+                "ar": "أيقونة وعنوان وشرح لكل سبب.",
+                "en": "An icon, a title and a line for each reason."
+              }
+            },
+            {
+              "label": "الصورة",
+              "label_en": "Picture",
+              "note": {
+                "ar": "صورة بجانب الأسباب.",
+                "en": "A picture beside the reasons."
+              }
+            },
+            {
+              "label": "سطر تحت الصورة",
+              "label_en": "Line under the picture",
+              "note": {
+                "ar": "جملة صغيرة على الصورة.",
+                "en": "A small line on the picture."
+              }
+            },
+            {
+              "label": "مكان الصورة أو الصندوق",
+              "label_en": "Side of the picture or box",
+              "note": {
+                "ar": "الصورة في الجهة الأولى أو الأخرى.",
+                "en": "The picture on one side or the other."
+              }
+            }
+          ]
+        },
+        {
+          "id": "letter",
+          "title": {
+            "ar": "النشرة البريدية",
+            "en": "Newsletter"
+          },
+          "image": "/docs/juman/letter.webp",
+          "image_mobile": "/docs/juman/letter-m.webp",
+          "text": {
+            "ar": "النشرة البريدية: خانة بريد وزر، خلفها خط اللؤلؤ أو في بطاقة ملوّنة.",
+            "en": "The newsletter: an e-mail field and a button, over the pearl line or in a coloured card."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «النشرة البريدية»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «النشرة البريدية» (Newsletter), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل القسم",
+              "label_en": "Look of the section",
+              "note": {
+                "ar": "شكلان.",
+                "en": "Two forms."
+              }
+            },
+            {
+              "label": "رابط نموذج خدمة البريد (اختياري)",
+              "label_en": "Address of your e-mail service form (optional)",
+              "note": {
+                "ar": "رابط النموذج من خدمة البريد التي تستخدمها، لتصلك عناوين المشتركين.",
+                "en": "The form link from your mailing service, so the addresses reach you."
+              }
+            },
+            {
+              "label": "رسالة بعد الاشتراك",
+              "label_en": "Message after signing up",
+              "note": {
+                "ar": "جملة شكر بعد الاشتراك.",
+                "en": "A thank-you line after signing up."
+              }
+            }
+          ]
+        },
+        {
+          "id": "logos",
+          "title": {
+            "ar": "شعارات الماركات",
+            "en": "Brand logos"
+          },
+          "image": "/docs/juman/logos.webp",
+          "image_mobile": "/docs/juman/logos-m.webp",
+          "text": {
+            "ar": "شعارات الماركات التي تبيعها، في شريط يتحرك أو ثابتة.",
+            "en": "The logos of the brands you sell, in a moving strip or still."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «شعارات الماركات»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «شعارات الماركات» (Brand logos), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الشعارات",
+              "label_en": "Logos",
+              "note": {
+                "ar": "شعار واسم ورابط لكل ماركة.",
+                "en": "A logo, a name and a link per brand."
+              }
+            },
+            {
+              "label": "ثابتة بدون حركة",
+              "label_en": "Still, no motion",
+              "note": {
+                "ar": "أو تتحرك في شريط.",
+                "en": "Or they move in a strip."
+              }
+            }
+          ]
+        },
+        {
+          "id": "text-block",
+          "title": {
+            "ar": "نص حر",
+            "en": "Text block"
+          },
+          "image": "/docs/juman/text-block.webp",
+          "image_mobile": "/docs/juman/text-block-m.webp",
+          "text": {
+            "ar": "نص حر بعنوان وزر، لأي كلام تريده في الصفحة.",
+            "en": "Free text with a title and a button, for any words you want on the page."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «نص حر»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «نص حر» (Text block), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "العنوان",
+              "label_en": "Title",
+              "note": {
+                "ar": "عنوان القسم.",
+                "en": "The section title."
+              }
+            },
+            {
+              "label": "النص",
+              "label_en": "Text",
+              "note": {
+                "ar": "الكلام نفسه.",
+                "en": "The words themselves."
+              }
+            },
+            {
+              "label": "نص الزر",
+              "label_en": "Button text",
+              "note": {
+                "ar": "وفارغ يُخفي الزر.",
+                "en": "Empty hides the button."
+              }
+            }
+          ]
+        },
+        {
+          "id": "recently-viewed",
+          "title": {
+            "ar": "شاهدتها مؤخرًا",
+            "en": "Recently viewed"
+          },
+          "image": "/docs/juman/recently-viewed.webp",
+          "image_mobile": "/docs/juman/recently-viewed-m.webp",
+          "text": {
+            "ar": "المنتجات التي شاهدها العميل مؤخرًا، تُحفظ في جهازه.",
+            "en": "The products the shopper viewed lately, kept on their device."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «شاهدتها مؤخرًا»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «شاهدتها مؤخرًا» (Recently viewed), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "أقصى عدد",
+              "label_en": "Maximum",
+              "note": {
+                "ar": "كم منتجًا يظهر.",
+                "en": "How many show."
+              }
+            },
+            {
+              "label": "حركة الصف",
+              "label_en": "How the row moves",
+              "note": {
+                "ar": "أسهم يحرّكها الزائر، أو تقدّم وحده كل بضع ثوانٍ، أو حركة مستمرة.",
+                "en": "Arrows for the visitor, a step every few seconds, or a continuous glide."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "products-group",
+      "title": {
+        "ar": "المنتج",
+        "en": "Products"
+      },
+      "sections": [
+        {
+          "id": "product-card",
+          "title": {
+            "ar": "بطاقة المنتج",
+            "en": "Product card"
+          },
+          "image": "/docs/juman/product-card.webp",
+          "image_mobile": "/docs/juman/product-card-m.webp",
+          "text": {
+            "ar": "بطاقة واحدة في كل الصفحات: صورتان تتبدّلان عند المرور، والشارات، والسعر، وزر الإضافة والعرض السريع والمقارنة، ودوائر الألوان. والمنتج الذي له خيارات يفتح العرض السريع ليختار العميل قبل الإضافة.",
+            "en": "One card on every page: two pictures that swap on hover, badges, the price, add, quick view and compare buttons, and colour dots. A product with options opens the quick view so the shopper picks before adding."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «بطاقة المنتج».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «بطاقة المنتج» (Product card).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "زر الإضافة",
+              "label_en": "Add button",
+              "note": {
+                "ar": "زر «إضافة سريعة» ينفتح تحت البطاقة عند المرور، أو زر ثابت بعرض البطاقة.",
+                "en": "A quick-add button that opens under the card on hover, or a fixed full-width button."
+              }
+            },
+            {
+              "label": "شكل زر الإضافة",
+              "label_en": "Look of the add button",
+              "note": {
+                "ar": "هادئ، أو ممتلئ، أو بإطار رفيع.",
+                "en": "Soft, filled or outlined."
+              }
+            },
+            {
+              "label": "نسبة الصورة",
+              "label_en": "Picture shape",
+              "note": {
+                "ar": "مربعة أو طولية.",
+                "en": "Square or tall."
+              }
+            },
+            {
+              "label": "زر المقارنة",
+              "label_en": "Compare button",
+              "note": {
+                "ar": "يقارن العميل بين المنتجات.",
+                "en": "Shoppers compare products."
+              }
+            },
+            {
+              "label": "شريط متحرك داخل صورة المنتج",
+              "label_en": "Moving strip inside the picture",
+              "note": {
+                "ar": "شريط كلام على صور المنتجات التي لها كلمة مفتاحية تختارها.",
+                "en": "A moving strip on the pictures of products with a keyword you choose."
+              }
+            },
+            {
+              "label": "الكلمة المفتاحية لشارة الجديد",
+              "label_en": "Keyword of the “new” badge",
+              "note": {
+                "ar": "شارة «جديد» على المنتجات التي لها هذه الكلمة في زد.",
+                "en": "A «new» badge on products with this keyword in Zid."
+              }
+            }
+          ]
+        },
+        {
+          "id": "quick-view",
+          "title": {
+            "ar": "العرض السريع",
+            "en": "Quick view"
+          },
+          "image": "/docs/juman/quick-view.webp",
+          "image_mobile": "/docs/juman/quick-view-m.webp",
+          "text": {
+            "ar": "نافذة تفتح المنتج من البطاقة: الصور على جانب، والاسم والسعر والخيارات وزر الإضافة على الجانب الآخر. وبعد الإضافة تظهر للعميل رسالة «تمت إضافة المنتج إلى السلة».",
+            "en": "A window that opens the product from its card: pictures on one side, and the name, price, options and add button on the other. After adding, the shopper sees «Added to your cart»."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «صفحة المنتج».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة المنتج» (Product page).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الوصف في العرض السريع",
+              "label_en": "Description in the quick view",
+              "note": {
+                "ar": "يظهر الوصف تحت الخيارات أو يختفي.",
+                "en": "Show the description under the options, or hide it."
+              }
+            },
+            {
+              "label": "العدّاد في صفحة المنتج والعرض السريع",
+              "label_en": "Countdown on the product page and quick view",
+              "note": {
+                "ar": "عدّاد العرض إن كان للتخفيض مدة.",
+                "en": "The offer countdown when the sale has an end date."
+              }
+            }
+          ]
+        },
+        {
+          "id": "offer-clock",
+          "title": {
+            "ar": "عدّاد العروض على المنتجات",
+            "en": "The offer countdown on products"
+          },
+          "image": "/docs/juman/offer-clock.webp",
+          "image_mobile": "/docs/juman/offer-clock-m.webp",
+          "text": {
+            "ar": "إذا حددت في زد مدة لسعر التخفيض ظهر العدّاد وحده على بطاقة المنتج وصفحته، واختفى بانتهاء المدة.",
+            "en": "If you set a period for the sale price in Zid, the countdown shows by itself on the card and the product page, and goes when the period ends."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «عدّاد العروض».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «عدّاد العروض» (Offer countdown).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "العدّاد على بطاقة المنتج المخفّض",
+              "label_en": "Countdown on the card of a reduced product",
+              "note": {
+                "ar": "يظهر على البطاقة.",
+                "en": "Shown on the card."
+              }
+            },
+            {
+              "label": "شكل العدّاد",
+              "label_en": "Look",
+              "note": {
+                "ar": "أربع خانات، أو شريط واحد، أو سطر نص.",
+                "en": "Four boxes, one strip or a line of text."
+              }
+            },
+            {
+              "label": "يظهر عندما يتبقى (أيام) أو أقل",
+              "label_en": "Show when this many days or fewer are left",
+              "note": {
+                "ar": "يخفي العدّاد في العروض الطويلة.",
+                "en": "Hides it on long offers."
+              }
+            },
+            {
+              "label": "موعد موحّد للمنتجات المخفّضة بلا مدة (اختياري)",
+              "label_en": "Shared date for reduced products with no period (optional)",
+              "note": {
+                "ar": "موعد واحد لكل تخفيض ليس له مدة في زد.",
+                "en": "One date for every sale with no end date in Zid."
+              }
+            }
+          ]
+        },
+        {
+          "id": "product-page",
+          "title": {
+            "ar": "صفحة المنتج",
+            "en": "Product page"
+          },
+          "image": "/docs/juman/product-page.webp",
+          "image_mobile": "/docs/juman/product-page-m.webp",
+          "text": {
+            "ar": "الصور بثلاثة أشكال، والخيارات والكمية، وصف «أكمل اللوك» تحت زر الشراء، وصف المزايا، والوصف والتقييمات والمنتجات ذات الصلة، وشريط شراء ثابت.",
+            "en": "Pictures in three forms, options and quantity, a «complete the look» row under the buy button, a features row, the description, reviews and related products, with a sticky buy bar."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «صفحة المنتج».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة المنتج» (Product page).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل صور المنتج (كمبيوتر)",
+              "label_en": "Look of the product pictures (computer)",
+              "note": {
+                "ar": "صورة كبيرة وشريط صور صغيرة، أو صور متتالية بشكل فسيفساء، أو شرائح.",
+                "en": "A big picture with small ones, a mosaic of pictures in a row, or slides."
+              }
+            },
+            {
+              "label": "شكل الخيارات",
+              "label_en": "Shape of the choices",
+              "note": {
+                "ar": "زوايا حادة أو خفيفة أو بيضاوي أو ناعمة.",
+                "en": "Sharp, slight, oval or soft corners."
+              }
+            },
+            {
+              "label": "صف «أكملي اللوك» تحت زر الشراء",
+              "label_en": "A «complete the look» row under the buy button",
+              "note": {
+                "ar": "منتجات تكمل المنتج يضيفها العميل معه.",
+                "en": "Products that complete it, added alongside."
+              }
+            },
+            {
+              "label": "شريط شراء ثابت أثناء التمرير",
+              "label_en": "Sticky buy bar",
+              "note": {
+                "ar": "يبقى زر الإضافة ظاهرًا.",
+                "en": "Keeps the add button in view."
+              }
+            },
+            {
+              "label": "إظهار صف المزايا",
+              "label_en": "Show trust row",
+              "note": {
+                "ar": "أربع مزايا بأيقونات تكتبها أنت.",
+                "en": "Four features with icons you write."
+              }
+            },
+            {
+              "label": "إظهار منتجات ذات صلة",
+              "label_en": "Show related products",
+              "note": {
+                "ar": "منتجات من القسم نفسه.",
+                "en": "Products of the same category."
+              }
+            }
+          ]
+        },
+        {
+          "id": "size-guide",
+          "title": {
+            "ar": "دليل المقاسات",
+            "en": "Size guide"
+          },
+          "image": "/docs/juman/size-guide.webp",
+          "image_mobile": "/docs/juman/size-guide-m.webp",
+          "text": {
+            "ar": "رابط في صفحة المنتج والعرض السريع يفتح جدول المقاسات، مثل مقاسات الخواتم بالملّيمتر أو مقاسات العبايات، ويظهر على المنتجات التي تختارها بكلمة مفتاحية.",
+            "en": "A link on the product page and quick view that opens the size table, such as ring sizes in millimetres or abaya sizes, shown on the products you pick with a keyword."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «دليل المقاسات».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «دليل المقاسات» (Size Guide).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "إظهار دليل المقاسات (صفحة المنتج والعرض السريع)",
+              "label_en": "Show size guide (product page & quick view)",
+              "note": {
+                "ar": "يظهر الرابط بجانب الخيارات.",
+                "en": "Shows the link beside the options."
+              }
+            },
+            {
+              "label": "يظهر الزر على المنتجات التي لها هذه الكلمة المفتاحية (اتركها فارغة ليظهر على كل المنتجات)",
+              "label_en": "The button shows on products that have this keyword (leave it empty for every product)",
+              "note": {
+                "ar": "مثل: خاتم.",
+                "en": "For example: ring."
+              }
+            },
+            {
+              "label": "جدول المقاسات (CSV)",
+              "label_en": "Size table (CSV)",
+              "note": {
+                "ar": "كل سطر صف، وافصل الخانات بفاصلة.",
+                "en": "One line per row, cells split by commas."
+              }
+            },
+            {
+              "label": "صفحة دليل المقاسات (رابط/معرّف)",
+              "label_en": "Size guide page (URL/handle)",
+              "note": {
+                "ar": "صفحة فيها الدليل الكامل.",
+                "en": "A page with the full guide."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "اكتب في الجدول المقاسات التي تبيعها فعلًا، بالوحدة نفسها المكتوبة في خيارات المنتج.",
+            "en": "Write the sizes you really sell, in the same unit as the product options."
+          }
+        },
+        {
+          "id": "product-reviews",
+          "title": {
+            "ar": "تقييمات المنتجات وأسئلة العملاء",
+            "en": "Product reviews and questions"
+          },
+          "image": "/docs/juman/product-reviews.webp",
+          "image_mobile": "/docs/juman/product-reviews-m.webp",
+          "text": {
+            "ar": "تأتي التقييمات والأسئلة من زد ويكتبها عملاؤك. يعرض الثيم المتوسط وأحدث الآراء، ولا يعرض نجومًا لمنتج لم يُقيَّم.",
+            "en": "Reviews and questions come from Zid and are written by your customers. The theme shows the average and the latest reviews, and no stars for a product with no reviews."
+          },
+          "steps": {
+            "ar": [
+              "فعّل التقييمات والأسئلة من لوحة زد.",
+              "راجع ما يصلك ووافق عليه من اللوحة."
+            ],
+            "en": [
+              "Turn on reviews and questions in the Zid dashboard.",
+              "Check and approve what arrives there."
+            ]
+          },
+          "tip": {
+            "ar": "اطلب التقييم من عميلك بعد وصول طلبه بأيام قليلة.",
+            "en": "Ask for a review a few days after the order arrives."
+          }
+        }
+      ]
+    },
+    {
+      "id": "pages-group",
+      "title": {
+        "ar": "الصفحات الداخلية",
+        "en": "Inner pages"
+      },
+      "sections": [
+        {
+          "id": "list-page",
+          "title": {
+            "ar": "صفحة المنتجات والأقسام",
+            "en": "Products and category pages"
+          },
+          "image": "/docs/juman/list-page.webp",
+          "image_mobile": "/docs/juman/list-page-m.webp",
+          "text": {
+            "ar": "شبكة المنتجات بفلاتر وترتيب، وفوقها الأقسام الفرعية بالصور، وبين المنتجات لوحة كبيرة إن أردت.",
+            "en": "The product grid with filters and sorting, the sub-categories with pictures above it, and a big panel among the products if you like."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «صفحة المنتجات وصفحة القسم».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة المنتجات وصفحة القسم» (Products and category pages).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "مكان الفلاتر في صفحة القسم",
+              "label_en": "Where the filters are on a category page",
+              "note": {
+                "ar": "بداية السطر أو نهايته أو بدون فلاتر.",
+                "en": "Start, end, or no filters."
+              }
+            },
+            {
+              "label": "الأقسام الفرعية أعلى المنتجات",
+              "label_en": "Sub-categories above the products",
+              "note": {
+                "ar": "تظهر بصورها.",
+                "en": "Shown with their pictures."
+              }
+            },
+            {
+              "label": "لوحة كبيرة بين المنتجات",
+              "label_en": "A large panel between the products",
+              "note": {
+                "ar": "صورة وعنوان وزر بين البطاقات.",
+                "en": "A picture, a title and a button among the cards."
+              }
+            },
+            {
+              "label": "العدد في الصف (جوال)",
+              "label_en": "Per row (phone)",
+              "note": {
+                "ar": "منتج أو اثنان في الصف.",
+                "en": "One or two products per row."
+              }
+            }
+          ]
+        },
+        {
+          "id": "categories-page",
+          "title": {
+            "ar": "صفحة كل الأقسام",
+            "en": "All categories page"
+          },
+          "image": "/docs/juman/categories-page.webp",
+          "image_mobile": "/docs/juman/categories-page-m.webp",
+          "text": {
+            "ar": "كل أقسام المتجر بصورها: قائمة كبيرة تتبدّل صورتها عند المرور، أو بطاقات.",
+            "en": "Every category with its picture: a big list whose picture changes on hover, or cards."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «صفحة كل الأقسام».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة كل الأقسام» (All categories page).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل الصفحة",
+              "label_en": "Look of the page",
+              "note": {
+                "ar": "قائمة كبيرة أو بطاقات.",
+                "en": "A big list or cards."
+              }
+            },
+            {
+              "label": "أسماء الأقسام الفرعية",
+              "label_en": "Names of the sub-categories",
+              "note": {
+                "ar": "تظهر تحت كل قسم.",
+                "en": "Shown under each category."
+              }
+            }
+          ]
+        },
+        {
+          "id": "page-head",
+          "title": {
+            "ar": "رأس الصفحات الداخلية",
+            "en": "Inner page header"
+          },
+          "image": "/docs/juman/page-head.webp",
+          "image_mobile": "/docs/juman/page-head-m.webp",
+          "text": {
+            "ar": "العنوان والمسار أعلى كل صفحة داخلية بخمسة أشكال، ولكل نوع صفحة صورته.",
+            "en": "The title and path at the top of every inner page in five forms, with a picture for each kind of page."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «رأس الصفحات الداخلية».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «رأس الصفحات الداخلية» (Inner page hero).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل رأس الصفحة",
+              "label_en": "Look of the page head",
+              "note": {
+                "ar": "صورة كبيرة، أو عنوان بلا صورة، أو لون وصورة بجانبه، أو بطاقة، أو صورة بعرض الشاشة.",
+                "en": "A big picture, a title without one, a colour with a picture beside it, a card, or a full-width picture."
+              }
+            },
+            {
+              "label": "صورة افتراضية",
+              "label_en": "Default image",
+              "note": {
+                "ar": "لكل الصفحات التي ليس لها صورة.",
+                "en": "For pages with no picture of their own."
+              }
+            },
+            {
+              "label": "سطر بسيط في صفحة المنتج",
+              "label_en": "Simple line on the product page",
+              "note": {
+                "ar": "مسار صغير بدل الرأس الكبير.",
+                "en": "A small path instead of the big header."
+              }
+            }
+          ]
+        },
+        {
+          "id": "cart",
+          "title": {
+            "ar": "السلة",
+            "en": "Cart"
+          },
+          "image": "/docs/juman/cart.webp",
+          "image_mobile": "/docs/juman/cart-m.webp",
+          "text": {
+            "ar": "سلة تفتح من الجانب عند الإضافة، وصفحة سلة بملخص الطلب وكود الخصم.",
+            "en": "A side cart that opens on adding, and a cart page with the order summary and discount code."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «صفحة السلة والسلة الجانبية».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة السلة والسلة الجانبية» (Cart page and side cart).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "عرض السلة الجانبية",
+              "label_en": "Side cart width",
+              "note": {
+                "ar": "عرضها على الكمبيوتر.",
+                "en": "Its width on computers."
+              }
+            },
+            {
+              "label": "خلفية زر إتمام الطلب",
+              "label_en": "Checkout button background",
+              "note": {
+                "ar": "لون زر الدفع.",
+                "en": "The colour of the checkout button."
+              }
+            }
+          ]
+        },
+        {
+          "id": "blog-page",
+          "title": {
+            "ar": "المدونة والصفحات النصية",
+            "en": "Blog and text pages"
+          },
+          "image": "/docs/juman/blog-page.webp",
+          "image_mobile": "/docs/juman/blog-page-m.webp",
+          "text": {
+            "ar": "صفحة المدونة والمقال، وصفحات مثل من نحن والشحن. تكتب محتواها في زد ويرتبه الثيم.",
+            "en": "The blog and article pages, and pages such as About and Shipping. You write them in Zid and the theme lays them out."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «المدونة والصفحات النصية».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «المدونة والصفحات النصية» (Blog and text pages).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "أول مقال كبير",
+              "label_en": "First article is large",
+              "note": {
+                "ar": "يبرز أحدث مقال.",
+                "en": "Puts the latest article first and big."
+              }
+            },
+            {
+              "label": "حجم نص المقال والصفحات",
+              "label_en": "Text size of articles and pages",
+              "note": {
+                "ar": "لقراءة مريحة.",
+                "en": "For easy reading."
+              }
+            }
+          ]
+        },
+        {
+          "id": "store-texts",
+          "title": {
+            "ar": "نصوص المتجر الصغيرة",
+            "en": "The small texts of the store"
+          },
+          "image": "/docs/juman/store-texts.webp",
+          "image_mobile": "/docs/juman/store-texts-m.webp",
+          "text": {
+            "ar": "كل جملة يراها العميل في المتجر تُكتب من الإعدادات بالعربية والإنجليزية: السلة الفارغة، ونتائج البحث، ورسائل الإضافة، وكلمات صفحة المنتج.",
+            "en": "Every line shoppers see is written in the settings in Arabic and English: the empty cart, search results, add messages and the product page words."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «نصوص المتجر».",
+              "اكتب الجملة باللغة التي تعرضها في المحرر.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «نصوص المتجر» (Store texts).",
+              "Write each line in the language shown in the editor.",
+              "Save your changes."
+            ]
+          }
+        },
+        {
+          "id": "lost-page",
+          "title": {
+            "ar": "صفحة 404",
+            "en": "404 page"
+          },
+          "image": "/docs/juman/lost-page.webp",
+          "image_mobile": "/docs/juman/lost-page-m.webp",
+          "text": {
+            "ar": "تظهر عند فتح رابط غير موجود، وفيها بحث يعيد العميل إلى منتجاتك.",
+            "en": "Shown for a link that does not exist, with a search that brings shoppers back."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «صفحة 404».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة 404» (404 page).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "العنوان",
+              "label_en": "Title",
+              "note": {
+                "ar": "جملة الصفحة.",
+                "en": "The line of the page."
+              }
+            },
+            {
+              "label": "صورة بدل رقم 404",
+              "label_en": "Picture instead of “404”",
+              "note": {
+                "ar": "صورة من متجرك بدل الرقم.",
+                "en": "A picture from your store instead of the number."
+              }
+            },
+            {
+              "label": "مربع البحث",
+              "label_en": "Search box",
+              "note": {
+                "ar": "يظهر أو يختفي.",
+                "en": "Show or hide."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extra",
+      "title": {
+        "ar": "الألوان والنوافذ والأزرار العائمة وآخر الصفحة",
+        "en": "Colours, windows, floating buttons and footer"
+      },
+      "sections": [
+        {
+          "id": "colors",
+          "title": {
+            "ar": "الألوان والخطوط والأزرار",
+            "en": "Colours, fonts and buttons"
+          },
+          "image": "/docs/juman/looks.webp",
+          "text": {
+            "ar": "ألوان المتجر كله من مكان واحد، وخط للعناوين وخط للنصوص وخط مائل للكلمات المميزة، وحركة الأزرار عند المرور بتسعة أشكال.",
+            "en": "The colours of the whole store in one place, a font for titles, one for text and a slanted one for highlighted words, and nine button hover motions."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «ألوان المتجر».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «ألوان المتجر» (Store colours).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "اللون الرئيسي",
+              "label_en": "Main colour",
+              "note": {
+                "ar": "لون الأزرار والروابط.",
+                "en": "The colour of buttons and links."
+              }
+            },
+            {
+              "label": "لون اللمسة",
+              "label_en": "Highlight colour",
+              "note": {
+                "ar": "لون صغير يبرز الكلمات والشارات.",
+                "en": "A small colour for highlights and badges."
+              }
+            },
+            {
+              "label": "خط الكلمات المميزة في العناوين",
+              "label_en": "Font of the marked words in titles",
+              "note": {
+                "ar": "خط العناوين نفسه أو أميري مائل.",
+                "en": "The title font or a slanted Amiri."
+              }
+            },
+            {
+              "label": "شكل عناوين الأقسام",
+              "label_en": "Section titles",
+              "note": {
+                "ar": "في البداية، أو في الوسط بخط رفيع، أو مرقّمة مثل المجلات.",
+                "en": "At the start, centred with a thin line, or numbered like a magazine."
+              }
+            },
+            {
+              "label": "حركة الزر عند المرور",
+              "label_en": "Button motion on hover",
+              "note": {
+                "ar": "يمتلئ كالسائل، أو دائرة من مكان المؤشر، أو طبقتان، وغيرها.",
+                "en": "A liquid fill, a circle from the pointer, two layers and more."
+              }
+            }
+          ]
+        },
+        {
+          "id": "loader",
+          "title": {
+            "ar": "شاشة التحميل",
+            "en": "Loading screen"
+          },
+          "image": "/docs/juman/loader.webp",
+          "image_mobile": "/docs/juman/loader-m.webp",
+          "text": {
+            "ar": "شاشة قصيرة بشعارك أو اسم متجرك وخط يتحرك، تظهر حتى تجهز الصفحة.",
+            "en": "A short screen with your logo or store name and a moving line, shown until the page is ready."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «شاشة التحميل».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «شاشة التحميل» (Loading screen).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "إظهار شاشة التحميل",
+              "label_en": "Show a loading screen",
+              "note": {
+                "ar": "تظهر أو تختفي.",
+                "en": "Show or hide."
+              }
+            },
+            {
+              "label": "أين تظهر",
+              "label_en": "Where it shows",
+              "note": {
+                "ar": "الصفحة الرئيسية فقط أو كل الصفحات.",
+                "en": "The home page only or every page."
+              }
+            },
+            {
+              "label": "أقل مدة ظهور",
+              "label_en": "Shortest time on screen",
+              "note": {
+                "ar": "أقل وقت تبقى فيه.",
+                "en": "The shortest time it stays."
+              }
+            }
+          ]
+        },
+        {
+          "id": "popup",
+          "title": {
+            "ar": "نافذة الترحيب بكود الخصم",
+            "en": "The welcome window with a discount code"
+          },
+          "image": "/docs/juman/popup.webp",
+          "image_mobile": "/docs/juman/popup-m.webp",
+          "text": {
+            "ar": "نافذة بصورة أو فيديو بثلاثة أشكال، وكود خصم ينسخه العميل بضغطة، أو خانة بريد، أو زر.",
+            "en": "A window with a picture or video in three forms, and a discount code shoppers copy in one tap, an e-mail field or a button."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «نافذة الترحيب والعرض».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «نافذة الترحيب والعرض» (Welcome window).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل النافذة",
+              "label_en": "Look of the window",
+              "note": {
+                "ar": "ورقة تخرج صورتها من خلفها، أو بطاقة صغيرة في الزاوية، أو شريط من الأسفل.",
+                "en": "A sheet with its picture sliding out, a small corner card, or a strip from the bottom."
+              }
+            },
+            {
+              "label": "أين تظهر؟",
+              "label_en": "Where to show",
+              "note": {
+                "ar": "الصفحة الرئيسية فقط أو جميع الصفحات.",
+                "en": "Home page only or every page."
+              }
+            },
+            {
+              "label": "ما الذي يأخذه الزائر؟",
+              "label_en": "What does the visitor get?",
+              "note": {
+                "ar": "كود خصم يُنسخ، أو خانة بريد، أو زر فقط.",
+                "en": "A code to copy, an e-mail field or only a button."
+              }
+            },
+            {
+              "label": "كود الخصم",
+              "label_en": "Discount code",
+              "note": {
+                "ar": "أنشئ الكود في زد أولًا.",
+                "en": "Create the code in Zid first."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "اجعلها تظهر مرة كل بضعة أيام حتى لا تزعج العميل.",
+            "en": "Let it show once every few days, so it does not annoy shoppers."
+          }
+        },
+        {
+          "id": "phone-bar",
+          "title": {
+            "ar": "شريط الجوال السفلي",
+            "en": "Phone bottom bar"
+          },
+          "image": "/docs/juman/phone-bar.webp",
+          "image_mobile": "/docs/juman/phone-bar-m.webp",
+          "text": {
+            "ar": "شريط ثابت أسفل شاشة الجوال فيه من 3 إلى 5 أزرار، مثل الرئيسية والأقسام والبحث والسلة.",
+            "en": "A bar fixed at the bottom of phone screens with 3 to 5 buttons, such as home, categories, search and cart."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «شريط الجوال السفلي».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «شريط الجوال السفلي» (Phone bottom bar).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "أزرار الشريط (من 3 إلى 5)",
+              "label_en": "Buttons of the bar (3 to 5)",
+              "note": {
+                "ar": "اختر الأزرار وترتيبها.",
+                "en": "Pick the buttons and their order."
+              }
+            }
+          ]
+        },
+        {
+          "id": "whatsapp",
+          "title": {
+            "ar": "زر واتساب",
+            "en": "WhatsApp button"
+          },
+          "image": "/docs/juman/whatsapp.webp",
+          "image_mobile": "/docs/juman/whatsapp-m.webp",
+          "text": {
+            "ar": "زر عائم يفتح محادثة مع متجرك برسالة جاهزة.",
+            "en": "A floating button that opens a chat with your store, with a ready message."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «زر واتساب».",
+              "اكتب الرقم بمفتاح الدولة، ثم الرسالة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «زر واتساب» (WhatsApp button).",
+              "Write the number with the country code, then the message.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "رقم واتساب",
+              "label_en": "WhatsApp number",
+              "note": {
+                "ar": "بمفتاح الدولة ودون أصفار في أوله.",
+                "en": "With the country code and no leading zeros."
+              }
+            },
+            {
+              "label": "رسالة جاهزة",
+              "label_en": "Ready message",
+              "note": {
+                "ar": "تُكتب في المحادثة وحدها.",
+                "en": "Written into the chat by itself."
+              }
+            },
+            {
+              "label": "نبض خفيف حول الزر",
+              "label_en": "Soft pulse around the button",
+              "note": {
+                "ar": "حركة تلفت النظر.",
+                "en": "A light pulse that draws the eye."
+              }
+            }
+          ]
+        },
+        {
+          "id": "to-top",
+          "title": {
+            "ar": "زر العودة للأعلى",
+            "en": "Back-to-top button"
+          },
+          "image": "/docs/juman/to-top.webp",
+          "image_mobile": "/docs/juman/to-top-m.webp",
+          "text": {
+            "ar": "يظهر بعد النزول، وحوله حلقة تبيّن كم وصل العميل من الصفحة.",
+            "en": "Shows after scrolling, with a ring that marks how far down the page the shopper is."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم إعدادات الثيم ← «زر العودة للأعلى».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «زر العودة للأعلى» (Back-to-top button).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "حلقة تبيّن كم قرأ الزائر من الصفحة",
+              "label_en": "Ring showing how far the visitor has read",
+              "note": {
+                "ar": "تظهر أو تختفي.",
+                "en": "Show or hide."
+              }
+            },
+            {
+              "label": "المكان",
+              "label_en": "Side",
+              "note": {
+                "ar": "يمين الشاشة أو يسارها.",
+                "en": "The right or the left of the screen."
+              }
+            }
+          ]
+        },
+        {
+          "id": "footer",
+          "title": {
+            "ar": "آخر الصفحة",
+            "en": "Footer"
+          },
+          "image": "/docs/juman/footer.webp",
+          "image_mobile": "/docs/juman/footer-m.webp",
+          "text": {
+            "ar": "النشرة أو قناة التواصل، وبطاقات المساعدة، وأعمدة الروابط والتواصل وشعارات الدفع، واسم متجرك بحروف ضخمة أسفل الفوتر، ثابتًا أو يتحرك كشريط.",
+            "en": "The newsletter or a channel link, help cards, link and contact columns, payment logos, and your store name in huge letters at the bottom, still or moving as a strip."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم «شكل الفوتر وألوانه».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then «شكل الفوتر وألوانه» (Footer look and colours).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "اسم المتجر بحروف ضخمة أسفل الفوتر",
+              "label_en": "The store name in huge letters at the bottom",
+              "note": {
+                "ar": "يظهر أو يختفي.",
+                "en": "Show or hide."
+              }
+            },
+            {
+              "label": "الاسم الضخم يتحرك كشريط",
+              "label_en": "The huge name runs as a strip",
+              "note": {
+                "ar": "أو يبقى ثابتًا.",
+                "en": "Or it stays still."
+              }
+            },
+            {
+              "label": "كلمة أخرى بدل اسم المتجر (اختياري)",
+              "label_en": "Another word instead of the store name (optional)",
+              "note": {
+                "ar": "كلمة تختارها بدل الاسم.",
+                "en": "A word of your choice instead of the name."
+              }
+            },
+            {
+              "label": "صورة كبيرة بجانب الفوتر (اختيارية)",
+              "label_en": "Large picture beside the footer (optional)",
+              "note": {
+                "ar": "صورة بجانب الأعمدة.",
+                "en": "A picture beside the columns."
+              }
+            },
+            {
+              "label": "رابط قناة بدل خانة البريد (اختياري)",
+              "label_en": "A channel link instead of the e-mail field (optional)",
+              "note": {
+                "ar": "زر لقناة واتساب أو تيليجرام بدل البريد.",
+                "en": "A button to a WhatsApp or Telegram channel instead of e-mail."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faq-group",
+      "kind": "faq",
+      "title": {
+        "ar": "أسئلة شائعة",
+        "en": "Common questions"
+      },
+      "sections": [
+        {
+          "id": "q-options",
+          "title": {
+            "ar": "لماذا يفتح زر الإضافة نافذة بدل أن يضيف المنتج مباشرة؟",
+            "en": "Why does the add button open a window instead of adding the product?"
+          },
+          "image": "",
+          "text": {
+            "ar": "المنتج الذي له خيارات، مثل المقاس أو اللون أو الحجم، يفتح العرض السريع ليختار العميل الخيار أولًا، ثم يضيفه إلى السلة وتظهر رسالة الإضافة. والمنتج الذي ليس له خيارات يُضاف مباشرة.",
+            "en": "A product with options, such as a size, colour or volume, opens the quick view so the shopper picks first, then adds it and sees the add message. A product with no options is added straight away."
+          }
+        },
+        {
+          "id": "q-draft-choice",
+          "title": {
+            "ar": "أضفت خيارات لمنتج ولا يُضاف إلى السلة.",
+            "en": "I added options to a product and it will not go into the cart."
+          },
+          "image": "",
+          "text": {
+            "ar": "في زد كل خيار منتج قائم بذاته. افتح المنتج في لوحة زد وتأكد أن كل خيار منشور وليس مسودة، وأن له كمية.",
+            "en": "In Zid every option is a product of its own. Open the product in the Zid dashboard and make sure every option is published, not a draft, and has stock."
+          }
+        },
+        {
+          "id": "q-ring",
+          "title": {
+            "ar": "كيف أكتب دليل مقاسات الخواتم بالملّيمتر؟",
+            "en": "How do I write a ring size guide in millimetres?"
+          },
+          "image": "",
+          "text": {
+            "ar": "اكتب الجدول في إعدادات الثيم ← «دليل المقاسات» ← «جدول المقاسات (CSV)»: سطر لكل مقاس، مثل «54, 54 ملم, 17.2 ملم»، بالمقاسات نفسها المكتوبة في خيارات منتجاتك. ثم اكتب كلمة مثل «خاتم» في الكلمات المفتاحية للخواتم وفي خانة الكلمة المفتاحية للدليل.",
+            "en": "Write the table in theme settings → «Size Guide» → the CSV size table: one line per size, such as «54, 54 mm, 17.2 mm», using the same sizes as your product options. Then write a word such as «ring» in the rings’ keywords and in the guide’s keyword field."
+          }
+        },
+        {
+          "id": "q-clock",
+          "title": {
+            "ar": "وضعت سعر تخفيض ولم يظهر العدّاد.",
+            "en": "I set a sale price but there is no countdown."
+          },
+          "image": "",
+          "text": {
+            "ar": "يظهر العدّاد عندما يكون لسعر التخفيض تاريخ انتهاء في زد، ويكون المنتج متوفرًا. وراجع «يظهر عندما يتبقى (أيام) أو أقل» في إعدادات الثيم ← «عدّاد العروض».",
+            "en": "It shows when the sale price has an end date in Zid and the product is in stock. Also check how many days are left before it shows, in theme settings → «Offer countdown»."
+          }
+        },
+        {
+          "id": "q-menu-picture",
+          "title": {
+            "ar": "كيف أضع صورًا في القائمة الكبيرة؟",
+            "en": "How do I put pictures in the big menu?"
+          },
+          "image": "",
+          "text": {
+            "ar": "من الهيدر ← «القائمة» ← «صور القوائم الكبيرة»: اكتب اسم القسم كما يظهر في القائمة بالضبط، ثم اختر الصورة والجملة والرابط.",
+            "en": "In the header → «Menu» → the big-menu pictures: write the menu name exactly as it shows, then pick the picture, the line and the link."
+          }
+        },
+        {
+          "id": "q-video",
+          "title": {
+            "ar": "ما الفيديو المناسب للواجهة ولقسم تيك توك؟",
+            "en": "What film suits the first screen and the TikTok section?"
+          },
+          "image": "",
+          "text": {
+            "ar": "فيديو قصير بصيغة mp4 بلا صوت وبحجم خفيف: عريض للواجهة على الكمبيوتر، وطولي 9:16 لقسم الفيديوهات. وأضف صورة غلاف تظهر حتى يعمل الفيديو.",
+            "en": "A short, light, silent mp4: wide for the first screen on computers, and tall 9:16 for the films section. Add a cover picture that shows until the film plays."
+          }
+        },
+        {
+          "id": "q-motion",
+          "title": {
+            "ar": "كيف أبطّئ ظهور الأقسام أو أوقفه؟",
+            "en": "How do I slow down or stop the way sections appear?"
+          },
+          "image": "",
+          "text": {
+            "ar": "لإيقاف الحركة في المتجر كله: إعدادات الثيم ← «الحركات» ← «تفعيل حركات الظهور». ومن يطلب في جهازه تقليل الحركة لا يرى الحركات أصلًا.",
+            "en": "To stop it in the whole store: theme settings → «Animations» → turn the reveal off. Shoppers who ask their device for less motion see none at all."
+          }
+        },
+        {
+          "id": "q-popup",
+          "title": {
+            "ar": "نافذة الترحيب تظهر للعميل كل مرة.",
+            "en": "The welcome window shows every time."
+          },
+          "image": "",
+          "text": {
+            "ar": "ارفع رقم «بعد ظهورها مرة لا تظهر للزائر نفسه لمدة (أيام)». الصفر يعني أنها تظهر مع كل زيارة.",
+            "en": "Raise the number of days before it shows again to the same visitor. Zero means it shows on every visit."
+          }
+        },
+        {
+          "id": "q-reviews",
+          "title": {
+            "ar": "من أين تأتي آراء العملاء في الصفحة الرئيسية؟",
+            "en": "Where do the customers’ words on the home page come from?"
+          },
+          "image": "",
+          "text": {
+            "ar": "تكتبها أنت في قسم «آراء العملاء». انقل آراء عملائك الحقيقية فقط، أما تقييمات صفحة المنتج فتأتي من زد وحدها.",
+            "en": "You write them in the «Customers’ words» section. Use only your real customers’ words; the product page reviews come from Zid by themselves."
+          }
+        },
+        {
+          "id": "q-english",
+          "title": {
+            "ar": "كيف أكتب النصوص بالإنجليزية؟",
+            "en": "How do I write the English texts?"
+          },
+          "image": "",
+          "text": {
+            "ar": "بدّل لغة المحرر إلى الإنجليزية واكتب نصوص كل قسم. لكل لغة نصوصها، وكل جملة في المتجر لها خانة في الإعدادات.",
+            "en": "Switch the customiser to English and write each section’s texts. Each language keeps its own texts, and every line in the store has a field in the settings."
+          }
+        }
+      ]
+    }
+  ]
+}

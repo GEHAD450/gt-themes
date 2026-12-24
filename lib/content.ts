@@ -90,7 +90,10 @@ const sized = (theme: Theme): Theme => ({
 /** The order themes are listed in, the newest first; a theme file not named here comes after, by name. */
 const ORDER = ['kashta', 'darb', 'diwan', 'bustan', 'marco', 'abaq', 'fuse', 'marc', 'fuse-salla'];
 
-export function getThemes(): Theme[] {
+/** Every theme the site shows. A hidden theme is left out; only its own page reads it, through getTheme. */
+export const getThemes = (): Theme[] => getAllThemes().filter((theme) => !theme.hidden);
+
+export function getAllThemes(): Theme[] {
   const dir = path.join(CONTENT, 'themes');
   if (!fs.existsSync(dir)) return [];
   const themes = fs
@@ -101,7 +104,7 @@ export function getThemes(): Theme[] {
   return themes.sort((a, b) => rank(a.slug) - rank(b.slug) || a.slug.localeCompare(b.slug));
 }
 
-export const getTheme = (slug: string): Theme | undefined => getThemes().find((theme) => theme.slug === slug);
+export const getTheme = (slug: string): Theme | undefined => getAllThemes().find((theme) => theme.slug === slug);
 
 export const themesOf = (platform: Platform): Theme[] => getThemes().filter((theme) => theme.platform === platform);
 
