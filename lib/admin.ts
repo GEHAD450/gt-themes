@@ -3,17 +3,27 @@
  * server to log in to. What CAN change the site is a commit to its repository, and only
  * someone holding a GitHub token for that repository can make one.
  *
- * So: the owner's token is kept IN the repository, encrypted with the panel's password
- * (`content/admin.json`). Typing the password in the panel decrypts the token in the
- * browser; the panel then saves the edits as commits through GitHub's API. Without the
- * password the file is noise; the token never leaves the browser except to api.github.com.
+ * So: the owner's token is kept IN the repository, encrypted (`content/admin.json`), and the
+ * panel saves the edits as commits through GitHub's API. The token never leaves the browser
+ * except to api.github.com.
  *
- * A forgotten password cannot be mailed back by static files. The same token is therefore
- * locked a second time with a recovery code the owner keeps (`recovery`): the code opens it
- * and a new password is chosen. Staying signed in on a device is `lib/session.ts`.
+ * The repository is public, so anyone can take that file home and guess passwords at it for as
+ * long as they like. The password alone therefore opens nothing (lock version 2): the key is
+ * made of the password AND the device key, 32 random bytes that only the owner's devices hold
+ * (`lib/session.ts`) and that are never in the repository in the open. Guessing the password
+ * without it is hopeless, and a stolen device without the password is too.
+ *
+ * The same token and the device key are locked a second time with a recovery code of 120 random
+ * bits the owner keeps (`recovery`): it lets a new device in (once, with the password), and opens
+ * the panel when the password is forgotten. Version 1 locks (password only) still open, so that
+ * the panel can ask for the step up to version 2.
  */
 
 export interface Lock {
+  /** 2: the device key is needed besides the password. */
+  v?: 2;
+  /** Version 2: the name of the device key it was made with. The name says nothing about the key. */
+  device?: string;
   /** PBKDF2 rounds used to turn the password into the key. */
   iterations: number;
   salt: string;
@@ -24,9 +34,9 @@ export interface Lock {
 
 /** `content/admin.json` */
 export interface AdminFile {
-  /** The token under the password; null before the first setup. */
+  /** The token under the password and the device key; null before the first setup. */
   lock: Lock | null;
-  /** The same token under the recovery code. */
+  /** The same token, with the device key, under the recovery code. */
   recovery?: Lock | null;
   /** The day the recovery code was made. */
   recovery_at?: string;
@@ -34,7 +44,7 @@ export interface AdminFile {
   key_at?: string;
 }
 
-const ITERATIONS = 310_000;
+const ITERATIONS = 600_000;
 
 const toBase64 = (bytes: Uint8Array): string => {
   let binary = '';
@@ -44,26 +54,45 @@ const toBase64 = (bytes: Uint8Array): string => {
 
 const fromBase64 = (text: string): Uint8Array => Uint8Array.from(atob(text.replace(/\s/g, '')), (char) => char.charCodeAt(0));
 
-async function keyFrom(password: string, salt: Uint8Array, iterations: number): Promise<CryptoKey> {
-  const material = await crypto.subtle.importKey('raw', new TextEncoder().encode(password), 'PBKDF2', false, ['deriveKey']);
-  return crypto.subtle.deriveKey({ name: 'PBKDF2', hash: 'SHA-256', salt: salt as BufferSource, iterations }, material, { name: 'AES-GCM', length: 256 }, false, [
-    'encrypt',
-    'decrypt',
-  ]);
+/** A new device key: a random name, a dot, and the key itself (256 random bits). */
+export function newDeviceKey(): string {
+  const name = Array.from(crypto.getRandomValues(new Uint8Array(6)), (byte) => byte.toString(16).padStart(2, '0')).join('');
+  return `${name}.${toBase64(crypto.getRandomValues(new Uint8Array(32)))}`;
 }
 
-export async function lockToken(token: string, password: string): Promise<Lock> {
+const nameOf = (device: string): string => device.split('.')[0];
+
+/** Whether the password is all this device still needs: an old lock, or a lock made with the device key it holds. */
+export const fits = (lock: Lock, device: string): boolean => lock.v !== 2 || (device !== '' && nameOf(device) === lock.device);
+
+async function keyFrom(password: string, salt: Uint8Array, iterations: number, device?: string): Promise<CryptoKey> {
+  const aes = { name: 'AES-GCM', length: 256 };
+  const slow = { name: 'PBKDF2', hash: 'SHA-256', salt: salt as BufferSource, iterations };
+  const material = await crypto.subtle.importKey('raw', new TextEncoder().encode(password), 'PBKDF2', false, ['deriveKey', 'deriveBits']);
+  if (!device) return crypto.subtle.deriveKey(slow, material, aes, false, ['encrypt', 'decrypt']);
+  // both halves, one after the other, through HKDF: neither is worth anything without the other
+  const half = new Uint8Array(await crypto.subtle.deriveBits(slow, material, 256));
+  const other = fromBase64(device.split('.')[1]);
+  const both = new Uint8Array(half.length + other.length);
+  both.set(half);
+  both.set(other, half.length);
+  const mix = await crypto.subtle.importKey('raw', both, 'HKDF', false, ['deriveKey']);
+  return crypto.subtle.deriveKey({ name: 'HKDF', hash: 'SHA-256', salt: salt as BufferSource, info: new TextEncoder().encode('gt-admin lock 2') }, mix, aes, false, ['encrypt', 'decrypt']);
+}
+
+export async function lockToken(token: string, password: string, device?: string): Promise<Lock> {
   const salt = crypto.getRandomValues(new Uint8Array(16));
   const iv = crypto.getRandomValues(new Uint8Array(12));
-  const key = await keyFrom(password, salt, ITERATIONS);
+  const key = await keyFrom(password, salt, ITERATIONS, device);
   const data = await crypto.subtle.encrypt({ name: 'AES-GCM', iv: iv as BufferSource }, key, new TextEncoder().encode(token));
-  return { iterations: ITERATIONS, salt: toBase64(salt), iv: toBase64(iv), data: toBase64(new Uint8Array(data)) };
+  return { ...(device ? { v: 2 as const, device: nameOf(device) } : {}), iterations: ITERATIONS, salt: toBase64(salt), iv: toBase64(iv), data: toBase64(new Uint8Array(data)) };
 }
 
-/** The token, or `null` when the password is wrong. */
-export async function unlockToken(lock: Lock, password: string): Promise<string | null> {
+/** The token, or `null` when the password (or the device key) is wrong. */
+export async function unlockToken(lock: Lock, password: string, device?: string): Promise<string | null> {
+  if (!fits(lock, device ?? '')) return null;
   try {
-    const key = await keyFrom(password, fromBase64(lock.salt), lock.iterations);
+    const key = await keyFrom(password, fromBase64(lock.salt), lock.iterations, lock.v === 2 ? device : undefined);
     const plain = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: fromBase64(lock.iv) as BufferSource }, key, fromBase64(lock.data) as BufferSource);
     return new TextDecoder().decode(plain);
   } catch {
@@ -92,6 +121,22 @@ export function plainCode(typed: string): string {
     .replace(/O/g, '0')
     .replace(/[IL]/g, '1')
     .replace(/[^0-9A-Z]/g, '');
+}
+
+/** The recovery lock: the token and the device key under the code. */
+export const lockWithCode = (token: string, device: string, code: string): Promise<Lock> => lockToken(JSON.stringify({ token, device }), plainCode(code));
+
+/** What the code opens, or `null`. A code made before version 2 opens the token only (device ""). */
+export async function openWithCode(lock: Lock, code: string): Promise<{ token: string; device: string } | null> {
+  const text = await unlockToken(lock, plainCode(code));
+  if (text === null) return null;
+  try {
+    const kept = JSON.parse(text) as { token?: string; device?: string };
+    if (kept.token) return { token: kept.token, device: kept.device ?? '' };
+  } catch {
+    /* the token itself */
+  }
+  return { token: text, device: '' };
 }
 
 /* --- GitHub: reading and committing the content files --- */

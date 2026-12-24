@@ -1,7 +1,7 @@
 'use client';
 
 import { useId, useState } from 'react';
-import { ArrowRight, Check, Copy, Download, ExternalLink, Eye, EyeOff, KeyRound, LifeBuoy, Loader2, RefreshCw, Save } from 'lucide-react';
+import { ArrowRight, Check, Copy, Download, ExternalLink, Eye, EyeOff, KeyRound, LifeBuoy, Loader2, RefreshCw, Save, ShieldCheck } from 'lucide-react';
 import { CODE_LENGTH, GitHubError, plainCode, type AdminFile } from '@/lib/admin';
 
 const MIN_PASSWORD = 10;
@@ -69,8 +69,57 @@ const Submit = ({ busy, wide, children }: { busy: boolean; wide?: boolean; child
 
 /* ------------------------------------------------------------------ coming in */
 
-export function Login({ onLogin, onForgot }: { onLogin: (password: string, remember: boolean) => Promise<string>; onForgot: () => void }) {
+/** "Stay in on this device": without it the browser keeps nothing, and the code is asked for again next time. */
+function Stay({ on, onChange }: { on: boolean; onChange: (on: boolean) => void }) {
+  return (
+    <label className="flex cursor-pointer items-start gap-3 text-sm text-white/75">
+      <input type="checkbox" className="mt-1 h-4 w-4 shrink-0 accent-violet-500" checked={on} onChange={(event) => onChange(event.target.checked)} />
+      <span>
+        هذا جهازي: البقاء داخل اللوحة عليه
+        <span className="mt-1 block text-xs leading-relaxed text-white/50">تُفتح بدون كلمة المرور لمدة ٣٠ يوماً من آخر زيارة، وبعدها بكلمة المرور وحدها. على جهاز لا يخصّكم أزيلوا العلامة.</span>
+      </span>
+    </label>
+  );
+}
+
+/** The recovery code as it is typed. */
+function CodeField({ label, value, onChange, note }: { label: string; value: string; onChange: (next: string) => void; note?: string }) {
+  const id = useId();
+  return (
+    <div>
+      <label className="label" htmlFor={id}>
+        {label}
+      </label>
+      <input
+        id={id}
+        dir="ltr"
+        className="field font-mono uppercase tracking-wider"
+        required
+        autoComplete="off"
+        spellCheck={false}
+        placeholder="XXXX-XXXX-XXXX-XXXX-XXXX-XXXX"
+        value={value}
+        onChange={(event) => onChange(event.target.value)}
+      />
+      {note && <p className="mt-2 text-xs leading-relaxed text-white/50">{note}</p>}
+    </div>
+  );
+}
+
+const shortCode = (code: string): string => (plainCode(code).length === CODE_LENGTH ? '' : `الكود ${CODE_LENGTH} حرفاً ورقماً، في ست مجموعات.`);
+
+/** `newDevice`: this browser holds no device key for the lock, so the recovery code is asked for once. */
+export function Login({
+  newDevice,
+  onLogin,
+  onForgot,
+}: {
+  newDevice: boolean;
+  onLogin: (password: string, remember: boolean, code: string) => Promise<string>;
+  onForgot: () => void;
+}) {
   const [password, setPassword] = useState('');
+  const [code, setCode] = useState('');
   const [remember, setRemember] = useState(true);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
@@ -80,21 +129,25 @@ export function Login({ onLogin, onForgot }: { onLogin: (password: string, remem
       className="card mx-auto mt-10 max-w-md space-y-5 p-6 sm:p-8"
       onSubmit={async (event) => {
         event.preventDefault();
+        const bad = newDevice ? shortCode(code) : '';
+        if (bad) return setError(bad);
         setBusy(true);
-        setError(await onLogin(password, remember));
+        setError(await onLogin(password, remember, code));
         setBusy(false);
       }}
     >
       <h2 className="text-lg font-bold text-white">الدخول</h2>
       <AccountName />
       <PasswordField label="كلمة المرور" kind="current-password" autoFocus value={password} onChange={setPassword} />
-      <label className="flex cursor-pointer items-start gap-3 text-sm text-white/75">
-        <input type="checkbox" className="mt-1 h-4 w-4 shrink-0 accent-violet-500" checked={remember} onChange={(event) => setRemember(event.target.checked)} />
-        <span>
-          البقاء داخل اللوحة على هذا الجهاز
-          <span className="mt-1 block text-xs leading-relaxed text-white/40">تُفتح بدون كلمة المرور حتى بعد إغلاق المتصفح، لمدة ٣٠ يوماً من آخر زيارة. على جهاز مشترك أزيلوا العلامة.</span>
-        </span>
-      </label>
+      {newDevice && (
+        <CodeField
+          label="كود الاستعادة"
+          value={code}
+          onChange={setCode}
+          note="هذا الجهاز جديد على اللوحة، فيلزم الكود مرة واحدة مع كلمة المرور. ضاع الكود؟ أنشئوا غيره من جهاز اللوحة مفتوحة عليه، أو من «نسيتم كلمة المرور؟» ثم «بدون الكود»."
+        />
+      )}
+      <Stay on={remember} onChange={setRemember} />
       {error && (
         <p role="alert" className="text-sm leading-relaxed text-red-300">
           {error}
@@ -125,8 +178,8 @@ export function Forgot({
 }: {
   repo: string;
   file: AdminFile | null;
-  onCode: (code: string, password: string) => Promise<string>;
-  onKey: (token: string, password: string) => Promise<void>;
+  onCode: (code: string, password: string, stay: boolean) => Promise<string>;
+  onKey: (token: string, password: string, stay: boolean) => Promise<void>;
   onBack: () => void;
 }) {
   const hasCode = Boolean(file?.recovery);
@@ -134,9 +187,9 @@ export function Forgot({
   const [code, setCode] = useState('');
   const [password, setPassword] = useState('');
   const [again, setAgain] = useState('');
+  const [stay, setStay] = useState(true);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
-  const codeId = useId();
 
   return (
     <div className="mx-auto mt-8 max-w-2xl space-y-5">
@@ -173,31 +226,15 @@ export function Forgot({
           className="card space-y-5 p-6 sm:p-8"
           onSubmit={async (event) => {
             event.preventDefault();
-            if (plainCode(code).length !== CODE_LENGTH) return setError(`الكود ${CODE_LENGTH} حرفاً ورقماً، في ست مجموعات.`);
-            const bad = wrong(password, again);
+            const bad = shortCode(code) || wrong(password, again);
             if (bad) return setError(bad);
             setBusy(true);
-            setError(await onCode(code, password));
+            setError(await onCode(code, password, stay));
             setBusy(false);
           }}
         >
           <AccountName />
-          <div>
-            <label className="label" htmlFor={codeId}>
-              كود الاستعادة{file?.recovery_at ? ` (أُنشئ يوم ${day(file.recovery_at)})` : ''}
-            </label>
-            <input
-              id={codeId}
-              dir="ltr"
-              className="field font-mono uppercase tracking-wider"
-              required
-              autoComplete="off"
-              spellCheck={false}
-              placeholder="XXXX-XXXX-XXXX-XXXX-XXXX-XXXX"
-              value={code}
-              onChange={(event) => setCode(event.target.value)}
-            />
-          </div>
+          <CodeField label={`كود الاستعادة${file?.recovery_at ? ` (أُنشئ يوم ${day(file.recovery_at)})` : ''}`} value={code} onChange={setCode} />
           <NewPassword
             password={password}
             again={again}
@@ -206,6 +243,7 @@ export function Forgot({
               setAgain(nextAgain);
             }}
           />
+          <Stay on={stay} onChange={setStay} />
           {error && (
             <p role="alert" className="text-sm leading-relaxed text-red-300">
               {error}
@@ -220,11 +258,14 @@ export function Forgot({
 
 /* ------------------------------------------------------------------ GitHub's key */
 
+/** The name the panel's key gets on GitHub: the owner's other keys are on the same page, this one must be told from them. */
+export const keyName = (repo: string, made: string): string => `${repo.split('/')[1]} panel ${made}`.trim();
+
 /** GitHub's page for a new key with everything filled in except the choice of the repository. */
 function keyPage(repo: string): string {
-  const [owner, name] = repo.split('/');
+  const [owner] = repo.split('/');
   const fields = new URLSearchParams({
-    name: `${name} panel ${new Date().toISOString().slice(0, 10)}`,
+    name: keyName(repo, new Date().toISOString().slice(0, 10)),
     description: 'GT-THEMES control panel',
     target_name: owner,
     expires_in: '366',
@@ -233,7 +274,8 @@ function keyPage(repo: string): string {
   return `https://github.com/settings/personal-access-tokens/new?${fields}`;
 }
 
-export function KeyForm({ repo, title, note, onDone }: { repo: string; title: string; note?: string; onDone: (token: string, password: string) => Promise<void> }) {
+export function KeyForm({ repo, title, note, onDone }: { repo: string; title: string; note?: string; onDone: (token: string, password: string, stay: boolean) => Promise<void> }) {
+  const [stay, setStay] = useState(true);
   const [token, setToken] = useState('');
   const [password, setPassword] = useState('');
   const [again, setAgain] = useState('');
@@ -251,7 +293,7 @@ export function KeyForm({ repo, title, note, onDone }: { repo: string; title: st
         setBusy(true);
         setError('');
         try {
-          await onDone(token.trim(), password);
+          await onDone(token.trim(), password, stay);
         } catch (reason) {
           setError(reason instanceof GitHubError && reason.status === 401 ? 'GitHub لا يعرف هذا المفتاح. انسخوه كاملاً من جديد.' : explain(reason));
         } finally {
@@ -262,7 +304,7 @@ export function KeyForm({ repo, title, note, onDone }: { repo: string; title: st
       <div>
         <h2 className="text-lg font-bold text-white">{title}</h2>
         <p className="mt-2 text-sm leading-relaxed text-white/60">
-          {note ?? 'اللوحة تحفظ التعديلات في GitHub مباشرة، فتحتاج مرة واحدة إلى «مفتاح» من حساب GitHub نفسه. يُحفظ مشفّراً بكلمة المرور، وبعدها يكون الدخول بالكلمة فقط.'}
+          {note ?? 'اللوحة تحفظ التعديلات في GitHub مباشرة، فتحتاج مرة واحدة إلى «مفتاح» من حساب GitHub نفسه. يُحفظ مشفّراً، وبعدها يكون الدخول بكلمة المرور على أجهزتكم وحدها.'}
         </p>
       </div>
 
@@ -299,7 +341,8 @@ export function KeyForm({ repo, title, note, onDone }: { repo: string; title: st
           setAgain(nextAgain);
         }}
       />
-      <p className="text-xs leading-relaxed text-white/40">كلمة طويلة غير مستعملة في مكان آخر: الملف المشفّر نفسه ظاهر في المستودع، وقوّته من قوّة الكلمة.</p>
+      <Stay on={stay} onChange={setStay} />
+      <p className="text-xs leading-relaxed text-white/50">اختاروا كلمة غير مستعملة في مكان آخر. بعد الحفظ يظهر كود الاستعادة مرة واحدة: احفظوه، فهو الذي يُدخل أي جهاز جديد.</p>
       {error && (
         <p role="alert" className="text-sm leading-relaxed text-red-300">
           {error}
@@ -320,6 +363,95 @@ export const keyEnds = (file: AdminFile | null): string => {
   return end.toISOString().slice(0, 10);
 };
 
+/** The recovery code, on the screen once: to copy, to keep as a file, and to say that it is kept. */
+export function CodeShown({ code, onKept }: { code: string; onKept: () => void }) {
+  const [copied, setCopied] = useState(false);
+  const [note, setNote] = useState('');
+
+  const download = () => {
+    const text = [
+      'GT-THEMES — كود استعادة لوحة التحكم',
+      '',
+      code,
+      '',
+      `لوحة التحكم: ${window.location.origin}${window.location.pathname}`,
+      'على جهاز جديد: كلمة المرور ومعها هذا الكود، مرة واحدة.',
+      'عند نسيان كلمة المرور: شاشة الدخول ← نسيتم كلمة المرور؟ ← بكود الاستعادة ← اكتبوا الكود واختاروا كلمة جديدة.',
+      'من يملك هذا الكود يستطيع دخول اللوحة: احفظوه في مكان لا يصل إليه غيركم.',
+    ].join('\r\n');
+    const link = document.createElement('a');
+    link.href = URL.createObjectURL(new Blob(['\uFEFF', text], { type: 'text/plain;charset=utf-8' }));
+    link.download = 'GT-THEMES-recovery-code.txt';
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(link.href), 10_000);
+  };
+
+  return (
+    <div className="space-y-4">
+      <p dir="ltr" className="select-all rounded-xl border border-brand-400/40 bg-brand-500/10 px-4 py-4 text-center font-mono text-lg font-bold leading-loose tracking-wider text-white">
+        {/* a line never ends inside a group */}
+        {code.split('-').map((group, at, all) => (
+          <span key={at} className="inline-block">
+            {at < all.length - 1 ? `${group}-` : group}
+          </span>
+        ))}
+      </p>
+      <p className="text-sm leading-relaxed text-amber-200">
+        يظهر هذه المرة فقط. احفظوه خارج هذا الجهاز: على الجوال، أو مع كلمات المرور، أو مطبوعاً. يلزم لفتح اللوحة على جهاز جديد وعند نسيان كلمة المرور، ومن يملكه يستطيع دخول اللوحة.
+      </p>
+      <div className="flex flex-wrap gap-2">
+        <button
+          type="button"
+          className="btn btn-primary px-4 py-2"
+          onClick={() =>
+            navigator.clipboard.writeText(code).then(
+              () => setCopied(true),
+              () => setNote('تعذّر النسخ: حدّدوا الكود وانسخوه، أو نزّلوه كملف.')
+            )
+          }
+        >
+          {copied ? <Check className="h-4 w-4" /> : <Copy className="h-4 w-4" />}
+          {copied ? 'نُسخ' : 'نسخ'}
+        </button>
+        <button type="button" className="btn btn-ghost px-4 py-2" onClick={download}>
+          <Download className="h-4 w-4" />
+          تنزيله كملف
+        </button>
+        <button type="button" className="btn btn-ghost px-4 py-2" onClick={onKept}>
+          حفظته
+        </button>
+      </div>
+      {note && <p className="text-sm leading-relaxed text-red-300">{note}</p>}
+    </div>
+  );
+}
+
+export const KeysPage = () => (
+  <a href="https://github.com/settings/personal-access-tokens" target="_blank" rel="noreferrer" className="text-brand-300 underline underline-offset-4">
+    صفحة المفاتيح في GitHub
+  </a>
+);
+
+/**
+ * From the old lock (password only) to the new one. A new key from GitHub is part of it: every older copy of the
+ * lock stays in the public repository's history, and only a new key makes those copies worth nothing.
+ */
+export function Upgrade({ repo, onKey }: { repo: string; onKey: (token: string, password: string, stay: boolean) => Promise<void> }) {
+  return (
+    <div className="mt-6 space-y-5">
+      <div className="rounded-2xl border border-amber-300/25 bg-amber-300/10 p-6 text-sm leading-loose text-amber-100">
+        <h2 className="flex items-center gap-2 text-base font-bold text-white">
+          <ShieldCheck className="h-5 w-5 shrink-0 text-amber-200" />
+          تأمين اللوحة: خطوة واحدة تأخذ ثلاث دقائق
+        </h2>
+        <p className="mt-3">بعدها لا تكفي كلمة المرور وحدها: يلزم معها جهاز من أجهزتكم أو كود الاستعادة. من عرف كلمة المرور أو خمّنها لا يستطيع تغيير شيء في الموقع.</p>
+        <p>وبعد الحفظ تظهر خطوة أخيرة: حذف المفتاح القديم من GitHub، فيتوقف تماماً.</p>
+      </div>
+      <KeyForm repo={repo} title="مفتاح جديد وكلمة مرور" note="اتبعوا الخطوات الثلاث، ثم اختاروا كلمة المرور. محتوى الموقع كله يبقى كما هو." onDone={onKey} />
+    </div>
+  );
+}
+
 export function PasswordTab({
   repo,
   file,
@@ -332,7 +464,7 @@ export function PasswordTab({
   onPassword: (password: string) => Promise<void>;
   /** Makes a recovery code, saves its lock, and returns the code to be shown once. */
   onCode: () => Promise<string>;
-  onKey: (token: string, password: string) => Promise<void>;
+  onKey: (token: string, password: string, stay: boolean) => Promise<void>;
 }) {
   const [password, setPassword] = useState('');
   const [again, setAgain] = useState('');
@@ -340,7 +472,6 @@ export function PasswordTab({
   const [note, setNote] = useState('');
   const [code, setCode] = useState('');
   const [codeNote, setCodeNote] = useState('');
-  const [copied, setCopied] = useState(false);
   const [renew, setRenew] = useState(false);
   const ends = keyEnds(file);
 
@@ -348,7 +479,6 @@ export function PasswordTab({
     if (file?.recovery && !window.confirm('إنشاء كود جديد يلغي الكود القديم. نكمل؟')) return;
     setBusy('code');
     setCodeNote('');
-    setCopied(false);
     try {
       setCode(await onCode());
     } catch (reason) {
@@ -356,23 +486,6 @@ export function PasswordTab({
     } finally {
       setBusy('');
     }
-  };
-
-  const download = () => {
-    const text = [
-      'GT-THEMES — كود استعادة لوحة التحكم',
-      '',
-      code,
-      '',
-      `لوحة التحكم: ${window.location.origin}${window.location.pathname}`,
-      'عند نسيان كلمة المرور: شاشة الدخول ← نسيتم كلمة المرور؟ ← بكود الاستعادة ← اكتبوا الكود واختاروا كلمة جديدة.',
-      'من يملك هذا الكود يستطيع دخول اللوحة: احفظوه في مكان لا يصل إليه غيركم.',
-    ].join('\r\n');
-    const link = document.createElement('a');
-    link.href = URL.createObjectURL(new Blob(['﻿', text], { type: 'text/plain;charset=utf-8' }));
-    link.download = 'GT-THEMES-recovery-code.txt';
-    link.click();
-    setTimeout(() => URL.revokeObjectURL(link.href), 10_000);
   };
 
   return (
@@ -422,38 +535,11 @@ export function PasswordTab({
           كود الاستعادة
         </h2>
         <p className="text-sm leading-relaxed text-white/55">
-          عند نسيان كلمة المرور يفتح هذا الكود اللوحة لاختيار كلمة جديدة.{' '}
+          يُدخل أي جهاز جديد مع كلمة المرور، ويفتح اللوحة عند نسيانها.{' '}
           {file?.recovery ? (file.recovery_at ? `الكود الحالي أُنشئ يوم ${day(file.recovery_at)}.` : 'يوجد كود محفوظ.') : 'لا يوجد كود حتى الآن.'}
         </p>
         {code ? (
-          <div className="space-y-4">
-            <p dir="ltr" className="select-all break-all rounded-xl border border-brand-400/40 bg-brand-500/10 px-4 py-4 text-center font-mono text-lg font-bold leading-loose tracking-wider text-white">
-              {code}
-            </p>
-            <p className="text-sm leading-relaxed text-amber-200">يظهر هذه المرة فقط. احفظوه خارج هذا الجهاز: على الجوال، أو مع كلمات المرور، أو مطبوعاً. من يملكه يستطيع دخول اللوحة.</p>
-            <div className="flex flex-wrap gap-2">
-              <button
-                type="button"
-                className="btn btn-primary px-4 py-2"
-                onClick={() =>
-                  navigator.clipboard.writeText(code).then(
-                    () => setCopied(true),
-                    () => setCodeNote('تعذّر النسخ: حدّدوا الكود وانسخوه، أو نزّلوه كملف.')
-                  )
-                }
-              >
-                {copied ? <Check className="h-4 w-4" /> : <Copy className="h-4 w-4" />}
-                {copied ? 'نُسخ' : 'نسخ'}
-              </button>
-              <button type="button" className="btn btn-ghost px-4 py-2" onClick={download}>
-                <Download className="h-4 w-4" />
-                تنزيله كملف
-              </button>
-              <button type="button" className="btn btn-ghost px-4 py-2" onClick={() => setCode('')}>
-                حفظته
-              </button>
-            </div>
-          </div>
+          <CodeShown code={code} onKept={() => setCode('')} />
         ) : (
           <button type="button" className={`btn ${file?.recovery ? 'btn-ghost' : 'btn-primary'}`} disabled={busy === 'code'} onClick={() => void makeCode()}>
             {busy === 'code' ? <Loader2 className="h-4 w-4 animate-spin" /> : file?.recovery ? <RefreshCw className="h-4 w-4" /> : <LifeBuoy className="h-4 w-4" />}
@@ -475,9 +561,7 @@ export function PasswordTab({
         {/* every older copy of admin.json stays in the repository's history: only a new key closes them */}
         <p className="text-sm leading-relaxed text-white/55">
           إذا وصلت كلمة المرور أو كود الاستعادة إلى شخص آخر فتغييرهما وحده لا يكفي: جدّدوا المفتاح هنا، ثم احذفوا القديم من{' '}
-          <a href="https://github.com/settings/personal-access-tokens" target="_blank" rel="noreferrer" className="text-brand-300 underline underline-offset-4">
-            صفحة المفاتيح في GitHub
-          </a>
+          <KeysPage />
           .
         </p>
         {!renew && (
@@ -492,9 +576,9 @@ export function PasswordTab({
           <KeyForm
             repo={repo}
             title="تجديد مفتاح GitHub"
-            note="بعد الحفظ يعمل المفتاح الجديد بكلمة المرور المكتوبة هنا (الحالية نفسها أو كلمة جديدة)، ويلزم إنشاء كود استعادة جديد لأن القديم يفتح المفتاح القديم."
-            onDone={async (token, next) => {
-              await onKey(token, next);
+            note="بعد الحفظ يعمل المفتاح الجديد بكلمة المرور المكتوبة هنا (الحالية نفسها أو كلمة جديدة)، ويظهر كود استعادة جديد. الأجهزة الأخرى تطلب هذا الكود مرة واحدة."
+            onDone={async (token, next, stay) => {
+              await onKey(token, next, stay);
               setRenew(false);
             }}
           />

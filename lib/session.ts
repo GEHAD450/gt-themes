@@ -9,10 +9,16 @@
  *
  * `lockId` names the password lock the visitor came in with: when the password is changed on
  * another device, the panel compares the two and asks for the new one.
+ *
+ * The device key (lib/admin.ts) is kept the same way, in a record of its own: it outlives signing
+ * out and the thirty days, so that this device needs the password only. A device where the visitor
+ * did not choose to stay signed in keeps nothing.
  */
 
 export interface Session {
   token: string;
+  /** The device key, "" for a visit opened by an old lock. */
+  device: string;
   lockId: string;
   remember: boolean;
 }
@@ -29,6 +35,7 @@ interface Kept {
 const BASE = 'gt-admin';
 const STORE = 'session';
 const ID = 'now';
+const DEVICE = 'device';
 const MARK = 'gt-admin-open';
 const DAYS = 30;
 
@@ -56,17 +63,41 @@ function base<T>(mode: IDBTransactionMode, step: (store: IDBObjectStore) => IDBR
   });
 }
 
+type Sealed = Pick<Kept, 'key' | 'iv' | 'data'>;
+
+/** Text under a key made here and now, that this browser can use but nobody can copy out. */
+async function seal(text: string): Promise<Sealed> {
+  const key = await crypto.subtle.generateKey({ name: 'AES-GCM', length: 256 }, false, ['encrypt', 'decrypt']);
+  const iv = crypto.getRandomValues(new Uint8Array(12));
+  return { key, iv, data: await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, key, new TextEncoder().encode(text)) };
+}
+
+const unseal = async ({ key, iv, data }: Sealed): Promise<string> => new TextDecoder().decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: iv as BufferSource }, key, data));
+
 /** Keeps the visitor signed in. A browser that cannot store it simply asks for the password next time. */
-export async function keepSession({ token, lockId, remember }: Session): Promise<void> {
+export async function keepSession({ token, device, lockId, remember }: Session): Promise<void> {
   try {
-    const key = await crypto.subtle.generateKey({ name: 'AES-GCM', length: 256 }, false, ['encrypt', 'decrypt']);
-    const iv = crypto.getRandomValues(new Uint8Array(12));
-    const data = await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, key, new TextEncoder().encode(token));
-    const kept: Kept = { key, iv, data, lockId, remember, until: later() };
+    const kept: Kept = { ...(await seal(JSON.stringify({ token, device }))), lockId, remember, until: later() };
     await base('readwrite', (store) => store.put(kept, ID));
     sessionStorage.setItem(MARK, '1');
+    if (remember && device) {
+      const known = await seal(device);
+      await base('readwrite', (store) => store.put(known, DEVICE));
+    } else if (!remember) {
+      await base('readwrite', (store) => store.delete(DEVICE));
+    }
   } catch {
     /* the panel still works for this visit */
+  }
+}
+
+/** The device key of this browser, "" when it has none. */
+export async function openDevice(): Promise<string> {
+  try {
+    const known = (await base('readonly', (store) => store.get(DEVICE))) as Sealed | undefined;
+    return known ? await unseal(known) : '';
+  } catch {
+    return '';
   }
 }
 
@@ -79,10 +110,16 @@ export async function openSession(): Promise<Session | null> {
       await endSession();
       return null;
     }
-    const plain = await crypto.subtle.decrypt({ name: 'AES-GCM', iv: kept.iv as BufferSource }, kept.key, kept.data);
+    const text = await unseal(kept);
+    let open = { token: text, device: '' };
+    try {
+      open = { device: '', ...(JSON.parse(text) as { token: string }) };
+    } catch {
+      /* a session kept before the device key existed: the token itself */
+    }
     // every visit starts the thirty days again
     await base('readwrite', (store) => store.put({ ...kept, until: later() }, ID)).catch(() => undefined);
-    return { token: new TextDecoder().decode(plain), lockId: kept.lockId, remember: kept.remember };
+    return { ...open, lockId: kept.lockId, remember: kept.remember };
   } catch {
     return null;
   }

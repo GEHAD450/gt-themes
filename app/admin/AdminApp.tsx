@@ -1,18 +1,17 @@
 'use client';
 
 import { useEffect, useMemo, useState } from 'react';
-import Link from 'next/link';
-import { BookOpen, CalendarClock, ExternalLink, KeyRound, LifeBuoy, Loader2, LogOut, Newspaper, Pencil, Plus, Save, Store, Trash2, UserRound } from 'lucide-react';
+import { BookOpen, CalendarClock, ExternalLink, KeyRound, LifeBuoy, Loader2, LogOut, Newspaper, Pencil, Plus, Save, ShieldCheck, Store, Trash2, UserRound } from 'lucide-react';
 import type { Feature, Profile, Service, StoreEntry, Text, WorkHours } from '@/lib/types';
-import { github, GitHubError, lockToken, newRecoveryCode, plainCode, unlockToken, type AdminFile } from '@/lib/admin';
+import { fits, github, GitHubError, lockToken, lockWithCode, newDeviceKey, newRecoveryCode, openWithCode, unlockToken, type AdminFile } from '@/lib/admin';
 import { dayName, hourText, WEEK, ZONES } from '@/lib/hours';
 import { ICONS, iconOf } from '@/lib/icons';
-import { endSession, keepSession, openSession } from '@/lib/session';
-import { ga4IdOf } from '@/lib/site';
+import { endSession, keepSession, openDevice, openSession } from '@/lib/session';
+import { asset, ga4IdOf } from '@/lib/site';
 import { BlogTab } from './BlogEditor';
 import { dropDraft, readPlace, unsaved, useDraft, writePlace, type Tab } from './keep';
 import { LibraryTab } from './LibraryTab';
-import { explain, Forgot, keyEnds, KeyForm, Login, PasswordTab } from './SignIn';
+import { CodeShown, explain, Forgot, keyEnds, KeyForm, keyName, KeysPage, Login, PasswordTab, Upgrade } from './SignIn';
 import { Field, Lines, Rows, ThemesTab } from './ThemeEditor';
 
 type Stage = 'loading' | 'offline' | 'unreachable' | 'setup' | 'login' | 'forgot' | 'ready';
@@ -21,16 +20,21 @@ const LOCK_FILE = 'content/admin.json';
 const today = () => new Date().toISOString().slice(0, 10);
 
 /**
- * The control panel. It runs entirely in the browser: the password opens the owner's GitHub
- * token (kept encrypted in the repository), and every save is a commit to the repository —
- * the site rebuilds itself from it within a couple of minutes. A device stays signed in
- * (lib/session.ts), and a refresh comes back to the same place with the unsaved work (keep.ts).
+ * The control panel. It runs entirely in the browser: the password, on a device the owner has let
+ * in, opens the owner's GitHub token (kept encrypted in the repository, lib/admin.ts), and every
+ * save is a commit to the repository — the site rebuilds itself from it within a couple of minutes.
+ * A device stays signed in (lib/session.ts), and a refresh comes back to the same place with the
+ * unsaved work (keep.ts). The browser lets this page talk to GitHub only (scripts/panel-csp.mjs).
  */
 export function AdminApp({ repo, branch, themes }: { repo: string; branch: string; themes: { slug: string; name: string }[] }) {
   const hub = useMemo(() => github(repo, branch), [repo, branch]);
   const [stage, setStage] = useState<Stage>('loading');
   const [file, setFile] = useState<AdminFile | null>(null);
   const [token, setToken] = useState('');
+  /** The device key this browser holds (lib/admin.ts), "" where there is none. */
+  const [device, setDevice] = useState('');
+  /** The recovery code of a key given just now, on the screen until it is kept; `old`: GitHub's name for the key it replaced. */
+  const [fresh, setFresh] = useState<{ code: string; old: string } | null>(null);
   const [remember, setRemember] = useState(false);
   const [tab, setTab] = useState<Tab>('themes');
   /** The article or theme that is open in the tab: its name, "" for a new one, null for the list. */
@@ -45,7 +49,19 @@ export function AdminApp({ repo, branch, themes }: { repo: string; branch: strin
     setItem(place.item);
   }, []);
 
+  // The panel's page has an allow-list of its own: a link that leaves it opens the next page afresh, not inside this one.
   useEffect(() => {
+    const leave = (event: MouseEvent) => {
+      const link = (event.target as Element | null)?.closest?.('a[href]') as HTMLAnchorElement | null;
+      if (link && link.origin === window.location.origin && link.pathname !== window.location.pathname) event.stopPropagation();
+    };
+    window.addEventListener('click', leave, true);
+    return () => window.removeEventListener('click', leave, true);
+  }, []);
+
+  useEffect(() => {
+    // shown inside another page, the panel does not open: that page could trick the owner into pressing its buttons
+    if (window.top !== window.self) return;
     if (!repo) {
       setStage('offline');
       return;
@@ -63,6 +79,7 @@ export function AdminApp({ repo, branch, themes }: { repo: string; branch: strin
           if (gone) return;
           if (writes && admin.value.lock?.iv === kept.lockId) {
             setFile(admin.value);
+            setDevice(kept.device);
             setRemember(kept.remember);
             setToken(kept.token);
             setStage('ready');
@@ -86,8 +103,10 @@ export function AdminApp({ repo, branch, themes }: { repo: string; branch: strin
         const copy = await hub.peek<AdminFile>(LOCK_FILE).catch(() => hub.read<AdminFile>(LOCK_FILE).then((read) => read.value));
         // "no password yet" may be a copy a few minutes old: confirm with the API when it answers
         const found = copy.lock ? copy : await hub.read<AdminFile>(LOCK_FILE).then((read) => read.value).catch(() => copy);
+        const known = await openDevice();
         if (gone) return;
         setFile(found);
+        setDevice(known);
         setStage(found.lock ? 'login' : 'setup');
       } catch {
         if (!gone) setStage('unreachable');
@@ -110,35 +129,37 @@ export function AdminApp({ repo, branch, themes }: { repo: string; branch: strin
     setFile(next);
   };
 
-  const enter = async (withToken: string, lockId: string, stay: boolean) => {
-    await keepSession({ token: withToken, lockId, remember: stay });
+  const enter = async (withToken: string, withDevice: string, lockId: string, stay: boolean) => {
+    await keepSession({ token: withToken, device: withDevice, lockId, remember: stay });
+    setDevice(withDevice);
     setRemember(stay);
     setToken(withToken);
     setError('');
     setStage('ready');
   };
 
-  /** A new key from GitHub with a password of its own. The recovery code opened the old key: a new one is needed. */
+  /** A new key from GitHub, with a password, a device key and a recovery code of its own: other devices and the old code are out. */
   const newKey = async (withToken: string, password: string, stay: boolean) => {
     if (!(await hub.canWrite(withToken))) throw new GitHubError(403, 'no push');
-    const lock = await lockToken(withToken, password);
-    await saveFile({ lock, recovery: null, recovery_at: undefined, key_at: today() }, 'Control panel: key', withToken);
-    await enter(withToken, lock.iv, stay);
+    const ours = newDeviceKey();
+    const code = newRecoveryCode();
+    const lock = await lockToken(withToken, password, ours);
+    await saveFile({ lock, recovery: await lockWithCode(withToken, ours, code), recovery_at: today(), key_at: today() }, 'Control panel: key', withToken);
+    setFresh({ code, old: file?.lock ? keyName(repo, file.key_at === today() ? '' : (file.key_at ?? '')) : '' });
+    await enter(withToken, ours, lock.iv, stay);
   };
 
   /**
-   * Opens the token with the password or the recovery code. The copy read when the page opened can
-   * lag a few minutes behind a change: GitHub's API is asked for the file as it is now before the
-   * answer is "wrong".
+   * Tries `way` on the panel's file. The copy read when the page opened can lag a few minutes behind a change:
+   * GitHub's API is asked for the file as it is now before the answer is "wrong".
    */
-  const unlock = async (which: 'lock' | 'recovery', secret: string): Promise<{ token: string; file: AdminFile } | null> => {
-    const copies = [async () => file, () => hub.read<AdminFile>(LOCK_FILE).then((read) => read.value).catch(() => null)];
-    for (const copy of copies) {
-      const from = await copy();
-      const opened = from?.[which] ? await unlockToken(from[which], secret) : null;
-      if (from && opened) return { token: opened, file: from };
-    }
-    return null;
+  const openFile = async <T,>(way: (from: AdminFile) => Promise<T | null>): Promise<{ got: T | null; from: AdminFile | null }> => {
+    const got = file && (await way(file));
+    if (got) return { got, from: file };
+    const now = await hub.read<AdminFile>(LOCK_FILE).then((read) => read.value).catch(() => file);
+    if (now?.lock?.iv === file?.lock?.iv && now?.recovery?.iv === file?.recovery?.iv) return { got: null, from: file };
+    setFile(now);
+    return { got: now && (await way(now)), from: now };
   };
 
   const go = (next: Tab) => {
@@ -147,6 +168,8 @@ export function AdminApp({ repo, branch, themes }: { repo: string; branch: strin
     writePlace(next);
   };
 
+  /** The lock that needs one of the owner's devices besides the password. */
+  const safe = file?.lock?.v === 2;
   const ends = keyEnds(file);
   const endsSoon = Boolean(ends) && Date.parse(ends) - Date.now() < 30 * 86_400_000;
 
@@ -158,10 +181,10 @@ export function AdminApp({ repo, branch, themes }: { repo: string; branch: strin
           <p className="mt-1 text-sm text-white/50">GT-THEMES — تعديل بيانات الموقع</p>
         </div>
         <div className="flex items-center gap-2">
-          <Link href="/" className="btn btn-ghost px-4 py-2">
+          <a href={asset('/')} className="btn btn-ghost px-4 py-2">
             <ExternalLink className="h-4 w-4" />
             الموقع
-          </Link>
+          </a>
           {stage === 'ready' && (
             <button
               type="button"
@@ -169,6 +192,9 @@ export function AdminApp({ repo, branch, themes }: { repo: string; branch: strin
               onClick={() => {
                 void endSession();
                 setToken('');
+                setFresh(null);
+                // not the visitor's own device: nothing of the lock stays behind
+                if (!remember) setDevice('');
                 setStage('login');
               }}
             >
@@ -211,26 +237,36 @@ export function AdminApp({ repo, branch, themes }: { repo: string; branch: strin
 
       {stage === 'setup' && (
         <div className="mx-auto mt-8 max-w-2xl">
-          <KeyForm repo={repo} title="الإعداد لأول مرة" onDone={(newToken, password) => newKey(newToken, password, false)} />
+          <KeyForm repo={repo} title="الإعداد لأول مرة" onDone={newKey} />
         </div>
       )}
 
       {stage === 'login' && (
         <Login
+          newDevice={Boolean(file?.lock && !fits(file.lock, device))}
           onForgot={() => {
             setError('');
             setStage('forgot');
           }}
-          onLogin={async (password, stay) => {
-            const opened = await unlock('lock', password);
-            if (!opened) return 'كلمة المرور غير صحيحة.';
+          onLogin={async (password, stay, code) => {
+            const { got, from } = await openFile(async ({ lock, recovery }) => {
+              if (!lock) return null;
+              // on a device the lock does not know, the recovery code brings the device key
+              const ours = fits(lock, device) ? device : (recovery && code && (await openWithCode(recovery, code))?.device) || '';
+              const opened = await unlockToken(lock, password, ours);
+              return opened ? { token: opened, device: ours } : null;
+            });
+            if (!got || !from?.lock) {
+              if (!from?.lock || fits(from.lock, device)) return 'كلمة المرور غير صحيحة.';
+              return code ? 'كلمة المرور أو الكود غير صحيح. إن أُنشئ كود أحدث فالقديم لا يعمل.' : 'تغيّر قفل اللوحة من جهاز آخر: يلزم كود الاستعادة مرة واحدة على هذا الجهاز.';
+            }
             try {
-              if (!(await hub.canWrite(opened.token))) return explain(new GitHubError(403, 'no push'));
+              if (!(await hub.canWrite(got.token))) return explain(new GitHubError(403, 'no push'));
             } catch (reason) {
               return explain(reason);
             }
-            setFile(opened.file);
-            await enter(opened.token, opened.file.lock!.iv, stay);
+            setFile(from);
+            await enter(got.token, got.device, from.lock.iv, stay);
             return '';
           }}
         />
@@ -241,15 +277,15 @@ export function AdminApp({ repo, branch, themes }: { repo: string; branch: strin
           repo={repo}
           file={file}
           onBack={() => setStage('login')}
-          onKey={(newToken, password) => newKey(newToken, password, false)}
-          onCode={async (code, password) => {
-            const opened = await unlock('recovery', plainCode(code));
-            if (!opened) return 'الكود غير صحيح. إن أُنشئ كود أحدث فالقديم لا يعمل.';
+          onKey={newKey}
+          onCode={async (code, password, stay) => {
+            const { got } = await openFile(({ recovery }) => (recovery ? openWithCode(recovery, code) : Promise.resolve(null)));
+            if (!got) return 'الكود غير صحيح. إن أُنشئ كود أحدث فالقديم لا يعمل.';
             try {
-              if (!(await hub.canWrite(opened.token))) return explain(new GitHubError(403, 'no push'));
-              const lock = await lockToken(opened.token, password);
-              await saveFile({ lock }, 'Control panel: password', opened.token);
-              await enter(opened.token, lock.iv, false);
+              if (!(await hub.canWrite(got.token))) return explain(new GitHubError(403, 'no push'));
+              const lock = await lockToken(got.token, password, got.device);
+              await saveFile({ lock }, 'Control panel: password', got.token);
+              await enter(got.token, got.device, lock.iv, stay);
               return '';
             } catch (reason) {
               return reason instanceof GitHubError && reason.status === 401 ? 'الكود صحيح، لكن مفتاح GitHub الذي يفتحه انتهت مدته. اختاروا «بدون الكود».' : explain(reason);
@@ -258,9 +294,39 @@ export function AdminApp({ repo, branch, themes }: { repo: string; branch: strin
         />
       )}
 
-      {stage === 'ready' && (
+      {stage === 'ready' && fresh && (
+        <div className="mx-auto mt-8 max-w-2xl space-y-5">
+          <div className="card space-y-4 p-6 sm:p-8">
+            <h2 className="flex items-center gap-2 text-lg font-bold text-white">
+              <LifeBuoy className="h-5 w-5 shrink-0 text-brand-300" />
+              تم الحفظ. احتفظوا الآن بكود الاستعادة
+            </h2>
+            <CodeShown code={fresh.code} onKept={() => setFresh(null)} />
+          </div>
+          {fresh.old && (
+            <p className="rounded-2xl border border-amber-300/25 bg-amber-300/10 p-6 text-sm leading-loose text-amber-100">
+              بقيت خطوة أخيرة: افتحوا <KeysPage /> واحذفوا المفتاح القديم للوحة وحده، واسمه{' '}
+              <span dir="ltr" className="inline-block font-mono font-bold text-white">
+                {fresh.old}
+              </span>
+              . لا تحذفوا أي مفتاح باسم آخر، فالمفاتيح الأخرى تخص النشر التلقائي.
+            </p>
+          )}
+        </div>
+      )}
+
+      {stage === 'ready' && !fresh && (
         <>
-          {!file?.recovery && tab !== 'password' && (
+          {!safe && tab !== 'password' && (
+            <div className="mt-6 flex flex-wrap items-center gap-3 rounded-2xl border border-amber-300/25 bg-amber-300/10 px-4 py-3 text-sm leading-relaxed text-amber-100">
+              <ShieldCheck className="h-4 w-4 shrink-0" />
+              <span className="min-w-[14rem] flex-1">اللوحة تُفتح الآن بكلمة المرور وحدها. خطوة واحدة تأخذ ثلاث دقائق تجعلها لا تُفتح إلا على أجهزتكم.</span>
+              <button type="button" className="btn btn-ghost px-4 py-2" onClick={() => go('password')}>
+                تأمين اللوحة
+              </button>
+            </div>
+          )}
+          {safe && !file?.recovery && tab !== 'password' && (
             <div className="mt-6 flex flex-wrap items-center gap-3 rounded-2xl border border-amber-300/25 bg-amber-300/10 px-4 py-3 text-sm leading-relaxed text-amber-100">
               <LifeBuoy className="h-4 w-4 shrink-0" />
               <span className="min-w-[14rem] flex-1">لا يوجد كود استعادة حتى الآن. إنشاؤه يأخذ دقيقة، ويعيد فتح اللوحة عند نسيان كلمة المرور.</span>
@@ -303,21 +369,22 @@ export function AdminApp({ repo, branch, themes }: { repo: string; branch: strin
           {tab === 'library' && <LibraryTab hub={hub} token={token} />}
           {tab === 'stores' && <StoresTab hub={hub} token={token} themes={themes} />}
           {tab === 'profile' && <ProfileTab hub={hub} token={token} />}
+          {tab === 'password' && !safe && <Upgrade repo={repo} onKey={newKey} />}
           {tab === 'password' && (
             <PasswordTab
               repo={repo}
               file={file}
               onPassword={async (password) => {
-                const lock = await lockToken(token, password);
+                const lock = await lockToken(token, password, device);
                 await saveFile({ lock }, 'Control panel: password', token);
-                await keepSession({ token, lockId: lock.iv, remember });
+                await keepSession({ token, device, lockId: lock.iv, remember });
               }}
               onCode={async () => {
                 const code = newRecoveryCode();
-                await saveFile({ recovery: await lockToken(token, plainCode(code)), recovery_at: today() }, 'Control panel: recovery code', token);
+                await saveFile({ recovery: await lockWithCode(token, device, code), recovery_at: today() }, 'Control panel: recovery code', token);
                 return code;
               }}
-              onKey={(newToken, password) => newKey(newToken, password, remember)}
+              onKey={newKey}
             />
           )}
         </>
