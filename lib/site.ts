@@ -86,7 +86,7 @@ export const PLATFORMS: Record<Platform, { name: Text; color: string; desc: Text
       title: 'ثيمات زد احترافية بمعاينة حيّة',
       // the whole title in Google, without the site's «— GT-THEMES» ending: this page owns the phrase «ثيمات زد»
       full: 'ثيمات زد احترافية بمعاينة حيّة | GT-THEMES',
-      description: 'ثيمات زد من GT-THEMES لكل نوع متجر: أزياء وعطور وإلكترونيات وأثاث وبقالة. جرّب كل ثيم على متجر تجريبي حقيقي قبل الشراء، بأسعار إطلاق تبدأ من 250 ريال.',
+      description: 'ثيمات زد من GT-THEMES لكل نوع متجر: أزياء وعطور وإلكترونيات وأثاث وبقالة. جرّب كل ثيم على متجر تجريبي حقيقي قبل الشراء، بأسعار إطلاق تبدأ من 450 ريال.',
     },
   },
 };
