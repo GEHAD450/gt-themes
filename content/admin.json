@@ -1,10 +1,18 @@
 {
   "lock": {
-    "iterations": 310000,
-    "salt": "Znoq8EQFiQLnLOoon2h0RA==",
-    "iv": "EzEWTu3Us92a0Pq+",
-    "data": "fjdhfC3rwmiDeEcyPaY695KmHUvRY7EAuvcIWp5iZEy3A/l8SZkW6EbVbwfkZ0W222ssLTLfeqn2myp6w9VFsMLZvKi13jzzSuN+0CLufF2YkRMSE+ccN7EBJ1OkjQpUCEzlErYRFC260p0uvw=="
+    "v": 2,
+    "device": "18212b0b23a5",
+    "iterations": 600000,
+    "salt": "axZlA1oEqPj1hf/OAx4Uxg==",
+    "iv": "r+lQ0A1tXMubrZjy",
+    "data": "MFSKVz7rfUB1k2kjr6RjuEmNUbmivMeUO/k4i1Szubf6qys706Htr/bqHeTMUUtNHZV7/tbYNYMplA+x6Pemc3Y5u6cCEQtNNJFcB5R1eeyCMLhz4LhzSXcSX7IXIowl8zyaxO5sJrN3qeIWhA=="
   },
-  "key_at": "2026-12-17",
-  "recovery": null
+  "key_at": "2026-12-24",
+  "recovery": {
+    "iterations": 600000,
+    "salt": "LD1H9y9BrPfEuemCbK3qog==",
+    "iv": "bRScRiO7c2+NQ/Q8",
+    "data": "JZ1Bqmb9kU7QAKYMvRBZ5/ucPTV/Ygehd+b/K4XH3tlKWl8JKICRFUrjT8ZvP9UAlcxVv5V8zNMkLBe4BfQp9vqnWq8MIsphTE596EtPHWb2UvvETHK8GmUtcsNxdjeDI/PdS/Dk4M3lF21dKYWFAnlo9AdahtKxGWLR9uVoyUk7y1mbkxeK5B+evZ9Sv5iMibCmr4KvJ+B7eAa5IHTLfOof/r1fut9huPUv2tRrvKOOOO7i8t16oPvctwlViA=="
+  },
+  "recovery_at": "2026-12-24"
 }
