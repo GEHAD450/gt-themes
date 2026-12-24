@@ -210,7 +210,7 @@ function Hub({ themes }: { themes: TutorialTheme[] }) {
 
       <section className="mt-12">
         <h2 className="mb-6 text-center text-2xl font-black">{isAr ? 'شرح كل ثيم بالفيديو' : 'Every theme on video'}</h2>
-        <div className={`mx-auto grid gap-6 ${count === 1 ? 'max-w-xl' : count === 2 ? 'max-w-4xl sm:grid-cols-2' : 'sm:grid-cols-2 lg:grid-cols-3'}`}>
+        <div className={`mx-auto grid gap-6 ${count === 1 ? 'max-w-xl' : count === 2 || count === 4 ? 'max-w-4xl sm:grid-cols-2' : 'sm:grid-cols-2 lg:grid-cols-3'}`}>
           {TUTORIALS.map((tutorial) => (
             <TutorialCard key={tutorial.slug} tutorial={tutorial} themeName={nameOf(tutorial.theme)} />
           ))}

@@ -319,6 +319,98 @@ export const TUTORIALS: Tutorial[] = [
       },
     ],
   },
+  {
+    slug: 'bustan-zid',
+    theme: 'bustan',
+    platform: 'zid',
+    youtube: 'icbCyJPMPpc',
+    uploaded: '2026-12-24T19:30:00Z',
+    seconds: 351,
+    poster: '/videos/bustan-zid.jpg',
+    title: t('طريقة تركيب وتثبيت ثيم بستان على متجر زد', 'How to install and set up the BUSTAN theme on a Zid store'),
+    lead: t(
+      'شرح بالفيديو خطوة بخطوة وبلا برمجة لثيم بستان لمتاجر الخضار والبقالة والمخبوزات والقهوة: تفعيل الثيم، والأشكال الجاهزة والألوان، وأقسام الصفحة الرئيسية مثل «كوّن سلتك» ووصفة بمقاديرها، وصفحة المنتج، حتى نشر متجرك.',
+      'A step-by-step video for BUSTAN, the theme for grocery, bakery and coffee stores, no code needed: activating it, the ready looks and colours, home page sections such as the build-your-basket offer and recipes with their ingredients, and the product page, all the way to publishing your store.',
+    ),
+    description: t(
+      'فيديو يشرح طريقة تركيب وتثبيت ثيم بستان على متجر زد خطوة بخطوة: تفعيل الثيم، والأشكال الجاهزة والألوان، وترتيب الأقسام، و«كوّن سلتك»، وصفحة المنتج، ثم النشر.',
+      'A video on installing and setting up the BUSTAN theme on a Zid store, step by step: activating it, ready looks and colours, arranging sections, build your basket, the product page, then publishing.',
+    ),
+    chapters: [
+      {
+        at: 0,
+        title: t('المقدمة', 'Introduction'),
+        text: t(
+          'ما يغطيه الفيديو: تفعيل الثيم، والأشكال الجاهزة، وأقسام الصفحة الرئيسية، وصفحة المنتج، حتى نشر متجر الخضار والبقالة والمخبوزات والقهوة.',
+          'What the video covers: activating the theme, its ready looks, the home page sections and the product page, up to publishing your grocery, bakery or coffee store.',
+        ),
+      },
+      {
+        at: 21,
+        title: t('طريقة تركيب الثيم وتفعيله في زد', 'Installing and activating the theme on Zid'),
+        text: t(
+          'بعد شراء الثيم افتح لوحة تحكم زد، ثم «المتجر الإلكتروني» ثم «الثيمات»، وستجد بستان تحت الثيمات المثبّتة. اضغط النقاط الثلاث واختر «تفعيل»، ثم «تخصيص» ليفتح المحرّر.',
+          'After buying the theme, open Zid’s control panel, then «المتجر الإلكتروني» and «الثيمات»: BUSTAN is under the installed themes. Press the three dots, choose «تفعيل», then «تخصيص» to open the editor.',
+        ),
+      },
+      {
+        at: 42,
+        title: t('محرّر الثيمات في زد', 'Zid’s theme editor'),
+        text: t(
+          'على اليمين أقسام الصفحة، وعلى اليسار متجرك كما يراه العميل. ومن الشريط العلوي تختار لغة المتجر وتعاين نسخة الجوال.',
+          'The page’s sections are on the right and your store as customers see it on the left. The top bar switches the store’s language and shows the phone version.',
+        ),
+      },
+      {
+        at: 56,
+        title: t('الأشكال الجاهزة والألوان والخطوط', 'Ready looks, colours and fonts'),
+        text: t(
+          'يأتي بستان بخمسة أشكال جاهزة: بستان بالأخضر، وتوت بالوردي، ومرسى بالأزرق، ومحمصة ببنّي القهوة، وليل الداكن، وتعاينها كلها من «معاينة القوالب». ومن أيقونة الإعدادات تغيّر ألوان المتجر وألوان الرفوف الخمسة، والمظلة المخططة، والأزرار وحركتها، والخطوط، ونافذة الترحيب بكود خصم، وزر واتساب، وزر العودة للأعلى.',
+          'BUSTAN comes with five ready looks: BUSTAN in green, Toot in pink, Marsa in blue, Mahmasa in coffee brown and dark Layl, all previewed from «معاينة القوالب». The settings icon opens the store’s colours and the five shelf colours, the striped awning, buttons and how they fill on hover, fonts, a welcome window with a discount code, the WhatsApp button and the back-to-top button.',
+        ),
+      },
+      {
+        at: 130,
+        title: t('أعلى الصفحة: الهيدر والشعار والبحث والقائمة وشريط الإعلانات', 'The top of the page: header, logo, search, menu and announcement bar'),
+        text: t(
+          'ارفع شعارك للعربية والإنجليزية وللكمبيوتر والجوال واختر مكانه. القائمة تقرأ أقسامك من زد حتى المستوى الثالث وبجانبها منتجات من القسم نفسه، وزر «كل الأقسام» يعرض أقسام متجرك كلها بصورها. واكتب رسائل شريط الإعلانات القصيرة، والبحث يعرض المنتجات أثناء الكتابة داخل القسم الذي يختاره العميل.',
+          'Upload your logo for Arabic and English, desktop and phone, and choose where it sits. The menu reads your categories from Zid down to the third level with products of the same category beside them, and the «كل الأقسام» button shows every category with its picture. Write the announcement bar’s short messages; search lists products while the customer types, inside the category they choose.',
+        ),
+      },
+      {
+        at: 175,
+        title: t('ترتيب أقسام الصفحة الرئيسية وإضافتها وتعديلها', 'Arranging, adding and editing the home page sections'),
+        text: t(
+          'اسحب القسم من النقاط بجانبه لتغيير مكانه، ومن النقاط الثلاث أخفِه أو كرّره أو احذفه أو انسخه للإنجليزية. أضف قسماً من «إضافة قسم» من بين 27 قسماً، وعدّل أي قسم بالقلم. ولكل لغة محتوى صفحة رئيسية مستقل.',
+          'Drag a section by its handle to move it; from its three dots hide, duplicate, delete or copy it to English. Add one of 27 sections with «إضافة قسم» and edit any section with its pencil. Each language has its own home page content.',
+        ),
+      },
+      {
+        at: 220,
+        title: t('أقسام بستان المميزة: بانر السوق وكوّن سلتك ووصفة بمقاديرها', 'BUSTAN’s own sections: the market banner, build your basket, and recipes with their ingredients'),
+        text: t(
+          'بانر السوق بشرائح كبيرة ومربع «تسوّق سريعًا» وبطاقات للعروض، و«كوّن سلتك» بكود خصم يكبر كلما زادت الأصناف (الأكواد تنشئها أولاً في زد)، ووصفة تُضاف مقاديرها كلها للسلة بضغطة، والرفوف الملوّنة، وعرض بعدّاد بجانب أقسامك، وزر «عروض لك» العائم. ومعها الفيديوهات القصيرة، وصور إنستقرام، وخريطة الفروع، وآراء العملاء، والأسئلة الشائعة.',
+          'The market banner with large slides, a quick-shop box and offer cards; build your basket, with a discount code that grows as items are added (create the codes in Zid first); a recipe whose ingredients all go to the cart in one tap; coloured shelves; an offer with a countdown beside your categories; and the floating «عروض لك» button. Also short videos, Instagram pictures, a branches map, reviews and questions.',
+        ),
+      },
+      {
+        at: 284,
+        title: t('صفحة المنتج وعدّاد العروض ودليل «كم يكفي؟»', 'The product page, the offer countdown and the “how much is enough?” guide'),
+        text: t(
+          'يختار العميل التقطيع والكمية ويتغيّر الإجمالي أمامه، ودليل «كم يكفي؟» يخبره كم يحتاج حسب عدد ضيوفه. والعدّاد على المنتج المخفّض يقرأ مدة العرض من زد ويختفي عند انتهائها، وشريط الشراء يبقى ظاهراً أثناء التمرير.',
+          'The customer picks the cut and the quantity and sees the total change, and the “how much is enough?” guide tells them what they need for their number of guests. The countdown on a reduced product reads the offer’s dates from Zid and disappears when it ends, and the buy bar stays in view while scrolling.',
+        ),
+      },
+      {
+        at: 316,
+        title: t('أسفل الصفحة ونشر التعديلات', 'The footer and publishing'),
+        text: t(
+          'اختر ألوان أسفل الصفحة، واكتب نبذة متجرك، وأضف مجموعات الروابط والنشرة البريدية وحساباتك في مواقع التواصل، ثم عاين المتجر على الجوال واضغط «نشر» لتظهر التعديلات لعملائك.',
+          'Choose the footer’s colours, write about your store, add link groups, the newsletter and your social accounts, then preview the store on a phone and press «نشر» so your customers see the changes.',
+        ),
+      },
+    ],
+  },
 ];
 
 export const getTutorial = (slug: string): Tutorial | undefined => TUTORIALS.find((tutorial) => tutorial.slug === slug);
