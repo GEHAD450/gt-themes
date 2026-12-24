@@ -1,5 +1,6 @@
 import type { Platform, Profile, Theme } from './types';
 import { absolute, PLATFORMS, SOCIAL_LINKS } from './site';
+import type { FILM, Promo } from './promos';
 import { embedUrl, isoDuration, type Tutorial } from './tutorials';
 
 /**
@@ -240,6 +241,38 @@ export const videoData = (tutorial: Tutorial, profile: Profile, watchPage: boole
         })),
       }
     : {}),
+});
+
+/** The company's film on the home page, as search engines read a video. */
+export const filmData = (film: typeof FILM, profile: Profile) => ({
+  '@context': 'https://schema.org',
+  '@type': 'VideoObject',
+  name: film.title.ar,
+  description: film.description.ar,
+  thumbnailUrl: [absolute(film.poster)],
+  uploadDate: film.uploaded,
+  duration: isoDuration(film.seconds),
+  embedUrl: embedUrl(film.youtube),
+  url: absolute('/'),
+  inLanguage: 'ar',
+  isFamilyFriendly: true,
+  publisher: publisher(profile),
+});
+
+/** A theme's advert (a vertical video in its guide), as search engines read a video. */
+export const promoData = (promo: Promo, profile: Profile) => ({
+  '@context': 'https://schema.org',
+  '@type': 'VideoObject',
+  name: promo.title.ar,
+  description: promo.description.ar,
+  thumbnailUrl: [absolute(promo.poster)],
+  uploadDate: promo.uploaded,
+  duration: isoDuration(promo.seconds),
+  embedUrl: embedUrl(promo.youtube),
+  url: absolute(`/theme/${promo.theme}/`),
+  inLanguage: 'ar',
+  isFamilyFriendly: true,
+  publisher: publisher(profile),
 });
 
 /** The text of a `<script type="application/ld+json">`: `<` is escaped so no text can close the tag. */

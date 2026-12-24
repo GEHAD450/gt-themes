@@ -8,6 +8,7 @@ import type { Question } from '@/lib/faq';
 import type { DocSection, Profile, StoreEntry, Theme } from '@/lib/types';
 import { asset, countOf, liveStores, marketUrl, offerText, pick, PLATFORMS, SECTIONS, whatsappLink } from '@/lib/site';
 import { PriceTag } from './PriceTag';
+import type { Promo } from '@/lib/promos';
 import { tutorialsOf } from '@/lib/tutorials';
 import { Annotated, MarkerLegend } from './Annotated';
 import { dayText, PostCardLink } from './BlogViews';
@@ -16,9 +17,9 @@ import { hostOf, LiveBadge } from './Live';
 import { PhoneVideo } from './PhoneVideo';
 import { Inline } from './Prose';
 import { Shell, useEnglishTitle, useLocale, WhatsAppIcon } from './Shell';
-import { ThemeVideos } from './Tutorials';
+import { ThemePromo, ThemeVideos } from './Tutorials';
 
-type Props = { profile: Profile; theme: Theme; stores: StoreEntry[]; posts: PostCard[]; questions: Question[] };
+type Props = { profile: Profile; theme: Theme; stores: StoreEntry[]; posts: PostCard[]; questions: Question[]; promos: Promo[] };
 
 /** A theme's guide: every section with its picture, what it is for and how to set it up. */
 export function ThemeDocs(props: Props) {
@@ -34,7 +35,7 @@ const fold = (text: string) => text.toLowerCase().replace(/[ً-ْـ]/g, '');
 
 const LOOKS = { one: 'شكل واحد', two: 'شكلين', few: 'أشكال', many: 'شكلاً', en: ['look', 'looks'] as [string, string] };
 
-function Body({ profile, theme, stores, posts, questions }: Props) {
+function Body({ profile, theme, stores, posts, questions, promos }: Props) {
   const { locale } = useLocale();
   const isAr = locale === 'ar';
   const platform = PLATFORMS[theme.platform];
@@ -173,6 +174,11 @@ function Body({ profile, theme, stores, posts, questions }: Props) {
 
       {/* the theme's tutorial videos: how to install it and set it up, chapter by chapter */}
       {videos.length > 0 && <ThemeVideos tutorials={videos} color={platform.color} />}
+
+      {/* the theme's advert: the whole theme in under a minute */}
+      {promos.map((promo) => (
+        <ThemePromo key={promo.youtube} promo={promo} color={platform.color} buy={buy} preview={demos[0]?.url} />
+      ))}
 
       {/* the theme on a phone: a short recording of one live demo store */}
       {filmed?.url && theme.video && (

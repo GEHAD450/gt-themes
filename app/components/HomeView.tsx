@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, ArrowRight, Briefcase, Check, Eye, Mail, Phone, Store } from 'lucide-react';
 import type { PostCard, ThemeCard } from '@/lib/content';
+import type { FILM } from '@/lib/promos';
 import type { Platform, Profile } from '@/lib/types';
 import { hourText } from '@/lib/hours';
 import { HOME_FAQ } from '@/lib/guides';
@@ -11,6 +12,7 @@ import { iconOf } from '@/lib/icons';
 import { countOf, pick, PLATFORMS, THEMES, whatsappLink } from '@/lib/site';
 import { Answers } from './Answers';
 import { PostCardLink } from './BlogViews';
+import { CompanyFilm } from './CompanyFilm';
 import { CompareTable } from './CompareTable';
 import { useOpenNow, WorkingHours } from './Hours';
 import { Shell, useEnglishTitle, useLocale, WhatsAppIcon } from './Shell';
@@ -84,15 +86,15 @@ function Rich({ text }: { text: string }) {
 }
 
 /** The home page: what GT-THEMES offers, the two platforms, the themes, who is behind it, how to get help. */
-export function HomeView({ profile, themes, posts }: { profile: Profile; themes: ThemeCard[]; posts: PostCard[] }) {
+export function HomeView({ profile, themes, posts, film }: { profile: Profile; themes: ThemeCard[]; posts: PostCard[]; film: typeof FILM | null }) {
   return (
     <Shell profile={profile}>
-      <HomeBody profile={profile} themes={themes} posts={posts} />
+      <HomeBody profile={profile} themes={themes} posts={posts} film={film} />
     </Shell>
   );
 }
 
-function HomeBody({ profile, themes, posts }: { profile: Profile; themes: ThemeCard[]; posts: PostCard[] }) {
+function HomeBody({ profile, themes, posts, film }: { profile: Profile; themes: ThemeCard[]; posts: PostCard[]; film: typeof FILM | null }) {
   const { locale } = useLocale();
   useEnglishTitle('Salla & Zid themes and store setup');
   const isAr = locale === 'ar';
@@ -317,6 +319,9 @@ function HomeBody({ profile, themes, posts }: { profile: Profile; themes: ThemeC
           </div>
         </section>
       )}
+
+      {/* the company's film, once it is public */}
+      {film && <CompanyFilm film={film} whatsapp={profile.whatsapp} />}
 
       {/* the themes side by side */}
       {themes.length > 0 && (

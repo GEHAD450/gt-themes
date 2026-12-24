@@ -7,6 +7,7 @@ import { PLATFORM_GUIDES } from '@/lib/guides';
 import type { Platform, Profile, Text } from '@/lib/types';
 import { asset, countOf, offerText, pick, PLATFORMS } from '@/lib/site';
 import { clockOf, embedUrl, TUTORIALS, TUTORIALS_PAGE, watchUrl, type Tutorial } from '@/lib/tutorials';
+import type { Promo } from '@/lib/promos';
 import { Answers } from './Answers';
 import { Shell, useEnglishTitle, useLocale } from './Shell';
 
@@ -391,6 +392,51 @@ export function ThemeVideos({ tutorials, color }: { tutorials: Tutorial[]; color
       {tutorials.map((tutorial) => (
         <ThemeVideo key={tutorial.slug} tutorial={tutorial} color={color} />
       ))}
+    </section>
+  );
+}
+
+/** A theme's advert in its guide: the vertical video beside what it shows and where to go next. */
+export function ThemePromo({ promo, color, preview, buy }: { promo: Promo; color: string; preview?: string; buy?: string }) {
+  const { locale } = useLocale();
+  const isAr = locale === 'ar';
+  const title = pick(promo.title, locale);
+  return (
+    <section id="promo" className="mt-12 scroll-mt-28">
+      <div className="card grid items-center gap-8 p-6 sm:p-8 md:grid-cols-[auto_1fr] md:gap-12">
+        <div className="relative mx-auto aspect-[9/16] w-full max-w-[19rem] overflow-hidden rounded-3xl border border-white/10 bg-black shadow-2xl shadow-black/40">
+          <iframe
+            src={`${embedUrl(promo.youtube)}?rel=0&playsinline=1`}
+            title={title}
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerPolicy="strict-origin-when-cross-origin"
+            allowFullScreen
+            className="absolute inset-0 h-full w-full"
+          />
+        </div>
+        <div>
+          <h2 className="flex items-center gap-3 text-2xl font-black sm:text-3xl">
+            <span className="h-6 w-1.5 shrink-0 rounded-full" style={{ background: color }} />
+            {title}
+          </h2>
+          <p className="mt-4 text-lg leading-loose text-white/75">{pick(promo.description, locale)}</p>
+          <div className="mt-6 flex flex-wrap gap-3">
+            {buy && (
+              <a href={buy} target="_blank" rel="noopener" className="btn btn-primary">
+                <ShoppingCart className="h-4 w-4" />
+                {isAr ? 'اشترِ الثيم' : 'Buy the theme'}
+              </a>
+            )}
+            {preview && (
+              <a href={preview} target="_blank" rel="noopener" className="btn btn-ghost">
+                <CirclePlay className="h-4 w-4" />
+                {isAr ? 'المعاينة الحية' : 'Live preview'}
+              </a>
+            )}
+          </div>
+        </div>
+      </div>
     </section>
   );
 }

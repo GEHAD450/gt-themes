@@ -2,8 +2,9 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { getAllThemes, getProfile, getStores, getTheme, getThemes, postsForTheme, toPostCard } from '@/lib/content';
 import { buyerQuestions, plainAnswer, siblingOf } from '@/lib/faq';
-import { breadcrumbData, faqData, themeDescription, themeAppData, themeGuideData, themeTitle, videoData } from '@/lib/seo';
+import { breadcrumbData, faqData, themeDescription, themeAppData, themeGuideData, themeTitle, promoData, videoData } from '@/lib/seo';
 import { absolute, PLATFORMS } from '@/lib/site';
+import { promosOf } from '@/lib/promos';
 import { tutorialsOf } from '@/lib/tutorials';
 import { JsonLd } from '../../components/JsonLd';
 import { ThemeDocs } from '../../components/ThemeDocs';
@@ -51,6 +52,7 @@ export default async function ThemePage({ params }: { params: Promise<{ slug: st
           themeAppData(theme),
           breadcrumbData(trail),
           ...tutorialsOf(theme.slug).map((tutorial) => videoData(tutorial, profile, false)),
+          ...promosOf(theme.slug).map((promo) => promoData(promo, profile)),
           ...(asked.length > 0 ? [faqData(asked)] : []),
         ]}
       />
@@ -60,6 +62,7 @@ export default async function ThemePage({ params }: { params: Promise<{ slug: st
         stores={getStores().filter((store) => store.theme === slug)}
         posts={postsForTheme(theme).map(toPostCard)}
         questions={questions}
+        promos={promosOf(theme.slug)}
       />
     </>
   );
