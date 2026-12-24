@@ -1,0 +1,36 @@
+name: Show the videos that went public
+
+# The videos are scheduled on YouTube (19:00 and 22:30 Saudi time) and written in lib/promos.ts and lib/tutorials.ts before
+# that; a build of the site shows only the ones that are already public. In the evening this looks whether one of them is
+# missing from the live site and then rebuilds it. GitHub's timer can be late, so it looks more than once.
+on:
+  schedule:
+    - cron: '8,38 16-21 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: videos
+  cancel-in-progress: false
+
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            lib
+            scripts
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - id: look
+        run: node scripts/videos-due.mjs
+      - if: steps.look.outputs.due == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --repo "${{ github.repository }}" --ref "${{ github.ref_name }}"

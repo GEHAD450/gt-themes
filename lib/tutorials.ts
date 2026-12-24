@@ -9,7 +9,8 @@ import type { Platform, Text } from './types';
  *
  * A new video: its YouTube id, the time it went public, its length, its chapters (the `chapters` of the
  * video's definition in the studio, the same times as its YouTube description) and a 1280×720 picture
- * in public/videos/<slug>.jpg.
+ * in public/videos/<slug>.jpg. A video scheduled on YouTube can be added before its time: the site shows it with the
+ * first build after `uploaded`.
  */
 export interface TutorialChapter {
   /** Where it starts, in seconds from the beginning. */
@@ -42,7 +43,8 @@ export interface Tutorial {
 
 const t = (ar: string, en: string): Text => ({ ar, en });
 
-export const TUTORIALS: Tutorial[] = [
+/** Every tutorial, the ones whose time on YouTube has not come yet too. */
+const ALL: Tutorial[] = [
   {
     slug: 'marco-zid',
     theme: 'marco',
@@ -411,7 +413,105 @@ export const TUTORIALS: Tutorial[] = [
       },
     ],
   },
+  {
+    slug: 'diwan-zid',
+    theme: 'diwan',
+    platform: 'zid',
+    youtube: 'pIws2RO46Do',
+    uploaded: '2026-12-25T19:30:00Z',
+    seconds: 365,
+    poster: '/videos/diwan-zid.jpg',
+    title: t('طريقة تركيب وتثبيت ثيم ديوان على متجر زد', 'How to install and set up the DIWAN theme on a Zid store'),
+    lead: t(
+      'شرح بالفيديو خطوة بخطوة وبلا برمجة لثيم ديوان لمتاجر الأثاث والديكور وأدوات المنزل: تفعيل الثيم، والأشكال الجاهزة والألوان، وأقسام الصفحة الرئيسية مثل «تسوّق حسب الغرفة» ومقارنة المنتجات، وصفحة المنتج بدليل المقاسات، حتى نشر متجرك.',
+      'A step-by-step video for DIWAN, the theme for furniture, décor and homeware stores, no code needed: activating it, the ready looks and colours, home page sections such as shop by room and product comparison, and the product page with its size guide, all the way to publishing your store.',
+    ),
+    description: t(
+      'فيديو يشرح طريقة تركيب وتثبيت ثيم ديوان على متجر زد خطوة بخطوة: تفعيل الثيم، والأشكال الجاهزة والألوان، وترتيب الأقسام، و«تسوّق حسب الغرفة»، وصفحة المنتج، ثم النشر.',
+      'A video on installing and setting up the DIWAN theme on a Zid store, step by step: activating it, ready looks and colours, arranging sections, shop by room, the product page, then publishing.',
+    ),
+    chapters: [
+      {
+        at: 0,
+        title: t('المقدمة', 'Introduction'),
+        text: t(
+          'ما يغطيه الفيديو: تفعيل الثيم، والأشكال الجاهزة، وأقسام الصفحة الرئيسية، وصفحة المنتج، حتى نشر متجر الأثاث والديكور وأدوات المنزل، وكل متجر أقسامه كثيرة.',
+          'What the video covers: activating the theme, its ready looks, the home page sections and the product page, up to publishing your furniture, décor or homeware store, or any store with many categories.',
+        ),
+      },
+      {
+        at: 21,
+        title: t('طريقة تركيب الثيم وتفعيله في زد', 'Installing and activating the theme on Zid'),
+        text: t(
+          'بعد شراء الثيم افتح لوحة تحكم زد، ثم «المتجر الإلكتروني» ثم «الثيمات»، وستجد ديوان تحت الثيمات المثبّتة. اضغط النقاط الثلاث واختر «تفعيل»، ثم «تخصيص» ليفتح المحرّر.',
+          'After buying the theme, open Zid’s control panel, then «المتجر الإلكتروني» and «الثيمات»: DIWAN is under the installed themes. Press the three dots, choose «تفعيل», then «تخصيص» to open the editor.',
+        ),
+      },
+      {
+        at: 42,
+        title: t('محرّر الثيمات في زد', 'Zid’s theme editor'),
+        text: t(
+          'على اليمين أقسام الصفحة، وعلى اليسار متجرك كما يراه العميل. ومن الشريط العلوي تختار لغة المتجر وتعاين نسخة الجوال.',
+          'The page’s sections are on the right and your store as customers see it on the left. The top bar switches the store’s language and shows the phone version.',
+        ),
+      },
+      {
+        at: 57,
+        title: t('الأشكال الجاهزة والألوان والخطوط', 'Ready looks, colours and fonts'),
+        text: t(
+          'يأتي ديوان بخمسة أشكال جاهزة: ديوان بالأزرق الملكي، ونخيل بالأخضر، ورمال بلون الطين، وورد بالوردي، وليل الداكن، وتعاينها كلها من «معاينة القوالب». ومن أيقونة الإعدادات تغيّر ألوان المتجر كله، والأزرار وحركتها، والخطوط، وعرض المحتوى واستدارة الزوايا، ورأس الصفحات الداخلية بصورة لكل صفحة، والنافذة المنبثقة، وزر واتساب، وزر العودة للأعلى.',
+          'DIWAN comes with five ready looks: DIWAN in royal blue, Nakheel in green, Rimal in clay, Ward in pink and dark Layl, all previewed from «معاينة القوالب». The settings icon opens the colours of the whole store, buttons and how they fill on hover, fonts, the content width and rounded corners, the head of the inner pages with a picture for each, the pop-up window, the WhatsApp button and the back-to-top button.',
+        ),
+      },
+      {
+        at: 127,
+        title: t('أعلى الصفحة: الهيدر والشعار والبحث والقائمة وشريط الإعلانات', 'The top of the page: header, logo, search, menu and announcement bar'),
+        text: t(
+          'ارفع شعارك للعربية والإنجليزية وللكمبيوتر والجوال واختر مكانه. القائمة تقرأ أقسامك من زد حتى المستوى الثالث، وتتغيّر الصورة والمنتج بجانبها مع كل قسم فرعي، وقائمة كل الأقسام تجمع متجرك في مكان واحد. واكتب رسائل شريط الإعلانات القصيرة، والبحث يعرض المنتجات أثناء الكتابة داخل القسم الذي يختاره العميل.',
+          'Upload your logo for Arabic and English, desktop and phone, and choose where it sits. The menu reads your categories from Zid down to the third level, the picture and product beside it change with each subcategory, and the all-categories menu gathers the whole store in one place. Write the announcement bar’s short messages; search lists products while the customer types, inside the category they choose.',
+        ),
+      },
+      {
+        at: 175,
+        title: t('ترتيب أقسام الصفحة الرئيسية وإضافتها وتعديلها', 'Arranging, adding and editing the home page sections'),
+        text: t(
+          'اسحب القسم من النقاط بجانبه لتغيير مكانه، ومن النقاط الثلاث أخفِه أو كرّره أو احذفه أو انسخه للإنجليزية. أضف قسماً من «إضافة قسم» من بين 30 قسماً، وعدّل أي قسم بالقلم. لكل قسم ألوانه ومسافاته للكمبيوتر وللجوال، ولكل لغة محتوى صفحة رئيسية مستقل.',
+          'Drag a section by its handle to move it; from its three dots hide, duplicate, delete or copy it to English. Add one of 30 sections with «إضافة قسم» and edit any section with its pencil. Every section has its own colours, and its own spacing for desktop and phone. Each language has its own home page content.',
+        ),
+      },
+      {
+        at: 225,
+        title: t('أقسام ديوان المميزة: تسوّق حسب الغرفة، ومجموعات تفتح، ومقارنة المنتجات', 'DIWAN’s own sections: shop by room, opening collections and product comparison'),
+        text: t(
+          'رف الأقسام بصورها، والبانر الرئيسي بالصور أو بالفيديو، و«تسوّق حسب الغرفة»: صورة غرفة كاملة عليها نقاط يضيف العميل منها كل قطعة إلى السلة من مكانها. ومعها شريط العرض بعدّاد وكود ينسخه العميل بضغطة، ومجموعات تكبر صورتها ويظهر منتجها، وطبقات المنتج من الداخل، ومقارنة حتى أربعة منتجات جنباً إلى جنب، وزر «عروض لك» العائم، ورأي عميل بجانب المنتج الذي يتحدث عنه.',
+          'The shelf of categories with their pictures; the main banner with pictures or video; and shop by room, a picture of a whole room with dots from which the customer adds each piece to the cart on the spot. Also the offer strip with a countdown and a code copied in one tap, collections that open to show their product, a product’s inner layers one by one, a comparison of up to four products side by side, the floating «عروض لك» button, and a review beside the product it talks about.',
+        ),
+      },
+      {
+        at: 297,
+        title: t('صفحة المنتج ودليل المقاسات وعدّاد العروض', 'The product page, the size guide and the offer countdown'),
+        text: t(
+          'صور كبيرة، ويختار العميل المقاس والكمية ويتغيّر الإجمالي أمامه، ودليل المقاسات يفتح له القياسات بالسنتيمتر. والعدّاد على المنتج المخفّض يقرأ مدة العرض من زد ويختفي عند انتهائها، وشريط الشراء يبقى ظاهراً أثناء التمرير، وكل ذلك من إعدادات الثيم.',
+          'Large pictures; the customer picks the size and the quantity and sees the total change, and the size guide opens the measurements in centimetres. The countdown on a reduced product reads the offer’s dates from Zid and disappears when it ends, and the buy bar stays in view while scrolling. All of it is controlled from the theme’s settings.',
+        ),
+      },
+      {
+        at: 330,
+        title: t('أسفل الصفحة ونشر التعديلات', 'The footer and publishing'),
+        text: t(
+          'اختر ألوان أسفل الصفحة، واكتب نبذة متجرك، وأضف مجموعات الروابط والنشرة البريدية وحساباتك في مواقع التواصل، ثم عاين المتجر على الجوال واضغط «نشر» لتظهر التعديلات لعملائك.',
+          'Choose the footer’s colours, write about your store, add link groups, the newsletter and your social accounts, then preview the store on a phone and press «نشر» so your customers see the changes.',
+        ),
+      },
+    ],
+  },
 ];
+
+/** When the site was built (next.config.js): the same moment for the pages and for the visitor's browser. */
+const BUILT_AT = Number(process.env.BUILT_AT) || Date.now();
+
+/** The tutorials that were already public on YouTube when the site was built; .github/workflows/videos.yml rebuilds it after the next one. */
+export const TUTORIALS: Tutorial[] = ALL.filter((tutorial) => Date.parse(tutorial.uploaded) <= BUILT_AT);
 
 export const getTutorial = (slug: string): Tutorial | undefined => TUTORIALS.find((tutorial) => tutorial.slug === slug);
 
