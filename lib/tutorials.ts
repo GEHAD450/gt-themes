@@ -510,7 +510,7 @@ const ALL: Tutorial[] = [
 /** When the site was built (next.config.js): the same moment for the pages and for the visitor's browser. */
 const BUILT_AT = Number(process.env.BUILT_AT) || Date.now();
 
-/** The tutorials that were already public on YouTube when the site was built; .github/workflows/videos.yml rebuilds it after the next one. */
+/** The tutorials that were already public on YouTube when the site was built; .github/workflows/videos.yml rebuilds it after the next one (its timer can be late; a push with a change in it builds at once, an empty commit does not). */
 export const TUTORIALS: Tutorial[] = ALL.filter((tutorial) => Date.parse(tutorial.uploaded) <= BUILT_AT);
 
 export const getTutorial = (slug: string): Tutorial | undefined => TUTORIALS.find((tutorial) => tutorial.slug === slug);
