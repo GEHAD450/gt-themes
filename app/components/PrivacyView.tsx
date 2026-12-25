@@ -52,10 +52,12 @@ function sections(profile: Profile, locale: Locale): { title: string; lines: str
               ? [
                   'نستخدم Google Analytics 4 لمعرفة عدد الزيارات، والصفحات التي تُقرأ، ومن أين يأتي الزوار (بحث جوجل أو روابط أخرى)، لنحسّن الموقع والمقالات. يضع Google Analytics ملفات تعريف ارتباط (Cookies) في متصفحك لهذا الغرض.',
                   'تقول Google إن Google Analytics 4 لا يسجّل عناوين IP ولا يخزّنها. التفاصيل في [سياسة الخصوصية من Google](https://policies.google.com/privacy).',
+                  'وقد نمنع متصفحًا معيّنًا من فتح الموقع، ونتعرف عليه من وقت زيارته الأولى المحفوظ في ملف الارتباط نفسه.',
                 ]
               : [
                   'We use Google Analytics 4 to count visits, see which pages are read and where visitors come from (Google search or other links), to improve the site and its articles. Google Analytics sets cookies in your browser for this.',
                   'Google states that Google Analytics 4 does not log or store IP addresses. Details are in [Google’s privacy policy](https://policies.google.com/privacy).',
+                  'We may also stop a particular browser from opening the site; we recognise it by the time of its first visit, kept in the same cookie.',
                 ],
           },
         ]

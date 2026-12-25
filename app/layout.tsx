@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import './globals.css';
 import { getProfile, getThemes } from '@/lib/content';
+import { CLOSED_SCRIPT } from '@/lib/closed';
 import { SITE_DESCRIPTION as description } from '@/lib/seo';
 import { absolute, ga4IdOf, SITE_URL } from '@/lib/site';
 import { Analytics, type ThemeLinks } from './components/Analytics';
@@ -43,6 +44,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="ar" dir="rtl">
       <head>
+        {/* a browser on the list in lib/closed.ts leaves before anything is drawn */}
+        <script dangerouslySetInnerHTML={{ __html: CLOSED_SCRIPT }} />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
         <link
