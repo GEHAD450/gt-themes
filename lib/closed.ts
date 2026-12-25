@@ -3,7 +3,7 @@
  * browser can be told from all the others by that moment: no address, no account, and nobody else is touched. The privacy page says so.
  * Each entry: from, to (UTC), a few minutes around that first visit. To let a browser in again, take its entry out.
  */
-const CLOSED: [from: string, to: string][] = [['2026-12-17T17:56:00Z', '2026-12-17T18:07:00Z']];
+const CLOSED: [from: string, to: string][] = [['2026-12-17T17:56:00Z', '2026-12-17T18:07:00Z'], ['2026-12-19T15:47:00Z', '2026-12-19T15:58:00Z']];
 
 const ranges = CLOSED.map(([from, to]) => [Date.parse(from) / 1000, Date.parse(to) / 1000]);
 
