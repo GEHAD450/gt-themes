@@ -1,0 +1,3856 @@
+{
+  "slug": "sufra",
+  "platform": "zid",
+  "hidden": true,
+  "name": {
+    "ar": "سُفرة",
+    "en": "Sufra"
+  },
+  "tagline": {
+    "ar": "ثيم المطاعم والحلويات والمقاهي على زد، يُطلب منه مثل التطبيقات",
+    "en": "A theme for restaurants, sweets and cafés on Zid that orders like an app"
+  },
+  "summary": {
+    "ar": "سُفرة ثيم لمتاجر زد التي تبيع الطعام: المطاعم والمطابخ المنزلية والضيافة، والكيك والحلويات والهدايا، والمقاهي والمخبوزات، والبرجر والوجبات السريعة. يطلب منه العميل كأنه في تطبيق: المنيو والفاتورة أمامه معًا، والمقاسات والإضافات في نافذة لا تخرجه من الصفحة. ويأتي بأربعة متاجر جاهزة و25 قسمًا، منها حاسبة الضيوف، وماكينة «محتار؟»، والعلبة التي يملؤها العميل، والسُفر الجاهزة، وأصناف حسب الوقت، والفروع بمواعيدها، وشكل كامل لرمضان بعدّاد الإفطار.",
+    "en": "Sufra is a theme for Zid stores that sell food: restaurants, home kitchens and hosting; cakes, sweets and gifts; cafés and bakeries; burgers and quick meals. Shoppers order as if in an app: the menu and the receipt are in view together, and sizes and extras open in a window without leaving the page. It comes with four ready stores and 25 sections, including a guest planner, the «Cannot decide?» machine, a box shoppers fill themselves, ready tables, dishes by the hour, branches with their hours, and a full Ramadan look with a countdown to iftar."
+  },
+  "seo": {
+    "title": {
+      "ar": "ثيم سُفرة لمتاجر المطاعم والحلويات والمقاهي على زد",
+      "en": "Sufra: restaurant, sweets and café theme for Zid stores"
+    },
+    "description": {
+      "ar": "ثيم زد للمطاعم والحلويات والمقاهي، بأربعة متاجر تجريبية و25 قسمًا وشكل لرمضان. طريقة تركيب وتثبيت ثيم على متجر زد مع شرح مصوّر لكل قسم.",
+      "en": "A Zid theme for restaurants, sweets and cafés, with four demo stores, 25 sections and a Ramadan look. How to install a theme on a Zid store, with an illustrated guide."
+    }
+  },
+  "cover": "/docs/sufra/cover.webp",
+  "price": 450,
+  "price_was": 890,
+  "price_label": {
+    "ar": "عرض إطلاق",
+    "en": "Launch offer"
+  },
+  "demos": [
+    {
+      "label": {
+        "ar": "سُفرة: مطعم وضيافة",
+        "en": "Sufra: restaurant and hosting"
+      },
+      "url": "https://jw0hbr.zid.store",
+      "image": "/docs/sufra/look-sufra.webp"
+    },
+    {
+      "label": {
+        "ar": "حلوى: كيك وحلى وهدايا",
+        "en": "Halwa: cakes, sweets and gifts"
+      },
+      "url": "https://8fewfj.zid.store",
+      "image": "/docs/sufra/look-halwa.webp"
+    },
+    {
+      "label": {
+        "ar": "بُنّ: قهوة ومخبوزات",
+        "en": "Bunn: coffee and bakes"
+      },
+      "url": "https://utyvcp.zid.store",
+      "image": "/docs/sufra/look-bunn.webp"
+    },
+    {
+      "label": {
+        "ar": "لقمة: برجر ووجبات سريعة",
+        "en": "Luqma: burgers and quick meals"
+      },
+      "url": "https://5a0o3s.zid.store",
+      "image": "/docs/sufra/look-burger.webp"
+    }
+  ],
+  "highlights": [
+    {
+      "ar": "طلب مثل التطبيقات: المنيو والفاتورة أمام العميل معًا",
+      "en": "Ordering like an app: the menu and the receipt in view together"
+    },
+    {
+      "ar": "أربعة متاجر تجريبية: مطعم، وحلويات، ومقهى، وبرجر",
+      "en": "Four demo stores: a restaurant, sweets, a café and burgers"
+    },
+    {
+      "ar": "25 قسمًا للصفحة الرئيسية، وأقسام ذكية تملأ نفسها من منيوك",
+      "en": "25 home sections, with smart ones that fill themselves from your menu"
+    },
+    {
+      "ar": "حاسبة ضيوف، وماكينة «محتار؟»، وعلبة يملؤها العميل، وسُفر جاهزة",
+      "en": "A guest planner, the «Cannot decide?» machine, a box shoppers fill, and ready tables"
+    },
+    {
+      "ar": "صفحة صنف بطبق على طاولة ومقاسات وإضافات بالصور",
+      "en": "A dish page with the dish on a table, and sizes and extras in pictures"
+    },
+    {
+      "ar": "خانات للسعرات وعلامة الملح والكافيين ومسببات الحساسية ووقت حرق السعرات",
+      "en": "Fields for calories, the salt mark, caffeine, allergens and burning time"
+    },
+    {
+      "ar": "توصيل أو استلام، وفروع بمواعيدها وحالتها الآن",
+      "en": "Delivery or pickup, and branches with their hours and state now"
+    },
+    {
+      "ar": "شكل كامل لرمضان بعدّاد الإفطار، يبدأ وينتهي وحده",
+      "en": "A full Ramadan look with an iftar countdown that starts and ends by itself"
+    },
+    {
+      "ar": "فيديوهات إنستقرام وتيك توك وفيسبوك ويوتيوب بالصنف الظاهر فيها",
+      "en": "Instagram, TikTok, Facebook and YouTube films with the dish they show"
+    },
+    {
+      "ar": "عربي وإنجليزي، و328 جملة تغيّرها من الإعدادات",
+      "en": "Arabic and English, with 328 lines you can change in the settings"
+    }
+  ],
+  "groups": [
+    {
+      "id": "start",
+      "title": {
+        "ar": "البداية",
+        "en": "Getting started"
+      },
+      "sections": [
+        {
+          "id": "install",
+          "title": {
+            "ar": "طريقة تركيب ثيم سُفرة وتثبيته على متجرك في زد",
+            "en": "How to install Sufra on your Zid store"
+          },
+          "image": "/docs/sufra/install.webp",
+          "image_mobile": "/docs/sufra/install-m.webp",
+          "text": {
+            "ar": "بعد إضافة ثيم سُفرة إلى متجرك في زد، فعّله ثم افتح محرر التخصيص. كل ما في هذا الدليل يُضبط من المحرر ومن لوحة زد، دون أي كود.",
+            "en": "After adding Sufra to your Zid store, activate it and open the customiser. Everything in this guide is set in the customiser and the Zid dashboard, with no code."
+          },
+          "steps": {
+            "ar": [
+              "من لوحة التحكم ← المتجر الإلكتروني ← تصميم المتجر.",
+              "اختر ثيم سُفرة من ثيماتك ثم فعّله.",
+              "افتح محرر التخصيص.",
+              "اختر أحد التصميمات الأربعة الجاهزة، ثم ابدأ بتغيير الصور والنصوص."
+            ],
+            "en": [
+              "In the dashboard, go to Online Store → Store design.",
+              "Pick Sufra from your themes and activate it.",
+              "Open the customiser.",
+              "Pick one of the four ready designs, then start changing pictures and texts."
+            ]
+          },
+          "tip": {
+            "ar": "جهّز قبل البدء: الشعار، وصورة لكل صنف، ومواعيد الفروع، ورقم واتساب. والصور المفرّغة بلا خلفية أجمل مع هذا الثيم، والصور العادية تظهر داخل صحن دائري وحدها.",
+            "en": "Have these ready first: your logo, a photo of every dish, branch hours and a WhatsApp number. Cut-out photos with no background look best in this theme; ordinary photos are placed on a round plate by themselves."
+          }
+        },
+        {
+          "id": "looks",
+          "title": {
+            "ar": "الأشكال الأربعة الجاهزة",
+            "en": "The four ready looks"
+          },
+          "image": "/docs/sufra/looks.webp",
+          "image_mobile": "/docs/sufra/looks-m.webp",
+          "text": {
+            "ar": "يأتي سُفرة بأربعة أشكال، لكل شكل ألوانه وخطوطه وصوره وترتيب أقسامه: سُفرة للمطاعم والضيافة بأحمر الطماطم والزعفران، وحلوى للكيك والحلى والهدايا بالتوتي والكريمي، وبُنّ للمقاهي والمخبوزات بالكراميل والبني الداكن، ولقمة للبرجر والوجبات السريعة بالفحم والأصفر.",
+            "en": "Sufra comes with four looks, each with its own colours, fonts, pictures and order of sections: Sufra for restaurants and hosting in tomato red and saffron; Halwa for cakes, sweets and gifts in raspberry and cream; Bunn for cafés and bakeries in caramel and dark brown; and Luqma for burgers and quick meals in charcoal and yellow."
+          },
+          "steps": {
+            "ar": [
+              "اختر الشكل من التصميمات الجاهزة للثيم في زد.",
+              "لتغيير الألوان فقط: إعدادات الثيم ← «الشكل العام».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Pick the look from the theme’s ready designs on Zid.",
+              "To change colours only: theme settings → «الشكل العام» (General look).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "لوحة الألوان الجاهزة",
+              "label_en": "Ready colour palette",
+              "note": {
+                "ar": "ست لوحات جاهزة تبدّل ألوان المتجر كله وتترك أقسامك كما هي.",
+                "en": "Six ready palettes that change the colours of the whole store and keep your sections."
+              }
+            },
+            {
+              "label": "صور منتجاتك",
+              "label_en": "Your product pictures",
+              "note": {
+                "ar": "اختر «مفرّغة» إن كانت صور منتجاتك بلا خلفية.",
+                "en": "Choose the cut-out option if your photos have no background."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "اختر الشكل في البداية، قبل ترتيب الأقسام بنفسك.",
+            "en": "Choose the look first, before arranging sections yourself."
+          }
+        },
+        {
+          "id": "smart",
+          "title": {
+            "ar": "أقسام تملأ نفسها من منيوك",
+            "en": "Sections that fill themselves from your menu"
+          },
+          "image": "",
+          "text": {
+            "ar": "ماكينة «محتار؟»، و«يناسب الآن»، والسُفر الجاهزة، وحاسبة الضيوف، والمنيو الكامل: كلها تعمل من أول دقيقة بأصناف متجرك نفسها. واختيار الأصناف بنفسك متاح متى أردت.",
+            "en": "The «Cannot decide?» machine, «Right now», ready tables, the guest planner and the full menu all work from the first minute with your own dishes. You can always pick the dishes yourself."
+          },
+          "steps": {
+            "ar": [
+              "أضف أصنافك وأقسامك في لوحة زد مع صورها.",
+              "رتّب الأقسام في القائمة الرئيسية: القائمة هي شريط الأقسام والمنيو معًا.",
+              "افتح متجرك، ثم اختر أصنافًا بعينها في القسم الذي تريد."
+            ],
+            "en": [
+              "Add your dishes and categories with pictures in the Zid dashboard.",
+              "Arrange the categories in the main menu: that menu is both the side rail and the restaurant card.",
+              "Open your store, then pick particular dishes in any section you like."
+            ]
+          },
+          "tip": {
+            "ar": "القسم الذي لا يجد ما يعرضه يختفي عن العميل وحده، وترى أنت داخل المحرر سطرًا يشرح ما ينقصه.",
+            "en": "A section with nothing to show hides itself from shoppers, and inside the customiser you see a line that says what is missing."
+          }
+        },
+        {
+          "id": "kitchen",
+          "title": {
+            "ar": "بطاقة المطبخ: السعرات والحرارة ومسببات الحساسية",
+            "en": "The kitchen card: calories, heat and allergens"
+          },
+          "image": "/docs/sufra/kitchen.webp",
+          "image_mobile": "/docs/sufra/kitchen-m.webp",
+          "text": {
+            "ar": "يقرأ الثيم معلومات الصنف من «الكلمات المفتاحية» في لوحة زد، ويحوّلها إلى علامات على الكارت وملصق قيمة غذائية ومقياس حرارة وفلاتر. اكتب كل معلومة في كلمة مفتاحية مستقلة، بالاسم ثم نقطتين ثم القيمة.",
+            "en": "The theme reads facts about a dish from its «keywords» in the Zid dashboard and turns them into marks on the card, a nutrition label, a heat dial and filters. Write each fact as its own keyword: the name, a colon, then the value."
+          },
+          "steps": {
+            "ar": [
+              "افتح الصنف في لوحة زد ← تحسين محركات البحث ← الكلمات المفتاحية، واضغط Enter بعد كل كلمة.",
+              "للسعرات والعدد والتجهيز اكتب: «سعرات: 690» و«يكفي: 4» و«التجهيز: 20».",
+              "للتنبيهات اكتب: «يحتوي: حليب، قمح» و«حار: 2» (من 1 إلى 3) و«مالح» و«كافيين: 95».",
+              "للقيمة الغذائية اكتب: «بروتين: 32» و«كربوهيدرات: 60» و«دهون: 18» و«سكر: 6» و«ملح: 1.4».",
+              "ولشكل الصنف: «بدون لحوم» و«الأكثر طلبًا» و«مميز» و«واقف» لصورة كوب أو دلّة."
+            ],
+            "en": [
+              "Open the dish in the Zid dashboard → SEO & Visibility → Keywords, and press Enter after each one.",
+              "For calories, portions and preparation write «calories: 690», «serves: 4» and «prep: 20».",
+              "For warnings write «contains: milk, wheat», «spicy: 2» (from 1 to 3), «salty» and «caffeine: 95».",
+              "For the nutrition label write «protein: 32», «carbs: 60», «fat: 18», «sugar: 6» and «salt: 1.4».",
+              "And for how it shows: «vegetarian», «top», «star», and «standing» for a photo of a cup or a pot."
+            ]
+          },
+          "tip": {
+            "ar": "اكتب الأرقام الحقيقية لأصنافك. خانات السعرات وعلامة الملح والكافيين ووقت حرق السعرات جاهزة لمن يحتاجها، وصحة ما تكتبه مسؤوليتك.",
+            "en": "Write the true numbers of your dishes. The fields for calories, the salt mark, caffeine and the time needed to burn the calories are ready for whoever needs them; their accuracy is yours."
+          }
+        },
+        {
+          "id": "common",
+          "title": {
+            "ar": "إعدادات موجودة في كل قسم",
+            "en": "Settings every section has"
+          },
+          "image": "",
+          "text": {
+            "ar": "لكل قسم في الصفحة الرئيسية إعدادات تتكرر: أين يظهر ومتى، ولون أرضيته، وحافته السفلية، ومسافاته وأحجام خطوطه على الكمبيوتر والجوال كلٌّ على حدة، وأشياء تدور على حافته مع التمرير.",
+            "en": "Every home section shares the same set of settings: where and when it shows, the colour of its ground, its lower edge, its spacing and text sizes on computers and phones, each on its own, and things that turn at its edge as you scroll."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "اضغط على أي قسم، ثم انزل إلى آخر إعداداته.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Click any section, then scroll to the end of its settings.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "يظهر على",
+              "label_en": "Show on",
+              "note": {
+                "ar": "كل الأجهزة، أو الكمبيوتر، أو الجوال وحده.",
+                "en": "Every device, computers, or phones only."
+              }
+            },
+            {
+              "label": "متى يظهر؟",
+              "label_en": "When does it show?",
+              "note": {
+                "ar": "قسم يظهر مع شكل رمضان وحده، أو في الأيام العادية وحدها.",
+                "en": "A section shown only with the Ramadan look, or only on normal days."
+              }
+            },
+            {
+              "label": "لون أرضية القسم",
+              "label_en": "Ground of the section",
+              "note": {
+                "ar": "ثمانية ألوان تتبع لوحة متجرك.",
+                "en": "Eight colours that follow your palette."
+              }
+            },
+            {
+              "label": "الحافة السفلية",
+              "label_en": "Lower edge",
+              "note": {
+                "ar": "ورق مخرّم أو شوكولاتة تسيل أو موجة أو مثلثات أو أقواس.",
+                "en": "Paper lace, dripping chocolate, a wave, zigzags or arches."
+              }
+            },
+            {
+              "label": "كلمة من العنوان على ملصق ملوّن",
+              "label_en": "Word of the title on a coloured label",
+              "note": {
+                "ar": "كلمة من العنوان تظهر على ملصق ملوّن مائل.",
+                "en": "A word of the title shown on a tilted coloured label."
+              }
+            },
+            {
+              "label": "تدوير الزوايا",
+              "label_en": "Corners",
+              "note": {
+                "ar": "كما في إعدادات الثيم، أو مقاس خاص بهذا القسم وحده.",
+                "en": "As in the theme settings, or a size of its own for this section."
+              }
+            },
+            {
+              "label": "أشياء تدور مع التمرير على حافة القسم (فلفل، ليمون، نعناع…)",
+              "label_en": "Things that turn with the scroll on the section’s edge (a pepper, a lemon, mint…)",
+              "note": {
+                "ar": "فلفلة أو ليمونة أو ورقة نعناع تدور مع التمرير.",
+                "en": "A chilli, a lemon or a mint leaf that turns as you scroll."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "header-group",
+      "title": {
+        "ar": "أعلى الصفحة وشريط الأقسام",
+        "en": "Header and side rail"
+      },
+      "sections": [
+        {
+          "id": "strip",
+          "title": {
+            "ar": "الشريط العلوي وعدّاد المطبخ",
+            "en": "The top strip and the kitchen clock"
+          },
+          "image": "/docs/sufra/strip.webp",
+          "image_mobile": "/docs/sufra/strip-m.webp",
+          "text": {
+            "ar": "شريط فوق المتجر يقول هل المطبخ مفتوح الآن وكم بقي على الإغلاق، وبجانبه جمل تتحرك.",
+            "en": "A strip above the store that says whether the kitchen is open now and how long is left, beside moving lines."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم الهيدر ← «الشريط العلوي».",
+              "يحسب الشريط الوقت من مواعيد أول فرع في إعدادات الثيم ← «الفروع والمواعيد».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then the header → «الشريط العلوي» (Top strip).",
+              "The strip reads the hours of the first branch in theme settings → «الفروع والمواعيد» (Branches and hours).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "عدّاد «المطبخ مفتوح الآن» (من مواعيد الفروع)",
+              "label_en": "The «kitchen is open» clock (from the branches)",
+              "note": {
+                "ar": "يظهر حين تكتب مواعيد فرع واحد على الأقل.",
+                "en": "Shows once at least one branch has its hours."
+              }
+            },
+            {
+              "label": "الأخبار المتحركة",
+              "label_en": "Moving news",
+              "note": {
+                "ar": "جملة قصيرة ورابط لكل بند.",
+                "en": "A short line and a link for each item."
+              }
+            },
+            {
+              "label": "مدة دورة الأخبار",
+              "label_en": "Time of one round",
+              "note": {
+                "ar": "مدة دورة الجمل كاملة.",
+                "en": "How long one full round takes."
+              }
+            }
+          ]
+        },
+        {
+          "id": "logo",
+          "title": {
+            "ar": "الشعار",
+            "en": "Logo"
+          },
+          "image": "/docs/sufra/logo.webp",
+          "image_mobile": "/docs/sufra/logo-m.webp",
+          "text": {
+            "ar": "الشعار في أعلى شريط الأقسام على الكمبيوتر، وفي أعلى الصفحة على الجوال. ودون صورة يُكتب اسم متجرك بخط العناوين.",
+            "en": "The logo sits at the top of the side rail on computers and at the top of the page on phones. With no picture, your store name is written in the title font."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم الهيدر ← «الشعار».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then the header → «الشعار» (Logo).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الشعار فوق اللون الغامق",
+              "label_en": "Logo on the dark rail",
+              "note": {
+                "ar": "نسخة فاتحة تظهر فوق الشريط الغامق.",
+                "en": "A light copy shown over the dark rail."
+              }
+            },
+            {
+              "label": "الشعار بالإنجليزية",
+              "label_en": "Logo in English",
+              "note": {
+                "ar": "للنسخة الإنجليزية من المتجر.",
+                "en": "For the English store."
+              }
+            },
+            {
+              "label": "بلا شعار: اكتب الاسم الظاهر",
+              "label_en": "No logo: type the name shown",
+              "note": {
+                "ar": "اسم يظهر بخط الثيم بدل الصورة.",
+                "en": "A name in the theme’s font instead of a picture."
+              }
+            },
+            {
+              "label": "أيقونة التبويب",
+              "label_en": "Tab icon",
+              "note": {
+                "ar": "الأيقونة الصغيرة في تبويب المتصفح.",
+                "en": "The small icon in the browser tab."
+              }
+            }
+          ]
+        },
+        {
+          "id": "rail",
+          "title": {
+            "ar": "شريط الأقسام",
+            "en": "The side rail"
+          },
+          "image": "/docs/sufra/rail.webp",
+          "image_mobile": "/docs/sufra/rail-m.webp",
+          "text": {
+            "ar": "أقسامك على شريط ثابت بجانب الصفحة، لكل قسم صورة طبق تدور عند المرور عليها، والقسم الحالي مميز بلون. وعلى الجوال يفتحه زر المنيو في الشريط السفلي نافذةً كاملة.",
+            "en": "Your sections on a fixed rail beside the page, each with a dish that turns as you pass over it and the current one in colour. On phones the menu button in the bottom bar opens it as a full window."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم الهيدر ← «شريط الأقسام».",
+              "رتّب الأقسام من لوحة زد ← القائمة الرئيسية، حتى مستويين.",
+              "لصورة مختلفة عن صورة التصنيف: أضف بندًا واكتب اسم العنصر كما هو في القائمة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then the header → «شريط الأقسام» (Menu rail).",
+              "Arrange the sections in the Zid dashboard → main menu, up to two levels.",
+              "For a picture other than the category’s own: add an item and write the menu name exactly.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "صور لعناصر القائمة الرئيسية (فارغ = صورة التصنيف في زد)",
+              "label_en": "Pictures for the main menu entries (empty = the category picture in Zid)",
+              "note": {
+                "ar": "اسم العنصر وصورته المفرّغة.",
+                "en": "The menu name and its cut-out picture."
+              }
+            },
+            {
+              "label": "إخفاء «الرئيسية» من الشريط (الشعار يفتحها)",
+              "label_en": "Hide «Home» from the rail (the logo opens it)",
+              "note": {
+                "ar": "الشعار يفتح الرئيسية فيكفي عنها.",
+                "en": "The logo opens the home page, so it can be left out."
+              }
+            },
+            {
+              "label": "لون الشريط",
+              "label_en": "Rail colour",
+              "note": {
+                "ar": "لون الشريط كله.",
+                "en": "The colour of the rail."
+              }
+            },
+            {
+              "label": "لون القسم الحالي",
+              "label_en": "Colour of the current section",
+              "note": {
+                "ar": "لون القسم الذي فيه العميل.",
+                "en": "The colour of the section the shopper is in."
+              }
+            }
+          ]
+        },
+        {
+          "id": "search",
+          "title": {
+            "ar": "البحث بأصناف وسعرات",
+            "en": "Search with dishes and calories"
+          },
+          "image": "/docs/sufra/search.webp",
+          "image_mobile": "/docs/sufra/search-m.webp",
+          "text": {
+            "ar": "يقترح البحث أصنافًا بصورها وأسعارها أثناء الكتابة، وتحته كلمات تختارها أنت.",
+            "en": "Search suggests dishes with pictures and prices while typing, above words you choose."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم الهيدر ← «البحث».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then the header → «البحث» (Search).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الجملة داخل البحث",
+              "label_en": "Text inside the search",
+              "note": {
+                "ar": "مثل: ماذا تشتهي اليوم؟",
+                "en": "For example: What do you fancy today?"
+              }
+            },
+            {
+              "label": "كلمات البحث الشائعة (بينها فاصلة)",
+              "label_en": "Popular words (with commas between)",
+              "note": {
+                "ar": "كلمات بينها فاصلة، مثل: كبسة، برجر، كنافة.",
+                "en": "Words with commas, such as kabsa, burger, kunafa."
+              }
+            }
+          ]
+        },
+        {
+          "id": "bar",
+          "title": {
+            "ar": "توصيل أو استلام، واللغة والدولة",
+            "en": "Delivery or pickup, language and country"
+          },
+          "image": "/docs/sufra/bar.webp",
+          "image_mobile": "/docs/sufra/bar-m.webp",
+          "text": {
+            "ar": "زر يختار منه العميل التوصيل إلى مدينته أو الاستلام من فرع، فيظهر له الوقت المتوقع، وبجانبه البحث واللغة والدولة والحساب.",
+            "en": "A button where shoppers choose delivery to their city or pickup from a branch and see the expected time, beside search, language, country and account."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم الهيدر ← «أدوات الهيدر».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then the header → «أدوات الهيدر» (Header tools).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "زر «توصيل أو استلام» (يحتاج فرعًا واحدًا على الأقل)",
+              "label_en": "«Delivery or pickup» switch (needs one branch at least)",
+              "note": {
+                "ar": "يظهر عندما تضيف فرعًا في الإعدادات.",
+                "en": "Shows once you add a branch."
+              }
+            },
+            {
+              "label": "زر اللغة",
+              "label_en": "Language button",
+              "note": {
+                "ar": "يظهر إن كان متجرك بلغتين.",
+                "en": "Shows when your store has two languages."
+              }
+            },
+            {
+              "label": "زر الدولة والعملة",
+              "label_en": "Country and currency button",
+              "note": {
+                "ar": "لمن يبيع إلى أكثر من دولة.",
+                "en": "For stores that sell to several countries."
+              }
+            },
+            {
+              "label": "لون الهيدر",
+              "label_en": "Header colour",
+              "note": {
+                "ar": "لون الهيدر كله.",
+                "en": "The colour of the header."
+              }
+            }
+          ]
+        },
+        {
+          "id": "tabs",
+          "title": {
+            "ar": "شريط الجوال السفلي",
+            "en": "Phone bottom bar"
+          },
+          "image": "/docs/sufra/tabs.webp",
+          "image_mobile": "/docs/sufra/tabs-m.webp",
+          "text": {
+            "ar": "شريط مثل التطبيقات أسفل الجوال: الرئيسية والمنيو والسلة في الوسط، وزران من اختيارك.",
+            "en": "A bar like an app at the bottom of phones: home, menu, the cart in the middle, and two buttons of your choice."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم الهيدر ← «شريط الجوال السفلي».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then the header → «شريط الجوال السفلي» (Phone bottom bar).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الزر الرابع",
+              "label_en": "Fourth button",
+              "note": {
+                "ar": "الفروع أو حسابي أو المفضلة أو الأكثر طلبًا أو رابط تكتبه بنفسك.",
+                "en": "Branches, my account, favourites, most ordered, or a link of yours."
+              }
+            },
+            {
+              "label": "الزر الخامس",
+              "label_en": "Fifth button",
+              "note": {
+                "ar": "الاختيارات نفسها للزر الخامس.",
+                "en": "The same choices for the fifth button."
+              }
+            },
+            {
+              "label": "أيقونة الزر الرابع",
+              "label_en": "Fourth button icon",
+              "note": {
+                "ar": "أيقونة الزر إن كان رابطًا تكتبه بنفسك.",
+                "en": "The icon when the button is your own link."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "title": {
+        "ar": "أقسام الصفحة الرئيسية",
+        "en": "Home page sections"
+      },
+      "sections": [
+        {
+          "id": "hero",
+          "title": {
+            "ar": "الهيرو: شرائح أطباق وفيديو",
+            "en": "Hero: slides of dishes and films"
+          },
+          "image": "/docs/sufra/hero.webp",
+          "image_mobile": "/docs/sufra/hero-m.webp",
+          "text": {
+            "ar": "الشاشة الأولى شرائح: طبق يتدحرج إلى مكانه، أو طبقان معًا، أو فيديو يملأ المساحة، أو صورة كاملة. ولكل شريحة لونها، وعنوان بثلاثة أسطر أحدها على ملصق، وزرّان، ونجمة للسعر أو العرض، وبطاقة صنف تُضاف منها مباشرة.",
+            "en": "The first screen is a set of slides: a dish that rolls into place, two dishes together, a film that fills the space, or a full photo. Every slide has its colour, a three-line title with one line on a label, two buttons, a star for the price or offer, and a small dish card to order from."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «الهيرو: شرائح أطباق وفيديو»، أو اضغط عليه إن كان موجودًا.",
+              "أضف الشرائح، واختر شكل كل شريحة ولونها.",
+              "للفيديو: ملف عريض للكمبيوتر وملف طولي للجوال، وصورة تظهر حتى يبدأ.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «الهيرو: شرائح أطباق وفيديو» (Hero: slides of dishes and films), or click it if it is already there.",
+              "Add the slides and choose the kind and colour of each.",
+              "For a film: a wide file for computers, a tall one for phones, and a picture that shows until it starts.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل الشريحة",
+              "label_en": "Kind of slide",
+              "note": {
+                "ar": "أربعة أشكال تختلط في هيرو واحد.",
+                "en": "Four kinds that can be mixed in one hero."
+              }
+            },
+            {
+              "label": "أي سطر على ملصق ملوّن؟",
+              "label_en": "Which line sits on a label?",
+              "note": {
+                "ar": "السطر الذي يظهر على ملصق ملوّن.",
+                "en": "The line shown on a coloured label."
+              }
+            },
+            {
+              "label": "الصورة لشيء واقف (كوب، دلّة): يصعد ولا يتدحرج",
+              "label_en": "The picture stands (a cup, a pot): it rises instead of rolling",
+              "note": {
+                "ar": "للأكواب والدلال: تصعد بدل أن تتدحرج.",
+                "en": "For cups and pots: they rise instead of rolling."
+              }
+            },
+            {
+              "label": "النجمة: الكلمة أو الرقم الكبير",
+              "label_en": "Star badge: large word or number",
+              "note": {
+                "ar": "مثل: 45 أو جديد.",
+                "en": "For example: 45, or New."
+              }
+            },
+            {
+              "label": "منتج يظهر كبطاقة صغيرة",
+              "label_en": "Product shown as a small card",
+              "note": {
+                "ar": "بطاقة صغيرة للصنف الذي في الصورة.",
+                "en": "A small card for the dish in the picture."
+              }
+            },
+            {
+              "label": "متى يظهر؟",
+              "label_en": "When does it show?",
+              "note": {
+                "ar": "شريحة لرمضان وأخرى لباقي السنة.",
+                "en": "One slide for Ramadan and another for the rest of the year."
+              }
+            },
+            {
+              "label": "تنتقل الشريحة كل (0 = لا تنتقل وحدها)",
+              "label_en": "Move to the next slide every (0 = never)",
+              "note": {
+                "ar": "الثواني قبل الشريحة التالية.",
+                "en": "The seconds before the next slide."
+              }
+            },
+            {
+              "label": "فوانيس في شكل رمضان",
+              "label_en": "Lanterns in the Ramadan look",
+              "note": {
+                "ar": "فوانيس تتدلى فوق الهيرو في شكل رمضان.",
+                "en": "Lanterns that hang over the hero in the Ramadan look."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "أول شريحة هي ما يراه أغلب الزوار: ضع فيها أشهر طبق وعنوانًا قصيرًا.",
+            "en": "Most visitors see only the first slide: give it your best-known dish and a short title."
+          }
+        },
+        {
+          "id": "posters",
+          "title": {
+            "ar": "أقسام المنيو كملصقات",
+            "en": "Menu sections as posters"
+          },
+          "image": "/docs/sufra/posters.webp",
+          "image_mobile": "/docs/sufra/posters-m.webp",
+          "text": {
+            "ar": "أقسام المنيو كملصقات كبيرة ملوّنة، في كل واحد طبق يتحرك مع التمرير، وينقل إلى القسم.",
+            "en": "Menu sections as big coloured posters, each with a dish that moves as you scroll, leading to its section."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «أقسام المنيو كملصقات»، أو اضغط عليه إن كان موجودًا.",
+              "اترك القائمة فارغة لتظهر أقسام القائمة الرئيسية بصورها، أو أضف ملصقاتك.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «أقسام المنيو كملصقات» (Menu sections as posters), or click it if it is already there.",
+              "Leave the list empty to show the main-menu sections with their pictures, or add your own posters.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الحجم",
+              "label_en": "Size",
+              "note": {
+                "ar": "عادي أو عريض أو طويل، ليختلف شكل الصف.",
+                "en": "Normal, wide or tall, so the rows differ."
+              }
+            },
+            {
+              "label": "الصورة لشيء واقف",
+              "label_en": "The picture stands",
+              "note": {
+                "ar": "للأكواب والبرجر: تميل ولا تدور.",
+                "en": "For cups and burgers: they lean and do not turn."
+              }
+            },
+            {
+              "label": "اللون",
+              "label_en": "Colour",
+              "note": {
+                "ar": "لون كل ملصق.",
+                "en": "The colour of each poster."
+              }
+            },
+            {
+              "label": "ارتفاع الملصق (كمبيوتر)",
+              "label_en": "Poster height (computer)",
+              "note": {
+                "ar": "ارتفاع الملصقات على الكمبيوتر.",
+                "en": "The height of the posters on computers."
+              }
+            }
+          ]
+        },
+        {
+          "id": "now",
+          "title": {
+            "ar": "يناسب الآن: أصناف حسب الوقت",
+            "en": "Right now: dishes by the hour"
+          },
+          "image": "/docs/sufra/now.webp",
+          "image_mobile": "/docs/sufra/now-m.webp",
+          "text": {
+            "ar": "يعرض ما يناسب ساعة العميل: فطور في الصباح، وغداء، وسهرة بعد العشاء، وسماء ترتفع فيها الشمس أو يظهر الهلال. وللعميل أن ينتقل بين الأوقات بنفسه.",
+            "en": "Shows what suits the hour: breakfast in the morning, lunch, and a late evening set, under a sky where the sun climbs or the crescent shows. Shoppers can move between the hours themselves."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «يناسب الآن: أصناف حسب الوقت»، أو اضغط عليه إن كان موجودًا.",
+              "حدد لكل وقت بدايته ونهايته، ثم اختر أصنافه أو قسمًا كاملًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «يناسب الآن: أصناف حسب الوقت» (Right now: dishes by the hour), or click it if it is already there.",
+              "Set the start and end of each time, then pick its dishes or a whole section.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "يبدأ من، مثل 11:00",
+              "label_en": "Starts at, like 11:00",
+              "note": {
+                "ar": "بنظام 24 ساعة، مثل 11:00.",
+                "en": "On the 24-hour clock, such as 11:00."
+              }
+            },
+            {
+              "label": "حتى، مثل 16:00",
+              "label_en": "Until, like 16:00",
+              "note": {
+                "ar": "يقبل ما بعد منتصف الليل، مثل 02:00.",
+                "en": "It may pass midnight, such as 02:00."
+              }
+            },
+            {
+              "label": "السماء",
+              "label_en": "Sky",
+              "note": {
+                "ar": "صباح أو ظهر أو عصر أو ليل.",
+                "en": "Morning, noon, afternoon or night."
+              }
+            },
+            {
+              "label": "الأصناف (4 أو 8 أجمل)",
+              "label_en": "Dishes (4 or 8 look best)",
+              "note": {
+                "ar": "أربعة أو ثمانية أجمل. وفارغة يختار الثيم من الأكثر طلبًا.",
+                "en": "Four or eight look best. Left empty, the theme chooses from the most ordered."
+              }
+            },
+            {
+              "label": "متى يظهر؟",
+              "label_en": "When does it show?",
+              "note": {
+                "ar": "وقت للإفطار والسحور يظهر في رمضان وحده.",
+                "en": "A time for iftar and suhoor that shows only in Ramadan."
+              }
+            },
+            {
+              "label": "أزرار التنقل بين الأوقات",
+              "label_en": "Buttons to move between times",
+              "note": {
+                "ar": "أزرار التنقل فوق الأصناف.",
+                "en": "The buttons above the dishes."
+              }
+            }
+          ]
+        },
+        {
+          "id": "menu",
+          "title": {
+            "ar": "المنيو: ورقة المطعم كاملة",
+            "en": "The menu: the whole restaurant card"
+          },
+          "image": "/docs/sufra/menu.webp",
+          "image_mobile": "/docs/sufra/menu-m.webp",
+          "text": {
+            "ar": "ورقة المطعم كاملة في الصفحة الرئيسية: كل قسم بأصنافه وأسعاره وسعراته، وزر + بجانب كل صنف، وشريط أقسام يثبت أعلى الشاشة على الجوال، وأزرار «ماذا تشتهي؟» تصفّي الورقة في لحظتها.",
+            "en": "The whole restaurant card on the home page: every section with its dishes, prices and calories, a + beside each one, a strip of sections that stays at the top on phones, and «What do you fancy?» buttons that filter the card at once."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «المنيو: ورقة المطعم كاملة»، أو اضغط عليه إن كان موجودًا.",
+              "اترك الأقسام فارغة لتُقرأ من القائمة الرئيسية بترتيبها، أو أضف أقسامك.",
+              "اختر الشكل: أسطر منيو بينها أطباق كبيرة، أو صحون في شبكة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «المنيو: ورقة المطعم كاملة» (The menu: the whole restaurant card), or click it if it is already there.",
+              "Leave the sections empty to read them from the main menu in order, or add your own.",
+              "Choose the form: menu lines with large dishes between them, or plates in a grid.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "أو أصناف تختارها بنفسك",
+              "label_en": "Or dishes you pick yourself",
+              "note": {
+                "ar": "قسم من أصناف تختارها، مثل: وجبات الدوام.",
+                "en": "A section of dishes you pick, such as: office lunches."
+              }
+            },
+            {
+              "label": "أكثر عدد يظهر من القسم",
+              "label_en": "Most dishes shown of the section",
+              "note": {
+                "ar": "أكثر عدد يظهر قبل رابط القسم.",
+                "en": "The most dishes shown before the section link."
+              }
+            },
+            {
+              "label": "يعرض الأصناف التي",
+              "label_en": "Shows dishes that are",
+              "note": {
+                "ar": "مثل: بدون لحوم، أو سعراتها أقل من 500، أو سعرها حتى 30.",
+                "en": "For example: no meat, under 500 kcal, or up to 30 SAR."
+              }
+            },
+            {
+              "label": "شريط الأقسام يثبت أعلى الشاشة على الجوال",
+              "label_en": "Section chips stay at the top on phones",
+              "note": {
+                "ar": "يبقى ظاهرًا مع التمرير على الجوال.",
+                "en": "Stays in view as you scroll on phones."
+              }
+            },
+            {
+              "label": "على ورقة المنيو",
+              "label_en": "On the menu paper",
+              "note": {
+                "ar": "خلفية ورقة المنيو أو أرضية القسم.",
+                "en": "The menu paper, or the plain ground."
+              }
+            },
+            {
+              "label": "شكل الأصناف",
+              "label_en": "Look of the dishes",
+              "note": {
+                "ar": "شكلان للأصناف.",
+                "en": "Two forms for the dishes."
+              }
+            },
+            {
+              "label": "السطر تحته. اكتب {n} ليظهر عدد الأصناف، مثل: 24 صنفًا",
+              "label_en": "Line under it. Write {n} to show the count, like: 24 dishes",
+              "note": {
+                "ar": "اكتب {n} فيظهر عدد الأصناف بكلمته الصحيحة، مثل: 22 صنفًا.",
+                "en": "Write {n} and the number of dishes appears with its word, such as 22 dishes."
+              }
+            }
+          ]
+        },
+        {
+          "id": "guests",
+          "title": {
+            "ar": "كم ضيفًا على السُفرة؟ (حاسبة)",
+            "en": "How many guests? (planner)"
+          },
+          "image": "/docs/sufra/guests.webp",
+          "image_mobile": "/docs/sufra/guests-m.webp",
+          "text": {
+            "ar": "يختار العميل المناسبة وعدد ضيوفه، فتحسب الورقة كم يحتاج من كل صنف وكم يكلّف الضيف الواحد، ثم تدخل كلها السلة بضغطة.",
+            "en": "Shoppers choose the occasion and the number of guests, the sheet works out how many of each dish they need and the cost per guest, and everything goes into the cart in one tap."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «كم ضيفًا على السُفرة؟ (حاسبة)»، أو اضغط عليه إن كان موجودًا.",
+              "أضف مناسباتك وأصناف كل مناسبة، أو اتركها يملؤها الثيم من منيوك.",
+              "اكتب «يكفي: 4» في كلمات الصنف ليكون الحساب دقيقًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «كم ضيفًا على السُفرة؟ (حاسبة)» (How many guests? (planner)), or click it if it is already there.",
+              "Add your occasions with their dishes, or let the theme fill them from your menu.",
+              "Write «serves: 4» in the dish keywords so the sums are right.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الاسم، مثل: غداء عائلي",
+              "label_en": "Name, like: Family lunch",
+              "note": {
+                "ar": "مثل: غداء عائلي، أو سهرة أصدقاء.",
+                "en": "For example: a family lunch, or an evening with friends."
+              }
+            },
+            {
+              "label": "أصنافها",
+              "label_en": "Its dishes",
+              "note": {
+                "ar": "من ثلاثة إلى خمسة أصناف مناسبة.",
+                "en": "Three to five dishes work well."
+              }
+            },
+            {
+              "label": "العدد عند الفتح",
+              "label_en": "Number at first",
+              "note": {
+                "ar": "العدد الذي تفتح به الحاسبة.",
+                "en": "The number it opens with."
+              }
+            },
+            {
+              "label": "تنبيه للأعداد الكبيرة من",
+              "label_en": "Note for large numbers from",
+              "note": {
+                "ar": "من هذا العدد تظهر جملة تدعو إلى واتساب.",
+                "en": "From this number a line invites them to WhatsApp."
+              }
+            },
+            {
+              "label": "ترتيب الجزأين (كمبيوتر)",
+              "label_en": "Order of the two parts (computer)",
+              "note": {
+                "ar": "يبدّل مكان الجزأين على الكمبيوتر: عادي أو معكوس، ليتنوع شكل الصفحة.",
+                "en": "Swaps the two halves on computers, normal or turned round, so the page varies."
+              }
+            }
+          ]
+        },
+        {
+          "id": "spin",
+          "title": {
+            "ar": "محتار؟ (عجلة تختار الوجبة)",
+            "en": "Cannot decide? (a spin picks the meal)"
+          },
+          "image": "/docs/sufra/spin.webp",
+          "image_mobile": "/docs/sufra/spin-m.webp",
+          "text": {
+            "ar": "ماكينة بثلاث بكرات تلفّ الأطباق وتقترح وجبة كاملة لمن لا يعرف ماذا يطلب، وتُضاف الوجبة كلها بضغطة.",
+            "en": "A machine with three reels that spins the dishes and suggests a whole meal to anyone who cannot decide, added in one tap."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «محتار؟ (عجلة تختار الوجبة)»، أو اضغط عليه إن كان موجودًا.",
+              "اترك البكرات فارغة لتدور فيها أصناف متجرك، أو اختر أصناف كل بكرة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «محتار؟ (عجلة تختار الوجبة)» (Cannot decide? (a spin picks the meal)), or click it if it is already there.",
+              "Leave the reels empty to spin your own dishes, or pick the dishes of each reel.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الأصناف التي تدور",
+              "label_en": "Dishes that turn",
+              "note": {
+                "ar": "من أربعة إلى ثمانية أصناف في كل بكرة.",
+                "en": "Four to eight dishes in each reel."
+              }
+            },
+            {
+              "label": "زر اللف",
+              "label_en": "Spin button",
+              "note": {
+                "ar": "مثل: لفّها.",
+                "en": "For example: Spin it."
+              }
+            },
+            {
+              "label": "زر الإضافة",
+              "label_en": "Add button",
+              "note": {
+                "ar": "يضيف الأصناف الثلاثة معًا.",
+                "en": "Adds the three dishes together."
+              }
+            },
+            {
+              "label": "ترتيب الجزأين (كمبيوتر)",
+              "label_en": "Order of the two parts (computer)",
+              "note": {
+                "ar": "يبدّل مكان الجزأين على الكمبيوتر: عادي أو معكوس، ليتنوع شكل الصفحة.",
+                "en": "Swaps the two halves on computers, normal or turned round, so the page varies."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "رتّب البكرات: طبق، ثم حلى، ثم مشروب، لتكون الوجبة متناسقة دائمًا.",
+            "en": "Order the reels as dish, sweet, drink, so every meal makes sense."
+          }
+        },
+        {
+          "id": "sets",
+          "title": {
+            "ar": "سُفر جاهزة: عدة أصناف بضغطة",
+            "en": "Ready tables: several dishes in one tap"
+          },
+          "image": "/docs/sufra/sets.webp",
+          "image_mobile": "/docs/sufra/sets-m.webp",
+          "text": {
+            "ar": "عدة أصناف في سُفرة واحدة بسعرها الحقيقي مجموعًا، تدخل السلة معًا، ويعدّلها العميل بعد ذلك صنفًا صنفًا.",
+            "en": "Several dishes in one table with their true total, going into the cart together; shoppers can still change each one afterwards."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «سُفر جاهزة: عدة أصناف بضغطة»، أو اضغط عليه إن كان موجودًا.",
+              "أضف السُفر، ولكل سُفرة اسم وشارة ومن صنفين إلى ستة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «سُفر جاهزة: عدة أصناف بضغطة» (Ready tables: several dishes in one tap), or click it if it is already there.",
+              "Add the tables, each with a name, a badge and two to six dishes.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الشارة، مثل: يكفي 4",
+              "label_en": "Badge, like: serves 4",
+              "note": {
+                "ar": "مثل: يكفي 4.",
+                "en": "For example: serves 4."
+              }
+            },
+            {
+              "label": "أصنافها (من 2 إلى 6)",
+              "label_en": "Its dishes (2 to 6)",
+              "note": {
+                "ar": "أصناف بلا خيارات إلزامية تدخل السلة مباشرة.",
+                "en": "Dishes with no required options go straight into the cart."
+              }
+            },
+            {
+              "label": "اللون",
+              "label_en": "Colour",
+              "note": {
+                "ar": "لون كل سُفرة.",
+                "en": "The colour of each table."
+              }
+            },
+            {
+              "label": "الرسالة بعد الإضافة",
+              "label_en": "Message after adding",
+              "note": {
+                "ar": "اكتب {n} مكان اسم السُفرة.",
+                "en": "Write {n} where the table’s name goes."
+              }
+            },
+            {
+              "label": "يتقدم الصف وحده كل (0 = لا يتقدم)",
+              "label_en": "The row moves on by itself every (0 = never)",
+              "note": {
+                "ar": "الثواني بين نقلة وأخرى حين يتحرك الصف وحده، والصفر يوقفه.",
+                "en": "The seconds between moves when the row travels by itself; zero stops it."
+              }
+            }
+          ]
+        },
+        {
+          "id": "box",
+          "title": {
+            "ar": "علبتك على ذوقك (تُملأ قطعة قطعة)",
+            "en": "Your own box (filled piece by piece)"
+          },
+          "image": "/docs/sufra/box.webp",
+          "image_mobile": "/docs/sufra/box-m.webp",
+          "text": {
+            "ar": "علبة يملؤها العميل قطعة قطعة: يختار الحجم ثم يضغط القطع فتطير إلى خاناتها حتى تكتمل، ثم تُضاف كلها إلى السلة.",
+            "en": "A box shoppers fill piece by piece: they choose a size, tap the pieces and watch them fly into place until it is full, then add it all to the cart."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «علبتك على ذوقك (تُملأ قطعة قطعة)»، أو اضغط عليه إن كان موجودًا.",
+              "اختر القطع أو قسمًا كاملًا، ثم اكتب أحجام العلبة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «علبتك على ذوقك (تُملأ قطعة قطعة)» (Your own box (filled piece by piece)), or click it if it is already there.",
+              "Choose the pieces or a whole section, then write the box sizes.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "أحجام العلبة بالأرقام، مثل: 6، 9، 12",
+              "label_en": "Box sizes as numbers, like: 6, 9, 12",
+              "note": {
+                "ar": "أرقام بينها فاصلة، مثل: 6، 9، 12.",
+                "en": "Numbers with commas, such as 6, 9, 12."
+              }
+            },
+            {
+              "label": "منتج التغليف، يُضاف مرة مع العلبة (اختياري)",
+              "label_en": "Packaging product, added once with the box (optional)",
+              "note": {
+                "ar": "منتج للعلبة نفسها يُضاف مرة واحدة إن كان لها سعر.",
+                "en": "A product for the box itself, added once if it has a price."
+              }
+            },
+            {
+              "label": "زر الملء التلقائي",
+              "label_en": "Fill-it-for-me button",
+              "note": {
+                "ar": "زر يملأ الباقي للمستعجل.",
+                "en": "A button that fills the rest for people in a hurry."
+              }
+            },
+            {
+              "label": "الكلمة على غطاء العلبة (فارغة = اسم المتجر)",
+              "label_en": "Word on the lid (empty = the store’s name)",
+              "note": {
+                "ar": "اسمك على غطاء العلبة.",
+                "en": "Your name on the lid."
+              }
+            },
+            {
+              "label": "ترتيب الجزأين (كمبيوتر)",
+              "label_en": "Order of the two parts (computer)",
+              "note": {
+                "ar": "يبدّل مكان الجزأين على الكمبيوتر: عادي أو معكوس، ليتنوع شكل الصفحة.",
+                "en": "Swaps the two halves on computers, normal or turned round, so the page varies."
+              }
+            }
+          ]
+        },
+        {
+          "id": "deals",
+          "title": {
+            "ar": "العروض وتذاكر الكوبونات",
+            "en": "Offers and coupon tickets"
+          },
+          "image": "/docs/sufra/deals.webp",
+          "image_mobile": "/docs/sufra/deals-m.webp",
+          "text": {
+            "ar": "عرض كبير بعدّاد ونجمة سعر وصورة طبق، وتحته تذاكر كوبونات ورقية ينسخ العميل كودها بضغطة.",
+            "en": "A large offer with a countdown, a price star and a dish, above paper coupon tickets whose code is copied in one tap."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «العروض وتذاكر الكوبونات»، أو اضغط عليه إن كان موجودًا.",
+              "أنشئ الكود في لوحة زد أولًا، ثم اكتبه في التذكرة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «العروض وتذاكر الكوبونات» (Offers and coupon tickets), or click it if it is already there.",
+              "Create the code in the Zid dashboard first, then write it on the ticket.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "العرض: عدّاد",
+              "label_en": "Offer: countdown",
+              "note": {
+                "ar": "حتى نهاية اليوم، أو حتى تاريخ تكتبه، أو بلا عدّاد.",
+                "en": "Until the end of the day, until a date you write, or none."
+              }
+            },
+            {
+              "label": "العرض: المنتج",
+              "label_en": "Offer: product",
+              "note": {
+                "ar": "الصنف الذي يُضاف من العرض.",
+                "en": "The dish added from the offer."
+              }
+            },
+            {
+              "label": "الكود",
+              "label_en": "Code",
+              "note": {
+                "ar": "يُكتب كما هو في زد بالضبط.",
+                "en": "Written exactly as in Zid."
+              }
+            },
+            {
+              "label": "متى يظهر؟",
+              "label_en": "When does it show?",
+              "note": {
+                "ar": "تذكرة تظهر في رمضان وحده.",
+                "en": "A ticket that shows only in Ramadan."
+              }
+            },
+            {
+              "label": "ترتيب الجزأين (كمبيوتر)",
+              "label_en": "Order of the two parts (computer)",
+              "note": {
+                "ar": "يبدّل مكان الجزأين على الكمبيوتر: عادي أو معكوس، ليتنوع شكل الصفحة.",
+                "en": "Swaps the two halves on computers, normal or turned round, so the page varies."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "استعمل العدّاد لعرض ينتهي فعلًا، واكتب شروط الكود على التذكرة.",
+            "en": "Use the countdown for an offer that truly ends, and write the code’s conditions on the ticket."
+          }
+        },
+        {
+          "id": "row",
+          "title": {
+            "ar": "أصناف مختارة (شبكة أو سير يمشي)",
+            "en": "Chosen dishes (grid or a moving belt)"
+          },
+          "image": "/docs/sufra/row.webp",
+          "image_mobile": "/docs/sufra/row-m.webp",
+          "text": {
+            "ar": "أصناف تختارها أو الأحدث أو الأكثر طلبًا أو قسم كامل، بأربعة أشكال: سير مطعم تمشي عليه الصحون، أو شبكة، أو صف يُسحب، أو أسطر منيو.",
+            "en": "Dishes you pick, the newest, the most ordered or a whole section, in four forms: a restaurant belt with plates passing by, a grid, a row to drag, or menu lines."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «أصناف مختارة (شبكة أو سير يمشي)»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «أصناف مختارة (شبكة أو سير يمشي)» (Chosen dishes (grid or a moving belt)), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "أي أصناف؟",
+              "label_en": "Which dishes?",
+              "note": {
+                "ar": "أصناف تختارها، أو الأحدث، أو الأكثر طلبًا، أو كل الأصناف، أو قسم كامل.",
+                "en": "Dishes you pick, the newest, the most ordered, every dish, or a whole section."
+              }
+            },
+            {
+              "label": "الشكل",
+              "label_en": "Look",
+              "note": {
+                "ar": "أربعة أشكال.",
+                "en": "Four forms."
+              }
+            },
+            {
+              "label": "العدد",
+              "label_en": "How many",
+              "note": {
+                "ar": "كم صنفًا يظهر.",
+                "en": "How many dishes show."
+              }
+            },
+            {
+              "label": "سرعة السير (0 = واقف)",
+              "label_en": "Belt speed (0 = still)",
+              "note": {
+                "ar": "سرعة السير، والصفر يوقفه.",
+                "en": "The speed of the belt; zero stops it."
+              }
+            },
+            {
+              "label": "يتقدم الصف وحده كل (0 = لا يتقدم)",
+              "label_en": "The row moves on by itself every (0 = never)",
+              "note": {
+                "ar": "الثواني بين نقلة وأخرى حين يتحرك الصف وحده، والصفر يوقفه.",
+                "en": "The seconds between moves when the row travels by itself; zero stops it."
+              }
+            }
+          ]
+        },
+        {
+          "id": "belt",
+          "title": {
+            "ar": "سير الأقسام",
+            "en": "The belt of sections"
+          },
+          "image": "/docs/sufra/belt.webp",
+          "image_mobile": "/docs/sufra/belt-m.webp",
+          "text": {
+            "ar": "سير تمشي عليه أقسامك صحونًا، ويقف عند لمسه، ولمن يفضّل السحب بإصبعه.",
+            "en": "A belt that carries your sections as plates; it stops when touched and can be dragged."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «سير الأقسام»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «سير الأقسام» (The belt of sections), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الصحون (فارغة = أقسام القائمة الرئيسية بصورها)",
+              "label_en": "Plates (empty = the main menu with its pictures)",
+              "note": {
+                "ar": "فارغة تعني أقسام القائمة الرئيسية بصورها.",
+                "en": "Empty means the main-menu sections with their pictures."
+              }
+            },
+            {
+              "label": "السرعة (0 = واقف)",
+              "label_en": "Speed (0 = still)",
+              "note": {
+                "ar": "الصفر يوقف الحركة.",
+                "en": "Zero stops the motion."
+              }
+            },
+            {
+              "label": "حجم الصحن (كمبيوتر)",
+              "label_en": "Plate size (computer)",
+              "note": {
+                "ar": "حجم الصحن على الكمبيوتر.",
+                "en": "The plate size on computers."
+              }
+            },
+            {
+              "label": "الصورة",
+              "label_en": "Picture",
+              "note": {
+                "ar": "القسم الذي ليس له صورة يأخذ صورة أول صنف فيه.",
+                "en": "A section with no picture takes the picture of its first dish."
+              }
+            }
+          ]
+        },
+        {
+          "id": "layers",
+          "title": {
+            "ar": "الطبق يتفكك طبقات مع التمرير",
+            "en": "The dish comes apart with the scroll"
+          },
+          "image": "/docs/sufra/layers.webp",
+          "image_mobile": "/docs/sufra/layers-m.webp",
+          "text": {
+            "ar": "طبق يتفكك إلى طبقاته مع التمرير ثم يعود، واسم كل طبقة وسطر عنها يظهران بجانبها. أجمل مع البرجر والساندويتش والكيك.",
+            "en": "A dish that comes apart into its layers as you scroll and closes again, with the name of each layer and a line beside it. Best with burgers, sandwiches and cakes."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «الطبق يتفكك طبقات مع التمرير»، أو اضغط عليه إن كان موجودًا.",
+              "ارفع صورة مفرّغة لكل طبقة، من الأعلى إلى الأسفل.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «الطبق يتفكك طبقات مع التمرير» (The dish comes apart with the scroll), or click it if it is already there.",
+              "Upload a cut-out photo of each layer, from top to bottom.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "العرض",
+              "label_en": "Width",
+              "note": {
+                "ar": "عرض الطبقة نسبة إلى غيرها.",
+                "en": "The width of the layer beside the others."
+              }
+            },
+            {
+              "label": "كم تدخل في الطبقة التي تحتها وهي مجموعة",
+              "label_en": "How far it sinks into the layer below when closed",
+              "note": {
+                "ar": "كم تدخل في الطبقة التي تحتها حين يُغلق الطبق.",
+                "en": "How far it sinks into the one below when the dish closes."
+              }
+            },
+            {
+              "label": "المنتج",
+              "label_en": "Product",
+              "note": {
+                "ar": "الصنف الذي يُضاف من القسم.",
+                "en": "The dish added from the section."
+              }
+            },
+            {
+              "label": "ترتيب الجزأين (كمبيوتر)",
+              "label_en": "Order of the two parts (computer)",
+              "note": {
+                "ar": "يبدّل مكان الجزأين على الكمبيوتر: عادي أو معكوس، ليتنوع شكل الصفحة.",
+                "en": "Swaps the two halves on computers, normal or turned round, so the page varies."
+              }
+            }
+          ]
+        },
+        {
+          "id": "story",
+          "title": {
+            "ar": "قصة المطبخ: صورة ونص وأرقام",
+            "en": "The kitchen’s story: picture, text, numbers"
+          },
+          "image": "/docs/sufra/story.webp",
+          "image_mobile": "/docs/sufra/story-m.webp",
+          "text": {
+            "ar": "قصة مطبخك: صورة كبيرة بشكل قوس أو صحن، وصورة صغيرة فوقها، ونص وزر وثلاثة أرقام.",
+            "en": "The story of your kitchen: a big picture shaped as an arch or a plate, a small one over it, text, a button and three numbers."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «قصة المطبخ: صورة ونص وأرقام»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «قصة المطبخ: صورة ونص وأرقام» (The kitchen’s story: picture, text, numbers), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل الصورة",
+              "label_en": "Shape of the picture",
+              "note": {
+                "ar": "قوس، أو صحن دائري، أو زوايا دائرية، أو صورة مفرّغة.",
+                "en": "An arch, a round plate, rounded corners, or a cut-out."
+              }
+            },
+            {
+              "label": "صورة ثانية صغيرة فوقها",
+              "label_en": "A small second picture over it",
+              "note": {
+                "ar": "صورة مفرّغة صغيرة تتحرك فوق الكبيرة.",
+                "en": "A small cut-out that moves over the big picture."
+              }
+            },
+            {
+              "label": "أرقام أو حقائق",
+              "label_en": "Numbers or facts",
+              "note": {
+                "ar": "مثل: 12 سنة، أو فرعان.",
+                "en": "For example: 12 years, or two branches."
+              }
+            }
+          ]
+        },
+        {
+          "id": "features",
+          "title": {
+            "ar": "مميزات المطعم",
+            "en": "What the kitchen promises"
+          },
+          "image": "/docs/sufra/features.webp",
+          "image_mobile": "/docs/sufra/features-m.webp",
+          "text": {
+            "ar": "وعودك للعميل بأيقونات في دوائر ملوّنة: يُحضّر عند الطلب، تغليف يحفظ الحرارة، سعرات واضحة.",
+            "en": "Your promises to shoppers, with icons in coloured circles: made when ordered, packed to stay hot, clear calories."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «مميزات المطعم»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «مميزات المطعم» (What the kitchen promises), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الأيقونة",
+              "label_en": "Icon",
+              "note": {
+                "ar": "أكثر من ثلاثين أيقونة طعام وتوصيل.",
+                "en": "More than thirty food and delivery icons."
+              }
+            },
+            {
+              "label": "أو صورة صغيرة",
+              "label_en": "Or a small picture",
+              "note": {
+                "ar": "صورة صغيرة بدل الأيقونة.",
+                "en": "A small picture instead of the icon."
+              }
+            },
+            {
+              "label": "العدد في الصف (جوال)",
+              "label_en": "In a row (phone)",
+              "note": {
+                "ar": "واحد أو اثنان في الصف على الجوال.",
+                "en": "One or two per row on phones."
+              }
+            }
+          ]
+        },
+        {
+          "id": "reels",
+          "title": {
+            "ar": "فيديوهات إنستقرام وتيك توك وفيسبوك ويوتيوب",
+            "en": "Instagram, TikTok, Facebook and YouTube films"
+          },
+          "image": "/docs/sufra/reels.webp",
+          "image_mobile": "/docs/sufra/reels-m.webp",
+          "text": {
+            "ar": "مقاطعك الطولية من إنستقرام وتيك توك وفيسبوك ويوتيوب وسناب شات، وتحت كل مقطع الصنف الذي يظهر فيه ليُضاف إلى السلة.",
+            "en": "Your tall films from Instagram, TikTok, Facebook, YouTube and Snapchat, each with the dish it shows ready to add to the cart."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «فيديوهات إنستقرام وتيك توك وفيسبوك ويوتيوب»، أو اضغط عليه إن كان موجودًا.",
+              "ارفع المقطع ليعمل داخل الصفحة، أو الصق رابطه مع صورة غلاف.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «فيديوهات إنستقرام وتيك توك وفيسبوك ويوتيوب» (Instagram, TikTok, Facebook and YouTube films), or click it if it is already there.",
+              "Upload the film to play inside the page, or paste its link with a cover picture.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "المنصة",
+              "label_en": "Platform",
+              "note": {
+                "ar": "يظهر شعار المنصة على المقطع.",
+                "en": "The platform’s mark shows on the film."
+              }
+            },
+            {
+              "label": "الصنف الذي يظهر في المقطع",
+              "label_en": "Dish shown in the film",
+              "note": {
+                "ar": "الصنف الذي يُضاف من المقطع.",
+                "en": "The dish added from the film."
+              }
+            },
+            {
+              "label": "المقطع الظاهر يعمل وحده بلا صوت",
+              "label_en": "The visible film plays by itself, without sound",
+              "note": {
+                "ar": "يعمل المقطع الظاهر وحده بلا صوت، والضغطة تشغّل الصوت.",
+                "en": "The film in view plays silently; a tap turns the sound on."
+              }
+            },
+            {
+              "label": "يتقدم الصف وحده كل (0 = لا يتقدم)",
+              "label_en": "The row moves on by itself every (0 = never)",
+              "note": {
+                "ar": "الثواني بين نقلة وأخرى حين يتحرك الصف وحده، والصفر يوقفه.",
+                "en": "The seconds between moves when the row travels by itself; zero stops it."
+              }
+            }
+          ]
+        },
+        {
+          "id": "reviews",
+          "title": {
+            "ar": "آراء على صحون تتدحرج",
+            "en": "Reviews on rolling plates"
+          },
+          "image": "/docs/sufra/reviews.webp",
+          "image_mobile": "/docs/sufra/reviews-m.webp",
+          "text": {
+            "ar": "آراء عملائك على صحون تتدحرج مع السحب، ومع كل رأي الطبق الذي طلبه صاحبه.",
+            "en": "Your customers’ words on plates that roll as you drag, each with the dish they ordered."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «آراء على صحون تتدحرج»، أو اضغط عليه إن كان موجودًا.",
+              "انقل آراء عملائك الحقيقية من خرائط قوقل أو واتساب، بعد إذنهم.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «آراء على صحون تتدحرج» (Reviews on rolling plates), or click it if it is already there.",
+              "Copy the real words of your customers from Google Maps or WhatsApp, with their permission.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الرأي",
+              "label_en": "Review",
+              "note": {
+                "ar": "جملة أو جملتان تكفيان.",
+                "en": "A sentence or two is enough."
+              }
+            },
+            {
+              "label": "ماذا طلب؟",
+              "label_en": "What was ordered?",
+              "note": {
+                "ar": "اسم الطبق تحت الرأي.",
+                "en": "The dish named under the words."
+              }
+            },
+            {
+              "label": "لون حافة الصحن",
+              "label_en": "Colour of the plate’s rim",
+              "note": {
+                "ar": "لون حافة الصحن.",
+                "en": "The colour of the plate’s rim."
+              }
+            },
+            {
+              "label": "يتقدم الصف وحده كل (0 = لا يتقدم)",
+              "label_en": "The row moves on by itself every (0 = never)",
+              "note": {
+                "ar": "الثواني بين نقلة وأخرى حين يتحرك الصف وحده، والصفر يوقفه.",
+                "en": "The seconds between moves when the row travels by itself; zero stops it."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "الآراء التي تأتي مع الثيم نصوص للعرض فقط. استبدلها قبل نشر متجرك.",
+            "en": "The words that come with the theme are samples for display. Replace them before you open your store."
+          }
+        },
+        {
+          "id": "branches",
+          "title": {
+            "ar": "الفروع والطريق إلى الباب",
+            "en": "Branches and the way to the door"
+          },
+          "image": "/docs/sufra/branches.webp",
+          "image_mobile": "/docs/sufra/branches-m.webp",
+          "text": {
+            "ar": "فروعك بمواعيدها وحالتها الآن: مفتوح أو مغلق ومتى يفتح، وخريطة مرسومة يسير عليها المندوب، وزر يختار أقرب فرع إلى العميل.",
+            "en": "Your branches with their hours and their state now: open, or closed and when they open, a drawn map with the rider on his way, and a button that finds the branch nearest to the shopper."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «الفروع والطريق إلى الباب»، أو اضغط عليه إن كان موجودًا.",
+              "أضف الفروع من إعدادات الثيم ← «الفروع والمواعيد»، فتظهر هنا وفي الهيدر والفوتر وصفحة الفروع.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «الفروع والطريق إلى الباب» (Branches and the way to the door), or click it if it is already there.",
+              "Add the branches in theme settings → «الفروع والمواعيد» (Branches and hours); they show here, in the header, the footer and the branches page.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "زر «الأقرب لموقعي» (فارغ = بلا زر)",
+              "label_en": "“Nearest to me” button (empty = none)",
+              "note": {
+                "ar": "يسأل عن موقع العميل ثم يرتّب الفروع بالمسافة. وفارغ يخفيه.",
+                "en": "Asks for the shopper’s place, then sorts the branches by distance. Empty hides it."
+              }
+            },
+            {
+              "label": "الخريطة المرسومة",
+              "label_en": "The drawn map",
+              "note": {
+                "ar": "تظهر أو تختفي.",
+                "en": "Show or hide it."
+              }
+            },
+            {
+              "label": "ترتيب الجزأين (كمبيوتر)",
+              "label_en": "Order of the two parts (computer)",
+              "note": {
+                "ar": "يبدّل مكان الجزأين على الكمبيوتر: عادي أو معكوس، ليتنوع شكل الصفحة.",
+                "en": "Swaps the two halves on computers, normal or turned round, so the page varies."
+              }
+            }
+          ]
+        },
+        {
+          "id": "event",
+          "title": {
+            "ar": "طلب مناسبة كبيرة على واتساب",
+            "en": "A large occasion by WhatsApp"
+          },
+          "image": "/docs/sufra/event.webp",
+          "image_mobile": "/docs/sufra/event-m.webp",
+          "text": {
+            "ar": "طلب للعزائم والمناسبات: النوع والتاريخ والعدد والملاحظات، ومعاينة لرسالة واتساب قبل إرسالها إلى متجرك.",
+            "en": "A request for banquets and occasions: the type, date, number and notes, with a preview of the WhatsApp message before it is sent to your store."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «طلب مناسبة كبيرة على واتساب»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «طلب مناسبة كبيرة على واتساب» (A large occasion by WhatsApp), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "أنواع المناسبات بينها فاصلة، مثل: عزيمة، زواج، اجتماع عمل",
+              "label_en": "Kinds of occasion with commas, like: Dinner, Wedding, Business",
+              "note": {
+                "ar": "أنواع بينها فاصلة، مثل: عزيمة، زواج، اجتماع عمل.",
+                "en": "Types with commas, such as banquet, wedding, work meeting."
+              }
+            },
+            {
+              "label": "أقرب موعد بعد كم يوم؟",
+              "label_en": "Earliest date after how many days?",
+              "note": {
+                "ar": "أقل عدد أيام قبل الموعد.",
+                "en": "The fewest days before the date."
+              }
+            },
+            {
+              "label": "رقم واتساب آخر لهذه الطلبات (فارغ = رقم المتجر)",
+              "label_en": "Another WhatsApp number for these orders (empty = the store’s)",
+              "note": {
+                "ar": "رقم آخر لهذه الطلبات، وفارغ يستعمل رقم المتجر.",
+                "en": "Another number for these orders; empty uses the store’s number."
+              }
+            },
+            {
+              "label": "ترتيب الجزأين (كمبيوتر)",
+              "label_en": "Order of the two parts (computer)",
+              "note": {
+                "ar": "يبدّل مكان الجزأين على الكمبيوتر: عادي أو معكوس، ليتنوع شكل الصفحة.",
+                "en": "Swaps the two halves on computers, normal or turned round, so the page varies."
+              }
+            }
+          ]
+        },
+        {
+          "id": "countdown",
+          "title": {
+            "ar": "عدّاد لموعد كبير (رمضان، العيد)",
+            "en": "Countdown to a large day (Ramadan, Eid)"
+          },
+          "image": "/docs/sufra/countdown.webp",
+          "image_mobile": "/docs/sufra/countdown-m.webp",
+          "text": {
+            "ar": "عدّاد لموعد ينتظره الناس: أول رمضان، أو العيد، أو افتتاح فرع، مع صورة مفرّغة وزر.",
+            "en": "A countdown to a day people wait for: the first of Ramadan, Eid, or a branch opening, with a cut-out picture and a button."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «عدّاد لموعد كبير (رمضان، العيد)»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «عدّاد لموعد كبير (رمضان، العيد)» (Countdown to a large day (Ramadan, Eid)), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الموعد، مثل 2027-02-08 00:00",
+              "label_en": "The day, like 2027-02-08 00:00",
+              "note": {
+                "ar": "السنة ثم الشهر ثم اليوم والساعة، مثل 2027-02-08 00:00.",
+                "en": "Year, month, day and hour, such as 2027-02-08 00:00."
+              }
+            },
+            {
+              "label": "النص بعد وصول الموعد (فارغ = يختفي القسم)",
+              "label_en": "Text after the day comes (empty = the section hides)",
+              "note": {
+                "ar": "جملة تظهر بعد الموعد، وفارغة يختفي القسم.",
+                "en": "A line shown after the date; empty hides the section."
+              }
+            },
+            {
+              "label": "ترتيب الجزأين (كمبيوتر)",
+              "label_en": "Order of the two parts (computer)",
+              "note": {
+                "ar": "يبدّل مكان الجزأين على الكمبيوتر: عادي أو معكوس، ليتنوع شكل الصفحة.",
+                "en": "Swaps the two halves on computers, normal or turned round, so the page varies."
+              }
+            }
+          ]
+        },
+        {
+          "id": "posts",
+          "title": {
+            "ar": "من المدونة: وصفات ومقالات",
+            "en": "From the blog: recipes and articles"
+          },
+          "image": "/docs/sufra/posts.webp",
+          "image_mobile": "/docs/sufra/posts-m.webp",
+          "text": {
+            "ar": "أحدث مقالات مدونتك ووصفاتك، أو مقالات تكتبها هنا مباشرة.",
+            "en": "Your latest articles and recipes, or entries you write right here."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «من المدونة: وصفات ومقالات»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «من المدونة: وصفات ومقالات» (From the blog: recipes and articles), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "العدد",
+              "label_en": "How many",
+              "note": {
+                "ar": "كم مقالًا يظهر.",
+                "en": "How many articles show."
+              }
+            },
+            {
+              "label": "تصنيف واحد من المدونة كما في رابطه (فارغ = الكل)",
+              "label_en": "One blog category as in its link (empty = all)",
+              "note": {
+                "ar": "لعرض تصنيف واحد من المدونة.",
+                "en": "To show one blog category."
+              }
+            },
+            {
+              "label": "أو مقالات تكتبها هنا",
+              "label_en": "Or articles you write here",
+              "note": {
+                "ar": "صورة وعنوان ورابط لكل بند.",
+                "en": "A picture, a title and a link for each."
+              }
+            }
+          ]
+        },
+        {
+          "id": "faq",
+          "title": {
+            "ar": "أسئلة شائعة",
+            "en": "Questions"
+          },
+          "image": "/docs/sufra/faq.webp",
+          "image_mobile": "/docs/sufra/faq-m.webp",
+          "text": {
+            "ar": "أسئلة قصيرة تنفتح بالضغط، وبجانبها صورة طبق. تظهر الأسئلة في نتائج البحث بصيغتها المنظمة.",
+            "en": "Short questions that open on a tap, with a dish beside them. They are also written for search engines in their own format."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «أسئلة شائعة»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «أسئلة شائعة» (Questions), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "السؤال",
+              "label_en": "Question",
+              "note": {
+                "ar": "اكتبه كما يسأله العميل.",
+                "en": "Write it the way shoppers ask it."
+              }
+            },
+            {
+              "label": "أول سؤال مفتوح",
+              "label_en": "First question open",
+              "note": {
+                "ar": "أول سؤال مفتوح عند الدخول.",
+                "en": "The first one opens on arrival."
+              }
+            },
+            {
+              "label": "ترتيب الجزأين (كمبيوتر)",
+              "label_en": "Order of the two parts (computer)",
+              "note": {
+                "ar": "يبدّل مكان الجزأين على الكمبيوتر: عادي أو معكوس، ليتنوع شكل الصفحة.",
+                "en": "Swaps the two halves on computers, normal or turned round, so the page varies."
+              }
+            }
+          ]
+        },
+        {
+          "id": "apps",
+          "title": {
+            "ar": "اطلبنا أيضًا من التطبيقات",
+            "en": "Also find us on the apps"
+          },
+          "image": "/docs/sufra/apps.webp",
+          "image_mobile": "/docs/sufra/apps-m.webp",
+          "text": {
+            "ar": "أزرار لمتجرك في تطبيقات التوصيل أو لأي طرق طلب أخرى، بألوانها وشعاراتها.",
+            "en": "Buttons to your store on delivery apps or any other way to order, in their colours and with their logos."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «اطلبنا أيضًا من التطبيقات»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «اطلبنا أيضًا من التطبيقات» (Also find us on the apps), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الشعار",
+              "label_en": "Logo",
+              "note": {
+                "ar": "شعار التطبيق بخلفية شفافة.",
+                "en": "The app’s logo with a clear background."
+              }
+            },
+            {
+              "label": "رابط متجرك في التطبيق",
+              "label_en": "Link of your store in the app",
+              "note": {
+                "ar": "رابط صفحتك داخل التطبيق.",
+                "en": "The link to your page in the app."
+              }
+            },
+            {
+              "label": "لون الزر",
+              "label_en": "Button colour",
+              "note": {
+                "ar": "لون الزر.",
+                "en": "The colour of the button."
+              }
+            }
+          ]
+        },
+        {
+          "id": "banner",
+          "title": {
+            "ar": "بانر عريض: صورة أو فيديو",
+            "en": "Wide banner: photo or film"
+          },
+          "image": "/docs/sufra/banner.webp",
+          "image_mobile": "/docs/sufra/banner-m.webp",
+          "text": {
+            "ar": "بانر عريض بصورة أو فيديو، وعنوان وزر، وبطاقة صنف صغيرة فوقه إن أردت.",
+            "en": "A wide banner with a photo or a film, a title, a button and, if you like, a small dish card on it."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «بانر عريض: صورة أو فيديو»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «بانر عريض: صورة أو فيديو» (Wide banner: photo or film), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الصورة (جوال)",
+              "label_en": "Photo (phone)",
+              "note": {
+                "ar": "صورة طولية للجوال.",
+                "en": "A tall picture for phones."
+              }
+            },
+            {
+              "label": "تغميق الصورة تحت النص",
+              "label_en": "Darken the photo under the text",
+              "note": {
+                "ar": "ليُقرأ النص فوق الصور الفاتحة.",
+                "en": "So the words read well on light pictures."
+              }
+            },
+            {
+              "label": "بعرض الصفحة كاملًا",
+              "label_en": "Full width of the page",
+              "note": {
+                "ar": "من طرف الصفحة إلى طرفها.",
+                "en": "From edge to edge."
+              }
+            },
+            {
+              "label": "مكان الكلام",
+              "label_en": "Place of the words",
+              "note": {
+                "ar": "في بداية السطر أو الوسط أو النهاية.",
+                "en": "At the start, in the middle or at the end."
+              }
+            }
+          ]
+        },
+        {
+          "id": "text",
+          "title": {
+            "ar": "نص حر",
+            "en": "Free text"
+          },
+          "image": "/docs/sufra/text.webp",
+          "image_mobile": "/docs/sufra/text-m.webp",
+          "text": {
+            "ar": "عنوان ونص وزر، لجملة تعريف أو إعلان قصير.",
+            "en": "A title, text and a button for an introduction or a short notice."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «نص حر»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «نص حر» (Free text), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "النص",
+              "label_en": "Text",
+              "note": {
+                "ar": "نص منسّق بفقرات وروابط.",
+                "en": "Formatted text with paragraphs and links."
+              }
+            },
+            {
+              "label": "نص الزر",
+              "label_en": "Button text",
+              "note": {
+                "ar": "فارغ يخفي الزر.",
+                "en": "Empty hides the button."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ticker",
+          "title": {
+            "ar": "شريط كلمات يمشي",
+            "en": "A band of moving words"
+          },
+          "image": "/docs/sufra/ticker.webp",
+          "image_mobile": "/docs/sufra/ticker-m.webp",
+          "text": {
+            "ar": "شريط كلمات كبيرة يمشي بعرض الصفحة، وبين الكلمات صور صغيرة.",
+            "en": "A band of large words moving across the page with small pictures between them."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «شريط كلمات يمشي»، أو اضغط عليه إن كان موجودًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «شريط كلمات يمشي» (A band of moving words), or click it if it is already there.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الكلمات",
+              "label_en": "Words",
+              "note": {
+                "ar": "كلمة وصورة ورابط لكل بند.",
+                "en": "A word, a picture and a link for each."
+              }
+            },
+            {
+              "label": "ميل الشريط",
+              "label_en": "Tilt of the band",
+              "note": {
+                "ar": "ميل خفيف يكسر استقامة الصفحة.",
+                "en": "A slight tilt that breaks the straight lines."
+              }
+            },
+            {
+              "label": "زمن الدورة (أكبر = أبطأ)",
+              "label_en": "Time of a round (higher = slower)",
+              "note": {
+                "ar": "كلما زاد الرقم أبطأ الشريط.",
+                "en": "A larger number moves slower."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "order-group",
+      "title": {
+        "ar": "الطلب: الصنف والفاتورة",
+        "en": "Ordering: the dish and the receipt"
+      },
+      "sections": [
+        {
+          "id": "card",
+          "title": {
+            "ar": "كارت الصنف",
+            "en": "The dish card"
+          },
+          "image": "/docs/sufra/card.webp",
+          "image_mobile": "/docs/sufra/card-m.webp",
+          "text": {
+            "ar": "كارت بصورة الصنف وسعره وسعراته وزر + يتحول إلى عدّاد كمية في مكانه. والصنف الذي له خيارات يفتح نافذة الاختيار فوق المنيو، فلا يترك العميل الصفحة.",
+            "en": "A card with the dish, its price and calories, and a + that turns into a quantity counter in place. A dish with options opens a window over the menu, so shoppers never leave the page."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «كارت الصنف».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «كارت الصنف» (Dish card).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الضغط على الصنف يفتح",
+              "label_en": "A tap on a dish opens",
+              "note": {
+                "ar": "نافذة فوق المنيو أسرع للطلب، أو صفحة المنتج كاملة.",
+                "en": "A window over the menu is quicker to order from, or the full product page."
+              }
+            },
+            {
+              "label": "إظهار السعرات والكافيين",
+              "label_en": "Show calories and caffeine",
+              "note": {
+                "ar": "من كلمة «سعرات» في الصنف.",
+                "en": "From the «calories» keyword of the dish."
+              }
+            },
+            {
+              "label": "إظهار علامات «حار» و«الأكثر طلبًا» والملح",
+              "label_en": "Show «spicy», «most wanted» and salt marks",
+              "note": {
+                "ar": "علامات الحار والأكثر طلبًا والملح.",
+                "en": "The marks for spicy, most ordered and salty."
+              }
+            },
+            {
+              "label": "إظهار زر المفضلة",
+              "label_en": "Show the favourite button",
+              "note": {
+                "ar": "زر المفضلة على الكارت.",
+                "en": "The favourites button on the card."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "إن كنت تعتمد على إعلانات إعادة الاستهداف، فاجعل الضغط على الصنف يفتح صفحته كاملة: زد يرسل حدث مشاهدة المنتج إلى منصات الإعلان من صفحة المنتج وحدها.",
+            "en": "If you rely on retargeting ads, let a press on a dish open its full page: Zid sends the product-view event to ad platforms from the product page only."
+          }
+        },
+        {
+          "id": "sheet",
+          "title": {
+            "ar": "نافذة الطلب: المقاسات والإضافات والملاحظة",
+            "en": "The order window: sizes, extras and a note"
+          },
+          "image": "/docs/sufra/sheet.webp",
+          "image_mobile": "/docs/sufra/sheet-m.webp",
+          "text": {
+            "ar": "تفتح فوق المنيو بصورة الصنف ومقاساته وإضافاته وخانة كتابة إن وُجدت، ويتغير السعر مع كل اختيار، ثم يدخل الصنف الفاتورة بخياراته مكتوبة.",
+            "en": "Opens over the menu with the dish, its sizes, its extras and a text field if there is one. The price changes with every choice, and the dish enters the receipt with its choices written out."
+          },
+          "steps": {
+            "ar": [
+              "أضف المقاسات في لوحة زد من «خيارات المنتج»، وانشر كل خيار.",
+              "أضف الإضافات من «تخصيص المنتج» ← إضافة تخصيص ← اختيار متعدد، ولكل إضافة سعرها.",
+              "لكتابة اسم على كيكة: أضف من المكان نفسه خانة نص."
+            ],
+            "en": [
+              "Add the sizes in the Zid dashboard under product options, and publish every option.",
+              "Add the extras under “Product customization” → Add customization → Multiple selection, each with its price.",
+              "For a name on a cake: add a text field in the same place."
+            ]
+          },
+          "settings": [
+            {
+              "label": "أسماء الخيارات التي تظهر صحونًا تكبر (افصل بينها بفاصلة)",
+              "label_en": "Options shown as growing plates (separate with commas)",
+              "note": {
+                "ar": "أسماء الخيارات التي تظهر صحونًا تكبر، مثل: الحجم.",
+                "en": "The option names shown as growing plates, such as: Size."
+              }
+            },
+            {
+              "label": "صور الإضافات (تُوضع على الطاولة عند اختيارها)",
+              "label_en": "Pictures of the extras (they land on the table when chosen)",
+              "note": {
+                "ar": "صورة كل إضافة تُوضع على الطاولة عند اختيارها.",
+                "en": "A picture for each extra, set on the table when it is chosen."
+              }
+            }
+          ]
+        },
+        {
+          "id": "dish",
+          "title": {
+            "ar": "صفحة الصنف: الطبق على الطاولة",
+            "en": "The dish page: the dish on its table"
+          },
+          "image": "/docs/sufra/dish.webp",
+          "image_mobile": "/docs/sufra/dish-m.webp",
+          "text": {
+            "ar": "الطبق على طاولة يدور مع التمرير، وحوله صحون صغيرة بعدد من يكفيهم، وخلفه أول كلمة من اسمه بحجم الشاشة. المقاسات صحون تكبر، والإضافات تنزل على المفرش، وبون مطبخ يُطبع مع كل اختيار.",
+            "en": "The dish sits on a table and turns as you scroll, with small plates around it for the people it serves and the first word of its name behind it. Sizes are plates that grow, extras land on the cloth, and a kitchen ticket prints with every choice."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «صفحة الصنف: الطبق والطاولة».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة الصنف: الطبق والطاولة» (Dish page: the dish and its table).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "مفرش الطاولة",
+              "label_en": "Table cloth",
+              "note": {
+                "ar": "كاروهات أو سادة أو خشب.",
+                "en": "Checked, plain or wood."
+              }
+            },
+            {
+              "label": "لون الأرضية",
+              "label_en": "Ground colour",
+              "note": {
+                "ar": "لون لكل قسم وحده، أو لون واحد لكل الأصناف.",
+                "en": "A colour for each section by itself, or one for every dish."
+              }
+            },
+            {
+              "label": "صحون صغيرة حول الطبق بعدد من يكفيهم",
+              "label_en": "Small plates around the dish for everyone it serves",
+              "note": {
+                "ar": "من كلمة «يكفي» في الصنف.",
+                "en": "From the «serves» keyword."
+              }
+            },
+            {
+              "label": "بون المطبخ يُطبع مع كل اختيار (في الشاشات الكبيرة)",
+              "label_en": "A kitchen ticket prints every choice (large screens)",
+              "note": {
+                "ar": "يظهر في الشاشات الكبيرة.",
+                "en": "Shows on large screens."
+              }
+            },
+            {
+              "label": "زر «اطلبه الآن»",
+              "label_en": "«Buy it now» button",
+              "note": {
+                "ar": "يأخذ العميل إلى الدفع مباشرة.",
+                "en": "Takes shoppers straight to checkout."
+              }
+            }
+          ]
+        },
+        {
+          "id": "parts",
+          "title": {
+            "ar": "تحت الطبق: القيمة الغذائية والتسخين وكمّل السُفرة",
+            "en": "Under the dish: nutrition, heating and the rest of the table"
+          },
+          "image": "/docs/sufra/parts.webp",
+          "image_mobile": "/docs/sufra/parts-m.webp",
+          "text": {
+            "ar": "تسعة أجزاء تظهر أو تختفي: من المطبخ إلى الباب، وماذا في الطبق، وملصق القيمة الغذائية مع وقت حرق السعرات، وسخّنه صح، وكمّل السُفرة، وعن الطبق، والآراء، والأسئلة، وأصناف أكثر. ولكل جزء عنوانه ولونه.",
+            "en": "Nine parts you can show or hide: from the kitchen to the door, what is in the dish, a nutrition label with the time needed to burn the calories, how to heat it, the rest of the table, about the dish, reviews, questions and more dishes. Each has its own title and colour."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «صفحة الصنف: الأجزاء تحت الطبق».",
+              "لتسخين الأصناف: أضف لكل قسم حرارة الفرن والدقائق.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة الصنف: الأجزاء تحت الطبق» (Dish page: the parts under the dish).",
+              "For heating: give each section its oven heat and minutes.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "إظهار: ملصق القيمة الغذائية",
+              "label_en": "Show: nutrition label",
+              "note": {
+                "ar": "يظهر عندما تكتب السعرات في كلمات الصنف.",
+                "en": "Shows once you write the calories in the dish keywords."
+              }
+            },
+            {
+              "label": "ملصق القيمة الغذائية: وقت حرق السعرات",
+              "label_en": "Nutrition label: time to burn the calories",
+              "note": {
+                "ar": "دقائق المشي والجري والدراجة لحرق السعرات.",
+                "en": "Minutes of walking, running and cycling to burn the calories."
+              }
+            },
+            {
+              "label": "سخّنه صح: الأقسام وطريقة تسخينها",
+              "label_en": "Reheat it right: sections and how to reheat them",
+              "note": {
+                "ar": "فرن وميكروويف ومقلاة لكل قسم، ونصيحة.",
+                "en": "Oven, microwave and pan for each section, with a tip."
+              }
+            },
+            {
+              "label": "كمّل السُفرة: أصناف من اختيارك (فارغ = يقترحها زد)",
+              "label_en": "Complete the table: your own picks (empty = Zid suggests them)",
+              "note": {
+                "ar": "أصناف تختارها، أو يقترحها زد.",
+                "en": "Dishes you pick, or suggested by Zid."
+              }
+            },
+            {
+              "label": "إظهار: الآراء",
+              "label_en": "Show: Reviews",
+              "note": {
+                "ar": "التقييمات الحقيقية من زد.",
+                "en": "The real reviews from Zid."
+              }
+            }
+          ]
+        },
+        {
+          "id": "list-page",
+          "title": {
+            "ar": "صفحة المنيو والأقسام",
+            "en": "The menu and section pages"
+          },
+          "image": "/docs/sufra/list-page.webp",
+          "image_mobile": "/docs/sufra/list-page-m.webp",
+          "text": {
+            "ar": "كل أصناف القسم على ورقة منيو أو صحونًا في شبكة، مع أزرار «ماذا تشتهي؟» وترتيب بالسعر والطلب وفلتر سعر، وبطاقة إعلان بين الأصناف إن أردت.",
+            "en": "Every dish of a section on a menu paper or as plates in a grid, with «What do you fancy?» buttons, sorting by price and demand, a price filter and, if you like, an advert among the dishes."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «صفحة المنيو والأقسام».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة المنيو والأقسام» (Menu and section pages).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل الأصناف أولًا",
+              "label_en": "Dishes shown first as",
+              "note": {
+                "ar": "الشكل الأول، ويبدّله العميل بنفسه.",
+                "en": "The first form; shoppers can switch it."
+              }
+            },
+            {
+              "label": "ترتيب الأصناف عند فتح المنيو",
+              "label_en": "Order of the items when the menu opens",
+              "note": {
+                "ar": "الأحدث أولًا، أو بترتيب إضافتها ليظهر المنيو كما رتّبته، أو حسب الطلب أو السعر.",
+                "en": "Newest first, or in the order you added them so the menu reads the way you planned it, or by demand or price."
+              }
+            },
+            {
+              "label": "أزرار «ماذا تشتهي؟» (فارغة = خمسة جاهزة)",
+              "label_en": "Quick need buttons (empty = five ready ones)",
+              "note": {
+                "ar": "أزرارك، وفارغة تعني خمسة جاهزة.",
+                "en": "Your buttons; empty means five ready ones."
+              }
+            },
+            {
+              "label": "لون أعلى الصفحة",
+              "label_en": "Colour of the top",
+              "note": {
+                "ar": "لون لكل قسم وحده، أو لون واحد.",
+                "en": "A colour for each section by itself, or one colour."
+              }
+            },
+            {
+              "label": "بطاقة إعلان بين الأصناف: العنوان",
+              "label_en": "Promo card among the dishes: title",
+              "note": {
+                "ar": "عنوان بطاقة الإعلان، وفارغ يخفيها.",
+                "en": "The advert’s title; empty hides it."
+              }
+            }
+          ]
+        },
+        {
+          "id": "cart",
+          "title": {
+            "ar": "صفحة السلة: الطاولة والفاتورة",
+            "en": "The cart page: the table and the receipt"
+          },
+          "image": "/docs/sufra/cart.webp",
+          "image_mobile": "/docs/sufra/cart-m.webp",
+          "text": {
+            "ar": "طلب العميل صحون على طاولة، وتحتها أسطر بصورها وكمياتها، وبجانبها فاتورة ورقية بالمجموع وكود الخصم. وتقترح الطاولة ما ينقصها: مشروب أو حلى.",
+            "en": "The order is plates on a table, with lines below for pictures and quantities, beside a paper receipt with the total and the discount code. The table suggests what is missing: a drink or a sweet."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «صفحة السلة: الطاولة والفاتورة».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة السلة: الطاولة والفاتورة» (Cart page: the table and the receipt).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "مفرش الطاولة",
+              "label_en": "Table cloth",
+              "note": {
+                "ar": "مفرش الطاولة.",
+                "en": "The tablecloth."
+              }
+            },
+            {
+              "label": "إظهار: ما ينقص السُفرة",
+              "label_en": "Show: What the table still needs",
+              "note": {
+                "ar": "اقتراحات من أقسام لم يطلب منها العميل.",
+                "en": "Suggestions from sections the shopper has not ordered from."
+              }
+            },
+            {
+              "label": "ما ينقص السُفرة: الأقسام بالترتيب (فارغة = أقسام المنيو)",
+              "label_en": "What the table still needs: sections in order (empty = the menu sections)",
+              "note": {
+                "ar": "رتّب الأقسام واكتب سؤالًا لكل واحد، مثل: ومشروب؟",
+                "en": "Order the sections and write a question for each, such as: And a drink?"
+              }
+            }
+          ]
+        },
+        {
+          "id": "receipt",
+          "title": {
+            "ar": "الفاتورة الجانبية وتقسيمها",
+            "en": "The side receipt and splitting it"
+          },
+          "image": "/docs/sufra/receipt.webp",
+          "image_mobile": "/docs/sufra/receipt-m.webp",
+          "text": {
+            "ar": "السلة فاتورة ورقية ثابتة بجانب المنيو على الكمبيوتر، ونافذة من الأسفل على الجوال. تُطبع عليها الأصناف سطرًا سطرًا، ويقسم العميل المجموع على من معه، ويعيد طلبه الأخير بضغطة.",
+            "en": "The cart is a paper receipt fixed beside the menu on computers and a window from below on phones. Dishes print on it line by line, shoppers can split the total between friends, and repeat their last order in one tap."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «الفاتورة (السلة)».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «الفاتورة (السلة)» (The receipt (cart)).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "زر الفاتورة يفتح",
+              "label_en": "The receipt button opens",
+              "note": {
+                "ar": "صفحة الدفع مباشرة، أو صفحة السلة أولًا.",
+                "en": "Straight to checkout, or the cart page first."
+              }
+            },
+            {
+              "label": "«قسّمها علينا»",
+              "label_en": "«Split the bill»",
+              "note": {
+                "ar": "يعرض نصيب كل شخص.",
+                "en": "Shows each person’s share."
+              }
+            },
+            {
+              "label": "«أعد طلبك الأخير» حين تكون السلة فارغة",
+              "label_en": "«Order again» when the cart is empty",
+              "note": {
+                "ar": "يظهر حين تكون السلة فارغة.",
+                "en": "Shows while the cart is empty."
+              }
+            },
+            {
+              "label": "شريط التوصيل المجاني (من إعدادات متجرك)",
+              "label_en": "Free delivery bar (from your store settings)",
+              "note": {
+                "ar": "يقرأ قاعدة التوصيل المجاني من متجرك.",
+                "en": "Reads the free-delivery rule of your store."
+              }
+            }
+          ]
+        },
+        {
+          "id": "offers-zid",
+          "title": {
+            "ar": "العروض: توصيل مجاني وخصم يكبر وباقة بسعر واحد",
+            "en": "Offers: free delivery, growing discounts and one price for a set"
+          },
+          "image": "/docs/sufra/offers-zid.webp",
+          "image_mobile": "/docs/sufra/offers-zid-m.webp",
+          "text": {
+            "ar": "تنشئ العرض في لوحة زد ويعرضه الثيم وحده: دراجة تقترب من البيت كلما اقترب العميل من التوصيل المجاني، وشريط يوضح كم بقي على الخصم التالي، وكارت فوق المنيو يعدّ ما دخل السلة من الباقة.",
+            "en": "You create the offer in the Zid dashboard and the theme shows it by itself: a rider nears the house as the shopper nears free delivery, a line shows how much is left for the next discount, and a card above the menu counts what is already in the cart from the set."
+          },
+          "steps": {
+            "ar": [
+              "التوصيل المجاني: من لوحة زد «التسويق» ← «الخصومات» ← «إنشاء» ← «عرض الشحن المجاني»، واكتب أقل مبلغ.",
+              "خصم يكبر مع الطلب: من صفحة الخصومات نفسها اختر «العروض التصاعدية».",
+              "باقة بسعر واحد، مثل أي 3 مشروبات بـ 33: «التسويق» ← «الحزم التسويقية» ← «إنشاء»، ثم حزمة بسعر ثابت.",
+              "خصومات البنوك: «التسويق» ← «خصومات البنوك». تظهر في صفحة الصنف والسلة لمن يستقبل الدفع عبر مدفوعات زد."
+            ],
+            "en": [
+              "Free delivery: in the Zid dashboard, Marketing → Discounts → Create → the free shipping offer, then write the least amount.",
+              "A discount that grows with the order: pick the tiered offers on the same page.",
+              "One price for a set, such as any 3 drinks for 33: Marketing → Bundle offers → Create, then a fixed-price bundle.",
+              "Bank discounts: Marketing → Bank discounts. They show on the dish page and in the cart for stores that take payment through Zid Pay."
+            ]
+          },
+          "tip": {
+            "ar": "اجعل حد التوصيل المجاني أعلى من متوسط طلبك بقليل، فيضيف العميل صنفًا ليصل إليه.",
+            "en": "Put the free-delivery line a little above your average order, so shoppers add one more dish to reach it."
+          }
+        },
+        {
+          "id": "order-rules",
+          "title": {
+            "ar": "الحد الأدنى والإهداء والنقاط والكوبون",
+            "en": "Least order, gifts, points and codes"
+          },
+          "image": "/docs/sufra/order-rules.webp",
+          "image_mobile": "/docs/sufra/order-rules-m.webp",
+          "text": {
+            "ar": "خيارات من لوحة زد يتبعها الثيم: سطر يقول كم بقي على أقل طلب، وزر «اجعلها هدية» في الفاتورة، ونقاط العميل في صفحة الصنف والسلة، وخانة كود تظهر أو تختفي.",
+            "en": "Choices of the Zid dashboard that the theme follows: a line saying how much is left for the least order, a Make it a gift button in the receipt, the shopper’s points on the dish page and in the cart, and a code field that shows or hides."
+          },
+          "steps": {
+            "ar": [
+              "الحد الأدنى: «الإعدادات» ← «خصائص الطلبات والمنتجات» ← «تفعيل حد أدنى للطلب».",
+              "الإهداء: «الإعدادات» ← «إعدادات الإهداء».",
+              "النقاط: «التسويق» ← «برنامج الولاء».",
+              "خانة الكود: «الإعدادات» ← «إعدادات إتمام عملية الشراء» ← «الخصومات»."
+            ],
+            "en": [
+              "Least order: Settings → Orders and products → turn on the minimum order.",
+              "Gifts: Settings → Gifting settings.",
+              "Points: Marketing → Loyalty program.",
+              "The code field: Settings → Checkout settings → Discounts."
+            ]
+          }
+        },
+        {
+          "id": "preorder",
+          "title": {
+            "ar": "الطلب المسبق لرمضان والمواسم",
+            "en": "Preorders for Ramadan and seasons"
+          },
+          "image": "/docs/sufra/preorder.webp",
+          "image_mobile": "/docs/sufra/preorder-m.webp",
+          "text": {
+            "ar": "صنف يُحجز قبل موعده: شارة على الكارت بكلماتك، وعدّاد حتى نهاية الحجز، وزر «اطلب مسبقًا» في مكان زر الإضافة. ويختفي «الطريق إلى بابك» عن هذا الصنف لأنه لا يصل اليوم.",
+            "en": "A dish booked before its day: a label in your own words on the card, a countdown to the end of booking, and a Preorder now button in place of the add button. The road to the door hides for that dish, since it does not arrive today."
+          },
+          "steps": {
+            "ar": [
+              "من لوحة زد: «المنتجات» ← «حملات الطلب المسبق» ← «إنشاء».",
+              "اكتب العنوان الترويجي وملاحظة الإطلاق، مثل: يصلك في أول أسبوع من رمضان.",
+              "فعّل «إظهار العد التنازلي»، ثم أضف الأصناف من «تعديل المنتجات»."
+            ],
+            "en": [
+              "In the Zid dashboard: Products → Preorder campaigns → Create.",
+              "Write the promo title and the launch note, such as: Delivered in the first week of Ramadan.",
+              "Turn on the countdown, then add the dishes under Edit products."
+            ]
+          }
+        },
+        {
+          "id": "choices",
+          "title": {
+            "ar": "خيارات بالألوان والصور",
+            "en": "Choices as colours and pictures"
+          },
+          "image": "/docs/sufra/choices.webp",
+          "image_mobile": "/docs/sufra/choices-m.webp",
+          "text": {
+            "ar": "الصلصة بصورتها، ولون العلبة دائرة ملوّنة، والحجم صحون تكبر. يقرأ الثيم نوع الخيار من لوحة زد ويرسمه وحده.",
+            "en": "The dip by its picture, the colour of the box as a round swatch, the size as plates that grow. The theme reads the kind of each option from the Zid dashboard and draws it by itself."
+          },
+          "steps": {
+            "ar": [
+              "من لوحة زد: «المنتجات» ← «مكتبة الخيارات» ← «إنشاء».",
+              "اختر «نوع الخيار»: نص أو اللون أو صورة، ثم أضف القيم.",
+              "استعمل الخيار داخل الصنف من «خيارات المنتج»، وانشر كل خيار."
+            ],
+            "en": [
+              "In the Zid dashboard: Products → Options library → Create.",
+              "Pick the option type: text, colour or image, then add the values.",
+              "Use the option inside the dish under product options, and publish every option."
+            ]
+          }
+        },
+        {
+          "id": "grouped",
+          "title": {
+            "ar": "الوجبات المجمّعة",
+            "en": "Grouped meals"
+          },
+          "image": "/docs/sufra/grouped.webp",
+          "image_mobile": "/docs/sufra/grouped-m.webp",
+          "text": {
+            "ar": "وجبة واحدة من عدة أصناف: صفحتها تعرض «ماذا يصلك» بصورة كل صنف وعدده، فيعرف العميل ما في الصينية قبل أن يطلب.",
+            "en": "One meal made of several dishes: its page shows what arrives, with the picture and count of each, so shoppers know what is on the tray before they order."
+          },
+          "steps": {
+            "ar": [
+              "من لوحة زد أضف منتجًا جديدًا واختر «المنتجات المجمعة».",
+              "اختر الأصناف وكمية كل صنف، واكتب سعر الوجبة.",
+              "أضف صورة تجمع الأصناف كلها على صينية واحدة."
+            ],
+            "en": [
+              "In the Zid dashboard add a new product and pick grouped products.",
+              "Pick the dishes and how many of each, and write the price of the meal.",
+              "Add a picture with all the dishes on one tray."
+            ]
+          }
+        },
+        {
+          "id": "brands",
+          "title": {
+            "ar": "صفحات العلامات التجارية",
+            "en": "Brand pages"
+          },
+          "image": "/docs/sufra/brands.webp",
+          "image_mobile": "/docs/sufra/brands-m.webp",
+          "text": {
+            "ar": "لكل علامة أو محمصة أو فرن تتعامل معه صفحة بشعارها ونبذتها وأصنافها، وصفحة تجمع العلامات كلها. ويظهر اسم العلامة في صفحة الصنف.",
+            "en": "Every brand, roastery or bakery you work with has a page with its logo, a few words and its dishes, and one page gathers them all. The name of the brand shows on the dish page."
+          },
+          "steps": {
+            "ar": [
+              "من لوحة زد: «المنتجات» ← «العلامات التجارية»، وأضف الاسم والشعار والنبذة.",
+              "اختر العلامة داخل كل صنف.",
+              "أضف صفحة العلامات إلى القائمة الرئيسية أو الفوتر بالرابط ‎/brands"
+            ],
+            "en": [
+              "In the Zid dashboard: Products → Brands, then add the name, the logo and a few words.",
+              "Pick the brand inside each dish.",
+              "Add the brands page to the main menu or the footer with the link /brands"
+            ]
+          }
+        },
+        {
+          "id": "reviews-page",
+          "title": {
+            "ar": "تقييمات الأصناف وأسئلة العملاء",
+            "en": "Dish reviews and customer questions"
+          },
+          "image": "/docs/sufra/reviews-page.webp",
+          "image_mobile": "/docs/sufra/reviews-page-m.webp",
+          "text": {
+            "ar": "تأتي التقييمات والأسئلة من زد ويكتبها عملاؤك. يعرض الثيم المتوسط وأحدث الآراء، ولا يعرض نجومًا لصنف لم يُقيَّم.",
+            "en": "Reviews and questions come from Zid and are written by your customers. The theme shows the average and the latest words, and shows no stars for a dish without reviews."
+          },
+          "steps": {
+            "ar": [
+              "فعّل التقييمات والأسئلة من لوحة زد.",
+              "راجع ما يصلك ووافق عليه من اللوحة."
+            ],
+            "en": [
+              "Turn on reviews and questions in the Zid dashboard.",
+              "Check and approve what arrives there."
+            ]
+          },
+          "tip": {
+            "ar": "اطلب الرأي في يوم الطلب نفسه: الطعم ما زال حاضرًا.",
+            "en": "Ask for a word on the same day, while the taste is still there."
+          }
+        }
+      ]
+    },
+    {
+      "id": "pages-group",
+      "title": {
+        "ar": "الفروع والصفحات الداخلية",
+        "en": "Branches and inner pages"
+      },
+      "sections": [
+        {
+          "id": "branches-setup",
+          "title": {
+            "ar": "الفروع والمواعيد",
+            "en": "Branches and hours"
+          },
+          "image": "/docs/sufra/branches-setup.webp",
+          "image_mobile": "/docs/sufra/branches-setup-m.webp",
+          "text": {
+            "ar": "قائمة واحدة لفروعك تغذّي المتجر كله: عدّاد المطبخ، وزر التوصيل أو الاستلام، وقسم الفروع، والفوتر، وصفحة الفروع. وإن أغلقت كل الفروع يعرف العميل متى تفتح قبل أن يطلب.",
+            "en": "One list of branches that feeds the whole store: the kitchen clock, delivery or pickup, the branches section, the footer and the branches page. When every branch is closed, shoppers learn when you open before ordering."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «الفروع والمواعيد».",
+              "أضف الفرع الأساسي أولًا، ثم باقي الفروع.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «الفروع والمواعيد» (Branches and hours).",
+              "Add the main branch first, then the others.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "يفتح الساعة (نظام 24)، مثل 10:00",
+              "label_en": "Opens at (24 h), like 10:00",
+              "note": {
+                "ar": "بنظام 24 ساعة، مثل 10:00.",
+                "en": "On the 24-hour clock, such as 10:00."
+              }
+            },
+            {
+              "label": "يقفل الساعة، مثل 02:00 بعد منتصف الليل",
+              "label_en": "Closes at, like 02:00 after midnight",
+              "note": {
+                "ar": "يقبل ما بعد منتصف الليل، مثل 02:00.",
+                "en": "It may pass midnight, such as 02:00."
+              }
+            },
+            {
+              "label": "خط العرض (لزر «الأقرب لموقعي»)، مثل 24.7136",
+              "label_en": "Latitude (for «Nearest to me»), like 24.7136",
+              "note": {
+                "ar": "من خرائط قوقل: اضغط مطولًا على موقعك وانسخ الرقمين.",
+                "en": "From Google Maps: press and hold on your place and copy the two numbers."
+              }
+            },
+            {
+              "label": "التوصيل يأخذ (دقيقة)",
+              "label_en": "Delivery takes (minutes)",
+              "note": {
+                "ar": "دقائق التوصيل المتوقعة.",
+                "en": "The expected delivery minutes."
+              }
+            },
+            {
+              "label": "التجهيز يأخذ (دقيقة)",
+              "label_en": "Preparation takes (minutes)",
+              "note": {
+                "ar": "دقائق التجهيز للاستلام.",
+                "en": "The minutes to prepare a pickup."
+              }
+            }
+          ]
+        },
+        {
+          "id": "cats-page",
+          "title": {
+            "ar": "صفحة كل الأقسام",
+            "en": "The all-sections page"
+          },
+          "image": "/docs/sufra/cats-page.webp",
+          "image_mobile": "/docs/sufra/cats-page-m.webp",
+          "text": {
+            "ar": "كل أقسام المنيو صحونًا على سير، ثم كل قسم بأصنافه وأقسامه الفرعية.",
+            "en": "Every section of the menu as plates on a belt, then each section with its dishes and its own sub-sections."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «صفحة كل الأقسام».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة كل الأقسام» (All sections page).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "العنوان (فارغ = الجاهز)",
+              "label_en": "Title (empty = ready one)",
+              "note": {
+                "ar": "فارغ يستعمل العنوان الجاهز.",
+                "en": "Empty uses the ready title."
+              }
+            },
+            {
+              "label": "صورة طبق أعلى الصفحة",
+              "label_en": "Picture of a dish at the top",
+              "note": {
+                "ar": "صورة مفرّغة لطبق أعلى الصفحة.",
+                "en": "A cut-out dish at the top of the page."
+              }
+            },
+            {
+              "label": "حافة الأقسام",
+              "label_en": "Edge of the parts",
+              "note": {
+                "ar": "شكل الحافة تحت كل جزء.",
+                "en": "The edge under each part."
+              }
+            }
+          ]
+        },
+        {
+          "id": "pages",
+          "title": {
+            "ar": "الصفحات التعريفية",
+            "en": "Pages"
+          },
+          "image": "/docs/sufra/pages.webp",
+          "image_mobile": "/docs/sufra/pages-m.webp",
+          "text": {
+            "ar": "الصفحات التي تكتبها في زد، مثل قصتنا والفروع وتواصل معنا، ولكل صفحة لونها وصورة طبقها وقسم جاهز داخلها: الفروع والخريطة، أو التواصل والمواعيد، أو طلب المناسبات.",
+            "en": "The pages you write in Zid, such as our story, branches and contact, each with its own colour, a dish picture and a ready part inside: branches with the map, contact and hours, or the occasion request."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «الصفحات التعريفية».",
+              "أنشئ الصفحة في لوحة زد ← الصفحات التعريفية.",
+              "أضف بندًا هنا واكتب آخر كلمة في رابطها.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «الصفحات التعريفية» (Pages).",
+              "Create the page in the Zid dashboard → pages.",
+              "Add an item here and write the last word of its link.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "آخر كلمة في رابط الصفحة، مثل branches",
+              "label_en": "Last word of the page address, like branches",
+              "note": {
+                "ar": "مثل: about-us أو branches.",
+                "en": "For example: about-us or branches."
+              }
+            },
+            {
+              "label": "قسم جاهز في الصفحة",
+              "label_en": "Ready block in the page",
+              "note": {
+                "ar": "يختار الثيم القسم من الرابط، أو تختاره أنت.",
+                "en": "The theme picks the part from the link, or you choose it."
+              }
+            },
+            {
+              "label": "صورة طبق أعلى الصفحة",
+              "label_en": "Picture of a dish at the top",
+              "note": {
+                "ar": "صورة مفرّغة لطبق.",
+                "en": "A cut-out dish."
+              }
+            }
+          ]
+        },
+        {
+          "id": "occasion",
+          "title": {
+            "ar": "صفحة طلب المناسبات",
+            "en": "The occasion request page"
+          },
+          "image": "/docs/sufra/occasion.webp",
+          "image_mobile": "/docs/sufra/occasion-m.webp",
+          "text": {
+            "ar": "نموذج العزائم والمناسبات في صفحة مستقلة برسالة واتساب جاهزة.",
+            "en": "The request for banquets and occasions on a page of its own, with a ready WhatsApp message."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «طلب المناسبات (صفحة المناسبات)».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «طلب المناسبات (صفحة المناسبات)» (Occasion order (occasions page)).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "أنواع المناسبات بينها فاصلة (فارغ = الجاهزة)",
+              "label_en": "Kinds of occasion with commas (empty = ready ones)",
+              "note": {
+                "ar": "أنواع بينها فاصلة.",
+                "en": "Types with commas."
+              }
+            },
+            {
+              "label": "أقرب موعد للطلب",
+              "label_en": "Earliest day to order",
+              "note": {
+                "ar": "أقل عدد أيام قبل الموعد.",
+                "en": "The fewest days before the date."
+              }
+            },
+            {
+              "label": "أول سطر في الرسالة (فارغ = الجاهز)",
+              "label_en": "First line of the message (empty = ready one)",
+              "note": {
+                "ar": "أول سطر في الرسالة التي تصلك.",
+                "en": "The first line of the message you receive."
+              }
+            }
+          ]
+        },
+        {
+          "id": "faq-page",
+          "title": {
+            "ar": "صفحة الأسئلة الشائعة",
+            "en": "The questions page"
+          },
+          "image": "/docs/sufra/faq-page.webp",
+          "image_mobile": "/docs/sufra/faq-page-m.webp",
+          "text": {
+            "ar": "أسئلتك من زد بخانة بحث تصفّيها أثناء الكتابة، وبطاقة تدعو إلى واتساب لمن لم يجد جوابه.",
+            "en": "Your questions from Zid with a search field that filters while typing, and a card that invites those with no answer to WhatsApp."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «صفحة الأسئلة الشائعة».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة الأسئلة الشائعة» (Questions page).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "خانة البحث (تظهر حين تزيد الأسئلة على خمسة)",
+              "label_en": "Search box (shows with more than five questions)",
+              "note": {
+                "ar": "تظهر حين تزيد الأسئلة على خمسة.",
+                "en": "Shows once there are more than five questions."
+              }
+            },
+            {
+              "label": "بطاقة «لم تجد جوابك؟» وزر واتساب",
+              "label_en": "«Did not find your answer?» card with WhatsApp",
+              "note": {
+                "ar": "بطاقة المساعدة آخر الصفحة.",
+                "en": "The help card at the end of the page."
+              }
+            }
+          ]
+        },
+        {
+          "id": "blog-page",
+          "title": {
+            "ar": "المدونة على باب الثلاجة",
+            "en": "The blog on the fridge door"
+          },
+          "image": "/docs/sufra/blog-page.webp",
+          "image_mobile": "/docs/sufra/blog-page-m.webp",
+          "text": {
+            "ar": "مقالاتك أوراق معلّقة على ثلاجة بمغناطيس على شكل طعام، والمقال نفسه بصفحة قراءة هادئة وشريط تقدّم.",
+            "en": "Your articles are notes held on a fridge by food magnets, and each article opens on a calm reading page with a progress line."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «المدونة».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «المدونة» (Blog).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "لون الثلاجة",
+              "label_en": "Colour of the fridge",
+              "note": {
+                "ar": "لون باب الثلاجة.",
+                "en": "The colour of the fridge door."
+              }
+            },
+            {
+              "label": "صور المغناطيس فوق الأوراق (فارغة = كرات ملوّنة)",
+              "label_en": "Pictures of the magnets over the notes (empty = coloured balls)",
+              "note": {
+                "ar": "صور مفرّغة صغيرة، وفارغة كرات ملوّنة.",
+                "en": "Small cut-outs; empty means coloured balls."
+              }
+            },
+            {
+              "label": "أول مقال كبير بعرض الثلاجة",
+              "label_en": "The first article large, across the fridge",
+              "note": {
+                "ar": "يبرز أحدث مقال.",
+                "en": "Puts the latest article first and large."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ship-page",
+          "title": {
+            "ar": "صفحة التوصيل والدفع",
+            "en": "The delivery and payment page"
+          },
+          "image": "/docs/sufra/ship-page.webp",
+          "image_mobile": "/docs/sufra/ship-page-m.webp",
+          "text": {
+            "ar": "شركات التوصيل وطرق الدفع والحسابات البنكية كما فعّلتها في زد، على بطاقات واضحة.",
+            "en": "The delivery companies, payment methods and bank accounts you turned on in Zid, on clear cards."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «صفحة التوصيل والدفع».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة التوصيل والدفع» (Delivery and payment page).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "سطر تحت العنوان (فارغ = الجاهز)",
+              "label_en": "Line under the title (empty = ready one)",
+              "note": {
+                "ar": "سطر عن مناطق التوصيل ووقته.",
+                "en": "A line about your delivery areas and times."
+              }
+            },
+            {
+              "label": "صورة طبق أعلى الصفحة",
+              "label_en": "Picture of a dish at the top",
+              "note": {
+                "ar": "صورة طبق أعلى الصفحة.",
+                "en": "A dish at the top of the page."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lost-page",
+          "title": {
+            "ar": "صفحة 404",
+            "en": "The 404 page"
+          },
+          "image": "/docs/sufra/lost-page.webp",
+          "image_mobile": "/docs/sufra/lost-page-m.webp",
+          "text": {
+            "ar": "تظهر عند فتح رابط غير موجود: غطاء طبق يرفعه العميل فيجد تحته صنفًا من منيوك، وبحث وأقسام تعيده إلى الطلب.",
+            "en": "Shown for a link that does not exist: a dish cover shoppers lift to find something from your menu, with a search and sections that bring them back."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «صفحة غير موجودة (404)».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة غير موجودة (404)» (Lost page (404)).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "أطباق تحت الغطاء (فارغة = الأكثر طلبًا)",
+              "label_en": "Dishes under the lid (empty = the most ordered)",
+              "note": {
+                "ar": "أطباق تحت الغطاء، وفارغة تعني الأكثر طلبًا.",
+                "en": "The dishes under the cover; empty means the most ordered."
+              }
+            },
+            {
+              "label": "خانة البحث",
+              "label_en": "Search box",
+              "note": {
+                "ar": "خانة البحث.",
+                "en": "The search field."
+              }
+            },
+            {
+              "label": "أقسام المنيو على السير",
+              "label_en": "Menu sections on the belt",
+              "note": {
+                "ar": "أقسام المنيو على سير.",
+                "en": "The menu sections on a belt."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extra",
+      "title": {
+        "ar": "الألوان ورمضان والنوافذ وآخر الصفحة",
+        "en": "Colours, Ramadan, windows and footer"
+      },
+      "sections": [
+        {
+          "id": "colors",
+          "title": {
+            "ar": "الألوان",
+            "en": "Colours"
+          },
+          "image": "/docs/sufra/colors.webp",
+          "image_mobile": "/docs/sufra/colors-m.webp",
+          "text": {
+            "ar": "ثمانية ألوان تلوّن المتجر كله. ابدأ بلوحة جاهزة، ثم غيّر لونًا واحدًا إن لزم.",
+            "en": "Eight colours paint the whole store. Start from a ready palette, then change one colour if you need to."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «الألوان».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «الألوان» (Colours).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "أحمر الطماطم (الأزرار والأسعار)",
+              "label_en": "Tomato red (buttons, prices)",
+              "note": {
+                "ar": "الأزرار والأسعار.",
+                "en": "Buttons and prices."
+              }
+            },
+            {
+              "label": "أصفر الزعفران (زر الإضافة والتمييز)",
+              "label_en": "Saffron yellow (add button, highlights)",
+              "note": {
+                "ar": "زر الإضافة والتمييز.",
+                "en": "The add button and highlights."
+              }
+            },
+            {
+              "label": "الخلفية الكريمية",
+              "label_en": "Cream background",
+              "note": {
+                "ar": "خلفية الصفحة.",
+                "en": "The page background."
+              }
+            },
+            {
+              "label": "اللون الغامق (النص والشريط الجانبي)",
+              "label_en": "Dark colour (text, side rail)",
+              "note": {
+                "ar": "النص وشريط الأقسام.",
+                "en": "Text and the side rail."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "جرّب اللون على صفحة صنف وعلى الفاتورة قبل الحفظ.",
+            "en": "Try a colour on a dish page and on the receipt before saving."
+          }
+        },
+        {
+          "id": "fonts",
+          "title": {
+            "ar": "الخطوط",
+            "en": "Fonts"
+          },
+          "image": "/docs/sufra/fonts.webp",
+          "image_mobile": "/docs/sufra/fonts-m.webp",
+          "text": {
+            "ar": "عشرة خطوط للعناوين وسبعة للنصوص، كلها محمّلة داخل الثيم وتعمل بالعربية والإنجليزية.",
+            "en": "Ten title fonts and seven text fonts, all inside the theme, for Arabic and English."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «الخطوط».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «الخطوط» (Fonts).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "خط العناوين",
+              "label_en": "Heading font",
+              "note": {
+                "ar": "من لاله‌زار العريض إلى بلكس الهادئ.",
+                "en": "From the wide Lalezar to the calm Plex."
+              }
+            },
+            {
+              "label": "خط النصوص",
+              "label_en": "Text font",
+              "note": {
+                "ar": "لنصوص الكروت والصفحات.",
+                "en": "For cards and pages."
+              }
+            },
+            {
+              "label": "حجم العناوين",
+              "label_en": "Size of headings",
+              "note": {
+                "ar": "تكبير كل العناوين أو تصغيرها معًا.",
+                "en": "Makes every title larger or smaller together."
+              }
+            }
+          ]
+        },
+        {
+          "id": "buttons",
+          "title": {
+            "ar": "الأزرار",
+            "en": "Buttons"
+          },
+          "image": "/docs/sufra/buttons.webp",
+          "image_mobile": "/docs/sufra/buttons-m.webp",
+          "text": {
+            "ar": "ثلاثة أشكال للأزرار، منها زر بحافة سميكة ينزل مع الضغط.",
+            "en": "Three button forms, one of them with a thick edge that sinks when pressed."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «الأزرار».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «الأزرار» (Buttons).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل الزر",
+              "label_en": "Button shape",
+              "note": {
+                "ar": "حلوى بحافة سميكة، أو مستدير، أو مسطّح.",
+                "en": "Candy with a thick edge, fully round, or flat."
+              }
+            },
+            {
+              "label": "ارتفاع الزر",
+              "label_en": "Button height",
+              "note": {
+                "ar": "ارتفاع مريح للإصبع على الجوال.",
+                "en": "A height that suits a finger on phones."
+              }
+            },
+            {
+              "label": "استدارة الزر",
+              "label_en": "Button roundness",
+              "note": {
+                "ar": "استدارة الزوايا.",
+                "en": "How round the corners are."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ramadan",
+          "title": {
+            "ar": "شكل رمضان",
+            "en": "The Ramadan look"
+          },
+          "image": "/docs/sufra/ramadan.webp",
+          "image_mobile": "/docs/sufra/ramadan-m.webp",
+          "text": {
+            "ar": "يتحول المتجر كله إلى ألوان المساء وفوانيس وأقواس، مع عدّاد الإفطار حسب مدينتك. يبدأ وحده في التاريخ الذي تكتبه وينتهي وحده، والأقسام والشرائح المعلَّمة لرمضان تظهر معه.",
+            "en": "The whole store turns to evening colours, lanterns and arches, with a countdown to iftar for your city. It starts by itself on the date you write and ends by itself, and the sections and slides marked for Ramadan appear with it."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «شكل رمضان».",
+              "اختر متى يظهر: وحده في التاريخين، أو معه زر يجربه الزائر، أو دائمًا. ثم اكتب التاريخين والمدينة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «شكل رمضان» (Ramadan look).",
+              "Choose when it shows: by itself between the two dates, with a button shoppers can try, or always. Then write the two dates and the city.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "متى يظهر شكل رمضان؟",
+              "label_en": "When does the Ramadan look show?",
+              "note": {
+                "ar": "زر يجرّبه الزائر مع التاريخين، أو دائمًا، أو لا يظهر.",
+                "en": "A button for visitors with the two dates, always, or never."
+              }
+            },
+            {
+              "label": "مدينة متجرك (لعدّاد الإفطار)",
+              "label_en": "Your city (for the iftar countdown)",
+              "note": {
+                "ar": "ست عشرة مدينة سعودية لحساب وقت المغرب.",
+                "en": "Sixteen Saudi cities to work out sunset."
+              }
+            },
+            {
+              "label": "أو اكتب وقت الإفطار بنفسك، مثل 18:05",
+              "label_en": "Or type the iftar time yourself, like 18:05",
+              "note": {
+                "ar": "أو وقت تكتبه بنفسك.",
+                "en": "Or a time you write yourself."
+              }
+            },
+            {
+              "label": "في رمضان: أحمر الطماطم (الأزرار والأسعار)",
+              "label_en": "In Ramadan: Tomato red (buttons, prices)",
+              "note": {
+                "ar": "ولكل لون نسخة رمضانية تغيّرها.",
+                "en": "And every colour has a Ramadan copy you can change."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "التاريخان مكتوبان لرمضان 2027. راجعهما كل سنة.",
+            "en": "The two dates are set for Ramadan 2027. Check them every year."
+          }
+        },
+        {
+          "id": "whatsapp",
+          "title": {
+            "ar": "واتساب",
+            "en": "WhatsApp"
+          },
+          "image": "",
+          "text": {
+            "ar": "رقم واحد لكل أزرار واتساب في المتجر: المناسبات والأسئلة والفروع والمساعدة.",
+            "en": "One number for every WhatsApp button in the store: occasions, questions, branches and help."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «واتساب».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «واتساب» (WhatsApp).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "رقم واتساب برمز الدولة (فارغ = رقم متجرك في زد)",
+              "label_en": "WhatsApp number with country code (empty = your store number in Zid)",
+              "note": {
+                "ar": "برمز الدولة ودون أصفار في أوله. وفارغ يستعمل رقم متجرك في زد.",
+                "en": "With the country code and no leading zeros. Empty uses your store’s number in Zid."
+              }
+            }
+          ]
+        },
+        {
+          "id": "popup",
+          "title": {
+            "ar": "نافذة العرض",
+            "en": "The offer window"
+          },
+          "image": "/docs/sufra/popup.webp",
+          "image_mobile": "/docs/sufra/popup-m.webp",
+          "text": {
+            "ar": "نافذة بطبق وجملة وكود خصم ينسخه العميل بضغطة.",
+            "en": "A window with a dish, a line and a discount code shoppers copy in one tap."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «نافذة العرض».",
+              "أنشئ الكود في لوحة زد أولًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «نافذة العرض» (Offer window).",
+              "Create the code in the Zid dashboard first.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "أين تظهر؟",
+              "label_en": "Where?",
+              "note": {
+                "ar": "الصفحة الرئيسية أو كل الصفحات.",
+                "en": "The home page or every page."
+              }
+            },
+            {
+              "label": "تظهر بعد (ثانية)",
+              "label_en": "Shows after (seconds)",
+              "note": {
+                "ar": "الثواني قبل ظهورها.",
+                "en": "The seconds before it shows."
+              }
+            },
+            {
+              "label": "لا تعود لمن أغلقها إلا بعد (يوم)",
+              "label_en": "Comes back after (days)",
+              "note": {
+                "ar": "كم يومًا قبل أن تعود لمن أغلقها.",
+                "en": "How many days before it returns to someone who closed it."
+              }
+            },
+            {
+              "label": "كود خصم يُنسخ (أنشئه في لوحة زد أيضًا)",
+              "label_en": "Discount code to copy (create it in Zid too)",
+              "note": {
+                "ar": "كما هو في زد بالضبط.",
+                "en": "Exactly as in Zid."
+              }
+            }
+          ]
+        },
+        {
+          "id": "footer",
+          "title": {
+            "ar": "آخر الصفحة",
+            "en": "Footer"
+          },
+          "image": "/docs/sufra/footer.webp",
+          "image_mobile": "/docs/sufra/footer-m.webp",
+          "text": {
+            "ar": "نبذة عن المتجر وأعمدة روابط ومواعيد الفروع والتواصل وحسابات السوشيال وطرق الدفع، وتحتها اسم متجرك بعرض الصفحة.",
+            "en": "A line about the store, link columns, branch hours, contact, social accounts and payment methods, above your store name across the page."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم الفوتر ← «أعمدة الروابط».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then the footer → «أعمدة الروابط» (Link columns).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الأعمدة",
+              "label_en": "Columns",
+              "note": {
+                "ar": "عنوان وروابط لكل عمود.",
+                "en": "A title and links for each column."
+              }
+            },
+            {
+              "label": "إظهار المواعيد (من قائمة الفروع)",
+              "label_en": "Show the hours (from the branches)",
+              "note": {
+                "ar": "تُقرأ المواعيد من الفروع.",
+                "en": "The hours are read from the branches."
+              }
+            },
+            {
+              "label": "إنستقرام",
+              "label_en": "Instagram",
+              "note": {
+                "ar": "رابط كل حساب، وفارغ يخفي أيقونته.",
+                "en": "The link of each account; empty hides its icon."
+              }
+            },
+            {
+              "label": "نص الاسم الكبير (فارغ = اسم المتجر)",
+              "label_en": "Huge text (empty = the store name)",
+              "note": {
+                "ar": "الاسم الكبير آخر الصفحة.",
+                "en": "The large name at the end of the page."
+              }
+            },
+            {
+              "label": "أيقونات طرق الدفع (من متجرك)",
+              "label_en": "Payment icons (from your store)",
+              "note": {
+                "ar": "من طرق الدفع المفعّلة في زد.",
+                "en": "From the payment methods turned on in Zid."
+              }
+            }
+          ]
+        },
+        {
+          "id": "seo",
+          "title": {
+            "ar": "محركات البحث والمشاركة",
+            "en": "Search engines and sharing"
+          },
+          "image": "",
+          "text": {
+            "ar": "وصف متجرك في نتائج البحث، وصورة تظهر عند مشاركة الرابط في واتساب.",
+            "en": "Your store’s line in search results, and the picture shown when its link is shared on WhatsApp."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «محركات البحث والمشاركة».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «محركات البحث والمشاركة» (Search engines and sharing).",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "وصف المتجر في نتائج البحث",
+              "label_en": "Store description in search results",
+              "note": {
+                "ar": "جملة أو جملتان فيهما نوع طعامك ومدينتك.",
+                "en": "A sentence or two with your kind of food and your city."
+              }
+            },
+            {
+              "label": "صورة تظهر عند مشاركة الرابط",
+              "label_en": "Picture shown when the link is shared",
+              "note": {
+                "ar": "صورة عريضة لأشهر أطباقك.",
+                "en": "A wide picture of your best-known dish."
+              }
+            }
+          ]
+        },
+        {
+          "id": "texts",
+          "title": {
+            "ar": "كل كلمة في المتجر",
+            "en": "Every word in the store"
+          },
+          "image": "",
+          "text": {
+            "ar": "كل جملة يراها العميل تُكتب من الإعدادات بالعربية والإنجليزية: رسائل الإضافة، والسلة الفارغة، وأسماء الأزرار، وصيغ الأعداد مثل: صنف وصنفان وأصناف.",
+            "en": "Every line shoppers see is written in the settings, in Arabic and English: the add messages, the empty cart, button names and the forms of counted words, such as one dish and two dishes."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «نصوص الثيم».",
+              "ابحث عن الجملة في القائمة وغيّرها. والخانة الفارغة تستعمل الجملة الجاهزة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «نصوص الثيم» (Theme texts).",
+              "Find the line in the list and change it. An empty field uses the ready line.",
+              "Save your changes."
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "faq-group",
+      "kind": "faq",
+      "title": {
+        "ar": "أسئلة شائعة",
+        "en": "Common questions"
+      },
+      "sections": [
+        {
+          "id": "q-empty",
+          "title": {
+            "ar": "ثبّتّ الثيم ولم يظهر أحد الأقسام.",
+            "en": "I installed the theme and a section does not show."
+          },
+          "image": "",
+          "text": {
+            "ar": "القسم الذي لا يجد ما يعرضه يختفي عن العميل حتى لا يرى مكانًا فارغًا. افتحه في المحرر: ستجد سطرًا يقول ما ينقصه، مثل إضافة فرع أو مقطع أو مقال.",
+            "en": "A section with nothing to show hides from shoppers so they never see an empty space. Open it in the customiser: a line says what is missing, such as a branch, a film or an article."
+          }
+        },
+        {
+          "id": "q-cut",
+          "title": {
+            "ar": "صور أصنافي عادية وليست مفرّغة، هل يصلح الثيم؟",
+            "en": "My photos have a background. Does the theme still work?"
+          },
+          "image": "",
+          "text": {
+            "ar": "نعم. الثيم يبدأ على «صور عادية»، فتظهر صورة كل صنف داخل صحن دائري. وصور الأقسام مثل الهيرو والعروض والملصقات تتحوّل إلى صحن دائري وحدها إذا كانت بصيغة JPG. وإذا صارت صور أصنافك مفرّغة، بدّل الاختيار من إعدادات الثيم ← «الشكل العام».",
+            "en": "Yes. The theme starts with “Ordinary photos”, so every dish is shown on a round plate. Pictures you choose inside sections, such as the hero, offers and posters, become round plates by themselves when they are JPG files. Once your dish photos are cut-outs, change the choice in theme settings → «الشكل العام» (General look)."
+          }
+        },
+        {
+          "id": "q-kcal",
+          "title": {
+            "ar": "أين أكتب السعرات؟",
+            "en": "Where do I write the calories?"
+          },
+          "image": "",
+          "text": {
+            "ar": "في لوحة زد داخل الصنف نفسه: أضف كلمة مفتاحية «سعرات: 690». تظهر على الكارت وفي صفحة الصنف، ويحسب الثيم منها وقت الحرق. راجع «بطاقة المطبخ» في أول الدليل.",
+            "en": "In the Zid dashboard, inside the dish: add the keyword «calories: 690». It shows on the card and the dish page, and the theme works out the burning time from it. See «The kitchen card» at the start of this guide."
+          }
+        },
+        {
+          "id": "q-options",
+          "title": {
+            "ar": "لماذا يفتح زر + نافذة في بعض الأصناف؟",
+            "en": "Why does the + open a window for some dishes?"
+          },
+          "image": "",
+          "text": {
+            "ar": "الصنف الذي له مقاسات أو إضافات يحتاج اختيارًا قبل الإضافة، فتفتح نافذته فوق المنيو. والصنف الذي ليس له خيارات يدخل الفاتورة مباشرة.",
+            "en": "A dish with sizes or extras needs a choice first, so its window opens over the menu. A dish with no options goes straight onto the receipt."
+          }
+        },
+        {
+          "id": "q-draft",
+          "title": {
+            "ar": "أضفت مقاسات ولا يدخل الصنف السلة.",
+            "en": "I added sizes and the dish will not go into the cart."
+          },
+          "image": "",
+          "text": {
+            "ar": "في زد كل مقاس منتج قائم بذاته. افتح الصنف وتأكد أن كل مقاس منشور وليس مسودة، وأن له كمية وسعرًا.",
+            "en": "In Zid every size is a product of its own. Open the dish and make sure each size is published, not a draft, and has stock and a price."
+          }
+        },
+        {
+          "id": "q-sale-size",
+          "title": {
+            "ar": "وضعت سعر تخفيض للصنف ولا يظهر على مقاساته.",
+            "en": "I set a sale price and it does not show on the sizes."
+          },
+          "image": "",
+          "text": {
+            "ar": "اكتب لكل مقاس سعره الأصلي وسعر التخفيض معًا في لوحة زد، ثم احفظ الصنف.",
+            "en": "Give each size both its own price and its own sale price in the Zid dashboard, then save the dish."
+          }
+        },
+        {
+          "id": "q-closed",
+          "title": {
+            "ar": "هل يمنع الثيم الطلب والمطبخ مغلق؟",
+            "en": "Does the theme stop orders while the kitchen is closed?"
+          },
+          "image": "",
+          "text": {
+            "ar": "يعرف العميل من الشريط العلوي والفاتورة أن المطبخ مغلق ومتى يفتح. ولإيقاف الطلب نفسه استعمل خيار إغلاق المتجر في لوحة زد، فيتوقف زر الدفع في الثيم.",
+            "en": "Shoppers learn from the top strip and the receipt that the kitchen is closed and when it opens. To stop orders themselves, use the store-closing option in the Zid dashboard; the theme then turns off the checkout button."
+          }
+        },
+        {
+          "id": "q-ramadan",
+          "title": {
+            "ar": "كيف أجرّب شكل رمضان قبل موعده؟",
+            "en": "How do I try the Ramadan look before its time?"
+          },
+          "image": "",
+          "text": {
+            "ar": "من إعدادات الثيم ← «شكل رمضان» اختر «دائمًا»، وشاهده في المعاينة دون نشر، ثم أعد الاختيار إلى «يبدأ وحده». وإن أردت أن يجربه زوارك فاختر ظهور الزر، فيظهر هلال في الشريط العلوي.",
+            "en": "In theme settings → «شكل رمضان» (Ramadan look) choose «Always», look at it in the preview without publishing, then set it back to «By itself». If you want shoppers to try it, choose the option with the button and a crescent appears in the top strip."
+          }
+        },
+        {
+          "id": "q-iftar",
+          "title": {
+            "ar": "هل عدّاد الإفطار دقيق؟",
+            "en": "Is the iftar countdown exact?"
+          },
+          "image": "",
+          "text": {
+            "ar": "يحسب الثيم الغروب من موقع المدينة، وقد يختلف دقيقة أو دقيقتين عن التقويم الرسمي. اكتب وقت الإفطار بنفسك أو أضف الدقائق من إعدادات «شكل رمضان».",
+            "en": "The theme works out sunset from the position of the city, which may differ by a minute or two from the official calendar. Write the iftar time yourself or add minutes in the Ramadan settings."
+          }
+        },
+        {
+          "id": "q-video",
+          "title": {
+            "ar": "ما المقطع المناسب للهيرو وقسم الفيديوهات؟",
+            "en": "What film suits the hero and the films section?"
+          },
+          "image": "",
+          "text": {
+            "ar": "مقطع قصير mp4 بلا صوت وبحجم خفيف: عريض للكمبيوتر وطولي 9:16 للجوال، من 5 إلى 10 ثوانٍ. وارفع معه صورة تظهر حتى يبدأ.",
+            "en": "A short, light mp4 without sound: wide for computers and tall 9:16 for phones, 5 to 10 seconds. Upload a picture with it that shows until it starts."
+          }
+        },
+        {
+          "id": "q-reviews",
+          "title": {
+            "ar": "من أين تأتي آراء الصفحة الرئيسية؟",
+            "en": "Where do the words on the home page come from?"
+          },
+          "image": "",
+          "text": {
+            "ar": "تكتبها أنت في قسم «آراء على صحون تتدحرج» من آراء عملائك الحقيقية. أما تقييمات صفحة الصنف فتأتي من زد وحدها.",
+            "en": "You write them in the section «آراء على صحون تتدحرج» (Reviews on rolling plates) from your real customers. The reviews on a dish page come from Zid by themselves."
+          }
+        },
+        {
+          "id": "q-english",
+          "title": {
+            "ar": "كيف أكتب النصوص بالإنجليزية؟",
+            "en": "How do I write the English texts?"
+          },
+          "image": "",
+          "text": {
+            "ar": "بدّل لغة المحرر إلى الإنجليزية واكتب نصوص كل قسم. لكل لغة نصوصها، وكل جملة في المتجر لها خانة في إعدادات الثيم ← «نصوص الثيم».",
+            "en": "Switch the customiser to English and write each section’s texts. Each language keeps its own, and every line in the store has a field in theme settings → «نصوص الثيم» (Theme texts)."
+          }
+        },
+        {
+          "id": "q-motion",
+          "title": {
+            "ar": "كيف أوقف دوران الأطباق؟",
+            "en": "How do I stop the dishes turning?"
+          },
+          "image": "",
+          "text": {
+            "ar": "من إعدادات الثيم ← «الشكل العام» أوقف حركة الأشياء مع التمرير. ومن يطلب في جهازه تقليل الحركة لا يراها أصلًا.",
+            "en": "In theme settings → «الشكل العام» (General look) turn off the motion with scrolling. Shoppers who ask their device for less motion never see it."
+          }
+        }
+      ]
+    }
+  ]
+}
