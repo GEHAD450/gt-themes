@@ -3,7 +3,7 @@
 import { createContext, useContext, useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Mail, Menu, Phone, X } from 'lucide-react';
+import { Mail, Phone } from 'lucide-react';
 import type { Locale, Profile } from '@/lib/types';
 import { asset, pick, SOCIAL_LINKS, whatsappLink } from '@/lib/site';
 import { WorkingHours } from './Hours';
@@ -44,6 +44,12 @@ export function useEnglishTitle(title: string) {
     };
   }, [locale, title]);
 }
+
+/** The parts app/site.css leaves undrawn at first: the same list in both places. */
+const FAR = '.picker, .platforms, .own, .band, .end, .foot, .container-px > section, .container-px > .grid, [data-doc-section]';
+
+/** True until the first page of the visit is on the screen: the ones after it are opened by the site itself. */
+let firstPage = true;
 
 const STORAGE_KEY = 'gt-locale';
 
@@ -111,7 +117,8 @@ function BrandIcon({ name, className }: { name: string; className?: string }) {
  * The frame every page sits in: the floating menu, the page, the footer with the ways to
  * reach the developer, and a WhatsApp button that stays in the corner.
  */
-export function Shell({ profile, children }: { profile: Profile; children: React.ReactNode }) {
+/** `long`: a very long page (a theme's guide), where asking for the letters early would hold back the page itself. */
+export function Shell({ profile, long = false, children }: { profile: Profile; long?: boolean; children: React.ReactNode }) {
   const { locale, setLocale } = useLocale();
   const pathname = usePathname();
   const [menuOpen, setMenuOpen] = useState(false);
@@ -134,6 +141,67 @@ export function Shell({ profile, children }: { profile: Profile; children: React
 
   useEffect(() => setMenuOpen(false), [pathname]);
 
+  // the page does not scroll behind the phone's full-screen menu, and Escape closes it
+  useEffect(() => {
+    if (!menuOpen) return;
+    const close = (event: KeyboardEvent) => event.key === 'Escape' && setMenuOpen(false);
+    document.documentElement.style.overflow = 'hidden';
+    window.addEventListener('keydown', close);
+    return () => { document.documentElement.style.overflow = ''; window.removeEventListener('keydown', close); };
+  }, [menuOpen]);
+
+  // the menu is clear at the top of the page, a dark pill once anything passes under it
+  const root = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const node = root.current;
+    if (!node) return;
+    const check = () => {
+      const hero = node.querySelector<HTMLElement>('.hero');
+      node.classList.toggle('past', window.scrollY > (hero ? 90 : 30));
+      node.classList.toggle('opened', !hero || window.scrollY > hero.offsetHeight - 140);
+    };
+    check();
+    window.addEventListener('scroll', check, { passive: true });
+    window.addEventListener('resize', check);
+    return () => { window.removeEventListener('scroll', check); window.removeEventListener('resize', check); };
+  }, [pathname]);
+
+  // The parts far below the screen are not drawn at first (app/site.css, «speed»), so the first screen comes sooner. Once the
+  // page has loaded they are drawn one by one while the browser is idle: a door to a part of the page then lands right on it.
+  useEffect(() => {
+    const node = root.current;
+    if (!node) return;
+    const far = [...node.querySelectorAll<HTMLElement>(FAR)];
+    let timer = 0, over = false;
+    const all = () => { over = true; window.clearTimeout(timer); node.classList.add('drawn'); };
+    const next = () => {
+      if (over) return;
+      const part = far.shift();
+      if (!part) return all();
+      part.style.contentVisibility = 'visible';
+      timer = window.setTimeout(next, 60);
+    };
+    const early = (event: Event) => { if (event.type !== 'click' || (event.target as Element | null)?.closest?.('a[href*="#"]')) all(); };
+    const begin = () => { timer = window.setTimeout(next, 500); };
+    // an address that names a part of the page: draw everything, then stand on that part (a reload keeps the reader's place)
+    const land = () => {
+      if (!window.location.hash) return false;
+      all();
+      const way = (performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming | undefined)?.type;
+      if (!opened || (way !== 'back_forward' && way !== 'reload')) document.getElementById(decodeURIComponent(window.location.hash.slice(1)))?.scrollIntoView({ behavior: 'instant' });
+      return true;
+    };
+    const opened = firstPage;
+    firstPage = false;
+    if (opened && land()) return;
+    if (document.readyState !== 'complete') window.addEventListener('load', begin, { once: true });
+    // coming from another page of the site, the address changes a moment after the page does
+    else timer = window.setTimeout(() => { if (!land()) begin(); }, 120);
+    const events = ['click', 'change', 'input', 'keydown'];
+    events.forEach((name) => document.addEventListener(name, early, true));
+    return () => { over = true; window.clearTimeout(timer); window.removeEventListener('load', begin); events.forEach((name) => document.removeEventListener(name, early, true)); };
+  }, [pathname]);
+
   // the logo already leads home, so the wide menu leaves "Home" out; the phone menu lists it
   const links = [
     { href: '/', label: isAr ? 'الرئيسية' : 'Home', on: pathname === '/', phoneOnly: true },
@@ -143,128 +211,64 @@ export function Shell({ profile, children }: { profile: Profile; children: React
     { href: '/demos/', label: isAr ? 'متاجر تجريبية' : 'Live demos', on: pathname.startsWith('/demos') },
     { href: '/tutorials/', label: isAr ? 'شروحات' : 'Tutorials', on: pathname.startsWith('/tutorials') },
     { href: '/blog/', label: isAr ? 'المدونة' : 'Blog', on: pathname.startsWith('/blog') },
-    { href: '/#contact', label: isAr ? 'تواصل' : 'Contact', on: false },
+    { href: '/#contact', label: isAr ? 'تواصل' : 'Contact', on: false, phoneOnly: true },
   ];
   const whatsapp = whatsappLink(profile.whatsapp, pick(profile.whatsapp_message, locale));
 
   return (
-    <div className="relative min-h-screen overflow-x-clip">
-      <div className="bg-grid" />
-      <div className="pointer-events-none fixed -right-32 -top-32 -z-10 h-[34rem] w-[34rem] rounded-full bg-brand-600/20 blur-[100px]" />
-      <div className="pointer-events-none fixed -bottom-32 -left-32 -z-10 h-[28rem] w-[28rem] rounded-full bg-cyan-500/10 blur-[100px]" />
-
-      <div className="sticky top-0 z-40 px-4 pt-4">
-        <nav
-          aria-label={isAr ? 'القائمة الرئيسية' : 'Main menu'}
-          className="mx-auto flex max-w-5xl items-center justify-between gap-4 rounded-full border border-white/10 bg-bg/80 px-4 py-2.5 shadow-lg shadow-black/30 backdrop-blur-xl sm:px-6"
-        >
-          <Link href="/" className="min-w-0 shrink overflow-hidden rounded-xl">
-            <Logo brand={profile.brand} collapses />
-          </Link>
-
-          <div className="hidden items-center gap-5 md:flex lg:gap-7">
-            {links
-              .filter((link) => !link.phoneOnly)
-              .map((link) => (
-                <Link
-                  key={link.href}
-                  href={link.href}
-                  aria-current={link.on ? 'page' : undefined}
-                  className={`whitespace-nowrap text-sm transition-colors ${link.on ? 'font-semibold text-white' : 'text-white/60 hover:text-white'}`}
-                >
-                  {link.label}
-                </Link>
-              ))}
-          </div>
-
-          <div className="flex shrink-0 items-center gap-2">
-            <div dir="ltr" className="flex items-center gap-0.5 rounded-full border border-white/10 bg-white/5 p-1">
-              {(['en', 'ar'] as const).map((code) => (
-                <button
-                  key={code}
-                  type="button"
-                  onClick={() => setLocale(code)}
-                  aria-pressed={locale === code}
-                  className={`rounded-full px-3 py-1 font-mono text-xs font-bold transition ${
-                    locale === code ? 'bg-gradient-to-br from-brand-400 to-brand-600 text-white shadow' : 'text-white/50 hover:text-white'
-                  }`}
-                >
-                  {code.toUpperCase()}
-                </button>
-              ))}
-            </div>
-            <button
-              type="button"
-              onClick={() => setMenuOpen((open) => !open)}
-              aria-expanded={menuOpen}
-              aria-label={isAr ? 'القائمة' : 'Menu'}
-              className="grid h-9 w-9 place-items-center rounded-full border border-white/10 bg-white/5 text-white md:hidden"
-            >
-              {menuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
-            </button>
-          </div>
+    <div ref={root} className="site" data-menu={menuOpen ? 'open' : undefined}>
+      {!long && <link rel="preload" as="font" type="font/woff2" href={asset('/fonts/alexandria-arabic.woff2')} crossOrigin="" />}
+      <div className="top">
+        <Link href="/" className="logo">
+          <Logo brand={profile.brand} />
+        </Link>
+        <nav id="menu" aria-label={isAr ? 'القائمة الرئيسية' : 'Main menu'}>
+          {links.map((link) => (
+            <Link key={link.href} href={link.href} aria-current={link.on ? 'page' : undefined} className={link.phoneOnly ? 'phone-only' : undefined} onClick={() => setMenuOpen(false)}>
+              {link.label}
+            </Link>
+          ))}
         </nav>
-
-        {menuOpen && (
-          <div className="mx-auto mt-2 max-w-5xl rounded-2xl border border-white/10 bg-bg/95 p-3 shadow-xl backdrop-blur-xl md:hidden">
-            {links.map((link) => (
-              <Link
-                key={link.href}
-                href={link.href}
-                onClick={() => setMenuOpen(false)}
-                className={`block rounded-xl px-4 py-3 text-sm transition ${link.on ? 'bg-white/5 text-white' : 'text-white/70 hover:bg-white/5'}`}
-              >
-                {link.label}
-              </Link>
-            ))}
-          </div>
-        )}
+        <div className="lang" dir="ltr">
+          {(['en', 'ar'] as const).map((code) => (
+            <button key={code} type="button" onClick={() => setLocale(code)} aria-pressed={locale === code} aria-label={code === 'ar' ? 'العربية' : 'English'}>
+              {code.toUpperCase()}
+            </button>
+          ))}
+        </div>
+        <Link href="/#contact" className="cta">
+          {isAr ? 'راسلنا' : 'Contact'}
+        </Link>
+        <button type="button" className="burger" onClick={() => setMenuOpen((open) => !open)} aria-expanded={menuOpen} aria-controls="menu" aria-label={isAr ? 'القائمة' : 'Menu'}>
+          <i />
+          <i />
+        </button>
       </div>
 
-      <main>{children}</main>
+      <main className="paper">{children}</main>
 
-      <footer className="container-px mt-10 border-t border-white/5 py-10">
-        <div className="flex flex-col items-center justify-between gap-5 text-sm text-white/55 md:flex-row">
-          <div className="flex flex-col items-center gap-2 text-center md:items-start md:text-start">
-            <Logo brand={profile.brand} compact />
+      <footer className="foot night">
+        <div className="foot-row">
+          <div className="foot-brand">
+            <Logo brand={profile.brand} />
             <div>{pick(profile.name, locale)}</div>
           </div>
-          <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
-            <a href={whatsapp} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 hover:text-[#25d366]">
-              <WhatsAppIcon className="h-4 w-4" />
+          <div className="foot-reach">
+            <a href={whatsapp} target="_blank" rel="noreferrer">
+              <WhatsAppIcon className="h-5 w-5" />
               {isAr ? 'واتساب' : 'WhatsApp'}
             </a>
-            <a href={`mailto:${profile.email}`} dir="ltr" className="inline-flex items-center gap-2 hover:text-brand-300">
-              <Mail className="h-4 w-4" />
+            <a href={`mailto:${profile.email}`} dir="ltr">
+              <Mail className="h-5 w-5" />
               {profile.email}
             </a>
-            <a href={`tel:${profile.phone}`} dir="ltr" className="inline-flex items-center gap-2 hover:text-brand-300">
-              <Phone className="h-4 w-4" />
+            <a href={`tel:${profile.phone}`} dir="ltr">
+              <Phone className="h-5 w-5" />
               {profile.phone}
             </a>
           </div>
         </div>
-        {profile.hours && (
-          <div className="mt-6 text-center text-sm text-white/55">
-            <WorkingHours hours={profile.hours} locale={locale} />
-          </div>
-        )}
-        <nav aria-label={isAr ? 'تابعونا على السوشيال' : 'Follow us'} className="mt-6 flex items-center justify-center gap-3">
-          {SOCIAL_LINKS.map((social) => (
-            <a
-              key={social.name}
-              href={social.href}
-              target="_blank"
-              rel="noreferrer"
-              aria-label={social.label}
-              title={social.label}
-              className="grid h-9 w-9 place-items-center rounded-full border border-white/10 bg-white/5 text-white/55 transition hover:border-white/25 hover:text-white"
-            >
-              <BrandIcon name={social.name} className="h-4 w-4" />
-            </a>
-          ))}
-        </nav>
-        <nav aria-label={isAr ? 'روابط الموقع' : 'Site links'} className="mt-6 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-sm text-white/55">
+        <nav aria-label={isAr ? 'روابط الموقع' : 'Site links'} className="foot-links">
           {[
             { href: '/tutorials/', label: isAr ? 'طريقة تركيب الثيمات بالفيديو' : 'How to install a theme, on video' },
             { href: '/demos/', label: isAr ? 'متاجر تجريبية حيّة' : 'Live demo stores' },
@@ -274,21 +278,29 @@ export function Shell({ profile, children }: { profile: Profile; children: React
             { href: '/support/', label: isAr ? 'الدعم والاسترجاع' : 'Support and refunds' },
             { href: '/privacy/', label: isAr ? 'سياسة الخصوصية' : 'Privacy policy' },
           ].map((link) => (
-            <Link key={link.href} href={link.href} className="hover:text-white">
+            <Link key={link.href} href={link.href}>
               {link.label}
             </Link>
           ))}
         </nav>
-        <div className="mt-6 flex items-center justify-center gap-3 text-xs text-white/30">
+        <div className="foot-row foot-end">
+          {profile.hours && <WorkingHours hours={profile.hours} locale={locale} />}
+          <nav aria-label={isAr ? 'تابعونا على السوشيال' : 'Follow us'} className="foot-social">
+            {SOCIAL_LINKS.map((social) => (
+              <a key={social.name} href={social.href} target="_blank" rel="noreferrer" aria-label={social.label} title={social.label}>
+                <BrandIcon name={social.name} className="h-5 w-5" />
+              </a>
+            ))}
+          </nav>
+        </div>
+        <div className="foot-small">
           <span>
             © {new Date().getFullYear()} {profile.brand}
           </span>
-          <span aria-hidden="true">·</span>
           {/* a plain link: the panel starts as a page of its own, without the site's Google Analytics */}
-          <a href={asset('/admin/')} className="hover:text-white/60">
-            {isAr ? 'لوحة التحكم' : 'Control panel'}
-          </a>
+          <a href={asset('/admin/')}>{isAr ? 'لوحة التحكم' : 'Control panel'}</a>
         </div>
+        <div className="word" aria-hidden="true">{profile.brand}</div>
       </footer>
 
       <a
@@ -296,7 +308,7 @@ export function Shell({ profile, children }: { profile: Profile; children: React
         target="_blank"
         rel="noreferrer"
         aria-label={isAr ? 'تواصل معنا على واتساب' : 'Chat with us on WhatsApp'}
-        className="fixed bottom-5 left-5 z-50 grid h-14 w-14 place-items-center rounded-full bg-[#25d366] text-white shadow-lg shadow-black/40 transition hover:scale-105 focus:outline-none focus:ring-4 focus:ring-[#25d366]/40"
+        className="wa"
       >
         <WhatsAppIcon className="h-7 w-7" />
       </a>

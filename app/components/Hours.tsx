@@ -32,8 +32,8 @@ export function WorkingHours({ hours, locale, className }: { hours: WorkHours | 
 
   return (
     <span className={`inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 ${className ?? ''}`}>
-      <Clock className="h-4 w-4 shrink-0" />
       <span>
+        <Clock className="me-2 inline h-4 w-4 align-[-3px]" />
         {locale === 'ar' ? 'مواعيد العمل: ' : 'Working hours: '}
         {hoursText(hours, locale)}
         {zone && <span className="opacity-70"> ({zone})</span>}

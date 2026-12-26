@@ -8,6 +8,9 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
+        // «white» is the ink of the ground: white on the dark parts, near-black on the light ones (app/site.css)
+        white: 'rgb(var(--fg) / <alpha-value>)',
+        snow: '#ffffff',
         bg: {
           DEFAULT: '#0a0a0f',
           card: 'rgba(255,255,255,0.03)',
@@ -15,9 +18,9 @@ const config: Config = {
         },
         brand: {
           50: '#f5f3ff',
-          100: '#ede9fe',
-          200: '#ddd6fe',
-          300: '#c4b5fd',
+          100: 'rgb(var(--b1) / <alpha-value>)',
+          200: 'rgb(var(--b2) / <alpha-value>)',
+          300: 'rgb(var(--b3) / <alpha-value>)',
           400: '#a78bfa',
           500: '#8b5cf6',
           600: '#7c3aed',

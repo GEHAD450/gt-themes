@@ -5,6 +5,7 @@ import { ArrowLeft, ArrowRight, CalendarDays, ChevronLeft, ChevronRight, Clock, 
 import type { PostCard, ThemeCard } from '@/lib/content';
 import type { Locale, Post, Profile } from '@/lib/types';
 import { asset, marketUrl, pick, PLATFORMS, tagText, whatsappLink } from '@/lib/site';
+import { PageHead } from './PageHead';
 import { headingsOf, Prose, readingMinutes } from './Prose';
 import { ShareArticle } from './ShareArticle';
 import { Shell, useEnglishTitle, useLocale, WhatsAppIcon } from './Shell';
@@ -79,6 +80,7 @@ function IndexBody({ posts }: { posts: PostCard[] }) {
 
   return (
     <div className="container-px pb-10 pt-12">
+      <PageHead film="desk">
       <nav aria-label={isAr ? 'مسار الصفحة' : 'Breadcrumb'} className="flex items-center gap-1.5 text-sm text-white/50">
         <Link href="/" className="hover:text-white">
           {isAr ? 'الرئيسية' : 'Home'}
@@ -94,6 +96,7 @@ function IndexBody({ posts }: { posts: PostCard[] }) {
           {isAr ? 'شروح عملية من تجربتنا في بناء الثيمات وتجهيز المتاجر: الصور، الفيديو، السرعة، واختيار الثيم.' : 'Practical notes from building themes and setting up stores: pictures, video, speed and choosing a theme.'}
         </p>
       </header>
+      </PageHead>
 
       {posts.length === 0 ? (
         <div className="card mx-auto mt-12 max-w-xl p-10 text-center">
@@ -185,6 +188,7 @@ function PostBody({ profile, post, more, themes }: { profile: Profile; post: Pos
 
   return (
     <article className="container-px max-w-3xl pb-10 pt-12">
+      <PageHead>
       <nav aria-label={isAr ? 'مسار الصفحة' : 'Breadcrumb'} className="flex flex-wrap items-center gap-1.5 text-sm text-white/50">
         <Link href="/" className="hover:text-white">
           {isAr ? 'الرئيسية' : 'Home'}
@@ -211,6 +215,7 @@ function PostBody({ profile, post, more, themes }: { profile: Profile; post: Pos
         </div>
         <ShareArticle path={`/blog/${post.slug}/`} title={title} />
       </header>
+      </PageHead>
 
       {post.cover && (
         <div className="mt-8 overflow-hidden rounded-2xl border border-white/10">

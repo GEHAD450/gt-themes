@@ -7,6 +7,7 @@ import type { Profile } from '@/lib/types';
 import { iconOf } from '@/lib/icons';
 import { countOf, pick, PLATFORMS, SECTIONS, whatsappLink } from '@/lib/site';
 import { WorkingHours } from './Hours';
+import { PageHead } from './PageHead';
 import { Shell, useEnglishTitle, useLocale, WhatsAppIcon } from './Shell';
 
 /** «من نحن»: who builds the themes, what GT-THEMES offers and how it works with merchants. */
@@ -56,6 +57,7 @@ function Body({ profile, themes }: { profile: Profile; themes: ThemeCard[] }) {
 
   return (
     <div className="container-px max-w-4xl pb-10 pt-12">
+      <PageHead film="orbit">
       <nav aria-label={isAr ? 'مسار الصفحة' : 'Breadcrumb'} className="flex items-center gap-1.5 text-sm text-white/50">
         <Link href="/" className="hover:text-white">
           {isAr ? 'الرئيسية' : 'Home'}
@@ -88,6 +90,7 @@ function Body({ profile, themes }: { profile: Profile; themes: ThemeCard[] }) {
           </ul>
         )}
       </header>
+      </PageHead>
 
       {services.length > 0 && (
         <section className="mt-14">

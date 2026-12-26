@@ -4,9 +4,13 @@
 
 :root {
   color-scheme: dark;
-  --font-cairo: 'Cairo', system-ui, sans-serif;
-  --font-inter: 'Inter', system-ui, sans-serif;
-  --font-jetbrains: 'JetBrains Mono', monospace;
+  --font-cairo: 'Alexandria', system-ui, sans-serif;
+  --font-inter: 'Inter Caps', 'Alexandria', system-ui, sans-serif;
+  --font-jetbrains: ui-monospace, 'Cascadia Mono', Menlo, Consolas, monospace;
+  --fg: 255 255 255;
+  --b1: 237 233 254;
+  --b2: 221 214 254;
+  --b3: 196 181 253;
 }
 
 * {
@@ -66,7 +70,7 @@ body {
            focus:outline-none focus:ring-2 focus:ring-brand-400/60 disabled:opacity-50;
   }
   .btn-primary {
-    @apply bg-gradient-to-r from-brand-500 to-brand-600 text-white shadow-lg shadow-brand-600/30
+    @apply bg-gradient-to-r from-brand-500 to-brand-600 text-snow shadow-lg shadow-brand-600/30
            hover:from-brand-400 hover:to-brand-500;
   }
   .btn-ghost {
@@ -90,60 +94,6 @@ body {
   }
 }
 
-/* ============ Custom cursor (desktop only) ============ */
-.cursor,
-.cursor-follow {
-  position: fixed;
-  top: 0;
-  left: 0;
-  pointer-events: none;
-  z-index: 9999;
-  border-radius: 50%;
-  display: none;
-}
-.cursor {
-  width: 8px;
-  height: 8px;
-  background: #a78bfa;
-  transform: translate(-50%, -50%);
-}
-.cursor-follow {
-  width: 36px;
-  height: 36px;
-  border: 1px solid rgba(167, 139, 250, 0.4);
-  transform: translate(-50%, -50%);
-  transition: left 0.12s ease, top 0.12s ease, width 0.3s ease, height 0.3s ease, background 0.3s ease;
-}
-.cursor-follow.hover {
-  width: 56px;
-  height: 56px;
-  background: rgba(167, 139, 250, 0.1);
-}
-/* Enabled from JS only for real-mouse (pointer: fine) devices. */
-.cursor-active {
-  cursor: none;
-}
-.cursor-active * {
-  cursor: none;
-}
-.cursor-active .cursor,
-.cursor-active .cursor-follow {
-  display: block;
-}
-
-/* ============ Background grid ============ */
-.bg-grid {
-  position: fixed;
-  inset: 0;
-  z-index: -2;
-  background-image:
-    linear-gradient(rgba(167, 139, 250, 0.05) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(167, 139, 250, 0.05) 1px, transparent 1px);
-  background-size: 50px 50px;
-  -webkit-mask-image: radial-gradient(ellipse at center, black 30%, transparent 80%);
-  mask-image: radial-gradient(ellipse at center, black 30%, transparent 80%);
-}
-
 /* ============ Reveal on scroll ============ */
 .reveal {
   opacity: 0;
@@ -155,101 +105,16 @@ body {
   transform: translateY(0);
 }
 
-/* ============ Hero entrance ============ */
-.anim-up {
-  opacity: 0;
-  transform: translateY(40px);
-  animation: slide-up 0.8s forwards;
-}
-
-/* ============ Code window ============ */
-.code-window {
-  direction: ltr;
-  text-align: left;
-  animation: float-window 6s ease-in-out infinite;
-  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.5), 0 0 60px rgba(167, 139, 250, 0.2);
-}
-.floating-tag {
-  animation: float-tag 4s ease-in-out infinite;
-}
-.c-keyword { color: #c084fc; }
-.c-var { color: #60a5fa; }
-.c-prop { color: #f472b6; }
-.c-string { color: #86efac; }
-.c-bool { color: #fb923c; }
-.cursor-blink {
-  display: inline-block;
-  color: #a78bfa;
-  animation: blink 1s steps(2) infinite;
-}
-.scroll-line {
-  width: 1px;
-  height: 40px;
-  background: linear-gradient(to bottom, #fff, transparent);
-  animation: scroll-pulse 2s ease-in-out infinite;
-}
-
-/* ============ Active nav dot glow ============ */
-.nav-dot {
-  background: #a78bfa;
-  box-shadow: 0 0 8px 2px rgba(167, 139, 250, 0.9), 0 0 16px 5px rgba(167, 139, 250, 0.45);
-  animation: dot-pulse 1.6s ease-in-out infinite;
-}
-@keyframes dot-pulse {
-  0%, 100% {
-    box-shadow: 0 0 6px 2px rgba(167, 139, 250, 0.8), 0 0 12px 4px rgba(167, 139, 250, 0.35);
-  }
-  50% {
-    box-shadow: 0 0 12px 4px rgba(167, 139, 250, 1), 0 0 22px 8px rgba(167, 139, 250, 0.55);
-  }
-}
-
-/* ============ Keyframes ============ */
 @keyframes gradient-shift {
   0%, 100% { background-position: 0% 50%; }
   50% { background-position: 100% 50%; }
 }
-@keyframes slide-up {
-  to { opacity: 1; transform: translateY(0); }
-}
-@keyframes float-window {
-  0%, 100% { transform: translateY(0) rotate(-1deg); }
-  50% { transform: translateY(-15px) rotate(1deg); }
-}
-@keyframes float-tag {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-12px); }
-}
-@keyframes blink {
-  to { opacity: 0; }
-}
-@keyframes scroll-pulse {
-  0%, 100% { transform: scaleY(1); opacity: 1; }
-  50% { transform: scaleY(0.5); opacity: 0.3; }
-}
-@keyframes blob-float {
-  0%, 100% { transform: translate(0, 0) scale(1); }
-  33% { transform: translate(40px, -40px) scale(1.1); }
-  66% { transform: translate(-25px, 25px) scale(0.95); }
-}
 
 @media (prefers-reduced-motion: reduce) {
-  .anim-up, .reveal, .code-window, .floating-tag, .scroll-line, .gradient-text {
+  .reveal, .gradient-text {
     animation: none !important;
     transition: none !important;
     opacity: 1 !important;
     transform: none !important;
   }
-}
-
-/* the home page's themes slider: swiped or dragged, so its scrollbar stays hidden */
-.themes-track {
-  scrollbar-width: none;
-  cursor: grab;
-}
-.themes-track::-webkit-scrollbar {
-  display: none;
-}
-.themes-track:active {
-  cursor: grabbing;
 }

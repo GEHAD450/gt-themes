@@ -1,11 +1,20 @@
 import type { Metadata } from 'next';
 import './globals.css';
+import './site.css';
 import { getProfile, getThemes } from '@/lib/content';
 import { CLOSED_SCRIPT } from '@/lib/closed';
 import { SITE_DESCRIPTION as description } from '@/lib/seo';
-import { absolute, ga4IdOf, SITE_URL } from '@/lib/site';
+import { absolute, asset, ga4IdOf, SITE_URL } from '@/lib/site';
 import { Analytics, type ThemeLinks } from './components/Analytics';
 import { LocaleProvider } from './components/Shell';
+
+const face = (family: string, file: string, weight: string, range: string) =>
+  `@font-face{font-family:'${family}';src:url(${asset(`/fonts/${file}.woff2`)}) format('woff2');font-weight:${weight};font-display:swap;unicode-range:${range}}`;
+const FONTS = [
+  face('Alexandria', 'alexandria-arabic', '400 900', 'U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC'),
+  face('Alexandria', 'alexandria-latin', '400 900', 'U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD'),
+  face('Inter Caps', 'inter-caps', '700', 'U+2D, U+41-5A'),
+].join('');
 
 export const metadata: Metadata = {
   metadataBase: new URL(`${SITE_URL}/`),
@@ -46,12 +55,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         {/* a browser on the list in lib/closed.ts leaves before anything is drawn */}
         <script dangerouslySetInnerHTML={{ __html: CLOSED_SCRIPT }} />
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=JetBrains+Mono:wght@400;700&family=Inter:wght@300;400;600;700;900&display=swap"
-          rel="stylesheet"
-        />
+        {/* the letters come from the site itself: nothing is asked of another server before the words show (Shell.tsx asks for them early) */}
+        <style dangerouslySetInnerHTML={{ __html: FONTS }} />
       </head>
       <body>
         <LocaleProvider>{children}</LocaleProvider>

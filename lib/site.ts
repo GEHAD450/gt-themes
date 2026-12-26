@@ -68,10 +68,11 @@ export const pick = (text: Text | undefined | null, locale: Locale): string =>
  * The two platforms. `seo`: the title and description search engines show for the platform's
  * page — keep the kinds of stores in the description in step with the platform's themes.
  */
-export const PLATFORMS: Record<Platform, { name: Text; color: string; desc: Text; seo: { title: string; description: string; full?: string } }> = {
+export const PLATFORMS: Record<Platform, { name: Text; color: string; /** the colour's dark shade, for letters on a light ground */ ink: string; desc: Text; seo: { title: string; description: string; full?: string } }> = {
   salla: {
     name: { ar: 'سلة', en: 'Salla' },
     color: '#1ec08b',
+    ink: '#0a5f45',
     desc: { ar: 'ثيمات سلة مع شرح كل قسم وطريقة إعداده', en: 'Salla themes, every section explained' },
     seo: {
       title: 'ثيمات سلة وقوالب جاهزة لمتجرك',
@@ -81,6 +82,7 @@ export const PLATFORMS: Record<Platform, { name: Text; color: string; desc: Text
   zid: {
     name: { ar: 'زد', en: 'Zid' },
     color: '#a78bfa',
+    ink: '#5b21b6',
     desc: { ar: 'ثيمات زد مع شرح كل قسم وطريقة إعداده', en: 'Zid themes, every section explained' },
     seo: {
       title: 'ثيمات زد احترافية بمعاينة حيّة',

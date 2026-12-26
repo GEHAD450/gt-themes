@@ -10,6 +10,7 @@ import { TUTORIALS } from '@/lib/tutorials';
 import { Answers } from './Answers';
 import { PostCardLink } from './BlogViews';
 import { CompareTable } from './CompareTable';
+import { PageHead } from './PageHead';
 import { Shell, useEnglishTitle, useLocale } from './Shell';
 import { ThemeCardLink } from './ThemeCardLink';
 
@@ -32,6 +33,7 @@ function Body({ platform, themes, posts }: { platform: Platform; themes: ThemeCa
 
   return (
     <div className="container-px pb-10 pt-12">
+      <PageHead film={platform === 'zid' ? 'worlds' : 'salla'}>
       <nav aria-label={isAr ? 'مسار الصفحة' : 'Breadcrumb'} className="flex items-center gap-1.5 text-sm text-white/50">
         <Link href="/" className="hover:text-white">
           {isAr ? 'الرئيسية' : 'Home'}
@@ -53,6 +55,7 @@ function Body({ platform, themes, posts }: { platform: Platform; themes: ThemeCa
           {pick(guide.intro, locale)}
         </p>
       </header>
+      </PageHead>
 
       {themes.length === 0 ? (
         <p className="mt-14 text-center text-white/40">{isAr ? 'لا توجد ثيمات هنا بعد.' : 'No themes here yet.'}</p>
@@ -89,7 +92,7 @@ function Body({ platform, themes, posts }: { platform: Platform; themes: ThemeCa
           <ul className="mt-5 space-y-4">
             {guide.choose.items.map((item, index) => (
               <li key={index} className="flex gap-3 leading-relaxed text-white/75">
-                <span className="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full" style={{ background: `${info.color}22`, color: info.color }}>
+                <span className="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full" style={{ background: `${info.color}2b`, color: info.ink }}>
                   <Check className="h-3.5 w-3.5" />
                 </span>
                 <span>{pick(item, locale)}</span>
@@ -110,7 +113,7 @@ function Body({ platform, themes, posts }: { platform: Platform; themes: ThemeCa
           <ol className="mt-5 space-y-4">
             {guide.install.steps.map((step, index) => (
               <li key={index} className="flex gap-3 leading-relaxed text-white/75">
-                <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full text-sm font-bold" style={{ background: `${info.color}22`, color: info.color }}>
+                <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full text-sm font-bold" style={{ background: `${info.color}2b`, color: info.ink }}>
                   {index + 1}
                 </span>
                 <span>{pick(step, locale)}</span>

@@ -9,11 +9,13 @@ import type { DocSection, Profile, StoreEntry, Theme } from '@/lib/types';
 import { asset, countOf, liveStores, marketUrl, offerText, pick, PLATFORMS, SECTIONS, whatsappLink } from '@/lib/site';
 import { PriceTag } from './PriceTag';
 import type { Promo } from '@/lib/promos';
+import { SCENES } from '@/lib/scenes';
 import { tutorialsOf } from '@/lib/tutorials';
 import { Annotated, MarkerLegend } from './Annotated';
 import { dayText, PostCardLink } from './BlogViews';
 import { WorkingHours } from './Hours';
 import { hostOf, LiveBadge } from './Live';
+import { PageHead } from './PageHead';
 import { PhoneVideo } from './PhoneVideo';
 import { Inline } from './Prose';
 import { Shell, useEnglishTitle, useLocale, WhatsAppIcon } from './Shell';
@@ -24,7 +26,7 @@ type Props = { profile: Profile; theme: Theme; stores: StoreEntry[]; posts: Post
 /** A theme's guide: every section with its picture, what it is for and how to set it up. */
 export function ThemeDocs(props: Props) {
   return (
-    <Shell profile={props.profile}>
+    <Shell profile={props.profile} long>
       <Body {...props} />
     </Shell>
   );
@@ -101,6 +103,7 @@ function Body({ profile, theme, stores, posts, questions, promos }: Props) {
 
   return (
     <div className="container-px pb-10 pt-12">
+      <PageHead tone={SCENES[theme.slug]?.light ? 'light' : 'dark'} ground={SCENES[theme.slug]?.ground}>
       <nav aria-label={isAr ? 'مسار الصفحة' : 'Breadcrumb'} className="flex flex-wrap items-center gap-1.5 text-sm text-white/50">
         <Link href="/" className="hover:text-white">
           {isAr ? 'الرئيسية' : 'Home'}
@@ -171,6 +174,7 @@ function Body({ profile, theme, stores, posts, questions, promos }: Props) {
           </button>
         )}
       </header>
+      </PageHead>
 
       {/* the theme's tutorial videos: how to install it and set it up, chapter by chapter */}
       {videos.length > 0 && <ThemeVideos tutorials={videos} color={platform.color} />}
@@ -496,7 +500,7 @@ function Body({ profile, theme, stores, posts, questions, promos }: Props) {
                 {stores.map((store) => (
                   <li key={store.id}>
                     <a href={store.url} target="_blank" rel="noreferrer" className="card flex items-center gap-4 p-5 transition hover:-translate-y-0.5 hover:border-white/25">
-                      <span className="grid h-12 w-12 shrink-0 place-items-center rounded-xl" style={{ background: `${platform.color}22`, color: platform.color }}>
+                      <span className="grid h-12 w-12 shrink-0 place-items-center rounded-xl" style={{ background: `${platform.color}2b`, color: platform.ink }}>
                         <Store className="h-6 w-6" />
                       </span>
                       <span className="min-w-0 flex-1">
@@ -565,7 +569,7 @@ function Body({ profile, theme, stores, posts, questions, promos }: Props) {
             autoFocus
             onClick={() => setZoom(null)}
             aria-label={isAr ? 'إغلاق' : 'Close'}
-            className="absolute top-4 grid h-11 w-11 place-items-center rounded-full border border-white/20 bg-black/60 text-white ltr:right-4 rtl:left-4"
+            className="absolute top-4 grid h-11 w-11 place-items-center rounded-full border border-white/20 bg-black/60 text-snow ltr:right-4 rtl:left-4"
           >
             <X className="h-5 w-5" />
           </button>
@@ -604,7 +608,7 @@ function SectionCard({ section, onZoom }: { section: DocSection; onZoom: (pictur
                 onClick={() => setPhone(false)}
                 aria-pressed={!phone}
                 aria-label={isAr ? 'عرض سطح المكتب' : 'Desktop view'}
-                className={`grid h-7 w-7 place-items-center rounded-full transition ${!phone ? 'bg-brand-500 text-white' : 'text-white/50 hover:text-white'}`}
+                className={`grid h-7 w-7 place-items-center rounded-full transition ${!phone ? 'bg-brand-600 text-snow' : 'text-white/50 hover:text-white'}`}
               >
                 <Monitor className="h-4 w-4" />
               </button>
@@ -613,7 +617,7 @@ function SectionCard({ section, onZoom }: { section: DocSection; onZoom: (pictur
                 onClick={() => setPhone(true)}
                 aria-pressed={phone}
                 aria-label={isAr ? 'عرض الجوال' : 'Phone view'}
-                className={`grid h-7 w-7 place-items-center rounded-full transition ${phone ? 'bg-brand-500 text-white' : 'text-white/50 hover:text-white'}`}
+                className={`grid h-7 w-7 place-items-center rounded-full transition ${phone ? 'bg-brand-600 text-snow' : 'text-white/50 hover:text-white'}`}
               >
                 <Smartphone className="h-4 w-4" />
               </button>

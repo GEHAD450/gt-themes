@@ -8,6 +8,7 @@ import { STORE_KINDS } from '@/lib/choose';
 import { asset, marketUrl, offerText, pick, PLATFORMS, whatsappLink } from '@/lib/site';
 import { CompareTable } from './CompareTable';
 import { LiveBadge } from './Live';
+import { PageHead } from './PageHead';
 import { Shell, useEnglishTitle, useLocale, WhatsAppIcon } from './Shell';
 
 /** «أي ثيم يناسب متجرك؟»: kinds of stores, the theme and ready look for each, and the themes side by side. */
@@ -29,6 +30,7 @@ function Body({ profile, themes }: { profile: Profile; themes: ThemeCard[] }) {
 
   return (
     <div className="container-px pb-10 pt-12">
+      <PageHead film="custom">
       <nav aria-label={isAr ? 'مسار الصفحة' : 'Breadcrumb'} className="flex items-center gap-1.5 text-sm text-white/50">
         <Link href="/" className="hover:text-white">
           {isAr ? 'الرئيسية' : 'Home'}
@@ -53,6 +55,7 @@ function Body({ profile, themes }: { profile: Profile; themes: ThemeCard[] }) {
           ))}
         </nav>
       </header>
+      </PageHead>
 
       <div className="mt-12 grid gap-6 md:grid-cols-2">
         {STORE_KINDS.map((kind) => {
@@ -92,8 +95,8 @@ function Body({ profile, themes }: { profile: Profile; themes: ThemeCard[] }) {
                     const platform = PLATFORMS[theme.platform];
                     const buy = marketUrl(theme, locale);
                     return (
-                      <li key={theme.slug} className="flex flex-col gap-2.5 sm:flex-row sm:items-center sm:justify-between">
-                        <div className="min-w-0">
+                      <li key={theme.slug} className="flex flex-wrap items-center gap-x-4 gap-y-2.5">
+                        <div className="min-w-[10rem] flex-1">
                           <div className="flex flex-wrap items-center gap-2">
                             <Link href={`/theme/${theme.slug}/`} className="font-bold text-white hover:text-brand-200">
                               {isAr ? `ثيم ${pick(theme.name, 'ar')}` : pick(theme.name, 'en')}
@@ -104,7 +107,7 @@ function Body({ profile, themes }: { profile: Profile; themes: ThemeCard[] }) {
                           </div>
                           {look && <div className="mt-0.5 text-xs text-white/45">{pick(look.label, locale)}</div>}
                         </div>
-                        <div className="flex shrink-0 flex-wrap gap-2">
+                        <div className="flex w-full flex-wrap gap-2 sm:w-auto sm:shrink-0">
                           {look?.url && (
                             <a href={look.url} target="_blank" rel="noopener" className="btn btn-ghost px-3 py-1.5 text-xs">
                               <ExternalLink className="h-3.5 w-3.5" />

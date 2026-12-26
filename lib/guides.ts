@@ -67,8 +67,8 @@ export const HOME_FAQ: Answer[] = [
 export const PLATFORM_GUIDES: Record<Platform, PlatformGuide> = {
   zid: {
     intro: t(
-      'خمسة ثيمات متاحة الآن في سوق ثيمات زد، كل منها مصمم لنوع من المتاجر: ماركو للأزياء والعبايات، وعبق للعطور والتجميل ومعطّرات المنزل، وفيوز للإلكترونيات والمنتجات الرقمية، وديوان للأثاث والمتاجر كثيرة الأقسام، وبستان للبقالة والأطعمة الطازجة. ودرب لقطع غيار السيارات وكشتة للتخييم والرحلات قريبًا بعد اعتماد زد. جرّب أي ثيم على متجره التجريبي قبل الشراء.',
-      'Five themes on sale now in Zid’s theme market, each made for a kind of store: MARCO for fashion and abayas, Abaq for perfume, beauty and home fragrance, FUSE for electronics and digital products, Diwan for furniture and large catalogues, Bustan for grocery and fresh food. Darb for car parts and Kashta for camping and trips are coming once Zid approves them. Try any theme on its demo store before you buy.',
+      'ثيمات متاحة الآن في سوق ثيمات زد، كل منها مصمم لنوع من المتاجر: ماركو للأزياء والعبايات، وعبق للعطور والتجميل ومعطّرات المنزل، وفيوز للإلكترونيات والمنتجات الرقمية، وديوان للأثاث والمتاجر كثيرة الأقسام، وبستان للبقالة والأطعمة الطازجة. ودرب لقطع غيار السيارات وكشتة للتخييم والرحلات قريبًا بعد اعتماد زد. جرّب أي ثيم على متجره التجريبي قبل الشراء.',
+      'Themes on sale now in Zid’s theme market, each made for a kind of store: MARCO for fashion and abayas, Abaq for perfume, beauty and home fragrance, FUSE for electronics and digital products, Diwan for furniture and large catalogues, Bustan for grocery and fresh food. Darb for car parts and Kashta for camping and trips are coming once Zid approves them. Try any theme on its demo store before you buy.',
     ),
     choose: {
       title: t('كيف تختار من ثيمات زد؟', 'How to choose a Zid theme'),
@@ -116,8 +116,8 @@ export const PLATFORM_GUIDES: Record<Platform, PlatformGuide> = {
   },
   salla: {
     intro: t(
-      'ثيمان لسلة بالأفكار نفسها التي تعمل بها ثيماتنا على زد: مارك للأزياء وأسلوب الحياة، وFUSES للإلكترونيات والمنتجات الرقمية. كلاهما بانتظار اعتماد سلة، ولم يُعرضا للبيع بعد.',
-      'Two themes for Salla, built on the ideas our Zid themes run on: Marc for fashion and lifestyle, FUSES for electronics and digital products. Both are waiting for Salla’s approval and are not on sale yet.',
+      'ثيمات لسلة بالأفكار نفسها التي تعمل بها ثيماتنا على زد: مارك للأزياء وأسلوب الحياة، وFUSES للإلكترونيات والمنتجات الرقمية. كلاهما بانتظار اعتماد سلة، ولم يُعرضا للبيع بعد.',
+      'Themes for Salla, built on the ideas our Zid themes run on: Marc for fashion and lifestyle, FUSES for electronics and digital products. Both are waiting for Salla’s approval and are not on sale yet.',
     ),
     choose: {
       title: t('كيف تختار من ثيمات سلة؟', 'How to choose a Salla theme'),
@@ -154,7 +154,7 @@ export const PLATFORM_GUIDES: Record<Platform, PlatformGuide> = {
       },
       {
         q: t('هل ثيم سلة يدعم الإنجليزية؟', 'Do Salla themes support English?'),
-        a: t('ثيمانا يدعمان العربية والإنجليزية بالاتجاهين. وفي أي ثيم آخر افتح النسخة الإنجليزية من متجره التجريبي وتأكد من اتجاه الصفحة والخط.', 'Ours support Arabic and English in both directions. For any other theme, open the English version of its demo store and check the page’s direction and font.'),
+        a: t('ثيماتنا لسلة تدعم العربية والإنجليزية بالاتجاهين. وفي أي ثيم آخر افتح النسخة الإنجليزية من متجره التجريبي وتأكد من اتجاه الصفحة والخط.', 'Ours support Arabic and English in both directions. For any other theme, open the English version of its demo store and check the page’s direction and font.'),
         more: { href: '/blog/salla-english-store/', label: t('النسخة الإنجليزية من متجر سلة', 'An English version of your Salla store') },
       },
       {

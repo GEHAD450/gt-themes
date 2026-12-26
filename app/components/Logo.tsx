@@ -28,13 +28,12 @@ export function LogoMark({ className }: { className?: string }) {
  * The logo: the mark carries "GT", the word after it completes the name — GT-THEMES. Always
  * written left to right, whatever the page's direction.
  */
-export function Logo({ brand, compact, collapses }: { brand: string; compact?: boolean; collapses?: boolean }) {
+export function Logo({ brand, compact }: { brand: string; compact?: boolean }) {
   const word = brand.replace(/^GT[\s-]*/i, '') || brand;
   return (
     <span dir="ltr" role="img" aria-label={brand} className="inline-flex items-center gap-2.5">
       <LogoMark className={`${compact ? 'h-8 w-8' : 'h-9 w-9'} shrink-0 drop-shadow-[0_6px_14px_rgba(124,58,237,0.45)]`} />
-      {/* in the menu bar of a very narrow phone the mark stands alone */}
-      <span aria-hidden="true" className={`${collapses ? 'hidden min-[360px]:flex' : 'flex'} items-center gap-2`} style={{ fontFamily: 'var(--font-inter)' }}>
+      <span aria-hidden="true" className="flex items-center gap-2" style={{ fontFamily: 'var(--font-inter)' }}>
         <span className="h-[3px] w-2.5 rounded-full bg-gradient-to-r from-brand-400 to-cyan-400" />
         <span className={`${compact ? 'text-[0.8rem]' : 'text-[0.9rem]'} font-bold uppercase tracking-[0.24em] text-white`}>{word}</span>
       </span>

@@ -9,6 +9,7 @@ import { asset, countOf, offerText, pick, PLATFORMS } from '@/lib/site';
 import { clockOf, embedUrl, TUTORIALS, TUTORIALS_PAGE, watchUrl, type Tutorial } from '@/lib/tutorials';
 import type { Promo } from '@/lib/promos';
 import { Answers } from './Answers';
+import { PageHead } from './PageHead';
 import { Shell, useEnglishTitle, useLocale } from './Shell';
 
 /** What the video pages need to know about a theme: its name, and where it is bought. */
@@ -113,12 +114,12 @@ export function TutorialCard({ tutorial, themeName }: { tutorial: Tutorial; them
       <div className="relative aspect-video overflow-hidden bg-black">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={asset(tutorial.poster)} alt={title} width={1280} height={720} loading="lazy" className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
-        <span dir="ltr" className="absolute bottom-3 end-3 rounded-md bg-black/75 px-2 py-0.5 font-mono text-xs font-bold text-white">
+        <span dir="ltr" className="absolute bottom-3 end-3 rounded-md bg-black/75 px-2 py-0.5 font-mono text-xs font-bold text-snow">
           {clockOf(tutorial.seconds)}
         </span>
       </div>
       <div className="p-5">
-        <span className="text-xs font-semibold" style={{ color: platform.color }}>
+        <span className="text-xs font-semibold" style={{ color: platform.ink }}>
           {isAr ? `ثيم ${pick(themeName, 'ar')} · ${pick(platform.name, 'ar')}` : `${pick(themeName, 'en')} theme · ${pick(platform.name, 'en')}`}
         </span>
         <h3 className="mt-2 text-lg font-black leading-snug text-white">{title}</h3>
@@ -139,7 +140,7 @@ function InstallSteps({ platform, children }: { platform: Platform; children?: R
       <ol className="mt-5 space-y-4">
         {install.steps.map((step, index) => (
           <li key={index} className="flex gap-3 leading-relaxed text-white/75">
-            <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full text-sm font-bold" style={{ background: `${info.color}22`, color: info.color }}>
+            <span className="grid h-7 w-7 shrink-0 place-items-center rounded-full text-sm font-bold" style={{ background: `${info.color}2b`, color: info.ink }}>
               {index + 1}
             </span>
             <span>{pick(step, locale)}</span>
@@ -200,6 +201,7 @@ function Hub({ themes }: { themes: TutorialTheme[] }) {
 
   return (
     <div className="container-px pb-10 pt-12">
+      <PageHead film="desk">
       <Trail steps={[{ label: isAr ? 'شروحات التركيب' : 'Tutorials' }]} />
 
       <header className="mt-6 text-center">
@@ -207,6 +209,7 @@ function Hub({ themes }: { themes: TutorialTheme[] }) {
         <h1 className="mt-4 text-4xl font-black leading-tight sm:text-5xl">{pick(TUTORIALS_PAGE.heading, locale)}</h1>
         <p className="mx-auto mt-4 max-w-2xl leading-relaxed text-white/60">{pick(TUTORIALS_PAGE.intro, locale)}</p>
       </header>
+      </PageHead>
 
       <section className="mt-12">
         <h2 className="mb-6 text-center text-2xl font-black">{isAr ? 'شرح كل ثيم بالفيديو' : 'Every theme on video'}</h2>
@@ -231,8 +234,8 @@ function Hub({ themes }: { themes: TutorialTheme[] }) {
           {!sallaVideos && (
             <p className="mt-3 text-sm leading-relaxed text-white/55">
               {isAr
-                ? 'ثيمانا لسلة، مارك وFUSES، بانتظار اعتماد سلة، وسننشر شرحهما بالفيديو حين يُعرضان للبيع.'
-                : 'Our two Salla themes, Marc and FUSES, are waiting for Salla’s approval; their videos come out when they go on sale.'}
+                ? 'ثيماتنا لسلة، مارك وFUSES، بانتظار اعتماد سلة، وسننشر شرحهما بالفيديو حين يُعرضان للبيع.'
+                : 'Our Salla themes, Marc and FUSES, are waiting for Salla’s approval; their videos come out when they go on sale.'}
             </p>
           )}
         </InstallSteps>
@@ -309,6 +312,7 @@ function Watch({ tutorial, theme, themes }: { tutorial: Tutorial; theme: Tutoria
 
   return (
     <div className="container-px pb-10 pt-12">
+      <PageHead>
       <Trail steps={[{ href: '/tutorials/', label: isAr ? 'شروحات التركيب' : 'Tutorials' }, { label: name ? (isAr ? `ثيم ${name}` : `${name} theme`) : title }]} />
 
       <header className="mx-auto mt-6 max-w-4xl text-center">
@@ -318,6 +322,7 @@ function Watch({ tutorial, theme, themes }: { tutorial: Tutorial; theme: Tutoria
         <h1 className="mt-4 text-3xl font-black leading-tight sm:text-4xl">{title}</h1>
         <p className="mx-auto mt-3 max-w-3xl leading-relaxed text-white/65">{pick(tutorial.lead, locale)}</p>
       </header>
+      </PageHead>
 
       <div ref={box} className="mx-auto mt-8 max-w-4xl">
         <Player tutorial={tutorial} title={title} seek={seek} eager fromAddress />

@@ -7,6 +7,7 @@ import type { Profile, ThemeDemo } from '@/lib/types';
 import { asset, liveStores, marketUrl, pick, PLATFORMS, whatsappLink } from '@/lib/site';
 import { PriceTag } from './PriceTag';
 import { hostOf, LiveBadge } from './Live';
+import { PageHead } from './PageHead';
 import { Shell, useEnglishTitle, useLocale, WhatsAppIcon } from './Shell';
 
 /** Every live demo store, theme by theme: real stores on the platform that run the themes. */
@@ -75,6 +76,7 @@ function Body({ profile, themes }: { profile: Profile; themes: ThemeCard[] }) {
 
   return (
     <div className="container-px pb-10 pt-12">
+      <PageHead film="worlds">
       <nav aria-label={isAr ? 'مسار الصفحة' : 'Breadcrumb'} className="flex items-center gap-1.5 text-sm text-white/50">
         <Link href="/" className="hover:text-white">
           {isAr ? 'الرئيسية' : 'Home'}
@@ -105,6 +107,7 @@ function Body({ profile, themes }: { profile: Profile; themes: ThemeCard[] }) {
           </Link>
         </nav>
       </header>
+      </PageHead>
 
       {live.map((theme) => {
         const platform = PLATFORMS[theme.platform];

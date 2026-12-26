@@ -7,6 +7,7 @@ import { hoursText, ZONES } from '@/lib/hours';
 import { whatsappLink } from '@/lib/site';
 import { dayText } from './BlogViews';
 import { Inline } from './Prose';
+import { PageHead } from './PageHead';
 import { Shell, useEnglishTitle, useLocale } from './Shell';
 
 /** The day the terms below last changed: update it with the text. */
@@ -138,6 +139,7 @@ function Body({ profile }: { profile: Profile }) {
 
   return (
     <article className="container-px max-w-3xl pb-10 pt-12">
+      <PageHead>
       <nav aria-label={isAr ? 'مسار الصفحة' : 'Breadcrumb'} className="flex items-center gap-1.5 text-sm text-white/50">
         <Link href="/" className="hover:text-white">
           {isAr ? 'الرئيسية' : 'Home'}
@@ -153,6 +155,7 @@ function Body({ profile }: { profile: Profile }) {
           <time dateTime={SUPPORT_UPDATED}>{dayText(SUPPORT_UPDATED, locale)}</time>
         </p>
       </header>
+      </PageHead>
 
       <div className="mt-10 space-y-10">
         {sections(profile, locale).map((section) => (

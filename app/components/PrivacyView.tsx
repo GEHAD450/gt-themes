@@ -6,14 +6,15 @@ import type { Locale, Profile } from '@/lib/types';
 import { ga4IdOf } from '@/lib/site';
 import { dayText } from './BlogViews';
 import { Inline } from './Prose';
+import { PageHead } from './PageHead';
 import { Shell, useEnglishTitle, useLocale } from './Shell';
 
 /** The day the policy below last changed: update it with the text. */
-export const PRIVACY_UPDATED = '2026-12-11';
+export const PRIVACY_UPDATED = '2026-12-26';
 
 /**
  * The privacy policy: what the site keeps and what other services see. Every line describes the
- * site as it is built (no accounts, no forms, one setting in the browser, fonts from Google Fonts,
+ * site as it is built (no accounts, no forms, one setting in the browser, fonts of its own,
  * GitHub Pages hosting) — keep it in step with the code. The analytics part follows the profile's
  * `ga4_id`: it is only said when analytics is on.
  */
@@ -67,11 +68,11 @@ function sections(profile: Profile, locale: Locale): { title: string; lines: str
       lines: ar
         ? [
             'الموقع مستضاف على GitHub Pages. تسجّل GitHub عنوان IP لكل زائر وتحفظه لأغراض الأمان، كما توضّح في [صفحة GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) و[بيان الخصوصية من GitHub](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).',
-            'خطوط الموقع تُحمَّل من Google Fonts، فيصل إلى Google عنوان IP ومعلومات المتصفح عند تحميلها، وفق [سياسة الخصوصية من Google](https://policies.google.com/privacy).',
+            'خطوط الموقع محفوظة على الموقع نفسه، فلا يرسل تحميلها أي بيانات إلى جهة أخرى.',
           ]
         : [
             'The site is hosted on GitHub Pages. GitHub logs and stores every visitor’s IP address for security purposes, as explained on [the GitHub Pages page](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) and in [GitHub’s privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).',
-            'The site’s fonts load from Google Fonts, so Google receives your IP address and browser details when they load, under [Google’s privacy policy](https://policies.google.com/privacy).',
+            'The site’s fonts are kept on the site itself, so loading them sends nothing to anyone else.',
           ],
     },
     {
@@ -117,6 +118,7 @@ function Body({ profile }: { profile: Profile }) {
 
   return (
     <article className="container-px max-w-3xl pb-10 pt-12">
+      <PageHead>
       <nav aria-label={isAr ? 'مسار الصفحة' : 'Breadcrumb'} className="flex items-center gap-1.5 text-sm text-white/50">
         <Link href="/" className="hover:text-white">
           {isAr ? 'الرئيسية' : 'Home'}
@@ -132,6 +134,7 @@ function Body({ profile }: { profile: Profile }) {
           <time dateTime={PRIVACY_UPDATED}>{dayText(PRIVACY_UPDATED, locale)}</time>
         </p>
       </header>
+      </PageHead>
 
       <div className="mt-10 space-y-10">
         {sections(profile, locale).map((section) => (

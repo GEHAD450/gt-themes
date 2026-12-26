@@ -3,61 +3,74 @@
 import Link from 'next/link';
 import type { ThemeCard } from '@/lib/content';
 import { STORE_KINDS } from '@/lib/choose';
-import { countOf, offerText, pick, PLATFORMS, SECTIONS } from '@/lib/site';
+import { asset, countOf, marketUrl, pick, PLATFORMS, SECTIONS } from '@/lib/site';
+import { PriceTag } from './PriceTag';
 import { useLocale } from './Shell';
 
 const DESIGNS = { one: 'تصميم واحد', two: 'تصميمان', few: 'تصميمات', many: 'تصميماً', en: ['design', 'designs'] as [string, string] };
 
 /** The themes side by side: what each suits, its ready designs, its guide and its price. Themes on sale come first. */
-export function CompareTable({ themes }: { themes: ThemeCard[] }) {
+export function CompareTable({ themes, pictures }: { themes: ThemeCard[]; /** a small picture of each theme beside its name, where the page shows no other */ pictures?: boolean }) {
   const { locale } = useLocale();
   const isAr = locale === 'ar';
   const compared = [...themes].sort((a, b) => Number(Boolean(b.store_url)) - Number(Boolean(a.store_url)));
 
   return (
-    <div className="card overflow-x-auto">
-      <table className="w-full min-w-[48rem] text-start text-sm">
+    <div className="compare">
+      <table>
         <thead>
-          <tr className="border-b border-white/10 text-xs text-white/50">
-            <th scope="col" className="px-5 py-3 text-start font-semibold">{isAr ? 'الثيم' : 'Theme'}</th>
-            <th scope="col" className="px-5 py-3 text-start font-semibold">{isAr ? 'يناسب' : 'Suits'}</th>
-            <th scope="col" className="px-5 py-3 text-start font-semibold">{isAr ? 'تصميمات جاهزة' : 'Ready designs'}</th>
-            <th scope="col" className="px-5 py-3 text-start font-semibold">{isAr ? 'الشرح المصوّر' : 'Illustrated guide'}</th>
-            <th scope="col" className="px-5 py-3 text-start font-semibold">{isAr ? 'السعر' : 'Price'}</th>
+          <tr>
+            <th scope="col">{isAr ? 'الثيم' : 'Theme'}</th>
+            <th scope="col">{isAr ? 'يناسب' : 'Suits'}</th>
+            <th scope="col">{isAr ? 'تصميمات جاهزة' : 'Ready designs'}</th>
+            <th scope="col">{isAr ? 'الشرح المصوّر' : 'Illustrated guide'}</th>
+            <th scope="col">{isAr ? 'السعر' : 'Price'}</th>
+            <th scope="col"><span className="sr-only">{isAr ? 'الشراء والمعاينة' : 'Buy and preview'}</span></th>
           </tr>
         </thead>
-        <tbody className="divide-y divide-white/10">
+        <tbody>
           {compared.map((theme) => {
             const platform = PLATFORMS[theme.platform];
+            const store = pick(platform.name, locale);
             const suits = STORE_KINDS.filter((kind) => kind.picks.some((choice) => choice.theme === theme.slug)).map((kind) => pick(kind.title, locale));
-            const live = (theme.demos ?? []).filter((demo) => demo.url).length;
+            const live = (theme.demos ?? []).filter((demo) => demo.url);
             const designs = (theme.demos ?? []).length;
+            const buy = marketUrl(theme, locale);
             return (
-              <tr key={theme.slug} className="align-top">
-                <th scope="row" className="px-5 py-4 text-start font-normal">
-                  <Link href={`/theme/${theme.slug}/`} className="font-bold text-white hover:text-brand-200">
-                    {pick(theme.name, locale)}
-                  </Link>
-                  <span className="ms-2 inline-block rounded-full px-2 py-0.5 text-[10px] font-bold text-[#0a0a0f]" style={{ background: platform.color }}>
-                    {pick(platform.name, locale)}
-                  </span>
+              <tr key={theme.slug}>
+                <th scope="row">
+                  {pictures && theme.cover && (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img src={asset(theme.cover)} alt={isAr ? `واجهة ثيم ${pick(theme.name, 'ar')} على ${pick(platform.name, 'ar')}` : `The ${pick(theme.name, 'en')} theme for ${pick(platform.name, 'en')}`} width={theme.cover_size?.[0]} height={theme.cover_size?.[1]} loading="lazy" decoding="async" className="pic" />
+                  )}
+                  <Link href={`/theme/${theme.slug}/`}>{pick(theme.name, locale)}</Link>{' '}
+                  <i className={theme.platform}>{'\u200c'}{store}</i>
                 </th>
-                <td className="px-5 py-4 text-white/70">{suits.join(isAr ? '، ' : ', ')}</td>
-                <td className="px-5 py-4 text-white/70">
+                <td className="suits">{suits.join(isAr ? '، ' : ', ')}</td>
+                <td className="designs">
                   {designs > 0 ? countOf(designs, locale, DESIGNS) : '—'}
-                  {live > 0 && (
-                    <Link href={`/demos/#${theme.slug}`} className="mt-1 block text-xs font-semibold text-brand-300 hover:text-brand-200">
-                      {isAr ? 'جرّبها حيّة' : 'Try them live'}
-                    </Link>
+                  {live.length > 0 && (
+                    <>
+                      {' '}
+                      <Link href={`/demos/#${theme.slug}`}>{isAr ? 'جرّبها حيّة' : 'Try them live'}</Link>
+                    </>
                   )}
                 </td>
-                <td className="px-5 py-4">
-                  <Link href={`/theme/${theme.slug}/#guide`} className="text-white/70 underline decoration-white/20 underline-offset-4 hover:text-white">
-                    {countOf(theme.sections, locale, SECTIONS)}
-                  </Link>
+                <td className="guide">
+                  <Link href={`/theme/${theme.slug}/#guide`}>{countOf(theme.sections, locale, SECTIONS)}</Link>
                 </td>
-                <td className="whitespace-nowrap px-5 py-4 font-bold text-white">
-                  {theme.store_url && theme.price ? offerText(theme, locale) : <span className="font-normal text-white/50">{isAr ? `بانتظار اعتماد ${pick(platform.name, 'ar')}` : 'Awaiting approval'}</span>}
+                <td className="cost">
+                  {buy && theme.price ? <PriceTag theme={theme} locale={locale} big /> : <span className="wait">{isAr ? `بانتظار اعتماد ${pick(platform.name, 'ar')}` : 'Awaiting approval'}</span>}
+                </td>
+                <td className="doors">
+                  <div className="act">
+                    {buy && <a className="b1" href={buy} target="_blank" rel="noopener">{isAr ? `اشترِ الثيم من ${store}` : `Buy it from ${store}`}</a>}
+                    {live[0] ? (
+                      <a className={buy ? 'b2' : 'b1'} href={live[0].url} target="_blank" rel="noopener">{isAr ? 'معاينة حيّة' : 'Live preview'}</a>
+                    ) : (
+                      <Link className="b2" href={`/theme/${theme.slug}/`}>{isAr ? 'الدليل المصوّر' : 'The guide'}</Link>
+                    )}
+                  </div>
                 </td>
               </tr>
             );
