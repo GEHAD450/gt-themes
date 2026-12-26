@@ -1198,8 +1198,8 @@
               "label": "المنتج",
               "label_en": "Product",
               "note": {
-                "ar": "المنتج الذي له خيارات يضاف بأول خيار متاح.",
-                "en": "A product with options is added with its first available choice."
+                "ar": "المنتج الذي له خيارات يدخل الباقة بأقل خيار متاح سعرًا، وتظهر بجانب اسمه قائمة يغيّر منها العميل الخيار فيتغيّر الإجمالي. والمنتج الذي يطلب بيانات يفتح نافذته أولًا.",
+                "en": "A product with options joins the bundle with its lowest-priced available choice, and a list beside its name lets the shopper change it and see the new total. A product that asks for details opens its own window first."
               }
             },
             {
@@ -1960,8 +1960,8 @@
             }
           ],
           "tip": {
-            "ar": "الخيارات مثل القيمة والمدة تأتي من المنتج في لوحة زد، ويعرضها الثيم أزرارًا.",
-            "en": "Options such as value or length come from the product in the Zid dashboard; the theme shows them as buttons."
+            "ar": "الخيارات مثل القيمة والمدة تأتي من المنتج في لوحة زد، ويعرضها الثيم أزرارًا ويتغيّر السعر فور الضغط. والمنتج الذي لا يحتاج شحنًا لا يظهر له وزن.",
+            "en": "Options such as value or length come from the product in the Zid dashboard; the theme shows them as buttons and the price changes at the press. A product that needs no shipping shows no weight."
           }
         },
         {
@@ -2875,11 +2875,13 @@
             "ar": [
               "افتح محرر التخصيص، ثم الفوتر ← «أعمدة الروابط».",
               "اكتب روابطك، وأهمها طريقة التفعيل وسياسة الاسترجاع.",
+              "إن كنت تبيع منتجات تُشحن أيضًا، فافتح «إظهار وإخفاء» وأوقف «شعارات الدفع الإلكتروني فقط» ليظهر شعارا الدفع عند الاستلام والتحويل البنكي.",
               "احفظ التغييرات."
             ],
             "en": [
               "Open the customiser, then the footer → «أعمدة الروابط» (Link columns).",
               "Write your links; the most important are activation and refunds.",
+              "If you also sell products that ship, open the show and hide group and turn off the online marks only choice, so cash on delivery and bank transfer show too.",
               "Save your changes."
             ]
           },
@@ -2890,6 +2892,14 @@
               "note": {
                 "ar": "أعمدة الروابط.",
                 "en": "The columns of links."
+              }
+            },
+            {
+              "label": "شعارات الدفع الإلكتروني فقط (بلا دفع عند الاستلام ولا تحويل بنكي)",
+              "label_en": "Online payment marks only (no cash on delivery or bank transfer)",
+              "note": {
+                "ar": "مفعّل من البداية، لأن المنتج الرقمي يُدفع ثمنه إلكترونيًا في الغالب.",
+                "en": "On from the start, because digital goods are mostly paid for online."
               }
             }
           ]
