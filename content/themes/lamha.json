@@ -1,0 +1,3084 @@
+{
+  "slug": "lamha",
+  "platform": "zid",
+  "hidden": true,
+  "name": {
+    "ar": "لمحة",
+    "en": "Lamha"
+  },
+  "tagline": {
+    "ar": "ثيم المنتجات الرقمية على زد: بطاقات وقنوات وبرامج وألعاب وكتب",
+    "en": "A theme for digital goods on Zid: cards, channels, software, games and books"
+  },
+  "summary": {
+    "ar": "لمحة ثيم لمتاجر زد التي تبيع ما يصل دون شحن: البطاقات وأكواد الألعاب، والقنوات والاشتراكات، والبرامج والتراخيص، والكتب والدورات. كل منتج يظهر مجسّمًا يتحرك مع المؤشر، ويختار العميل القيمة أو المدة ويضيفها من مكانها. ويأتي بثلاثة متاجر جاهزة و25 قسمًا، منها محفظة تنقلب بطاقاتها، وباقات بسعر شهري وسنوي، وكتاب يُقلب قبل شرائه، وباقة يركّبها العميل بنفسه، وشرح التفعيل خطوة بخطوة، وستة عوالم ألوان.",
+    "en": "Lamha is a theme for Zid stores that sell what needs no shipping: cards and game codes, channels and subscriptions, software and licences, books and courses. Every product shows as an object that follows the pointer, and shoppers pick a value or a length and add it in place. It comes with three ready stores and 25 sections, including a wallet whose cards turn over, plans with monthly and yearly prices, a book to leaf through before buying, a bundle shoppers build themselves, activation shown step by step, and six colour worlds."
+  },
+  "seo": {
+    "title": {
+      "ar": "ثيم لمحة لمتاجر المنتجات والبطاقات الرقمية على زد",
+      "en": "Lamha: digital goods and cards theme for Zid stores"
+    },
+    "description": {
+      "ar": "ثيم زد للبطاقات الرقمية والاشتراكات والبرامج والكتب، بثلاثة متاجر تجريبية و25 قسمًا. طريقة تركيب وتثبيت ثيم على متجر زد مع شرح مصوّر.",
+      "en": "A Zid theme for digital cards, subscriptions, software and books, with three demo stores and 25 sections. How to install a theme on a Zid store, illustrated."
+    }
+  },
+  "cover": "/docs/lamha/cover.webp",
+  "price": 450,
+  "price_was": 890,
+  "price_label": {
+    "ar": "عرض إطلاق",
+    "en": "Launch offer"
+  },
+  "demos": [
+    {
+      "label": {
+        "ar": "لمحة: بطاقات وقنوات وبرامج",
+        "en": "Lamha: cards, channels and software"
+      },
+      "url": "https://m1gpu8.zid.store",
+      "image": "/docs/lamha/look-lamha.webp"
+    },
+    {
+      "label": {
+        "ar": "موجة: اشتراكات وتطبيقات وألعاب",
+        "en": "Mawja: subscriptions, apps and games"
+      },
+      "url": "https://pbs8bm.zid.store",
+      "image": "/docs/lamha/look-play.webp"
+    },
+    {
+      "label": {
+        "ar": "ورقة: كتب ودورات",
+        "en": "Waraqa: books and courses"
+      },
+      "url": "https://thwncy.zid.store",
+      "image": "/docs/lamha/look-books.webp"
+    }
+  ],
+  "highlights": [
+    {
+      "ar": "مجسّمات تتحرك مع المؤشر: بطاقة، وشاشة، وأيقونات برامج، وكتاب",
+      "en": "Objects that follow the pointer: a card, a screen, app icons and a book"
+    },
+    {
+      "ar": "ثلاثة متاجر تجريبية: بطاقات وقنوات، واشتراكات وألعاب، وكتب ودورات",
+      "en": "Three demo stores: cards and channels, subscriptions and games, books and courses"
+    },
+    {
+      "ar": "25 قسمًا للصفحة الرئيسية، ومعظمها للمنتج الرقمي وحده",
+      "en": "25 home sections, most of them made for digital goods alone"
+    },
+    {
+      "ar": "محفظة يختار منها العميل القيمة، وباقات بسعر شهري وسنوي",
+      "en": "A wallet to pick values from, and plans with monthly and yearly prices"
+    },
+    {
+      "ar": "شرح التفعيل بالخطوات أو بالفيديو، ونافذة توضح الجهاز والدولة قبل الشراء",
+      "en": "Activation in steps or on video, and a window that shows device and country before buying"
+    },
+    {
+      "ar": "ستة عوالم ألوان كاملة بضغطة واحدة",
+      "en": "Six full colour worlds in one click"
+    },
+    {
+      "ar": "مصمم للجوال أولًا: شريط سفلي، وسلة جانبية، ونظرة سريعة تصعد من الأسفل",
+      "en": "Made for phones first: a bottom bar, a side cart and a quick view that rises from below"
+    },
+    {
+      "ar": "عربي وإنجليزي، وكل كلمة من الإعدادات",
+      "en": "Arabic and English, with every word in the settings"
+    }
+  ],
+  "groups": [
+    {
+      "id": "start",
+      "title": {
+        "ar": "البداية",
+        "en": "Getting started"
+      },
+      "sections": [
+        {
+          "id": "install",
+          "title": {
+            "ar": "طريقة تركيب ثيم لمحة وتثبيته على متجرك في زد",
+            "en": "How to install Lamha on your Zid store"
+          },
+          "image": "/docs/lamha/install.webp",
+          "image_mobile": "/docs/lamha/install-m.webp",
+          "text": {
+            "ar": "بعد إضافة ثيم لمحة إلى متجرك في زد، فعّله ثم افتح محرر التخصيص. كل ما في هذا الدليل يُضبط من المحرر ومن لوحة زد، دون أي كود.",
+            "en": "After adding Lamha to your Zid store, activate it and open the customiser. Everything in this guide is set in the customiser and the Zid dashboard, with no code."
+          },
+          "steps": {
+            "ar": [
+              "من لوحة التحكم ← المتجر الإلكتروني ← تصميم المتجر.",
+              "اختر ثيم لمحة من ثيماتك ثم فعّله.",
+              "افتح محرر التخصيص.",
+              "اختر أحد التصميمات الثلاثة الجاهزة، ثم ابدأ بتغيير النصوص والمنتجات."
+            ],
+            "en": [
+              "In the dashboard, go to Online Store → Store design.",
+              "Pick Lamha from your themes and activate it.",
+              "Open the customiser.",
+              "Pick one of the three ready designs, then start changing texts and products."
+            ]
+          },
+          "tip": {
+            "ar": "جهّز قبل البدء: الشعار، وصورة مربعة لكل منتج، وأكوادك أو ملفاتك، وخطوات التفعيل لكل نوع.",
+            "en": "Have these ready first: your logo, a square picture of every product, your codes or files, and the activation steps for each kind."
+          }
+        },
+        {
+          "id": "looks",
+          "title": {
+            "ar": "التصميمات الثلاثة الجاهزة",
+            "en": "The three ready designs"
+          },
+          "image": "/docs/lamha/looks.webp",
+          "image_mobile": "/docs/lamha/looks-m.webp",
+          "text": {
+            "ar": "يأتي لمحة بثلاثة تصميمات، لكل منها ألوانه وخطه وترتيب أقسامه: لمحة لمتاجر البطاقات والقنوات والبرامج، وموجة لمتاجر الاشتراكات والتطبيقات والألعاب، وورقة لمتاجر الكتب والدورات والملفات الصوتية.",
+            "en": "Lamha comes with three designs, each with its own colours, type and order of sections: Lamha for cards, channels and software; Mawja for subscriptions, apps and games; Waraqa for books, courses and audio."
+          },
+          "steps": {
+            "ar": [
+              "عند تثبيت الثيم اختر التصميم الأقرب إلى متجرك.",
+              "غيّر النصوص، واختر منتجاتك في الأقسام التي تعرض منتجات.",
+              "رتّب الأقسام بالسحب، وأخفِ ما لا تحتاجه."
+            ],
+            "en": [
+              "When you install the theme, choose the design closest to your store.",
+              "Change the texts and pick your products in the sections that show products.",
+              "Drag the sections into order and hide what you do not need."
+            ]
+          },
+          "tip": {
+            "ar": "كل قسم يعمل في التصميمات الثلاثة، فيمكنك أن تأخذ قسمًا أعجبك في تصميم وتضيفه إلى آخر.",
+            "en": "Every section works in all three designs, so you can take one you like and add it to another."
+          }
+        },
+        {
+          "id": "codes",
+          "title": {
+            "ar": "إعداد المنتج الرقمي في زد: كود أو ملف",
+            "en": "Setting up a digital product in Zid: a code or a file"
+          },
+          "image": "",
+          "text": {
+            "ar": "الثيم يعرض المنتجات، وزد هو الذي يسلّم الكود أو الملف. لكل منتج في لوحة زد نوع: بطاقة رقمية لها أكواد، أو ملف يُحمّل، أو منتج بلا شحن.",
+            "en": "The theme shows the products; Zid delivers the code or the file. Every product in the Zid dashboard has a kind: a digital card with codes, a file to download, or a product without shipping."
+          },
+          "steps": {
+            "ar": [
+              "من المنتجات في لوحة زد أضف منتجًا، واختر نوعه: بطاقات رقمية أو منتج رقمي قابل للتحميل.",
+              "لبطاقة بأكثر من قيمة أضف خيارًا اسمه «القيمة» وقيمه 50 و100 و200، ولكل قيمة سعرها.",
+              "بعد حفظ الخيارات ارفع أكواد كل قيمة على حدة.",
+              "جرّب طلبًا بنفسك لترى أين يظهر الكود لعميلك."
+            ],
+            "en": [
+              "In the Zid dashboard add a product and choose its kind: digital cards or a downloadable product.",
+              "For a card with several values add an option named “Value” with 50, 100 and 200, each with its price.",
+              "After saving the options, upload the codes of each value on its own.",
+              "Place a test order to see where your customer finds the code."
+            ]
+          },
+          "tip": {
+            "ar": "أضف الخيارات أولًا ثم الأكواد، لأن كل كود يُحفظ على قيمة بعينها.",
+            "en": "Add the options first and the codes after, because each code is stored on one value."
+          }
+        }
+      ]
+    },
+    {
+      "id": "header-group",
+      "title": {
+        "ar": "أعلى الصفحة وشريط الجوال",
+        "en": "Header and phone bar"
+      },
+      "sections": [
+        {
+          "id": "strip",
+          "title": {
+            "ar": "شريط الإعلانات أعلى الصفحة",
+            "en": "The announcement strip"
+          },
+          "image": "/docs/lamha/strip.webp",
+          "image_mobile": "/docs/lamha/strip-m.webp",
+          "text": {
+            "ar": "جمل قصيرة تتبدل وحدها فوق الهيدر، ومعها رابط جانبي.",
+            "en": "Short lines that change by themselves above the header, with a side link."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم الهيدر ← «شريط الإعلانات».",
+              "اكتب جملتين أو ثلاثًا، ولكل جملة رابط إن أردت.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then the header → «شريط الإعلانات» (Announcement bar).",
+              "Write two or three lines, each with a link if you like.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الجمل",
+              "label_en": "Lines",
+              "note": {
+                "ar": "أضف جملة لكل خبر.",
+                "en": "Add a line for each piece of news."
+              }
+            },
+            {
+              "label": "شريط يتحرك بدل الجملة الواحدة",
+              "label_en": "Moving lines instead of one line at a time",
+              "note": {
+                "ar": "يجعل الجمل تمر متصلة بدل أن تتبدل.",
+                "en": "Makes the lines pass in one run instead of changing."
+              }
+            },
+            {
+              "label": "تتبدّل الجملة كل",
+              "label_en": "The line changes every",
+              "note": {
+                "ar": "مدة بقاء كل جملة.",
+                "en": "How long each line stays."
+              }
+            }
+          ]
+        },
+        {
+          "id": "head",
+          "title": {
+            "ar": "شكل الهيدر",
+            "en": "The header"
+          },
+          "image": "/docs/lamha/head.webp",
+          "image_mobile": "/docs/lamha/head-m.webp",
+          "text": {
+            "ar": "الشعار والقائمة والبحث والسلة، بأربعة ترتيبات، ويصبح شفافًا فوق السلايدر.",
+            "en": "Logo, menu, search and cart in four arrangements, see-through over the slider."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم الهيدر ← «الهيدر».",
+              "اختر الترتيب ثم الارتفاع.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then the header → «الهيدر» (Header).",
+              "Choose the arrangement, then the height.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل الهيدر على الكمبيوتر",
+              "label_en": "Header layout on computers",
+              "note": {
+                "ar": "الشعار في الوسط، أو في البداية، أو في سطر فوق القائمة، أو الشعار وزر القائمة فقط.",
+                "en": "The logo in the middle, at the start, on a line above the menu, or just the logo and a menu button."
+              }
+            },
+            {
+              "label": "شفاف فوق الواجهة إذا كانت صورة كبيرة (الشكلان 1 و3)",
+              "label_en": "See-through over a first screen with a large picture (looks 1 and 3)",
+              "note": {
+                "ar": "شفاف فوق السلايدر الرئيسي، ويأخذ لون خلفيته وحده.",
+                "en": "See-through over the main slider, taking its text colour from it."
+              }
+            },
+            {
+              "label": "يختفي عند النزول ويعود عند الصعود",
+              "label_en": "Hides on the way down, comes back on the way up",
+              "note": {
+                "ar": "يختفي مع النزول ويعود مع الصعود.",
+                "en": "Leaves on the way down and returns on the way up."
+              }
+            },
+            {
+              "label": "السلة تفتح من الجانب",
+              "label_en": "Cart opens from the side",
+              "note": {
+                "ar": "تفتح السلة في الجانب بدل صفحتها.",
+                "en": "Opens the cart at the side in place of its page."
+              }
+            }
+          ]
+        },
+        {
+          "id": "logo",
+          "title": {
+            "ar": "الشعار",
+            "en": "The logo"
+          },
+          "image": "/docs/lamha/logo.webp",
+          "image_mobile": "/docs/lamha/logo-m.webp",
+          "text": {
+            "ar": "شعار للكمبيوتر وآخر للجوال، ونسخة فاتحة تظهر فوق السلايدر الداكن.",
+            "en": "One logo for computers, one for phones, and a light version for a dark slider."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم الهيدر ← «الشعار».",
+              "ارفع شعارك بخلفية شفافة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then the header → «الشعار» (Logo).",
+              "Upload your logo with no background.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شعار فاتح فوق الصورة (اختياري)",
+              "label_en": "Light logo over the picture (optional)",
+              "note": {
+                "ar": "تظهر فوق السلايدر الداكن فقط.",
+                "en": "Shows over a dark slider only."
+              }
+            },
+            {
+              "label": "اسم الشعار بالخط (بدل الصورة)",
+              "label_en": "Logo name in lettering (instead of a picture)",
+              "note": {
+                "ar": "اسم المتجر إن لم ترفع شعارًا.",
+                "en": "Your store’s name when there is no logo."
+              }
+            }
+          ]
+        },
+        {
+          "id": "menu",
+          "title": {
+            "ar": "القائمة وصور الأقسام",
+            "en": "The menu and its pictures"
+          },
+          "image": "/docs/lamha/menu.webp",
+          "image_mobile": "/docs/lamha/menu-m.webp",
+          "text": {
+            "ar": "القائمة تأتي من لوحة زد، والثيم يضيف صورة لكل قسم في القائمة المفتوحة.",
+            "en": "The menu comes from the Zid dashboard; the theme adds a picture for each category in the open menu."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم الهيدر ← «القائمة».",
+              "رتّب القائمة من لوحة زد ← المتجر الإلكتروني ← القوائم.",
+              "أضف صورة لكل قسم رئيسي من هنا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then the header → «القائمة» (Menu).",
+              "Arrange the menu in the Zid dashboard → Online store → Menus.",
+              "Add a picture for each main category here.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "صور القوائم الكبيرة",
+              "label_en": "Pictures in the wide menus",
+              "note": {
+                "ar": "اكتب اسم القسم كما هو في القائمة.",
+                "en": "Write the category’s name as it is in the menu."
+              }
+            }
+          ]
+        },
+        {
+          "id": "search",
+          "title": {
+            "ar": "البحث السريع",
+            "en": "Quick search"
+          },
+          "image": "/docs/lamha/search.webp",
+          "image_mobile": "/docs/lamha/search-m.webp",
+          "text": {
+            "ar": "نافذة بحث تعرض المنتجات أثناء الكتابة، وتقترح أكثر ما يُبحث عنه.",
+            "en": "A search window that shows products while typing and suggests common searches."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم الهيدر ← «البحث».",
+              "اكتب الكلمات المقترحة مفصولة بفاصلة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then the header → «البحث» (Search).",
+              "Write the suggested words separated by commas.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "كلمات مقترحة تحت البحث (افصل بينها بفاصلة)",
+              "label_en": "Suggested words under the search (separate them with commas)",
+              "note": {
+                "ar": "أسماء منتجاتك الأكثر طلبًا.",
+                "en": "The names of your best sellers."
+              }
+            },
+            {
+              "label": "جملة الاقتراحات حين لا توجد نتائج",
+              "label_en": "Suggestions line when nothing is found",
+              "note": {
+                "ar": "يظهر حين لا توجد نتيجة.",
+                "en": "Shows when nothing is found."
+              }
+            }
+          ]
+        },
+        {
+          "id": "dock",
+          "title": {
+            "ar": "شريط الجوال السفلي",
+            "en": "The bottom bar on phones"
+          },
+          "image": "/docs/lamha/dock.webp",
+          "image_mobile": "/docs/lamha/dock-m.webp",
+          "text": {
+            "ar": "من ثلاثة إلى خمسة أزرار ثابتة أسفل الجوال: الرئيسية، والأقسام، والبحث، والسلة، والحساب.",
+            "en": "Three to five fixed buttons at the bottom of phones: home, categories, search, cart and account."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «شريط الجوال السفلي».",
+              "شغّل الشريط أو أوقفه، وغيّر ترتيب أزراره.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «شريط الجوال السفلي» (Phone bottom bar).",
+              "Turn the bar on or off and change its buttons.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "أزرار الشريط (من 3 إلى 5)",
+              "label_en": "Buttons of the bar (3 to 5)",
+              "note": {
+                "ar": "الأزرار وترتيبها.",
+                "en": "The buttons and their order."
+              }
+            },
+            {
+              "label": "خلفية الشريط",
+              "label_en": "Bar background",
+              "note": {
+                "ar": "لون الشريط.",
+                "en": "The colour of the bar."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "title": {
+        "ar": "أقسام الصفحة الرئيسية",
+        "en": "Home page sections"
+      },
+      "sections": [
+        {
+          "id": "lh-hero",
+          "title": {
+            "ar": "السلايدر الرئيسي",
+            "en": "Main slider"
+          },
+          "image": "/docs/lamha/lh-hero.webp",
+          "image_mobile": "/docs/lamha/lh-hero-m.webp",
+          "text": {
+            "ar": "أول ما يراه الزائر: شرائح كاملة الشاشة، في كل شريحة مجسّم يتحرك مع المؤشر: بطاقة، أو شاشة، أو أيقونات برامج، أو كتاب.",
+            "en": "The first thing a visitor sees: full-screen slides, each with an object that follows the pointer: a card, a screen, app icons or a book."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «السلايدر الرئيسي»، أو اضغط عليه إن كان موجودًا.",
+              "اختر شكل السلايدر: مجسّم بجانب النص، أو عنوان كبير خلف المجسّم، أو أغلفة تدور.",
+              "أضف شريحة لكل نوع تبيعه، واختر مجسّمها ولونها.",
+              "اكتب اسمًا قصيرًا للشريحة، فهو يظهر في شريط التنقل أسفل السلايدر.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «السلايدر الرئيسي» (Main slider), or click it if it is already there.",
+              "Choose the look: an object beside the text, a big title behind the object, or turning covers.",
+              "Add a slide for each kind you sell and pick its object and colour.",
+              "Give the slide a short name; it shows in the bar under the slider.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل السلايدر",
+              "label_en": "Look of the slider",
+              "note": {
+                "ar": "ثلاثة أشكال لأول الصفحة.",
+                "en": "Three looks for the top of the page."
+              }
+            },
+            {
+              "label": "المجسّم",
+              "label_en": "Object",
+              "note": {
+                "ar": "المجسّم الذي يظهر في الشريحة.",
+                "en": "The object shown on the slide."
+              }
+            },
+            {
+              "label": "صورة على المجسّم: غلاف كتاب أو تصميم بطاقة (اختيارية)",
+              "label_en": "Picture on the object: a book cover or a card design (optional)",
+              "note": {
+                "ar": "صورتك على وجه المجسّم بدل الرسم، مثل غلاف كتاب أو تصميم بطاقة.",
+                "en": "Your picture on the face of the object, such as a book cover or a card design."
+              }
+            },
+            {
+              "label": "فيديو الخلفية (اختياري)",
+              "label_en": "Background video (optional)",
+              "note": {
+                "ar": "فيديو قصير بلا صوت خلف الشريحة.",
+                "en": "A short silent film behind the slide."
+              }
+            },
+            {
+              "label": "خلفية حيّة تتحرك مع الماوس واللمس",
+              "label_en": "Living background that follows the pointer",
+              "note": {
+                "ar": "خلفية ضوئية تتحرك خلف المؤشر.",
+                "en": "A light in the background that follows the pointer."
+              }
+            },
+            {
+              "label": "كل كم ثانية؟",
+              "label_en": "Every how many seconds?",
+              "note": {
+                "ar": "مدة بقاء الشريحة.",
+                "en": "How long a slide stays."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "ثلاث أو أربع شرائح تكفي. العميل يقرأ الأولى دائمًا، فضع فيها أكثر ما تبيعه.",
+            "en": "Three or four slides are enough. Everyone reads the first one, so put your best seller there."
+          }
+        },
+        {
+          "id": "lh-kinds",
+          "title": {
+            "ar": "أنواع المنتجات الرقمية",
+            "en": "Kinds of digital goods"
+          },
+          "image": "/docs/lamha/lh-kinds.webp",
+          "image_mobile": "/docs/lamha/lh-kinds-m.webp",
+          "text": {
+            "ar": "مربعات بأيقونات مجسّمة، كل مربع يفتح نوعًا من منتجاتك.",
+            "en": "Tiles with solid icons, each opening one kind of your products."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «أنواع المنتجات الرقمية»، أو اضغط عليه إن كان موجودًا.",
+              "أضف مربعًا لكل قسم في متجرك.",
+              "اختر الأيقونة واللون، أو ارفع صورتك.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «أنواع المنتجات الرقمية» (Kinds of digital goods), or click it if it is already there.",
+              "Add a tile for every category.",
+              "Pick the icon and colour, or upload your picture.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الرمز المرسوم",
+              "label_en": "Drawn sign",
+              "note": {
+                "ar": "أيقونة جاهزة من مكتبة الثيم.",
+                "en": "A ready icon from the theme’s set."
+              }
+            },
+            {
+              "label": "صورة بدل الرمز",
+              "label_en": "Picture instead of the sign",
+              "note": {
+                "ar": "صورتك بدل الأيقونة.",
+                "en": "Your picture in place of the icon."
+              }
+            },
+            {
+              "label": "سطر قصير",
+              "label_en": "Short line",
+              "note": {
+                "ar": "سطر صغير مثل «من 20 ريالًا».",
+                "en": "A small line such as “From SAR 20”."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lh-goods",
+          "title": {
+            "ar": "صفوف المنتجات",
+            "en": "Products"
+          },
+          "image": "/docs/lamha/lh-goods.webp",
+          "image_mobile": "/docs/lamha/lh-goods-m.webp",
+          "text": {
+            "ar": "منتجاتك في صف أو شبكة أو قائمة أسطر، مع حتى أربعة تبويبات يبدّل بينها العميل في مكانه.",
+            "en": "Your products in a row, a grid or lines, with up to four tabs the shopper switches in place."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «صفوف المنتجات»، أو اضغط عليه إن كان موجودًا.",
+              "اختر شكل العرض وعدد المنتجات.",
+              "لكل تبويب اكتب اسمه واختر مصدره: الأحدث، أو الأكثر طلبًا، أو قسم، أو منتجات تختارها.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «صفوف المنتجات» (Products), or click it if it is already there.",
+              "Choose the layout and the number of products.",
+              "For each tab write its name and choose its source: newest, most wanted, a category, or products you pick.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الشكل",
+              "label_en": "Look",
+              "note": {
+                "ar": "الأسطر مناسبة للدورات والبرامج ذات الأسماء الطويلة.",
+                "en": "Lines suit courses and apps with long names."
+              }
+            },
+            {
+              "label": "الزر الأول: المنتجات",
+              "label_en": "First tab: products",
+              "note": {
+                "ar": "من أين تأتي منتجات التبويب.",
+                "en": "Where the tab’s products come from."
+              }
+            },
+            {
+              "label": "العدد في الصف (كمبيوتر)",
+              "label_en": "Per row (computer)",
+              "note": {
+                "ar": "عدد المنتجات في السطر على الكمبيوتر.",
+                "en": "Products per row on computers."
+              }
+            },
+            {
+              "label": "العدد في الصف (جوال)",
+              "label_en": "Per row (phone)",
+              "note": {
+                "ar": "عدد المنتجات في السطر على الجوال.",
+                "en": "Products per row on phones."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "يمكنك إضافة هذا القسم أكثر من مرة، كل مرة بشكل ومنتجات مختلفة.",
+            "en": "You can add this section more than once, each time with another layout and other products."
+          }
+        },
+        {
+          "id": "lh-wallet",
+          "title": {
+            "ar": "المحفظة",
+            "en": "The wallet"
+          },
+          "image": "/docs/lamha/lh-wallet.webp",
+          "image_mobile": "/docs/lamha/lh-wallet-m.webp",
+          "text": {
+            "ar": "بطاقاتك فوق بعضها كأنها في محفظة. يضغط العميل على بطاقة فتنقلب، فيختار القيمة ويضيفها للسلة من مكانها.",
+            "en": "Your cards stacked like a wallet. A tap turns a card over; the shopper picks a value and adds it from there."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «المحفظة»، أو اضغط عليه إن كان موجودًا.",
+              "أضف بطاقة لكل منتج واختر المنتج نفسه من متجرك.",
+              "اكتب القيم التي تظهر على ظهرها مفصولة بفاصلة.",
+              "شغّل شريط الميزانية ليخفي ما يزيد عنها.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «المحفظة» (The wallet), or click it if it is already there.",
+              "Add a card for each product and pick that product from your store.",
+              "Write the values shown on its back, separated by commas.",
+              "Turn on the budget bar to dim what costs more.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "المنتج",
+              "label_en": "Product",
+              "note": {
+                "ar": "المنتج الذي يدخل السلة.",
+                "en": "The product that goes into the cart."
+              }
+            },
+            {
+              "label": "فئات مكتوبة عندما لا يوجد منتج: 50، 100، 200",
+              "label_en": "Typed values when there is no product: 50, 100, 200",
+              "note": {
+                "ar": "اكتبها كما كتبتها في خيارات المنتج في زد.",
+                "en": "Write them exactly as in the product’s options in Zid."
+              }
+            },
+            {
+              "label": "شعار أو صورة على البطاقة",
+              "label_en": "Logo or picture on the card",
+              "note": {
+                "ar": "صورة البطاقة كاملة بدل اللون.",
+                "en": "A full picture of the card in place of the colour."
+              }
+            },
+            {
+              "label": "أعلى ميزانية",
+              "label_en": "Highest budget",
+              "note": {
+                "ar": "أعلى رقم في شريط الميزانية.",
+                "en": "The highest number on the budget bar."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "القيمة التي نفدت أكوادها تظهر مغلقة ولا تدخل السلة.",
+            "en": "A value with no codes left shows as closed and does not go into the cart."
+          }
+        },
+        {
+          "id": "lh-channels",
+          "title": {
+            "ar": "جدار القنوات",
+            "en": "Wall of channels"
+          },
+          "image": "/docs/lamha/lh-channels.webp",
+          "image_mobile": "/docs/lamha/lh-channels-m.webp",
+          "text": {
+            "ar": "جدار شاشات لمتاجر القنوات والبث: يضغط العميل على شاشة فيرى ما تعرضه والباقة التي تشملها.",
+            "en": "A wall of screens for channel and streaming stores: a tap shows what the channel offers and the package that includes it."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «جدار القنوات»، أو اضغط عليه إن كان موجودًا.",
+              "أضف شاشة لكل قناة بصورة عريضة أو فيديو قصير.",
+              "اربط كل شاشة بمنتج الاشتراك.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «جدار القنوات» (Wall of channels), or click it if it is already there.",
+              "Add a screen for each channel with a wide picture or a short film.",
+              "Link each screen to the subscription product.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "علامة صغيرة، مثل: مباشر",
+              "label_en": "Small mark, like: Live",
+              "note": {
+                "ar": "كلمة صغيرة على الشاشة مثل «مباشر».",
+                "en": "A small word on the screen, such as “Live”."
+              }
+            },
+            {
+              "label": "فيديو قصير (اختياري)",
+              "label_en": "Short video (optional)",
+              "note": {
+                "ar": "يعمل عند اختيار الشاشة فقط.",
+                "en": "Plays only when the screen is chosen."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lh-plans",
+          "title": {
+            "ar": "الباقات",
+            "en": "Plans"
+          },
+          "image": "/docs/lamha/lh-plans.webp",
+          "image_mobile": "/docs/lamha/lh-plans-m.webp",
+          "text": {
+            "ar": "باقات الاشتراك جنبًا إلى جنب، ومعها مفتاح بين الشهري والسنوي يبدّل السعر والمنتج معًا.",
+            "en": "Subscription plans side by side, with a monthly and yearly switch that changes both the price and the product."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «الباقات»، أو اضغط عليه إن كان موجودًا.",
+              "أضف باقة لكل مستوى واكتب سعريها الشهري والسنوي.",
+              "اختر منتج الشهر ومنتج السنة من متجرك.",
+              "اكتب المزايا، كل ميزة في سطر. ابدأ السطر بشرطة لما لا تشمله الباقة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «الباقات» (Plans), or click it if it is already there.",
+              "Add a plan for each level with its monthly and yearly price.",
+              "Pick the monthly and the yearly product from your store.",
+              "Write the features one per line. Start a line with a dash for what the plan does not include.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "زر شهري / سنوي",
+              "label_en": "Monthly / yearly switch",
+              "note": {
+                "ar": "أوقفه إن كانت باقاتك بمدة واحدة.",
+                "en": "Turn it off if your plans have one length."
+              }
+            },
+            {
+              "label": "أبرز هذه الباقة",
+              "label_en": "Highlight this plan",
+              "note": {
+                "ar": "تكبّر الباقة وتضع عليها شارتك.",
+                "en": "Makes the plan larger with your badge on it."
+              }
+            },
+            {
+              "label": "منتج الباقة السنوية",
+              "label_en": "Yearly product",
+              "note": {
+                "ar": "المنتج الذي يدخل السلة عند اختيار السنوي.",
+                "en": "The product added when yearly is chosen."
+              }
+            },
+            {
+              "label": "ما يُكتب بجانب السنوي، مثل: وفّر 20%",
+              "label_en": "Beside yearly, like: Save 20%",
+              "note": {
+                "ar": "كلمة صغيرة بجانب السنوي مثل «وفّر 20%».",
+                "en": "A small word beside yearly, such as “Save 20%”."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "الأسعار هنا نص تكتبه أنت، فراجعه كلما غيّرت سعر المنتج في زد.",
+            "en": "The prices here are text you type, so check them whenever you change the product’s price in Zid."
+          }
+        },
+        {
+          "id": "lh-dock",
+          "title": {
+            "ar": "رف البرامج",
+            "en": "Shelf of apps"
+          },
+          "image": "/docs/lamha/lh-dock.webp",
+          "image_mobile": "/docs/lamha/lh-dock-m.webp",
+          "text": {
+            "ar": "برامجك أيقونات على رف. تكبر الأيقونة تحت المؤشر، ويظهر شرح البرنامج وسعره بضغطة.",
+            "en": "Your apps as icons on a shelf. An icon grows under the pointer and a tap shows what the app does and its price."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «رف البرامج»، أو اضغط عليه إن كان موجودًا.",
+              "أضف أيقونة لكل برنامج مع المنتج الخاص به.",
+              "اكتب سطرًا واحدًا يقول ما يفعله البرنامج.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «رف البرامج» (Shelf of apps), or click it if it is already there.",
+              "Add an icon for each app with its product.",
+              "Write one line that says what the app does.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "أيقونة البرنامج",
+              "label_en": "App icon",
+              "note": {
+                "ar": "أيقونة البرنامج الأصلية، ويفضّل أن تكون مربعة.",
+                "en": "The app’s own icon, square is best."
+              }
+            },
+            {
+              "label": "اللون",
+              "label_en": "Colour",
+              "note": {
+                "ar": "لون الأيقونة إن لم ترفع صورة.",
+                "en": "The icon’s colour when there is no picture."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lh-books",
+          "title": {
+            "ar": "رف الكتب والدورات",
+            "en": "Books and courses"
+          },
+          "image": "/docs/lamha/lh-books.webp",
+          "image_mobile": "/docs/lamha/lh-books-m.webp",
+          "text": {
+            "ar": "رف كتب يفتح فيه العميل الكتاب ويقلب صفحتين قبل أن يشتري. يناسب الكتب والدورات والملفات.",
+            "en": "A shelf where the shopper opens a book and turns two pages before buying. It suits books, courses and files."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «رف الكتب والدورات»، أو اضغط عليه إن كان موجودًا.",
+              "أضف كتابًا وارفع غلافه أو اترك الثيم يرسم غلافًا باللون الذي تختاره.",
+              "اكتب نص أول صفحتين يقرأهما العميل.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «رف الكتب والدورات» (Books and courses), or click it if it is already there.",
+              "Add a book and upload its cover, or let the theme draw one in your colour.",
+              "Write the text of the first two pages.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "صفحة المعاينة الأولى",
+              "label_en": "First preview page",
+              "note": {
+                "ar": "سطران أو ثلاثة من بداية الكتاب.",
+                "en": "Two or three lines from the beginning."
+              }
+            },
+            {
+              "label": "معلومات قصيرة: 128 صفحة، PDF",
+              "label_en": "Short facts: 128 pages, PDF",
+              "note": {
+                "ar": "مثل عدد الصفحات والصيغة.",
+                "en": "Such as the page count and the format."
+              }
+            },
+            {
+              "label": "صورة الغلاف (اختيارية)",
+              "label_en": "Cover picture (optional)",
+              "note": {
+                "ar": "صورة طولية للغلاف.",
+                "en": "A tall picture of the cover."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lh-reels",
+          "title": {
+            "ar": "فيديوهات تشتري منها",
+            "en": "Shoppable videos"
+          },
+          "image": "/docs/lamha/lh-reels.webp",
+          "image_mobile": "/docs/lamha/lh-reels-m.webp",
+          "text": {
+            "ar": "فيديوهات طولية قصيرة تعمل عند ظهورها، وتحت كل فيديو منتجه وزر شرائه.",
+            "en": "Short tall films that play when they come into view, each with its product and a buy button."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «فيديوهات تشتري منها»، أو اضغط عليه إن كان موجودًا.",
+              "ارفع لكل فيديو ملف mp4 قصيرًا وصورة تظهر قبل أن يبدأ.",
+              "اختر المنتج الذي يتحدث عنه الفيديو.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «فيديوهات تشتري منها» (Shoppable videos), or click it if it is already there.",
+              "Upload a short mp4 and a still for each film.",
+              "Pick the product the film is about.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الفيديو (طولي)",
+              "label_en": "Video (tall)",
+              "note": {
+                "ar": "طولي 9:16، من 5 إلى 15 ثانية، وبحجم خفيف.",
+                "en": "Tall 9:16, 5 to 15 seconds, and light."
+              }
+            },
+            {
+              "label": "السعر على البطاقة",
+              "label_en": "Price on the tag",
+              "note": {
+                "ar": "يظهر سعر المنتج وحده، وتكتب هنا إن أردت نصًا آخر.",
+                "en": "The product’s price shows by itself; write here only for other words."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lh-steps",
+          "title": {
+            "ar": "شرح التفعيل بالفيديو",
+            "en": "How to activate, on video"
+          },
+          "image": "/docs/lamha/lh-steps.webp",
+          "image_mobile": "/docs/lamha/lh-steps-m.webp",
+          "text": {
+            "ar": "خطوات التفعيل بجانب جوال مرسوم يعرضها واحدة بعد أخرى، أو بجانب فيديو الشرح الخاص بك.",
+            "en": "Activation steps beside a drawn phone that plays them one by one, or beside your own film."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «شرح التفعيل بالفيديو»، أو اضغط عليه إن كان موجودًا.",
+              "اكتب من ثلاث إلى خمس خطوات قصيرة.",
+              "لديك فيديو؟ ارفعه واكتب عند أي ثانية تبدأ كل خطوة، فيقفز إليها العميل بضغطة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «شرح التفعيل بالفيديو» (How to activate, on video), or click it if it is already there.",
+              "Write three to five short steps.",
+              "Have a film? Upload it and write the second each step starts at, so a tap jumps to it.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "كود المثال",
+              "label_en": "Example code",
+              "note": {
+                "ar": "كود المثال على الجوال المرسوم، ولا تضع فيه كودًا حقيقيًا.",
+                "en": "The example code on the drawn phone. Never put a real code here."
+              }
+            },
+            {
+              "label": "تبدأ في الفيديو عند الثانية",
+              "label_en": "Starts in the video at second",
+              "note": {
+                "ar": "يعمل مع الفيديو فقط.",
+                "en": "Works with a film only."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lh-needs",
+          "title": {
+            "ar": "اختر حسب حاجتك",
+            "en": "Choose by need"
+          },
+          "image": "/docs/lamha/lh-needs.webp",
+          "image_mobile": "/docs/lamha/lh-needs-m.webp",
+          "text": {
+            "ar": "أسئلة قصيرة مثل «هدية تصل الآن» أو «مباراة الليلة»، ولكل سؤال ثلاثة منتجات تناسبه.",
+            "en": "Short answers such as “A gift right now” or “Tonight’s match”, each with three products that fit."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «اختر حسب حاجتك»، أو اضغط عليه إن كان موجودًا.",
+              "أضف حاجة لكل نوع من عملائك.",
+              "اختر حتى ثلاثة منتجات لكل حاجة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «اختر حسب حاجتك» (Choose by need), or click it if it is already there.",
+              "Add a need for each kind of customer.",
+              "Pick up to three products for each.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "المنتج الأول",
+              "label_en": "First product",
+              "note": {
+                "ar": "يظهر باسمه وصورته وسعره من متجرك.",
+                "en": "Shows with its name, picture and price from your store."
+              }
+            },
+            {
+              "label": "نص الزر",
+              "label_en": "Button text",
+              "note": {
+                "ar": "رابط لبقية منتجات هذه الحاجة.",
+                "en": "A link to the rest of that need."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lh-devices",
+          "title": {
+            "ar": "يعمل على جهازك؟",
+            "en": "Does it work on your device?"
+          },
+          "image": "/docs/lamha/lh-devices.webp",
+          "image_mobile": "/docs/lamha/lh-devices-m.webp",
+          "text": {
+            "ar": "يختار العميل جهازه فيرى ما يعمل عليه قبل أن يدفع، فتقل طلبات الاسترجاع.",
+            "en": "The shopper picks a device and sees what works on it before paying, which means fewer refunds."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «يعمل على جهازك؟»، أو اضغط عليه إن كان موجودًا.",
+              "أضف الأجهزة التي يسأل عنها عملاؤك.",
+              "حدد لكل جهاز هل هو مدعوم، واكتب التفاصيل.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «يعمل على جهازك؟» (Does it work on your device?), or click it if it is already there.",
+              "Add the devices your customers ask about.",
+              "Say whether each one is supported and write the details.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "يعمل عليه",
+              "label_en": "It works on it",
+              "note": {
+                "ar": "يظهر بجانبه «يعمل» أو «لا يعمل» بالكلمات التي تكتبها.",
+                "en": "Shows your word for “works” or “does not work”."
+              }
+            },
+            {
+              "label": "كلمة «يعمل»",
+              "label_en": "Word for «works»",
+              "note": {
+                "ar": "الكلمة التي تظهر للجهاز المدعوم.",
+                "en": "The word for a supported device."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lh-mix",
+          "title": {
+            "ar": "ركّب باقتك بنفسك",
+            "en": "Build your own bundle"
+          },
+          "image": "/docs/lamha/lh-mix.webp",
+          "image_mobile": "/docs/lamha/lh-mix-m.webp",
+          "text": {
+            "ar": "يجمع العميل باقته بنفسه: يضغط على ما يريد فيتغيّر الإجمالي أمامه، ثم يضيفها كلها بزر واحد.",
+            "en": "Shoppers build their own bundle: they tap what they want, the total changes, and one button adds it all."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «ركّب باقتك بنفسك»، أو اضغط عليه إن كان موجودًا.",
+              "أضف المنتجات التي تصلح أن تُشترى معًا.",
+              "اكتب كلمة الإجمالي ونص الزر.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «ركّب باقتك بنفسك» (Build your own bundle), or click it if it is already there.",
+              "Add products that go well together.",
+              "Write the total word and the button text.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "المنتج",
+              "label_en": "Product",
+              "note": {
+                "ar": "المنتج الذي له خيارات يضاف بأول خيار متاح.",
+                "en": "A product with options is added with its first available choice."
+              }
+            },
+            {
+              "label": "النص قبل الاختيار",
+              "label_en": "Text before choosing",
+              "note": {
+                "ar": "يظهر قبل أن يختار العميل شيئًا.",
+                "en": "Shows before anything is chosen."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "للخصم على الباقة استعمل عروض زد من لوحة التحكم، فتظهر النتيجة في السلة.",
+            "en": "For a discount on the bundle use Zid’s offers in the dashboard; the result shows in the cart."
+          }
+        },
+        {
+          "id": "lh-offer",
+          "title": {
+            "ar": "عرض بعدّاد تنازلي",
+            "en": "Countdown offer"
+          },
+          "image": "/docs/lamha/lh-offer.webp",
+          "image_mobile": "/docs/lamha/lh-offer-m.webp",
+          "text": {
+            "ar": "عرض واحد كبير بمجسّمه وعدّاد ينتهي في الموعد الذي تكتبه.",
+            "en": "One big offer with its object and a countdown to the date you write."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «عرض بعدّاد تنازلي»، أو اضغط عليه إن كان موجودًا.",
+              "اكتب تاريخ نهاية العرض وساعته.",
+              "اختر المجسّم ولونه، أو ضع صورتك.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «عرض بعدّاد تنازلي» (Countdown offer), or click it if it is already there.",
+              "Write the end date and time.",
+              "Choose the object and colour, or use your picture.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "تاريخ نهاية العرض، مثل: 2027-02-01",
+              "label_en": "End date, like: 2027-02-01",
+              "note": {
+                "ar": "بهذا الشكل: 2027-02-05.",
+                "en": "In this form: 2027-02-05."
+              }
+            },
+            {
+              "label": "إخفاء القسم بعد انتهاء الوقت",
+              "label_en": "Hide the section when the time is over",
+              "note": {
+                "ar": "يختفي القسم وحده بعد انتهاء الوقت.",
+                "en": "The section hides by itself when time is up."
+              }
+            },
+            {
+              "label": "مكان المجسّم أو الصورة",
+              "label_en": "Side of the object or picture",
+              "note": {
+                "ar": "جهة المجسّم.",
+                "en": "The side the object stands on."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lh-promos",
+          "title": {
+            "ar": "لوحات العروض",
+            "en": "Promo slabs"
+          },
+          "image": "/docs/lamha/lh-promos.webp",
+          "image_mobile": "/docs/lamha/lh-promos-m.webp",
+          "text": {
+            "ar": "لوحتان أو ثلاث بألوان واضحة، لكل لوحة مجسّم وزر.",
+            "en": "Two or three panels in clear colours, each with an object and a button."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «لوحات العروض»، أو اضغط عليه إن كان موجودًا.",
+              "أضف اللوحات واختر لكل منها لونًا ومجسّمًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «لوحات العروض» (Promo slabs), or click it if it is already there.",
+              "Add the panels and choose a colour and an object for each.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "المجسّم",
+              "label_en": "Object",
+              "note": {
+                "ar": "المجسّم الظاهر في اللوحة.",
+                "en": "The object on the panel."
+              }
+            },
+            {
+              "label": "صورة على المجسّم: غلاف كتاب أو تصميم بطاقة (اختيارية)",
+              "label_en": "Picture on the object: a book cover or a card design (optional)",
+              "note": {
+                "ar": "صورتك على وجه المجسّم.",
+                "en": "Your picture on the object."
+              }
+            },
+            {
+              "label": "صورة بدل المجسّم",
+              "label_en": "Picture instead of the object",
+              "note": {
+                "ar": "صورة تملأ اللوحة بدل المجسّم.",
+                "en": "A picture that fills the panel in place of the object."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lh-versus",
+          "title": {
+            "ar": "جدول المقارنة",
+            "en": "Comparison table"
+          },
+          "image": "/docs/lamha/lh-versus.webp",
+          "image_mobile": "/docs/lamha/lh-versus-m.webp",
+          "text": {
+            "ar": "جدول يقارن بين عمودين أو ثلاثة: مدد اشتراك، أو باقات، أو نسخ برنامج.",
+            "en": "A table that compares two or three columns: subscription lengths, plans or editions."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «جدول المقارنة»، أو اضغط عليه إن كان موجودًا.",
+              "اكتب أسماء الأعمدة.",
+              "أضف صفًا لكل ميزة. اكتب + لعلامة صح، و- للناقص، أو اكتب كلمة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «جدول المقارنة» (Comparison table), or click it if it is already there.",
+              "Write the column names.",
+              "Add a row for each feature. Write + for a tick, - for missing, or any word.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "العمود المميّز",
+              "label_en": "Highlighted column",
+              "note": {
+                "ar": "العمود المميز بلونك.",
+                "en": "The column marked in your colour."
+              }
+            },
+            {
+              "label": "منتج العمود الأول",
+              "label_en": "First column product",
+              "note": {
+                "ar": "المنتج الذي يفتحه زر العمود.",
+                "en": "The product the column’s button opens."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lh-say",
+          "title": {
+            "ar": "آراء العملاء محادثات",
+            "en": "Reviews as messages"
+          },
+          "image": "/docs/lamha/lh-say.webp",
+          "image_mobile": "/docs/lamha/lh-say-m.webp",
+          "text": {
+            "ar": "آراء عملائك على شكل محادثات، أو شريط يمر وحده.",
+            "en": "Your customers’ words as chat bubbles, or a strip that passes by itself."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «آراء العملاء محادثات»، أو اضغط عليه إن كان موجودًا.",
+              "انقل آراء حقيقية كما كتبها أصحابها.",
+              "اختر المنتج الذي يتحدث عنه كل رأي.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «آراء العملاء محادثات» (Reviews as messages), or click it if it is already there.",
+              "Copy real reviews as your customers wrote them.",
+              "Pick the product each one is about.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الشكل",
+              "label_en": "Look",
+              "note": {
+                "ar": "محادثات ثابتة أو شريط متحرك.",
+                "en": "Still bubbles or a moving strip."
+              }
+            },
+            {
+              "label": "النجوم",
+              "label_en": "Stars",
+              "note": {
+                "ar": "عدد النجوم التي أعطاها العميل.",
+                "en": "The stars the customer gave."
+              }
+            },
+            {
+              "label": "سطر صغير تحت الآراء",
+              "label_en": "Small line under the reviews",
+              "note": {
+                "ar": "سطر صغير تحت الآراء، اتركه فارغًا إن لم تحتجه.",
+                "en": "A small line below; leave it empty if not needed."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "لا تكتب آراء بنفسك. رأيان حقيقيان أفضل من عشرة لا يصدقها أحد.",
+            "en": "Never write reviews yourself. Two real ones are better than ten nobody believes."
+          }
+        },
+        {
+          "id": "lh-ask",
+          "title": {
+            "ar": "أسئلة وأجوبة",
+            "en": "Questions and answers"
+          },
+          "image": "/docs/lamha/lh-ask.webp",
+          "image_mobile": "/docs/lamha/lh-ask-m.webp",
+          "text": {
+            "ar": "أكثر ما يسأل عنه المشتري قبل الدفع، بإجابات قصيرة تفتح في مكانها.",
+            "en": "What buyers ask most before paying, with short answers that open in place."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «أسئلة وأجوبة»، أو اضغط عليه إن كان موجودًا.",
+              "ابدأ بسؤال التسليم، ثم التفعيل، ثم الاسترجاع.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «أسئلة وأجوبة» (Questions and answers), or click it if it is already there.",
+              "Start with delivery, then activation, then refunds.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "السؤال الأول مفتوح",
+              "label_en": "First question open",
+              "note": {
+                "ar": "يفتح السؤال الأول وحده.",
+                "en": "Opens the first question by itself."
+              }
+            },
+            {
+              "label": "الجواب",
+              "label_en": "Answer",
+              "note": {
+                "ar": "سطر أو سطران يكفيان.",
+                "en": "One or two lines are enough."
+              }
+            },
+            {
+              "label": "نص زر المساعدة",
+              "label_en": "Help button text",
+              "note": {
+                "ar": "اتركه فارغًا ليختفي الزر.",
+                "en": "Leave it empty and the button disappears."
+              }
+            },
+            {
+              "label": "إلى أين يذهب؟",
+              "label_en": "Where does it go?",
+              "note": {
+                "ar": "قسم، أو منتج، أو كل المنتجات، أو رابط تكتبه.",
+                "en": "A category, a product, all products, or a link you type."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lh-facts",
+          "title": {
+            "ar": "لماذا نحن",
+            "en": "Why us"
+          },
+          "image": "/docs/lamha/lh-facts.webp",
+          "image_mobile": "/docs/lamha/lh-facts-m.webp",
+          "text": {
+            "ar": "أسباب قصيرة للشراء منك، كل سبب بأيقونة ولون.",
+            "en": "Short reasons to buy from you, each with an icon and a colour."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «لماذا نحن»، أو اضغط عليه إن كان موجودًا.",
+              "اكتب ثلاثة أو أربعة أسباب تقدّمها فعلًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «لماذا نحن» (Why us), or click it if it is already there.",
+              "Write three or four reasons you really offer.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الرمز المرسوم",
+              "label_en": "Drawn sign",
+              "note": {
+                "ar": "أيقونة من مكتبة الثيم.",
+                "en": "An icon from the theme’s set."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lh-brands",
+          "title": {
+            "ar": "العلامات كأيقونات",
+            "en": "Brands as icons"
+          },
+          "image": "/docs/lamha/lh-brands.webp",
+          "image_mobile": "/docs/lamha/lh-brands-m.webp",
+          "text": {
+            "ar": "أسماء العلامات أو التطبيقات التي تبيعها، في شريط يمر أو صف ثابت.",
+            "en": "The brands or apps you sell, in a passing strip or a still row."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «العلامات كأيقونات»، أو اضغط عليه إن كان موجودًا.",
+              "أضف العلامات مع شعاراتها أو أيقوناتها.",
+              "اربط كل علامة بقسمها أو منتجها.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «العلامات كأيقونات» (Brands as icons), or click it if it is already there.",
+              "Add the brands with their logos or icons.",
+              "Link each brand to its category or product.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الحركة",
+              "label_en": "Movement",
+              "note": {
+                "ar": "شريط يمر أو صف ثابت.",
+                "en": "A passing strip or a still row."
+              }
+            },
+            {
+              "label": "الشعار",
+              "label_en": "Logo",
+              "note": {
+                "ar": "شعار بخلفية شفافة.",
+                "en": "A logo with no background."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "استعمل شعارات العلامات التي يحق لك بيعها فقط.",
+            "en": "Use only the logos of brands you are allowed to sell."
+          }
+        },
+        {
+          "id": "lh-film",
+          "title": {
+            "ar": "فيديو بعرض الشاشة",
+            "en": "Wide video"
+          },
+          "image": "/docs/lamha/lh-film.webp",
+          "image_mobile": "/docs/lamha/lh-film-m.webp",
+          "text": {
+            "ar": "فيديو واحد بعرض الشاشة يكبر مع النزول، ومعه زر تشغيل بالصوت.",
+            "en": "One film across the screen that grows as you scroll, with a button to play it with sound."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «فيديو بعرض الشاشة»، أو اضغط عليه إن كان موجودًا.",
+              "ارفع فيديو أو ضع رابط يوتيوب.",
+              "ضع صورة تظهر حتى يبدأ.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «فيديو بعرض الشاشة» (Wide video), or click it if it is already there.",
+              "Upload a film or paste a YouTube link.",
+              "Add a still that shows until it starts.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الفيديو",
+              "label_en": "The video",
+              "note": {
+                "ar": "ملف mp4 عريض وخفيف.",
+                "en": "A light, wide mp4."
+              }
+            },
+            {
+              "label": "أو رابط يوتيوب",
+              "label_en": "Or a YouTube link",
+              "note": {
+                "ar": "يفتح في نافذة فوق الصفحة.",
+                "en": "Opens in a window over the page."
+              }
+            },
+            {
+              "label": "نص الزر",
+              "label_en": "Button text",
+              "note": {
+                "ar": "اتركه فارغًا ليختفي الزر.",
+                "en": "Leave it empty and the button disappears."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lh-light",
+          "title": {
+            "ar": "جملة تضيء مع النزول",
+            "en": "A sentence that lights up"
+          },
+          "image": "/docs/lamha/lh-light.webp",
+          "image_mobile": "/docs/lamha/lh-light-m.webp",
+          "text": {
+            "ar": "جملة كبيرة تضيء كلماتها واحدة بعد الأخرى مع نزول الصفحة.",
+            "en": "A large sentence whose words light up one after another as the page moves."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «جملة تضيء مع النزول»، أو اضغط عليه إن كان موجودًا.",
+              "اكتب جملة واحدة تقول ما يميزك.",
+              "اكتب في خانة التمييز الكلمات التي تأخذ لونك.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «جملة تضيء مع النزول» (A sentence that lights up), or click it if it is already there.",
+              "Write one sentence that says what sets you apart.",
+              "Write in the highlight field the words that take your colour.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "كلمة بلون الإبراز",
+              "label_en": "A word in the highlight colour",
+              "note": {
+                "ar": "كلمات من الجملة نفسها، بنفس كتابتها.",
+                "en": "Words from the same sentence, spelled the same."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lh-posts",
+          "title": {
+            "ar": "من المدونة",
+            "en": "From the blog"
+          },
+          "image": "/docs/lamha/lh-posts.webp",
+          "image_mobile": "/docs/lamha/lh-posts-m.webp",
+          "text": {
+            "ar": "آخر مقالات مدونتك، أو بطاقات مقالات تختار صورها وعناوينها.",
+            "en": "The latest articles of your blog, or cards whose pictures and titles you choose."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «من المدونة»، أو اضغط عليه إن كان موجودًا.",
+              "اترك القائمة فارغة ليعرض القسم مقالات متجرك وحده.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «من المدونة» (From the blog), or click it if it is already there.",
+              "Leave the list empty and the section shows your store’s articles by itself.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "كم مقالًا؟",
+              "label_en": "How many articles?",
+              "note": {
+                "ar": "عدد المقالات.",
+                "en": "How many articles."
+              }
+            },
+            {
+              "label": "النوع",
+              "label_en": "Kind",
+              "note": {
+                "ar": "كلمة صغيرة فوق العنوان مثل «شرح».",
+                "en": "A small word over the title, such as “Guide”."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lh-seen",
+          "title": {
+            "ar": "شاهدته قبل قليل",
+            "en": "Recently viewed"
+          },
+          "image": "/docs/lamha/lh-seen.webp",
+          "image_mobile": "/docs/lamha/lh-seen-m.webp",
+          "text": {
+            "ar": "المنتجات التي شاهدها العميل قبل قليل، تظهر له وحده في المتصفح نفسه.",
+            "en": "The products this shopper looked at, shown only to them in the same browser."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «شاهدته قبل قليل»، أو اضغط عليه إن كان موجودًا.",
+              "ضع القسم قرب آخر الصفحة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «شاهدته قبل قليل» (Recently viewed), or click it if it is already there.",
+              "Put the section near the end of the page.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "كم منتجًا؟",
+              "label_en": "How many products?",
+              "note": {
+                "ar": "أكثر عدد يظهر.",
+                "en": "The most to show."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "لا يظهر القسم لمن يزور متجرك أول مرة، وهذا طبيعي.",
+            "en": "The section does not show to someone on their first visit, which is expected."
+          }
+        },
+        {
+          "id": "lh-ticket",
+          "title": {
+            "ar": "تذكرة العرض",
+            "en": "Offer ticket"
+          },
+          "image": "/docs/lamha/lh-ticket.webp",
+          "image_mobile": "/docs/lamha/lh-ticket-m.webp",
+          "text": {
+            "ar": "تذكرة بكود خصم ينسخه العميل بضغطة.",
+            "en": "A ticket with a discount code the shopper copies with one tap."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «تذكرة العرض»، أو اضغط عليه إن كان موجودًا.",
+              "أنشئ الكود أولًا في لوحة زد من التسويق ← الكوبونات.",
+              "اكتب الكود نفسه في القسم.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «تذكرة العرض» (Offer ticket), or click it if it is already there.",
+              "First create the code in the Zid dashboard under Marketing → Coupons.",
+              "Write the same code in the section.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "كود الخصم",
+              "label_en": "Discount code",
+              "note": {
+                "ar": "كما كتبته في زد بالحروف نفسها.",
+                "en": "Exactly as you wrote it in Zid."
+              }
+            },
+            {
+              "label": "الرقم الكبير، مثل: 15%",
+              "label_en": "Large figure, like: 15%",
+              "note": {
+                "ar": "الرقم الكبير على التذكرة مثل 15%.",
+                "en": "The large figure on the ticket, such as 15%."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "order-group",
+      "title": {
+        "ar": "الشراء: من البطاقة إلى السلة",
+        "en": "Buying: from card to cart"
+      },
+      "sections": [
+        {
+          "id": "card",
+          "title": {
+            "ar": "بطاقة المنتج",
+            "en": "The product card"
+          },
+          "image": "/docs/lamha/card.webp",
+          "image_mobile": "/docs/lamha/card-m.webp",
+          "text": {
+            "ar": "صورة المنتج واسمه وسعره وزر الشراء، ومعها شارات الخصم والجديد والأكثر طلبًا.",
+            "en": "The product’s picture, name, price and buy button, with badges for sale, new and best seller."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «بطاقة المنتج».",
+              "اختر عدد الأعمدة وشكل الصورة.",
+              "اختر شكل زر الإضافة ومكانه.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «بطاقة المنتج» (Product card).",
+              "Choose the columns and the picture’s shape.",
+              "Choose the look of the add button.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "نسبة الصورة",
+              "label_en": "Picture shape",
+              "note": {
+                "ar": "مربع للبطاقات والبرامج، وطولي للكتب.",
+                "en": "Square for cards and apps, tall for books."
+              }
+            },
+            {
+              "label": "زر الإضافة",
+              "label_en": "Add button",
+              "note": {
+                "ar": "زر ثابت بعرض البطاقة، أو زر ينفتح عند المرور.",
+                "en": "A fixed button across the card, or one that opens under the pointer."
+              }
+            },
+            {
+              "label": "زر العرض السريع",
+              "label_en": "Quick view button",
+              "note": {
+                "ar": "زر يفتح النظرة السريعة.",
+                "en": "A button that opens the quick view."
+              }
+            },
+            {
+              "label": "وصف المنتج على البطاقة",
+              "label_en": "Product description on the card",
+              "note": {
+                "ar": "سطر من وصف المنتج.",
+                "en": "A line from the product’s description."
+              }
+            }
+          ]
+        },
+        {
+          "id": "quick",
+          "title": {
+            "ar": "النظرة السريعة",
+            "en": "Quick view"
+          },
+          "image": "/docs/lamha/quick.webp",
+          "image_mobile": "/docs/lamha/quick-m.webp",
+          "text": {
+            "ar": "نافذة في وسط الشاشة يختار فيها العميل القيمة أو المدة ويضيف المنتج دون أن يغادر الصفحة. على الجوال تصعد من الأسفل.",
+            "en": "A window in the middle of the screen where shoppers pick a value or a length and add the product without leaving the page. On phones it rises from the bottom."
+          },
+          "steps": {
+            "ar": [
+              "شغّل زر النظرة السريعة من إعدادات الثيم ← «بطاقة المنتج».",
+              "المنتج الذي له خيارات تُفتح نافذته من زر «اختر الخيارات» أيضًا."
+            ],
+            "en": [
+              "Turn on the quick view button in theme settings → «بطاقة المنتج» (Product card).",
+              "A product with options also opens it from its “Choose options” button."
+            ]
+          }
+        },
+        {
+          "id": "product",
+          "title": {
+            "ar": "صفحة المنتج",
+            "en": "The product page"
+          },
+          "image": "/docs/lamha/product.webp",
+          "image_mobile": "/docs/lamha/product-m.webp",
+          "text": {
+            "ar": "معرض الصور، والخيارات، والسعر، وخطوات التسليم، وشريط شراء يبقى ظاهرًا مع النزول.",
+            "en": "The gallery, options, price, delivery steps and a buying bar that stays in view."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «صفحة المنتج».",
+              "اختر شكل الصور: منتج يطفو وحوله هالة من ألوانه، أو صورة بجانبها عمود صور صغيرة، أو فسيفساء، أو شرائح.",
+              "اكتب خطوات وصول المنتج، فهي أول ما يسأل عنه مشتري المنتج الرقمي.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة المنتج» (Product page).",
+              "Choose the layout: the product floating over a living background, a picture with a side strip, a mosaic, or slides.",
+              "Write how the product arrives; it is the first thing a buyer of digital goods asks.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل صور المنتج",
+              "label_en": "Look of the product pictures",
+              "note": {
+                "ar": "أربعة أشكال لصور المنتج.",
+                "en": "Four looks for the product pictures."
+              }
+            },
+            {
+              "label": "خطوات وصول الكود تحت زر الشراء (للمنتجات التي لا تُشحن)",
+              "label_en": "How the code arrives, under the buy button (for products that are not shipped)",
+              "note": {
+                "ar": "خطوات الوصول بجانب زر الشراء.",
+                "en": "The delivery steps beside the buy button."
+              }
+            },
+            {
+              "label": "الخطوة الأولى (عربي)",
+              "label_en": "First step (Arabic)",
+              "note": {
+                "ar": "الخطوة الأولى بالعربية، وبجانبها خانة الإنجليزية.",
+                "en": "The first step in Arabic, with an English field beside it."
+              }
+            },
+            {
+              "label": "شريط شراء ثابت أثناء التمرير",
+              "label_en": "Sticky buy bar",
+              "note": {
+                "ar": "شريط الاسم والسعر والزر أسفل الشاشة.",
+                "en": "The bar with the name, price and button at the bottom."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "الخيارات مثل القيمة والمدة تأتي من المنتج في لوحة زد، ويعرضها الثيم أزرارًا.",
+            "en": "Options such as value or length come from the product in the Zid dashboard; the theme shows them as buttons."
+          }
+        },
+        {
+          "id": "device",
+          "title": {
+            "ar": "نافذة «الجهاز والدولة»",
+            "en": "The “Device and country” window"
+          },
+          "image": "/docs/lamha/device.webp",
+          "image_mobile": "/docs/lamha/device-m.webp",
+          "text": {
+            "ar": "زر صغير في صفحة المنتج يفتح جدولًا يوضح أين يعمل كل نوع قبل الشراء.",
+            "en": "A small button on the product page opens a table that says where each kind works."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «نافذة الجهاز والدولة».",
+              "اكتب الجدول: السطر الأول للعناوين، وكل سطر بعده صف، وبين الخانات فاصلة.",
+              "أنشئ صفحة «طريقة التفعيل» في لوحة زد واكتب رابطها هنا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «نافذة الجهاز والدولة» (Device and country window).",
+              "Write the table: the first line is the headings, each next line a row, with commas between cells.",
+              "Create an “Activation” page in the Zid dashboard and write its address here.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الجدول: كل صف في سطر، وبين الخانات فاصلة إنجليزية",
+              "label_en": "The table: one row per line, cells separated by commas",
+              "note": {
+                "ar": "مثال: البرامج, ويندوز وماك, كل الدول.",
+                "en": "Example: Software, Windows and Mac, every country."
+              }
+            },
+            {
+              "label": "رابط الصفحة الكاملة",
+              "label_en": "Full page address",
+              "note": {
+                "ar": "رابط صفحة شرح التفعيل.",
+                "en": "The address of the activation page."
+              }
+            },
+            {
+              "label": "إظهار نافذة الجهاز والدولة (صفحة المنتج والعرض السريع)",
+              "label_en": "Show the device and country window (product page and quick view)",
+              "note": {
+                "ar": "يظهر الزر في النظرة السريعة أيضًا.",
+                "en": "Shows the button in the quick view too."
+              }
+            }
+          ]
+        },
+        {
+          "id": "offer-timer",
+          "title": {
+            "ar": "عدّاد العروض على المنتجات",
+            "en": "The offer timer on products"
+          },
+          "image": "/docs/lamha/offer-timer.webp",
+          "image_mobile": "/docs/lamha/offer-timer-m.webp",
+          "text": {
+            "ar": "عدّاد على بطاقة المنتج المخفّض وفي صفحته، من التاريخ الذي تضعه لسعر التخفيض في زد أو من تاريخ موحد.",
+            "en": "A timer on discounted products and their page, from the sale date you set in Zid or from one date for all."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «عدّاد العروض».",
+              "حدد أين يظهر العدّاد وشكله.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «عدّاد العروض» (Offer countdown).",
+              "Choose where the timer shows and its look.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "العدّاد على بطاقة المنتج المخفّض",
+              "label_en": "Countdown on the card of a reduced product",
+              "note": {
+                "ar": "على بطاقة المنتج.",
+                "en": "On the product card."
+              }
+            },
+            {
+              "label": "العدّاد في صفحة المنتج والعرض السريع",
+              "label_en": "Countdown on the product page and quick view",
+              "note": {
+                "ar": "في صفحة المنتج.",
+                "en": "On the product page."
+              }
+            },
+            {
+              "label": "موعد موحّد للمنتجات المخفّضة بلا مدة (اختياري)",
+              "label_en": "Shared date for reduced products with no period (optional)",
+              "note": {
+                "ar": "لكل المنتجات المخفّضة التي ليس لها تاريخ في زد.",
+                "en": "For discounted products with no date in Zid."
+              }
+            }
+          ]
+        },
+        {
+          "id": "cart",
+          "title": {
+            "ar": "السلة والسلة الجانبية",
+            "en": "The cart and the side cart"
+          },
+          "image": "/docs/lamha/cart.webp",
+          "image_mobile": "/docs/lamha/cart-m.webp",
+          "text": {
+            "ar": "سلة تعرض المنتجات والكود والإجمالي، ومعها سلة جانبية تفتح فوق الصفحة.",
+            "en": "A cart with the products, the coupon and the total, plus a side cart that opens over the page."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «صفحة السلة والسلة الجانبية».",
+              "غيّر ألوان السلة وزر الدفع إن أردت لونًا مختلفًا عن الثيم.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة السلة والسلة الجانبية» (Cart page and side cart).",
+              "Change the colours of the cart and its checkout button if you want them different.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "خلفية زر إتمام الطلب",
+              "label_en": "Checkout button background",
+              "note": {
+                "ar": "لون زر إتمام الشراء.",
+                "en": "The colour of the checkout button."
+              }
+            },
+            {
+              "label": "عرض السلة الجانبية",
+              "label_en": "Side cart width",
+              "note": {
+                "ar": "عرض السلة الجانبية على الكمبيوتر.",
+                "en": "The width of the side cart on computers."
+              }
+            }
+          ]
+        },
+        {
+          "id": "extra-zid",
+          "title": {
+            "ar": "الطلب المسبق وحدود الطلب والعلامات",
+            "en": "Pre-order, limits and brands"
+          },
+          "image": "",
+          "text": {
+            "ar": "كلمات الطلب المسبق، وأقل وأكثر كمية، وصفحة العلامات، كما تضبطها في لوحة زد.",
+            "en": "Words for pre-order, the least and most a shopper can buy, and the brands page, as set in the Zid dashboard."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «الطلب المسبق والعلامات وحدود الطلب».",
+              "فعّل الميزة للمنتج من لوحة زد، ثم اكتب كلماتها هنا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «الطلب المسبق والعلامات وحدود الطلب» (Preorders, brands and order limits).",
+              "Turn the feature on for the product in Zid, then write its words here.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شارة الطلب المسبق (إن لم تكتب نصًا للشارة في الحملة)",
+              "label_en": "Preorder badge (when the campaign has no badge text)",
+              "note": {
+                "ar": "الشارة على المنتج المتاح للطلب المسبق.",
+                "en": "The badge on a pre-order product."
+              }
+            },
+            {
+              "label": "رسالة أكبر مبلغ للطلب ({n} = المبلغ)",
+              "label_en": "Largest order message ({n} = the amount)",
+              "note": {
+                "ar": "يظهر حين يصل العميل إلى أكثر كمية.",
+                "en": "Shows when a shopper reaches the most allowed."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pages-group",
+      "title": {
+        "ar": "الصفحات الداخلية والنصوص",
+        "en": "Inner pages and words"
+      },
+      "sections": [
+        {
+          "id": "list-page",
+          "title": {
+            "ar": "صفحة المنتجات والأقسام والتصفية",
+            "en": "The product list and filters"
+          },
+          "image": "/docs/lamha/list-page.webp",
+          "image_mobile": "/docs/lamha/list-page-m.webp",
+          "text": {
+            "ar": "قائمة المنتجات مع تصفية بالسعر والقسم والخصائص، ولوحة إعلان تختار مكانها بين المنتجات.",
+            "en": "The list with filters by price, category and properties, and an advert panel placed among the products."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «صفحة المنتجات وصفحة القسم».",
+              "اختر عدد الأعمدة لكل جهاز.",
+              "أضف لوحة الإعلان إن كان لديك عرض.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة المنتجات وصفحة القسم» (Products and category pages).",
+              "Choose the columns for each device.",
+              "Add the advert panel if you have an offer.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "العدد في الصف (كمبيوتر)",
+              "label_en": "Per row (computer)",
+              "note": {
+                "ar": "عدد الأعمدة على الكمبيوتر.",
+                "en": "Columns on computers."
+              }
+            },
+            {
+              "label": "مكان الفلاتر في صفحة القسم",
+              "label_en": "Where the filters are on a category page",
+              "note": {
+                "ar": "جهة التصفية.",
+                "en": "The side the filters stand on."
+              }
+            },
+            {
+              "label": "لوحة كبيرة بين المنتجات",
+              "label_en": "A large panel between the products",
+              "note": {
+                "ar": "لوحة إعلان بين المنتجات.",
+                "en": "An advert panel among the products."
+              }
+            },
+            {
+              "label": "تظهر بعد كم منتج؟",
+              "label_en": "Shown after how many products?",
+              "note": {
+                "ar": "مكانها في القائمة.",
+                "en": "Its place in the list."
+              }
+            }
+          ]
+        },
+        {
+          "id": "cats-page",
+          "title": {
+            "ar": "صفحة كل الأقسام",
+            "en": "The page of all categories"
+          },
+          "image": "/docs/lamha/cats-page.webp",
+          "image_mobile": "/docs/lamha/cats-page-m.webp",
+          "text": {
+            "ar": "كل أقسام متجرك في صفحة واحدة، بثلاثة أشكال.",
+            "en": "All your categories on one page, in three looks."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «صفحة كل الأقسام».",
+              "اختر الشكل وعدد الأعمدة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة كل الأقسام» (All categories page).",
+              "Choose the look and the columns.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل الصفحة",
+              "label_en": "Look of the page",
+              "note": {
+                "ar": "لوحات مضيئة، أو قائمة كبيرة تتبدّل صورتها، أو بطاقات.",
+                "en": "Lit panels, a large list whose picture changes, or cards."
+              }
+            },
+            {
+              "label": "أسماء الأقسام الفرعية",
+              "label_en": "Names of the sub-categories",
+              "note": {
+                "ar": "يعرض الأقسام الفرعية تحت كل قسم.",
+                "en": "Shows sub-categories under each one."
+              }
+            }
+          ]
+        },
+        {
+          "id": "crumb",
+          "title": {
+            "ar": "رأس الصفحات الداخلية",
+            "en": "The top of inner pages"
+          },
+          "image": "/docs/lamha/crumb.webp",
+          "image_mobile": "/docs/lamha/crumb-m.webp",
+          "text": {
+            "ar": "العنوان ومسار الصفحة، بخلفية لون أو صورة لكل نوع من الصفحات.",
+            "en": "The title and the path, on a colour or on a picture for each kind of page."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «رأس الصفحات الداخلية».",
+              "اختر الشكل، ثم ارفع صورة لمن تريد من الصفحات.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «رأس الصفحات الداخلية» (Inner page hero).",
+              "Choose the look, then upload a picture for the pages you like.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل رأس الصفحة",
+              "label_en": "Look of the page head",
+              "note": {
+                "ar": "شكل الرأس.",
+                "en": "The look of the top."
+              }
+            },
+            {
+              "label": "صورة افتراضية",
+              "label_en": "Default image",
+              "note": {
+                "ar": "صورة لكل الصفحات التي ليس لها صورة.",
+                "en": "A picture for every page without its own."
+              }
+            }
+          ]
+        },
+        {
+          "id": "blog-page",
+          "title": {
+            "ar": "المدونة والصفحات النصية",
+            "en": "The blog and text pages"
+          },
+          "image": "/docs/lamha/blog-page.webp",
+          "image_mobile": "/docs/lamha/blog-page-m.webp",
+          "text": {
+            "ar": "قائمة المقالات وصفحة المقال، ومنها صفحات مثل «طريقة التفعيل» و«من نحن».",
+            "en": "The list of articles and the article page, and pages such as “How to activate” and “About us”."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «المدونة والصفحات النصية».",
+              "اكتب شرح التفعيل لكل نوع في مقال أو صفحة، واربطه من المنتج والفوتر.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «المدونة والصفحات النصية» (Blog and text pages).",
+              "Write the activation of each kind in an article or a page and link it from the product and the footer.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "أول مقال كبير",
+              "label_en": "First article is large",
+              "note": {
+                "ar": "أول مقال بعرض أكبر.",
+                "en": "The first article is wider."
+              }
+            },
+            {
+              "label": "حجم نص المقال والصفحات",
+              "label_en": "Text size of articles and pages",
+              "note": {
+                "ar": "حجم نص المقال.",
+                "en": "The size of the article’s text."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lost-page",
+          "title": {
+            "ar": "صفحة الرابط غير الموجود",
+            "en": "The page for a missing link"
+          },
+          "image": "/docs/lamha/lost-page.webp",
+          "image_mobile": "/docs/lamha/lost-page-m.webp",
+          "text": {
+            "ar": "صفحة لطيفة بدل الخطأ، فيها بحث ومنتجات تعيد الزائر إلى متجرك.",
+            "en": "A friendly page in place of an error, with a search and products to bring the visitor back."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «صفحة 404».",
+              "اكتب العنوان والنص بأسلوب متجرك.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة 404» (404 page).",
+              "Write the title and text in your store’s voice.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "مربع البحث",
+              "label_en": "Search box",
+              "note": {
+                "ar": "خانة البحث في الصفحة.",
+                "en": "The search field on the page."
+              }
+            }
+          ]
+        },
+        {
+          "id": "texts",
+          "title": {
+            "ar": "نصوص المتجر",
+            "en": "The store’s words"
+          },
+          "image": "",
+          "text": {
+            "ar": "كل كلمة يكتبها الثيم في متجرك لها خانة هنا، بالعربية والإنجليزية.",
+            "en": "Every word the theme writes in your store has a field here, in Arabic and English."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «نصوص المتجر».",
+              "ابحث عن الجملة التي تريد تغييرها واكتب بدلًا منها.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «نصوص المتجر» (Store texts).",
+              "Find the line you want to change and write yours.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "إضافة سريعة: منتج يحتاج أن يختار الزبون خيارًا",
+              "label_en": "Quick add: a product that needs an option chosen",
+              "note": {
+                "ar": "تظهر حين يضيف العميل منتجًا دون اختيار القيمة.",
+                "en": "Shows when a product is added without choosing a value."
+              }
+            },
+            {
+              "label": "السلة الجانبية الفارغة: الجملة",
+              "label_en": "Empty side cart: message",
+              "note": {
+                "ar": "عنوان السلة الفارغة.",
+                "en": "The title of the empty cart."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extra",
+      "title": {
+        "ar": "الألوان والحركة والنوافذ وآخر الصفحة",
+        "en": "Colours, motion, windows and footer"
+      },
+      "sections": [
+        {
+          "id": "palette",
+          "title": {
+            "ar": "ألوان الثيم بضغطة واحدة",
+            "en": "The theme’s colours in one click"
+          },
+          "image": "/docs/lamha/palette.webp",
+          "image_mobile": "/docs/lamha/palette-m.webp",
+          "text": {
+            "ar": "ستة عوالم ألوان كاملة: ليل وجمر ونعناع وخزامى بخلفيات داكنة، وثلج وورق بخلفيات فاتحة. يتغيّر معها كل شيء حتى السلايدر والسلة.",
+            "en": "Six full colour worlds: Night, Ember, Mint and Lavender on dark, Snow and Paper on light. Everything follows, including the slider and the cart."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «ستايل الثيم».",
+              "اختر العالم الأقرب إلى شعارك.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «ستايل الثيم» (Theme style).",
+              "Choose the world closest to your logo.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "اختر الستايل",
+              "label_en": "Choose a style",
+              "note": {
+                "ar": "اختيار واحد يغيّر ألوان الثيم كلها.",
+                "en": "One choice that changes every colour."
+              }
+            }
+          ]
+        },
+        {
+          "id": "colors",
+          "title": {
+            "ar": "ألوانك الخاصة",
+            "en": "Your own colours"
+          },
+          "image": "/docs/lamha/colors.webp",
+          "image_mobile": "/docs/lamha/colors-m.webp",
+          "text": {
+            "ar": "أي لون تكتبه هنا يحل محل لون العالم الذي اخترته، والباقي يبقى كما هو.",
+            "en": "Any colour written here replaces the one in the world you chose; the rest stays."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «ألوان المتجر».",
+              "ابدأ باللون المميز فقط، فهو لون الأزرار والعناوين.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «ألوان المتجر» (Store colours).",
+              "Start with the accent alone; it is the colour of buttons and marked words.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "اللون الرئيسي",
+              "label_en": "Main colour",
+              "note": {
+                "ar": "لون الأزرار والكلمات المميزة.",
+                "en": "Buttons and marked words."
+              }
+            },
+            {
+              "label": "أرضية السلايدر ورأس الصفحات وصفحة المنتج",
+              "label_en": "Ground of the slider, page heads and product page",
+              "note": {
+                "ar": "خلفية السلايدر الرئيسي.",
+                "en": "The background of the main slider."
+              }
+            },
+            {
+              "label": "لون التخفيض",
+              "label_en": "Sale colour",
+              "note": {
+                "ar": "لون سعر التخفيض.",
+                "en": "The colour of a sale price."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "بعد تغيير اللون اقرأ نص الزر من بعيد. إن لم تره بوضوح فغيّر لون النص أيضًا.",
+            "en": "After changing a colour read the button from a distance. If it is not clear, change the text colour too."
+          }
+        },
+        {
+          "id": "type",
+          "title": {
+            "ar": "الخطوط",
+            "en": "Fonts"
+          },
+          "image": "/docs/lamha/type.webp",
+          "image_mobile": "/docs/lamha/type-m.webp",
+          "text": {
+            "ar": "خط للعناوين وخط للنصوص، وشكل عناوين الأقسام.",
+            "en": "A font for titles, one for text, and the look of section titles."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «الخطوط».",
+              "اختر الخطين من القائمة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «الخطوط» (Fonts).",
+              "Choose both from the list.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "خط العناوين",
+              "label_en": "Title font",
+              "note": {
+                "ar": "خط العناوين.",
+                "en": "The title font."
+              }
+            },
+            {
+              "label": "شكل عناوين الأقسام",
+              "label_en": "Section titles",
+              "note": {
+                "ar": "في البداية، أو في الوسط، أو فوق خط، أو مرقّمة مثل المجلات.",
+                "en": "At the start, centred, over a line, or numbered as in magazines."
+              }
+            }
+          ]
+        },
+        {
+          "id": "buttons",
+          "title": {
+            "ar": "الأزرار وحركتها",
+            "en": "Buttons and their motion"
+          },
+          "image": "/docs/lamha/buttons.webp",
+          "image_mobile": "/docs/lamha/buttons-m.webp",
+          "text": {
+            "ar": "لون الأزرار واستدارتها وحركتها عند مرور المؤشر.",
+            "en": "The colour, roundness and motion of buttons."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «الأزرار».",
+              "غيّر الاستدارة أولًا، فهي أكثر ما يغيّر الشكل.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «الأزرار» (Buttons).",
+              "Change the roundness first; it changes the look the most.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "استدارة الزر",
+              "label_en": "Button corner radius",
+              "note": {
+                "ar": "صفر لزر بزوايا حادة.",
+                "en": "Zero for square corners."
+              }
+            },
+            {
+              "label": "حركة الزر عند المرور",
+              "label_en": "Button motion on hover",
+              "note": {
+                "ar": "شكل الحركة عند مرور المؤشر.",
+                "en": "The motion under the pointer."
+              }
+            }
+          ]
+        },
+        {
+          "id": "motion",
+          "title": {
+            "ar": "الحركات والأسهم",
+            "en": "Motion and arrows"
+          },
+          "image": "/docs/lamha/motion.webp",
+          "image_mobile": "/docs/lamha/motion-m.webp",
+          "text": {
+            "ar": "ظهور الأقسام، وأسهم السلايدرات، وطريقة صعود القسم فوق الذي قبله.",
+            "en": "How sections appear, the sliders’ arrows, and sections rising over one another."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «الحركات».",
+              "اترك الصعود متوقفًا لمتجر بأقسام كثيرة، وشغّله لصفحة قصيرة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «الحركات» (Animations).",
+              "Keep the rising off for a long page and turn it on for a short one.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "تفعيل حركات الظهور",
+              "label_en": "Enable scroll animations",
+              "note": {
+                "ar": "يوقف كل الحركات.",
+                "en": "Turns all motion off."
+              }
+            },
+            {
+              "label": "صعود الأقسام فوق بعضها في الصفحة الرئيسية (يظهر في المتجر وليس داخل المحرر)",
+              "label_en": "Home sections rising over each other (seen in the store, not inside the editor)",
+              "note": {
+                "ar": "قسم يصعد وقسم يمر، أو كل الأقسام، أو دون صعود.",
+                "en": "Every other section rises, all of them, or none."
+              }
+            },
+            {
+              "label": "أسهم التنقل في السلايدر والصفوف المتحركة",
+              "label_en": "Arrows on the sliders and the moving rows",
+              "note": {
+                "ar": "أسهم السلايدر الرئيسي وصفوف المنتجات.",
+                "en": "Arrows on the main slider and product rows."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "من يطلب في جهازه تقليل الحركة لا يراها، دون أي إعداد منك.",
+            "en": "Anyone who asks their device for less motion does not see it, with no setting from you."
+          }
+        },
+        {
+          "id": "popup",
+          "title": {
+            "ar": "نافذة الترحيب والعرض",
+            "en": "The welcome window"
+          },
+          "image": "/docs/lamha/popup.webp",
+          "image_mobile": "/docs/lamha/popup-m.webp",
+          "text": {
+            "ar": "عرض يظهر مرة واحدة للزائر، بثلاثة أشكال: بطاقة في الوسط، أو إشعار صغير في الزاوية، أو تذكرة أسفل الصفحة.",
+            "en": "An offer shown once to a visitor, in three forms: a card in the middle, a small notice in the corner, or a ticket at the bottom."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «نافذة الترحيب والعرض».",
+              "شغّل النافذة واختر شكلها.",
+              "اكتب كود خصم أنشأته في زد، أو اجعلها زرًا فقط.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «نافذة الترحيب والعرض» (Welcome window).",
+              "Turn the window on and choose its form.",
+              "Write a coupon you created in Zid, or make it a button only.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل النافذة",
+              "label_en": "Look of the window",
+              "note": {
+                "ar": "الإشعار الصغير لا يوقف تصفح الزائر.",
+                "en": "The small notice does not stop the visitor from browsing."
+              }
+            },
+            {
+              "label": "ما الذي يأخذه الزائر؟",
+              "label_en": "What does the visitor get?",
+              "note": {
+                "ar": "كود، أو بريد، أو زر فقط.",
+                "en": "A code, an e-mail field or a button only."
+              }
+            },
+            {
+              "label": "تأخير الظهور (جزء من الألف من الثانية)",
+              "label_en": "Delay before showing (ms)",
+              "note": {
+                "ar": "الانتظار قبل ظهورها.",
+                "en": "The wait before it shows."
+              }
+            },
+            {
+              "label": "بعد ظهورها مرة لا تظهر للزائر نفسه لمدة (أيام). اكتب 0 لتظهر مع كل زيارة وتحديث",
+              "label_en": "Once shown, hide it from the same visitor for (days). 0 = show on every visit and refresh",
+              "note": {
+                "ar": "لا تعود للزائر نفسه قبل هذه المدة.",
+                "en": "It does not return to the same visitor before this time."
+              }
+            }
+          ]
+        },
+        {
+          "id": "whatsapp",
+          "title": {
+            "ar": "زر واتساب",
+            "en": "The WhatsApp button"
+          },
+          "image": "",
+          "text": {
+            "ar": "زر ثابت يفتح محادثة معك برسالة جاهزة.",
+            "en": "A fixed button that opens a chat with a ready message."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «زر واتساب».",
+              "اكتب الرقم مع رمز الدولة دون أصفار أو علامة +.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «زر واتساب» (WhatsApp button).",
+              "Write the number with the country code, without zeros or a + sign.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "رقم واتساب",
+              "label_en": "WhatsApp number",
+              "note": {
+                "ar": "اتركه فارغًا ليختفي الزر.",
+                "en": "Leave it empty to hide the button."
+              }
+            },
+            {
+              "label": "رسالة جاهزة",
+              "label_en": "Ready message",
+              "note": {
+                "ar": "الجملة التي تظهر في محادثة العميل.",
+                "en": "The line that waits in the shopper’s chat."
+              }
+            }
+          ]
+        },
+        {
+          "id": "loader",
+          "title": {
+            "ar": "شاشة التحميل",
+            "en": "The loading screen"
+          },
+          "image": "",
+          "text": {
+            "ar": "شاشة قصيرة باسم متجرك قبل ظهور الصفحة.",
+            "en": "A short screen with your store’s name before the page shows."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «شاشة التحميل».",
+              "شغّلها إن أردتها، وضع شعارك.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «شاشة التحميل» (Loading screen).",
+              "Turn it on if you want it and add your logo.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "أين تظهر",
+              "label_en": "Where it shows",
+              "note": {
+                "ar": "الصفحة الرئيسية فقط أو كل الصفحات.",
+                "en": "The home page only, or every page."
+              }
+            }
+          ]
+        },
+        {
+          "id": "footer",
+          "title": {
+            "ar": "آخر الصفحة: الشكل والخلفية",
+            "en": "The footer: look and background"
+          },
+          "image": "/docs/lamha/footer.webp",
+          "image_mobile": "/docs/lamha/footer-m.webp",
+          "text": {
+            "ar": "فوتر بفيديو هادئ في خلفيته، أو ضوء متحرك، أو صورة، أو لون فقط، ومعه اسم متجرك كبيرًا في آخره.",
+            "en": "A footer with a calm film behind it, a moving light, a picture or a plain colour, with your store’s name large at the end."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم الفوتر ← «شكل الفوتر وألوانه».",
+              "اختر نوع الخلفية.",
+              "زد التعتيم حتى يُقرأ النص بسهولة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then the footer → «شكل الفوتر وألوانه» (Footer look and colours).",
+              "Choose the kind of background.",
+              "Raise the shade until the text is easy to read.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "خلفية الفوتر",
+              "label_en": "Footer background",
+              "note": {
+                "ar": "فيديو، أو ضوء، أو صورة، أو لون.",
+                "en": "A film, a light, a picture or a colour."
+              }
+            },
+            {
+              "label": "تشغيل الفيديو على الجوال (عند إيقافه تظهر الصورة)",
+              "label_en": "Play the video on phones (when off, the picture shows)",
+              "note": {
+                "ar": "يعمل الفيديو على الجوال أيضًا.",
+                "en": "Plays the film on phones too."
+              }
+            },
+            {
+              "label": "كلمة أخرى بدل اسم المتجر (اختياري)",
+              "label_en": "Another word instead of the store name (optional)",
+              "note": {
+                "ar": "الكلمة الكبيرة آخر الصفحة، واسم متجرك إن تركتها فارغة.",
+                "en": "The large word at the end; your store’s name if left empty."
+              }
+            }
+          ]
+        },
+        {
+          "id": "footer-links",
+          "title": {
+            "ar": "روابط الفوتر والنشرة وبطاقات المساعدة",
+            "en": "Footer links, newsletter and help cards"
+          },
+          "image": "/docs/lamha/footer-links.webp",
+          "image_mobile": "/docs/lamha/footer-links-m.webp",
+          "text": {
+            "ar": "ثلاثة أعمدة روابط، وأربع بطاقات مساعدة، وخانة بريد أو رابط قناتك.",
+            "en": "Three columns of links, four help cards, and an e-mail field or a link to your channel."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم الفوتر ← «أعمدة الروابط».",
+              "اكتب روابطك، وأهمها طريقة التفعيل وسياسة الاسترجاع.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then the footer → «أعمدة الروابط» (Link columns).",
+              "Write your links; the most important are activation and refunds.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الأعمدة",
+              "label_en": "Columns",
+              "note": {
+                "ar": "أعمدة الروابط.",
+                "en": "The columns of links."
+              }
+            }
+          ]
+        },
+        {
+          "id": "seo",
+          "title": {
+            "ar": "الظهور في جوجل والمشاركة",
+            "en": "Google and sharing"
+          },
+          "image": "",
+          "text": {
+            "ar": "وصف متجرك في نتائج البحث، والصورة التي تظهر عند مشاركة الرابط.",
+            "en": "Your store’s description in search results, and the picture shown when the link is shared."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «SEO والمشاركة».",
+              "اكتب جملة واحدة تقول ما تبيعه ولمن.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «SEO والمشاركة» (SEO & Sharing).",
+              "Write one sentence that says what you sell and to whom.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "وصف المتجر (SEO)",
+              "label_en": "Store description (SEO)",
+              "note": {
+                "ar": "من 120 إلى 155 حرفًا.",
+                "en": "120 to 155 letters."
+              }
+            },
+            {
+              "label": "صورة المشاركة (Open Graph)",
+              "label_en": "Social share image (Open Graph)",
+              "note": {
+                "ar": "مقاس 1200 × 630.",
+                "en": "1200 × 630."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faq-group",
+      "kind": "faq",
+      "title": {
+        "ar": "أسئلة شائعة",
+        "en": "Common questions"
+      },
+      "sections": [
+        {
+          "id": "q-kinds",
+          "title": {
+            "ar": "هل الثيم للبطاقات فقط؟",
+            "en": "Is the theme for cards only?"
+          },
+          "image": "",
+          "text": {
+            "ar": "لا. يناسب كل ما يصل دون شحن: البطاقات وأكواد الألعاب، والقنوات والاشتراكات، والبرامج والتراخيص، والكتب والدورات والملفات. وله ثلاثة تصميمات جاهزة لهذه الأنواع.",
+            "en": "No. It suits anything that needs no shipping: cards and game codes, channels and subscriptions, software and licences, books, courses and files. It has three ready designs for these kinds."
+          }
+        },
+        {
+          "id": "q-deliver",
+          "title": {
+            "ar": "من يرسل الكود إلى العميل؟",
+            "en": "Who sends the code to the customer?"
+          },
+          "image": "",
+          "text": {
+            "ar": "زد هو الذي يسلّم الكود أو الملف بعد الدفع، ويجده العميل في صفحة طلبه. الثيم يعرض المنتج ويشرح للعميل طريقة الوصول، ولا يخزّن أي كود.",
+            "en": "Zid delivers the code or the file after payment, and the customer finds it on the order page. The theme shows the product and explains how it arrives; it never stores a code."
+          }
+        },
+        {
+          "id": "q-closed",
+          "title": {
+            "ar": "لماذا تظهر قيمة من البطاقة مغلقة؟",
+            "en": "Why is one value of a card closed?"
+          },
+          "image": "",
+          "text": {
+            "ar": "لأن أكواد هذه القيمة نفدت أو لم تُرفع بعد. ارفع أكوادًا جديدة للقيمة نفسها من لوحة زد، فتفتح وحدها.",
+            "en": "Because the codes of that value have run out or were not uploaded yet. Upload new codes for the same value in the Zid dashboard and it opens by itself."
+          }
+        },
+        {
+          "id": "q-wallet",
+          "title": {
+            "ar": "اخترت القيمة في المحفظة ولم تُضف.",
+            "en": "I picked a value in the wallet and it was not added."
+          },
+          "image": "",
+          "text": {
+            "ar": "اكتب القيم في القسم بالكلمات نفسها التي كتبتها في خيارات المنتج في زد، مثل «50 ريالًا» في المكانين.",
+            "en": "Write the values in the section in the same words you used in the product’s options in Zid, for example “SAR 50” in both."
+          }
+        },
+        {
+          "id": "q-empty",
+          "title": {
+            "ar": "أضفت قسمًا ولم يظهر.",
+            "en": "I added a section and it does not show."
+          },
+          "image": "",
+          "text": {
+            "ar": "القسم الذي ليس فيه ما يعرضه يختفي عن الزائر. اختر له منتجات أو أضف بنوده. وقسم «شاهدته قبل قليل» لا يظهر إلا بعد أن يزور العميل بعض المنتجات.",
+            "en": "A section with nothing to show stays hidden from visitors. Pick its products or add its items. “Seen a moment ago” shows only after the shopper has visited some products."
+          }
+        },
+        {
+          "id": "q-logos",
+          "title": {
+            "ar": "هل أستطيع وضع شعارات شركات القنوات والبرامج؟",
+            "en": "Can I use the logos of channel and software companies?"
+          },
+          "image": "",
+          "text": {
+            "ar": "ضع شعار العلامة التي يحق لك بيع منتجاتها فقط. ولبقية الأقسام أيقونات مرسومة في الثيم تستعملها كما تشاء.",
+            "en": "Only the logo of a brand you are allowed to sell. For everything else the theme has its own drawn icons, free to use."
+          }
+        },
+        {
+          "id": "q-video",
+          "title": {
+            "ar": "ما مقاس الفيديو المناسب؟",
+            "en": "What size should a film be?"
+          },
+          "image": "",
+          "text": {
+            "ar": "ملف mp4 بلا صوت وبحجم خفيف. طولي 9:16 لقسم الفيديوهات، وعريض 16:9 لبقية الأقسام، ومدته من 5 إلى 15 ثانية. وارفع معه صورة تظهر حتى يبدأ.",
+            "en": "A light mp4 without sound: tall 9:16 for the films section and wide 16:9 elsewhere, 5 to 15 seconds. Upload a still with it that shows until it starts."
+          }
+        },
+        {
+          "id": "q-slow",
+          "title": {
+            "ar": "هل الحركات تبطئ المتجر؟",
+            "en": "Does the motion slow the store down?"
+          },
+          "image": "",
+          "text": {
+            "ar": "الحركات مرسومة بالمتصفح نفسه، ولا تعمل إلا وهي ظاهرة أمام الزائر، وتتوقف لمن يطلب تقليل الحركة في جهازه. ويمكنك إيقافها كلها من إعدادات الثيم ← «الحركات».",
+            "en": "The motion is drawn by the browser, runs only while it is in view, and stops for anyone who asks their device for less motion. You can turn it all off in theme settings → «الحركات» (Motion)."
+          }
+        },
+        {
+          "id": "q-english",
+          "title": {
+            "ar": "كيف أكتب النصوص بالإنجليزية؟",
+            "en": "How do I write the English texts?"
+          },
+          "image": "",
+          "text": {
+            "ar": "بدّل لغة المحرر إلى الإنجليزية واكتب نصوص كل قسم. لكل لغة نصوصها، وكل جملة في المتجر لها خانة في إعدادات الثيم ← «نصوص المتجر».",
+            "en": "Switch the customiser to English and write each section’s texts. Each language keeps its own, and every line in the store has a field in theme settings → «نصوص المتجر» (Store words)."
+          }
+        },
+        {
+          "id": "q-reviews",
+          "title": {
+            "ar": "من أين تأتي آراء العملاء؟",
+            "en": "Where do the reviews come from?"
+          },
+          "image": "",
+          "text": {
+            "ar": "آراء الصفحة الرئيسية تكتبها أنت من رسائل عملائك الحقيقية. أما تقييمات صفحة المنتج فتأتي من زد وحدها.",
+            "en": "You write the ones on the home page from real messages of your customers. The reviews on a product page come from Zid by themselves."
+          }
+        },
+        {
+          "id": "q-refund",
+          "title": {
+            "ar": "هل يصلح الثيم لمنتجات تُشحن أيضًا؟",
+            "en": "Does it work for products that ship too?"
+          },
+          "image": "",
+          "text": {
+            "ar": "نعم. صفحة المنتج والسلة تعملان مع كل أنواع منتجات زد، والمنتج الذي يحتاج شحنًا يمر بخطوات الشحن المعتادة.",
+            "en": "Yes. The product page and the cart work with every kind of Zid product, and one that needs shipping goes through the usual steps."
+          }
+        }
+      ]
+    }
+  ]
+}
