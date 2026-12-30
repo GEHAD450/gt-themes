@@ -47,12 +47,12 @@ export const PRICED: PricedService[] = [
   {
     id: 'custom',
     name: t('ثيم خاص مع تجهيز المتجر', 'A custom theme with store setup'),
-    text: t('ثيم يُصمَّم لعلامتك وحدها ولا يتكرر في متجر آخر، ومعه تجهيز المتجر كاملًا.', 'A theme designed for your brand alone, with the full store setup.'),
+    text: t('ثيم ننفّذه لمتجرك وحده على هويتك، ومعه تجهيز المتجر كاملًا.', 'A theme we build for your store alone, on your identity, with the full store setup.'),
     price: CUSTOM_PRICE,
-    priceNote: t('السعر يشمل التصميم والبرمجة وتجهيز المتجر معًا.', 'The price covers design, code and store setup together.'),
+    priceNote: t('السعر يشمل تنفيذ الثيم وتجهيز المتجر معًا.', 'The price covers building the theme and setting up the store.'),
     points: [
       t('كل ما في خدمة تجهيز المتجر', 'Everything in the store setup service'),
-      t('تصميم للجوال والكمبيوتر تعتمده قبل البرمجة', 'A phone and computer design you approve before any code'),
+      t('تنفيذ الثيم بألوان علامتك وخطوطها للجوال والكمبيوتر', 'The theme built in your brand’s colours and type, for phone and computer'),
       t('أقسام تعدّلها من لوحة المتجر دون كود', 'Sections you edit from the store’s panel, without code'),
       t('صفحات المنتج والتصنيف والسلة بالهوية نفسها', 'Product, category and cart pages in the same identity'),
       t('عربي وإنجليزي', 'Arabic and English'),
@@ -115,11 +115,13 @@ export const NEEDS: Text[] = [
   t('الشعار وألوان العلامة إن وُجدت', 'Your logo and brand colours, if you have them'),
   t('صور المنتجات وأسعارها وأوصافها', 'Product pictures, prices and descriptions'),
   t('معلومات صفحات المتجر وسياساته', 'The facts for your store’s pages and policies'),
+  t('للثيم الخاص: التصميم، أو مثال للشكل الذي تريده', 'For a custom theme: your design, or an example of the look you want'),
 ];
 
 export const NOT_INCLUDED: Text[] = [
   t('اشتراك منصة سلة أو زد', 'The Salla or Zid subscription'),
   t('ثمن الثيم الجاهز إن اخترت ثيمًا مدفوعًا', 'The price of a ready-made theme, if you pick a paid one'),
+  t('أعمال التصميم، مثل الشعار والبنرات', 'Design work, such as the logo and banners'),
   t('الوثائق الرسمية وتوثيق النشاط', 'Official papers and business verification'),
 ];
 
@@ -131,7 +133,7 @@ export const SERVICE_FAQ: Answer[] = [
   },
   {
     q: t('ما الفرق بين الثيم الجاهز والثيم الخاص؟', 'What is the difference between a ready-made theme and a custom one?'),
-    a: t('الثيم الجاهز تختاره من سوق المنصة وتضبطه على علامتك، فيكون أسرع وأقل تكلفة. الثيم الخاص يُصمَّم لمتجرك وحده، بالأقسام التي تطلبها.', 'A ready-made theme is picked from the platform’s market and set to your brand: faster and cheaper. A custom theme is designed for your store alone, with the sections you ask for.'),
+    a: t('الثيم الجاهز تختاره من سوق المنصة وتضبطه على علامتك، فيكون أسرع وأقل تكلفة. الثيم الخاص ننفّذه لمتجرك وحده، بالأقسام التي تطلبها.', 'A ready-made theme is picked from the platform’s market and set to your brand: faster and cheaper. A custom theme is built for your store alone, with the sections you ask for.'),
     more: { href: '/which-theme/', label: t('أي ثيم يناسب متجرك؟', 'Which theme suits your store?') },
   },
   {

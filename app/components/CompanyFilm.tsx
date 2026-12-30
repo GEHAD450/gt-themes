@@ -49,7 +49,7 @@ export function CompanyFilm({ film, whatsapp }: { film: typeof FILM; whatsapp: s
               {isAr ? 'تصفّح ثيمات زد' : 'Browse the Zid themes'}
               <Arrow className="h-4 w-4" />
             </Link>
-            <a href={whatsappLink(whatsapp, isAr ? 'مرحباً، أريد تصميم ثيم خاص لمتجري.' : 'Hello, I would like a custom theme for my store.')} target="_blank" rel="noreferrer" className="b2">
+            <a href={whatsappLink(whatsapp, isAr ? 'مرحباً، أريد ثيمًا خاصًا لمتجري.' : 'Hello, I would like a custom theme for my store.')} target="_blank" rel="noreferrer" className="b2">
               <WhatsAppIcon className="h-5 w-5" />
               {isAr ? 'اطلب ثيماً خاصاً' : 'Ask for a custom theme'}
             </a>

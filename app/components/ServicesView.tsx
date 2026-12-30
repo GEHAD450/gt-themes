@@ -49,7 +49,7 @@ function Body({ profile }: { profile: Profile }) {
           <header className="mt-6 text-center">
             <h1>{isAr ? 'تجهيز متجرك على سلة أو زد، حتى أول طلب' : 'Your Salla or Zid store, set up to its first order'}</h1>
             <p className="mx-auto mt-4 max-w-2xl text-white/75">
-              {isAr ? 'نجهّز متجرك كاملًا، أو نصمّم له ثيمًا خاصًا، أو نتولّى إدارته وخدمة عملائه. ما تشمله كل خدمة وسعرها أمامك، والسعر النهائي يصلك قبل أن نبدأ.' : 'We set your store up in full, design a theme for it alone, or run it and answer its customers. What each service covers and costs is below, and you get the final price before we start.'}
+              {isAr ? 'نجهّز متجرك كاملًا، أو ننفّذ له ثيمًا خاصًا، أو نتولّى إدارته وخدمة عملائه. ما تشمله كل خدمة وسعرها أمامك، والسعر النهائي يصلك قبل أن نبدأ.' : 'We set your store up in full, build a theme for it alone, or run it and answer its customers. What each service covers and costs is below, and you get the final price before we start.'}
             </p>
           </header>
         </PageHead>
