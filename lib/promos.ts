@@ -84,6 +84,30 @@ export const PROMOS: Promo[] = [
       'ABAQ for perfume and oud stores on Zid: the scent pyramid from top to base notes, a before-and-after slider, a picture that shows each scent and its price, and three ready designs.',
     ),
   },
+  {
+    theme: 'darb',
+    youtube: 'Acg0j9Wn790',
+    uploaded: '2027-01-04T16:00:00Z',
+    seconds: 48,
+    poster: '/videos/promo-darb.jpg',
+    title: t('تصميم متجر قطع غيار سيارات على زد: إعلان ثيم درب', 'A car parts store design on Zid: the DARB theme'),
+    description: t(
+      'ثيم درب لمتاجر السيارات وقطع الغيار على زد: اختيار السيارة وعرض القطع المناسبة لها، وباقة صيانة بخصم يكبر مع كل قطعة، وجدول الصيانة حسب قراءة العداد، وحجز موعد التركيب عبر واتساب، وخمسة أشكال جاهزة.',
+      'DARB for car and spare parts stores on Zid: a car finder that shows the parts that fit, a service kit whose discount grows with every part, a service plan by mileage, fitting bookings over WhatsApp, and five ready looks.',
+    ),
+  },
+  {
+    theme: 'kashta',
+    youtube: '7mnCTrt9I3Q',
+    uploaded: '2027-01-07T16:00:00Z',
+    seconds: 47,
+    poster: '/videos/promo-kashta.jpg',
+    title: t('تصميم متجر تخييم ورحلات على زد: إعلان ثيم كشتة', 'A camping store design on Zid: the KASHTA theme'),
+    description: t(
+      'ثيم كشتة لمتاجر التخييم والرحلات على زد: قائمة تجهيز حسب عدد الأشخاص والليالي، وإضافة الناقص للسلة بضغطة، والتسوّق من صورة المخيم، والتبديل بين النهار والليل، وخمسة أشكال جاهزة.',
+      'KASHTA for camping and outdoor stores on Zid: a packing list by people and nights, everything missing added to the cart in one tap, shopping from the camp picture, a day and night switch, and five ready looks.',
+    ),
+  },
 ];
 
 /** The company's own film, on the home page: every theme and the custom design service, in fifty seconds. */
