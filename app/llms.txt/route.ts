@@ -30,7 +30,7 @@ export function GET(): Response {
     `${profile.brand} شركة تطوير ثيمات لمنصتي سلة وزد السعوديتين للتجارة الإلكترونية. تبيع ثيمات جاهزة في سوق ثيمات كل منصة، ولكل ثيم شرح مصوّر لكل قسم ومتاجر تجريبية حيّة، وتقدّم خدمات مدفوعة للمتاجر إلى جانب الثيمات. لغة الموقع العربية، وفيه نسخة إنجليزية.`,
     `${profile.brand} is a theme studio for the Saudi e-commerce platforms Salla and Zid: ready-made themes sold in each platform's theme market, an illustrated guide for every theme, live demo stores, and paid store services besides the themes.`,
     '',
-    `## الثيمات (${themes.length})`,
+    `## الثيمات`,
     '',
     ...themes.map(themeLine),
     '',

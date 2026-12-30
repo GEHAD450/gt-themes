@@ -23,9 +23,10 @@ export function PlatformView({ profile, platform, themes, posts }: { profile: Pr
   );
 }
 
-function Body({ platform, themes, posts }: { platform: Platform; themes: ThemeCard[]; posts: PostCard[] }) {
+function Body({ platform, themes, posts: allPosts }: { platform: Platform; themes: ThemeCard[]; posts: PostCard[] }) {
   const { locale } = useLocale();
   const isAr = locale === 'ar';
+  const posts = allPosts.filter((post) => isAr || post.english);
   const info = PLATFORMS[platform];
   const guide = PLATFORM_GUIDES[platform];
   useEnglishTitle(`${pick(info.name, 'en')} themes`);

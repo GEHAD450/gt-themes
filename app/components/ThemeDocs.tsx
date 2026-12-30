@@ -598,9 +598,9 @@ function SectionCard({ section, onZoom }: { section: DocSection; onZoom: (pictur
   const markers = !showsPhone ? (section.markers ?? []) : [];
   const [width, height] = (!isAr && english) || (showsPhone ? section.image_mobile_size : section.image_size) || [];
   // The picture's place is kept before it loads: as wide as the card allows, never taller than
-  // the limit (in rem), always in the picture's own proportions.
+  // the limit (in rem) nor wider than the picture really is, always in its own proportions.
   const limit = markers.length > 0 ? 40 : 34;
-  const room = width && height ? { aspectRatio: `${width} / ${height}`, width: `min(100%, ${((limit * width) / height).toFixed(2)}rem)` } : undefined;
+  const room = width && height ? { aspectRatio: `${width} / ${height}`, width: `min(100%, ${width}px, ${((limit * width) / height).toFixed(2)}rem)` } : undefined;
 
   return (
     <article id={section.id} data-doc-section className="card scroll-mt-28 overflow-hidden">
