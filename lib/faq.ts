@@ -56,7 +56,7 @@ export function buyerQuestions(theme: Theme, profile: Profile, sibling?: Theme):
       a: zid
         ? {
             ar: 'زر «اشترِ الثيم» في هذه الصفحة يفتح صفحة الثيم في سوق ثيمات زد، ومنها يتم الشراء من حساب متجرك. بعد الشراء يظهر الثيم في «الثيمات المثبتة» في لوحة تحكم المتجر: «تخصيص» لتعديله ومعاينته، ثم «تفعيل» ليظهر لعملائك.',
-            en: 'The «Buy the theme» button on this page opens the theme’s page on the Zid theme market, where it is bought from your store’s account. The theme then appears under «الثيمات المثبتة» (Installed themes) in your store’s dashboard: «تخصيص» (Customize) to edit and preview it, then «تفعيل» (Activate) to show it to your customers.',
+            en: 'The «Buy the theme» button on this page opens the theme’s page on the Zid theme market, where it is bought from your store’s account. The theme then appears under “Installed themes” in your store’s dashboard: “Customize” to edit and preview it, then “Activate” to show it to your customers.',
           }
         : {
             ar: 'زر «اشترِ الثيم» في هذه الصفحة يفتح صفحة الثيم في متجر ثيمات سلة، ومنها يتم الشراء والتفعيل على متجرك.',
@@ -126,7 +126,7 @@ export function buyerQuestions(theme: Theme, profile: Profile, sibling?: Theme):
       q: { ar: `هل يعرض ثيم ${ar} صورة لكل خيار في «تخصيص المنتج»؟`, en: `Does ${en} show a picture for each choice in product customization?` },
       a: {
         ar: 'نعم. عند إضافة صور لخيارات حقول «تخصيص المنتج» في لوحة تحكم زد، تظهر في صفحة المنتج وفي العرض السريع، فيختار العميل بالصورة. الطريقة خطوة بخطوة في مقال [كيف تضيف صورة لكل خيار في تخصيص المنتج على زد](/blog/zid-product-choice-images/).',
-        en: 'Yes. When the choices of the «تخصيص المنتج» (product customization) fields have pictures in the Zid dashboard, they show on the product page and in quick view, so customers choose by picture. Step by step: [How to add a picture to each choice in Zid’s product customization](/blog/zid-product-choice-images/).',
+        en: 'Yes. When the choices of the “Product customization” fields have pictures in the Zid dashboard, they show on the product page and in quick view, so customers choose by picture. Step by step: [How to add a picture to each choice in Zid’s product customization](/blog/zid-product-choice-images/).',
       },
     });
   }
@@ -139,7 +139,7 @@ export function buyerQuestions(theme: Theme, profile: Profile, sibling?: Theme):
         zid ? '، لذلك يُفضَّل تجهيز أقسامه من «تخصيص» قبل «تفعيل».' : '.'
       }`,
       en: `No. Products, orders and customers are kept in your ${platform.en} store; the theme is only how the store looks. The previous theme’s own settings, such as banners and sections, do not carry over to the new one${
-        zid ? ', so set up its sections under «تخصيص» (Customize) before «تفعيل» (Activate).' : '.'
+        zid ? ', so set up its sections under “Customize” before “Activate”.' : '.'
       }`,
     },
   });
@@ -150,7 +150,7 @@ export function buyerQuestions(theme: Theme, profile: Profile, sibling?: Theme):
       q: { ar: 'هل يمكن تشغيل أكثر من ثيم على متجر زد؟', en: 'Can a Zid store run more than one theme?' },
       a: {
         ar: 'يمكن شراء أكثر من ثيم، لكن ثيماً واحداً فقط يكون مفعّلاً على المتجر في الوقت نفسه، وتبقى البقية في «الثيمات المثبتة» إلى أن يُفعَّل أحدها.',
-        en: 'Several themes can be bought, but only one is active on the store at a time; the others wait under «الثيمات المثبتة» (Installed themes) until one is activated.',
+        en: 'Several themes can be bought, but only one is active on the store at a time; the others wait under “Installed themes” until one is activated.',
       },
     });
   }

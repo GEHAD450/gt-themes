@@ -5,10 +5,11 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { ThemeCard } from '@/lib/content';
 import type { Platform } from '@/lib/types';
 import { SCENES, TRADES } from '@/lib/scenes';
-import { asset, marketUrl, pick, PLATFORMS, priceText } from '@/lib/site';
+import { marketUrl, pick, picture, PLATFORMS, priceText } from '@/lib/site';
 import { filmFile, seekTo, useCalm, usePhone } from './Film';
 import { Arrows } from './Hero';
 import { useLocale } from './Shell';
+import { Words } from './Words';
 
 const place = (slug: string) => { const at = TRADES.indexOf(slug); return at < 0 ? TRADES.length : at; };
 
@@ -51,7 +52,7 @@ export function ThemePicker({ themes }: { themes: ThemeCard[] }) {
     setMine(true);
     setSlug(to);
     // on a phone the shop opens under the list: bring both into the screen, so the choice is seen to answer
-    const strip = list.current?.closest('.strip'), card = root.current?.querySelector('.shop-card');
+    const strip = list.current?.closest('.trades'), card = root.current?.querySelector('.shop-card');
     if (phone && strip && card && card.getBoundingClientRect().bottom > window.innerHeight) window.scrollTo({ top: window.scrollY + strip.getBoundingClientRect().top - 78, behavior: calm ? 'auto' : 'smooth' });
   };
   const move = (by: number) => { setMine(true); step(by); };
@@ -82,8 +83,8 @@ export function ThemePicker({ themes }: { themes: ThemeCard[] }) {
     front.current = 1 - front.current;
     stop.current = 1e9;
     next.pause();
-    const src = filmFile(scene.film, phone);
-    if (next.getAttribute('src') !== src) { next.poster = filmFile(scene.film, phone, 'webp'); next.src = src; next.load(); }
+    const src = filmFile(scene.film, phone, !isAr);
+    if (next.getAttribute('src') !== src) { next.src = src; next.load(); }
     (async () => {
       do { await seekTo(next, scene.at + 0.12); if (turn.current !== mineTurn) return; } while (Math.abs(next.currentTime - scene.at - 0.12) > 0.3);
       old.pause();
@@ -96,7 +97,7 @@ export function ThemePicker({ themes }: { themes: ThemeCard[] }) {
       if (calm) next.currentTime = stop.current;
       else { next.playbackRate = 0.75; next.play().catch(() => undefined); }
     })();
-  }, [near, phone, scene, calm]);
+  }, [near, phone, scene, calm, isAr]);
 
   // each shop stops before the next one's second
   useEffect(() => {
@@ -127,24 +128,40 @@ export function ThemePicker({ themes }: { themes: ThemeCard[] }) {
       aria-label={isAr ? 'ثيمات سلة وزد' : 'Salla and Zid themes'}
       onFocus={() => setMine(true)}
     >
+      <h2 className="picker-title reveal">
+        <Words text={isAr ? 'اختر ثيم متجرك' : 'Pick your store’s theme'} /> <small>{isAr ? 'ثيمات سلة وزد في مكان واحد' : 'Salla and Zid themes in one place'}</small>
+      </h2>
       <div className="pick">
-        <h2>
-          {isAr ? 'اختر ثيم متجرك' : 'Pick your store’s theme'} <small>{isAr ? 'ثيمات سلة وزد في مكان واحد' : 'Salla and Zid themes in one place'}</small>
-        </h2>
-        <p className="step" id="step-platform"><b>1</b> {isAr ? 'على أي منصة متجرك؟' : 'Which platform is your store on?'}</p>
-        <div className="plat" role="group" aria-labelledby="step-platform">
-          {platforms.map((key) => (
-            <h3 key={key}>
-              <button type="button" aria-pressed={chosen.platform === key} onClick={() => choose(all.find((theme) => theme.platform === key)!.slug)}>
-                {isAr ? `ثيمات ${pick(PLATFORMS[key].name, 'ar')}` : `${pick(PLATFORMS[key].name, 'en')} themes`}
-              </button>
-            </h3>
-          ))}
+        <div className="pick-platform">
+          <p className="step" id="step-platform"><b>1</b> {isAr ? 'على أي منصة متجرك؟' : 'Which platform is your store on?'}</p>
+          <div className="plat" role="group" aria-labelledby="step-platform">
+            {platforms.map((key) => (
+              <h3 key={key}>
+                <button type="button" aria-pressed={chosen.platform === key} onClick={() => choose(all.find((theme) => theme.platform === key)!.slug)}>
+                  {isAr ? `ثيمات ${pick(PLATFORMS[key].name, 'ar')}` : `${pick(PLATFORMS[key].name, 'en')} themes`}
+                </button>
+              </h3>
+            ))}
+          </div>
         </div>
-        <p className="about">{isAr ? 'لكل ثيم شرح مصوّر لأقسامه وإعداداته، تقرؤه قبل أن تشتري.' : 'Each theme has an illustrated guide to its sections and options, to read before buying.'}</p>
-        <Link href={`/platform/${chosen.platform}/`} className="all">
-          {isAr ? `كل ثيمات ${pick(PLATFORMS[chosen.platform].name, 'ar')}` : `All ${pick(PLATFORMS[chosen.platform].name, 'en')} themes`}
-        </Link>
+        <div className="trades">
+          <p className="step" id="step-trade"><b>2</b> {isAr ? 'ماذا تبيع؟' : 'What do you sell?'}</p>
+          <ol ref={list} aria-labelledby="step-trade">
+            {group.map((theme) => (
+              <li key={theme.slug}>
+                <button type="button" aria-current={theme.slug === chosen.slug} onClick={() => choose(theme.slug)}>
+                  {SCENES[theme.slug] ? pick(SCENES[theme.slug].trade, locale) : pick(theme.name, locale)}
+                </button>
+              </li>
+            ))}
+          </ol>
+        </div>
+        <div className="pick-more">
+          <p className="about">{isAr ? 'لكل ثيم شرح مصوّر لأقسامه وإعداداته، تقرؤه قبل أن تشتري.' : 'Each theme has an illustrated guide to its sections and options, to read before buying.'}</p>
+          <Link href={`/platform/${chosen.platform}/`} className="all">
+            {isAr ? `كل ثيمات ${pick(PLATFORMS[chosen.platform].name, 'ar')}` : `All ${pick(PLATFORMS[chosen.platform].name, 'en')} themes`}
+          </Link>
+        </div>
       </div>
 
       <div
@@ -160,7 +177,7 @@ export function ThemePicker({ themes }: { themes: ThemeCard[] }) {
         <video ref={(node) => { layers.current[1] = node; }} className="film" muted playsInline preload="none" aria-hidden="true" />
         {!scene && chosen.cover && (
           // eslint-disable-next-line @next/next/no-img-element
-          <img src={asset(chosen.cover)} alt="" className="stage-cover" />
+          <img src={picture(chosen.cover, locale, chosen.cover_en)} alt="" className="stage-cover" />
         )}
         <div className="shop-card paper" onPointerEnter={() => setMine(true)}>
           {all.map((theme) => {
@@ -191,21 +208,7 @@ export function ThemePicker({ themes }: { themes: ThemeCard[] }) {
         </div>
       </div>
 
-      <div className="strip">
-        <div className="trades">
-          <p className="step" id="step-trade"><b>2</b> {isAr ? 'ماذا تبيع؟' : 'What do you sell?'}</p>
-          <ol ref={list} aria-labelledby="step-trade">
-            {group.map((theme) => (
-              <li key={theme.slug}>
-                <button type="button" aria-current={theme.slug === chosen.slug} onClick={() => choose(theme.slug)}>
-                  {SCENES[theme.slug] ? pick(SCENES[theme.slug].trade, locale) : pick(theme.name, locale)}
-                </button>
-              </li>
-            ))}
-          </ol>
-        </div>
-        <Arrows onPrev={() => move(-1)} onNext={() => move(1)} prev={isAr ? 'الثيم السابق' : 'Previous theme'} next={isAr ? 'الثيم التالي' : 'Next theme'} />
-      </div>
+      <Arrows onPrev={() => move(-1)} onNext={() => move(1)} prev={isAr ? 'الثيم السابق' : 'Previous theme'} next={isAr ? 'الثيم التالي' : 'Next theme'} />
     </section>
   );
 }

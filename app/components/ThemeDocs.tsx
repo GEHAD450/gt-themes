@@ -6,7 +6,7 @@ import { ChevronDown, ChevronLeft, ChevronRight, CirclePlay, ExternalLink, Eye, 
 import type { PostCard } from '@/lib/content';
 import type { Question } from '@/lib/faq';
 import type { DocSection, Profile, StoreEntry, Theme } from '@/lib/types';
-import { asset, countOf, liveStores, marketUrl, offerText, pick, PLATFORMS, SECTIONS, whatsappLink } from '@/lib/site';
+import { countOf, liveStores, marketUrl, offerText, pick, picture, PLATFORMS, SECTIONS, whatsappLink } from '@/lib/site';
 import { PriceTag } from './PriceTag';
 import type { Promo } from '@/lib/promos';
 import { SCENES } from '@/lib/scenes';
@@ -37,9 +37,10 @@ const fold = (text: string) => text.toLowerCase().replace(/[ً-ْـ]/g, '');
 
 const LOOKS = { one: 'شكل واحد', two: 'شكلين', few: 'أشكال', many: 'شكلاً', en: ['look', 'looks'] as [string, string] };
 
-function Body({ profile, theme, stores, posts, questions, promos }: Props) {
+function Body({ profile, theme, stores, posts: allPosts, questions, promos }: Props) {
   const { locale } = useLocale();
   const isAr = locale === 'ar';
+  const posts = isAr ? allPosts : allPosts.filter((post) => post.english);
   const platform = PLATFORMS[theme.platform];
   const name = pick(theme.name, locale);
   useEnglishTitle(`${pick(theme.name, 'en')} theme guide`);
@@ -95,7 +96,7 @@ function Body({ profile, theme, stores, posts, questions, promos }: Props) {
   /** The live demo stores: real stores on the platform that run the theme. */
   const demos = (theme.demos ?? []).filter((demo) => demo.url);
   /** The looks and demo stores shown as cards under the theme's name: those with a picture or a live address. */
-  const looks = (theme.demos ?? []).filter((demo) => demo.image || demo.url);
+  const looks = (theme.demos ?? []).filter((demo) => demo.url || (isAr ? demo.image : demo.image_en));
   /** The live demo store the phone recording shows, when there is one. */
   const filmed = theme.video ? theme.demos?.[theme.video.demo] : undefined;
   /** The theme's tutorial videos: they play in the guide, under the theme's name. */
@@ -165,12 +166,12 @@ function Body({ profile, theme, stores, posts, questions, promos }: Props) {
         {theme.cover && (
           <button
             type="button"
-            onClick={() => setZoom({ src: asset(theme.cover), alt: name })}
+            onClick={() => setZoom({ src: picture(theme.cover, locale, theme.cover_en), alt: name })}
             className="card overflow-hidden transition hover:border-white/25"
             aria-label={isAr ? 'تكبير صورة الثيم' : 'Enlarge the theme picture'}
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={asset(theme.cover)} alt={name} width={theme.cover_size?.[0]} height={theme.cover_size?.[1]} className="max-h-[26rem] w-full object-cover object-top" />
+            <img src={picture(theme.cover, locale, theme.cover_en)} alt={name} width={theme.cover_size?.[0]} height={theme.cover_size?.[1]} className="max-h-[26rem] w-full object-cover object-top" />
           </button>
         )}
       </header>
@@ -249,10 +250,10 @@ function Body({ profile, theme, stores, posts, questions, promos }: Props) {
           <ul className={`grid gap-5 ${demos.length === 0 ? 'mt-5' : ''} ${looks.length >= 3 ? 'md:grid-cols-3' : looks.length === 2 ? 'md:grid-cols-2' : ''}`}>
             {looks.map((look, index) => {
               const label = pick(look.label, locale);
-              const picture = look.image ? (
+              const shot = (isAr ? look.image : look.image_en) ? (
                 // eslint-disable-next-line @next/next/no-img-element
                 <img
-                  src={asset(look.image)}
+                  src={picture(look.image, locale, look.image_en)}
                   alt={look.url ? (isAr ? `متجر ${label} التجريبي` : `The ${label} demo store`) : label}
                   width={look.image_size?.[0]}
                   height={look.image_size?.[1]}
@@ -270,15 +271,15 @@ function Body({ profile, theme, stores, posts, questions, promos }: Props) {
                   {look.url ? (
                     // a live store's picture opens the store itself
                     <a href={look.url} target="_blank" rel="noopener" className="relative block overflow-hidden" aria-label={isAr ? `افتح متجر ${label} التجريبي` : `Open the ${label} demo store`}>
-                      {picture}
+                      {shot}
                       <LiveBadge isAr={isAr} />
                     </a>
                   ) : look.image ? (
-                    <button type="button" onClick={() => setZoom({ src: asset(look.image), alt: label })} className="block overflow-hidden" aria-label={isAr ? `تكبير صورة ${label}` : `Enlarge the picture of ${label}`}>
-                      {picture}
+                    <button type="button" onClick={() => setZoom({ src: picture(look.image, locale, look.image_en), alt: label })} className="block overflow-hidden" aria-label={isAr ? `تكبير صورة ${label}` : `Enlarge the picture of ${label}`}>
+                      {shot}
                     </button>
                   ) : (
-                    picture
+                    shot
                   )}
                   {/* the button sits on its own line, so cards in a row match whatever the name's length */}
                   <div className="flex flex-1 flex-col items-start gap-3 p-4">
@@ -505,7 +506,7 @@ function Body({ profile, theme, stores, posts, questions, promos }: Props) {
                       </span>
                       <span className="min-w-0 flex-1">
                         <span className="block truncate font-bold text-white">{store.name}</span>
-                        {store.note && <span className="block truncate text-sm text-white/55">{store.note}</span>}
+                        {store.note && (isAr || !/[\u0600-\u06ff]/.test(store.note)) && <span className="block truncate text-sm text-white/55">{store.note}</span>}
                         <span dir="ltr" className="block truncate text-xs text-white/40">
                           {store.url.replace(/^https?:\/\//, '').replace(/\/$/, '')}
                         </span>
@@ -586,11 +587,16 @@ function SectionCard({ section, onZoom }: { section: DocSection; onZoom: (pictur
   const isAr = locale === 'ar';
   const [phone, setPhone] = useState(false);
   const title = pick(section.title, locale);
-  const picture = phone && section.image_mobile ? section.image_mobile : section.image || section.image_mobile;
-  const showsPhone = Boolean(picture) && picture === section.image_mobile;
+  // English shows only the pictures that exist with English words on them
+  const desk = isAr || section.image_en ? section.image : undefined;
+  const hand = isAr || section.image_mobile_en ? section.image_mobile : undefined;
+  const file = phone && hand ? hand : desk || hand;
+  const showsPhone = Boolean(file) && file === hand;
+  const english = showsPhone ? section.image_mobile_en : section.image_en;
+  const src = picture(file, locale, english);
   // the arrows belong to the desktop picture
   const markers = !showsPhone ? (section.markers ?? []) : [];
-  const [width, height] = (showsPhone ? section.image_mobile_size : section.image_size) ?? [];
+  const [width, height] = (!isAr && english) || (showsPhone ? section.image_mobile_size : section.image_size) || [];
   // The picture's place is kept before it loads: as wide as the card allows, never taller than
   // the limit (in rem), always in the picture's own proportions.
   const limit = markers.length > 0 ? 40 : 34;
@@ -601,7 +607,7 @@ function SectionCard({ section, onZoom }: { section: DocSection; onZoom: (pictur
       <header className="flex items-center justify-between gap-3 border-b border-white/10 px-5 py-4 sm:px-6">
         <h3 className="text-lg font-bold text-white">{title}</h3>
         <div className="flex items-center gap-2">
-          {section.image && section.image_mobile && (
+          {desk && hand && (
             <div className="flex items-center gap-0.5 rounded-full border border-white/10 bg-white/5 p-1">
               <button
                 type="button"
@@ -629,19 +635,19 @@ function SectionCard({ section, onZoom }: { section: DocSection; onZoom: (pictur
         </div>
       </header>
 
-      {picture && (
+      {file && (
         <button
           type="button"
-          onClick={() => onZoom({ src: asset(picture), alt: title })}
+          onClick={() => onZoom({ src: src, alt: title })}
           className="block w-full border-b border-white/10 bg-black/30 text-center"
           aria-label={isAr ? `تكبير صورة ${title}` : `Enlarge the picture of ${title}`}
         >
-          {markers.length > 0 ? (
-            <Annotated src={asset(picture)} alt={title} markers={markers} width={width} height={height} style={room} className={room ? 'block h-auto max-w-full' : 'block h-auto max-h-[40rem] w-auto max-w-full'} />
+          {markers.length > 0 && isAr ? (
+            <Annotated src={src} alt={title} markers={markers} width={width} height={height} style={room} className={room ? 'block h-auto max-w-full' : 'block h-auto max-h-[40rem] w-auto max-w-full'} />
           ) : (
             // eslint-disable-next-line @next/next/no-img-element
             <img
-              src={asset(picture)}
+              src={src}
               alt={title}
               width={width}
               height={height}
@@ -657,8 +663,8 @@ function SectionCard({ section, onZoom }: { section: DocSection; onZoom: (pictur
       <div className="space-y-6 p-5 sm:p-6">
         {markers.length > 0 && (
           <div>
-            <h4 className="mb-3 text-sm font-bold text-brand-300">{isAr ? 'على الصورة' : 'On the picture'}</h4>
-            <MarkerLegend markers={markers} locale={locale} />
+            <h4 className="mb-3 text-sm font-bold text-brand-300">{isAr ? 'على الصورة' : 'What to look at'}</h4>
+            <MarkerLegend markers={markers} locale={locale} plain={!isAr} />
           </div>
         )}
         <SectionNotes section={section} />
@@ -699,17 +705,7 @@ function SectionNotes({ section }: { section: DocSection }) {
             {settings.map((setting, index) => (
               <div key={index} className="grid gap-1 bg-white/[0.02] px-4 py-3 sm:grid-cols-[minmax(0,13rem)_1fr] sm:gap-4">
                 <dt className="text-sm font-semibold text-white">
-                  {locale === 'en' && setting.label_en ? (
-                    <>
-                      {setting.label_en}
-                      {/* the name as the Arabic editor shows it, to find the option on screen */}
-                      <span lang="ar" dir="rtl" className="mt-0.5 block text-left text-xs font-normal text-white/40">
-                        {setting.label}
-                      </span>
-                    </>
-                  ) : (
-                    setting.label
-                  )}
+                  {(!isAr && setting.label_en) || setting.label}
                 </dt>
                 <dd className="text-sm leading-relaxed text-white/60">{pick(setting.note, locale)}</dd>
               </div>
@@ -761,10 +757,10 @@ function QuestionRow({ section, onZoom, unfolded }: { section: DocSection; onZoo
       </h3>
       {/* the answer stays in the page while folded, so search engines read it too */}
       <div id={`${section.id}-answer`} hidden={!shown} className="space-y-6 px-5 pb-6 sm:px-6">
-        {section.image && (
-          <button type="button" onClick={() => onZoom({ src: asset(section.image), alt: title })} className="block overflow-hidden rounded-xl border border-white/10 bg-black/30" aria-label={locale === 'ar' ? `تكبير صورة ${title}` : `Enlarge the picture of ${title}`}>
+        {section.image && (locale === 'ar' || section.image_en) && (
+          <button type="button" onClick={() => onZoom({ src: picture(section.image, locale, section.image_en), alt: title })} className="block overflow-hidden rounded-xl border border-white/10 bg-black/30" aria-label={locale === 'ar' ? `تكبير صورة ${title}` : `Enlarge the picture of ${title}`}>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={asset(section.image)} alt={title} width={section.image_size?.[0]} height={section.image_size?.[1]} loading="lazy" decoding="async" className="block h-auto max-h-[26rem] w-auto max-w-full" />
+            <img src={picture(section.image, locale, section.image_en)} alt={title} width={section.image_size?.[0]} height={section.image_size?.[1]} loading="lazy" decoding="async" className="block h-auto max-h-[26rem] w-auto max-w-full" />
           </button>
         )}
         <SectionNotes section={section} />

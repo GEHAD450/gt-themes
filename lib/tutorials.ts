@@ -76,7 +76,7 @@ const ALL: Tutorial[] = [
         title: t('طريقة تركيب الثيم وتفعيله في زد', 'Installing and activating the theme on Zid'),
         text: t(
           'بعد شراء الثيم افتح لوحة تحكم زد، ثم «المتجر الإلكتروني» ثم «الثيمات»، وستجد ماركو تحت الثيمات المثبّتة. اضغط النقاط الثلاث واختر «تفعيل»، ثم «تخصيص» ليفتح المحرّر.',
-          'After buying the theme, open Zid’s control panel, then «المتجر الإلكتروني» and «الثيمات»: MARCO is under the installed themes. Press the three dots, choose «تفعيل», then «تخصيص» to open the editor.',
+          'After buying the theme, open Zid’s control panel, then “Online store” and “Themes”: MARCO is under the installed themes. Press the three dots, choose “Activate”, then “Customize” to open the editor.',
         ),
       },
       {
@@ -108,7 +108,7 @@ const ALL: Tutorial[] = [
         title: t('ترتيب أقسام الصفحة الرئيسية وإضافتها وتعديلها', 'Arranging, adding and editing the home page sections'),
         text: t(
           'اسحب القسم من النقاط بجانبه لتغيير مكانه، ومن النقاط الثلاث أخفِه أو كرّره أو احذفه أو انسخه للإنجليزية. أضف قسماً جديداً من «إضافة قسم»، وعدّل أي قسم بالقلم. ولكل لغة محتوى صفحة رئيسية مستقل.',
-          'Drag a section by its handle to move it; from its three dots hide, duplicate, delete or copy it to English. Add a section with «إضافة قسم» and edit any section with its pencil. Each language has its own home page content.',
+          'Drag a section by its handle to move it; from its three dots hide, duplicate, delete or copy it to English. Add a section with “Add section” and edit any section with its pencil. Each language has its own home page content.',
         ),
       },
       {
@@ -132,7 +132,7 @@ const ALL: Tutorial[] = [
         title: t('أسفل الصفحة ونشر التعديلات', 'The footer and publishing'),
         text: t(
           'ارفع شعار أسفل الصفحة، واكتب نبذة متجرك، وأضف مجموعات الروابط وحساباتك في مواقع التواصل، ثم عاين المتجر على الجوال واضغط «نشر» لتظهر التعديلات لعملائك.',
-          'Upload the footer logo, write about your store, add link groups and your social accounts, then preview the store on a phone and press «نشر» so your customers see the changes.',
+          'Upload the footer logo, write about your store, add link groups and your social accounts, then preview the store on a phone and press “Publish” so your customers see the changes.',
         ),
       },
     ],
@@ -168,7 +168,7 @@ const ALL: Tutorial[] = [
         title: t('طريقة تركيب الثيم وتفعيله في زد', 'Installing and activating the theme on Zid'),
         text: t(
           'بعد شراء الثيم افتح لوحة تحكم زد، ثم «المتجر الإلكتروني» ثم «الثيمات»، وستجد عبق تحت الثيمات المثبّتة. اضغط النقاط الثلاث واختر «تفعيل»، ثم «تخصيص» ليفتح المحرّر.',
-          'After buying the theme, open Zid’s control panel, then «المتجر الإلكتروني» and «الثيمات»: Abaq is under the installed themes. Press the three dots, choose «تفعيل», then «تخصيص» to open the editor.',
+          'After buying the theme, open Zid’s control panel, then “Online store” and “Themes”: Abaq is under the installed themes. Press the three dots, choose “Activate”, then “Customize” to open the editor.',
         ),
       },
       {
@@ -200,7 +200,7 @@ const ALL: Tutorial[] = [
         title: t('ترتيب أقسام الصفحة الرئيسية وإضافتها وتعديلها', 'Arranging, adding and editing the home page sections'),
         text: t(
           'اسحب القسم من النقاط بجانبه لتغيير مكانه، ومن النقاط الثلاث أخفِه أو كرّره أو احذفه أو انسخه للإنجليزية. أضف قسماً جديداً من «إضافة قسم» واختر من أقسام عبق، وعدّل أي قسم بالقلم. ولكل لغة محتوى صفحة رئيسية مستقل.',
-          'Drag a section by its handle to move it; from its three dots hide, duplicate, delete or copy it to English. Add a section with «إضافة قسم» and pick one of Abaq’s, and edit any section with its pencil. Each language has its own home page content.',
+          'Drag a section by its handle to move it; from its three dots hide, duplicate, delete or copy it to English. Add a section with “Add section” and pick one of Abaq’s, and edit any section with its pencil. Each language has its own home page content.',
         ),
       },
       {
@@ -224,7 +224,7 @@ const ALL: Tutorial[] = [
         title: t('أسفل الصفحة ونشر التعديلات', 'The footer and publishing'),
         text: t(
           'ألوان أسفل الصفحة، ونبذة متجرك، ومجموعات الروابط، والنشرة البريدية، وحساباتك في مواقع التواصل، ثم عاين المتجر على الجوال واضغط «نشر» لتظهر التعديلات لعملائك.',
-          'The footer’s colours, about your store, link groups, the newsletter and your social accounts; then preview the store on a phone and press «نشر» so your customers see the changes.',
+          'The footer’s colours, about your store, link groups, the newsletter and your social accounts; then preview the store on a phone and press “Publish” so your customers see the changes.',
         ),
       },
     ],
@@ -260,7 +260,7 @@ const ALL: Tutorial[] = [
         title: t('طريقة تركيب الثيم وتفعيله في زد', 'Installing and activating the theme on Zid'),
         text: t(
           'بعد شراء الثيم افتح لوحة تحكم زد، ثم «المتجر الإلكتروني» ثم «الثيمات»، وستجد فيوز تحت الثيمات المثبّتة. اضغط النقاط الثلاث واختر «تفعيل»، ثم «تخصيص» ليفتح المحرّر.',
-          'After buying the theme, open Zid’s control panel, then «المتجر الإلكتروني» and «الثيمات»: FUSE is under the installed themes. Press the three dots, choose «تفعيل», then «تخصيص» to open the editor.',
+          'After buying the theme, open Zid’s control panel, then “Online store” and “Themes”: FUSE is under the installed themes. Press the three dots, choose “Activate”, then “Customize” to open the editor.',
         ),
       },
       {
@@ -292,7 +292,7 @@ const ALL: Tutorial[] = [
         title: t('ترتيب أقسام الصفحة الرئيسية وإضافتها وتعديلها', 'Arranging, adding and editing the home page sections'),
         text: t(
           'اسحب القسم من النقاط بجانبه لتغيير مكانه، ومن النقاط الثلاث أخفِه أو كرّره أو احذفه أو انسخه للإنجليزية. أضف قسماً جديداً من «إضافة قسم» واختر من أقسام فيوز، وعدّل أي قسم بالقلم. ولكل لغة محتوى صفحة رئيسية مستقل.',
-          'Drag a section by its handle to move it; from its three dots hide, duplicate, delete or copy it to English. Add a section with «إضافة قسم» and pick one of FUSE’s, and edit any section with its pencil. Each language has its own home page content.',
+          'Drag a section by its handle to move it; from its three dots hide, duplicate, delete or copy it to English. Add a section with “Add section” and pick one of FUSE’s, and edit any section with its pencil. Each language has its own home page content.',
         ),
       },
       {
@@ -316,7 +316,7 @@ const ALL: Tutorial[] = [
         title: t('أسفل الصفحة ونشر التعديلات', 'The footer and publishing'),
         text: t(
           'ألوان أسفل الصفحة، ونبذة متجرك، ومجموعات الروابط، والنشرة البريدية، وحساباتك في مواقع التواصل، ثم عاين المتجر على الجوال واضغط «نشر» لتظهر التعديلات لعملائك.',
-          'The footer’s colours, about your store, link groups, the newsletter and your social accounts; then preview the store on a phone and press «نشر» so your customers see the changes.',
+          'The footer’s colours, about your store, link groups, the newsletter and your social accounts; then preview the store on a phone and press “Publish” so your customers see the changes.',
         ),
       },
     ],
@@ -352,7 +352,7 @@ const ALL: Tutorial[] = [
         title: t('طريقة تركيب الثيم وتفعيله في زد', 'Installing and activating the theme on Zid'),
         text: t(
           'بعد شراء الثيم افتح لوحة تحكم زد، ثم «المتجر الإلكتروني» ثم «الثيمات»، وستجد بستان تحت الثيمات المثبّتة. اضغط النقاط الثلاث واختر «تفعيل»، ثم «تخصيص» ليفتح المحرّر.',
-          'After buying the theme, open Zid’s control panel, then «المتجر الإلكتروني» and «الثيمات»: BUSTAN is under the installed themes. Press the three dots, choose «تفعيل», then «تخصيص» to open the editor.',
+          'After buying the theme, open Zid’s control panel, then “Online store” and “Themes”: BUSTAN is under the installed themes. Press the three dots, choose “Activate”, then “Customize” to open the editor.',
         ),
       },
       {
@@ -368,7 +368,7 @@ const ALL: Tutorial[] = [
         title: t('الأشكال الجاهزة والألوان والخطوط', 'Ready looks, colours and fonts'),
         text: t(
           'يأتي بستان بخمسة أشكال جاهزة: بستان بالأخضر، وتوت بالوردي، ومرسى بالأزرق، ومحمصة ببنّي القهوة، وليل الداكن، وتعاينها كلها من «معاينة القوالب». ومن أيقونة الإعدادات تغيّر ألوان المتجر وألوان الرفوف الخمسة، والمظلة المخططة، والأزرار وحركتها، والخطوط، ونافذة الترحيب بكود خصم، وزر واتساب، وزر العودة للأعلى.',
-          'BUSTAN comes with five ready looks: BUSTAN in green, Toot in pink, Marsa in blue, Mahmasa in coffee brown and dark Layl, all previewed from «معاينة القوالب». The settings icon opens the store’s colours and the five shelf colours, the striped awning, buttons and how they fill on hover, fonts, a welcome window with a discount code, the WhatsApp button and the back-to-top button.',
+          'BUSTAN comes with five ready looks: BUSTAN in green, Toot in pink, Marsa in blue, Mahmasa in coffee brown and dark Layl, all previewed from “Preview templates”. The settings icon opens the store’s colours and the five shelf colours, the striped awning, buttons and how they fill on hover, fonts, a welcome window with a discount code, the WhatsApp button and the back-to-top button.',
         ),
       },
       {
@@ -376,7 +376,7 @@ const ALL: Tutorial[] = [
         title: t('أعلى الصفحة: الهيدر والشعار والبحث والقائمة وشريط الإعلانات', 'The top of the page: header, logo, search, menu and announcement bar'),
         text: t(
           'ارفع شعارك للعربية والإنجليزية وللكمبيوتر والجوال واختر مكانه. القائمة تقرأ أقسامك من زد حتى المستوى الثالث وبجانبها منتجات من القسم نفسه، وزر «كل الأقسام» يعرض أقسام متجرك كلها بصورها. واكتب رسائل شريط الإعلانات القصيرة، والبحث يعرض المنتجات أثناء الكتابة داخل القسم الذي يختاره العميل.',
-          'Upload your logo for Arabic and English, desktop and phone, and choose where it sits. The menu reads your categories from Zid down to the third level with products of the same category beside them, and the «كل الأقسام» button shows every category with its picture. Write the announcement bar’s short messages; search lists products while the customer types, inside the category they choose.',
+          'Upload your logo for Arabic and English, desktop and phone, and choose where it sits. The menu reads your categories from Zid down to the third level with products of the same category beside them, and the “All categories” button shows every category with its picture. Write the announcement bar’s short messages; search lists products while the customer types, inside the category they choose.',
         ),
       },
       {
@@ -384,7 +384,7 @@ const ALL: Tutorial[] = [
         title: t('ترتيب أقسام الصفحة الرئيسية وإضافتها وتعديلها', 'Arranging, adding and editing the home page sections'),
         text: t(
           'اسحب القسم من النقاط بجانبه لتغيير مكانه، ومن النقاط الثلاث أخفِه أو كرّره أو احذفه أو انسخه للإنجليزية. أضف قسماً من «إضافة قسم» من بين 27 قسماً، وعدّل أي قسم بالقلم. ولكل لغة محتوى صفحة رئيسية مستقل.',
-          'Drag a section by its handle to move it; from its three dots hide, duplicate, delete or copy it to English. Add one of 27 sections with «إضافة قسم» and edit any section with its pencil. Each language has its own home page content.',
+          'Drag a section by its handle to move it; from its three dots hide, duplicate, delete or copy it to English. Add one of 27 sections with “Add section” and edit any section with its pencil. Each language has its own home page content.',
         ),
       },
       {
@@ -392,7 +392,7 @@ const ALL: Tutorial[] = [
         title: t('أقسام بستان المميزة: بانر السوق وكوّن سلتك ووصفة بمقاديرها', 'BUSTAN’s own sections: the market banner, build your basket, and recipes with their ingredients'),
         text: t(
           'بانر السوق بشرائح كبيرة ومربع «تسوّق سريعًا» وبطاقات للعروض، و«كوّن سلتك» بكود خصم يكبر كلما زادت الأصناف (الأكواد تنشئها أولاً في زد)، ووصفة تُضاف مقاديرها كلها للسلة بضغطة، والرفوف الملوّنة، وعرض بعدّاد بجانب أقسامك، وزر «عروض لك» العائم. ومعها الفيديوهات القصيرة، وصور إنستقرام، وخريطة الفروع، وآراء العملاء، والأسئلة الشائعة.',
-          'The market banner with large slides, a quick-shop box and offer cards; build your basket, with a discount code that grows as items are added (create the codes in Zid first); a recipe whose ingredients all go to the cart in one tap; coloured shelves; an offer with a countdown beside your categories; and the floating «عروض لك» button. Also short videos, Instagram pictures, a branches map, reviews and questions.',
+          'The market banner with large slides, a quick-shop box and offer cards; build your basket, with a discount code that grows as items are added (create the codes in Zid first); a recipe whose ingredients all go to the cart in one tap; coloured shelves; an offer with a countdown beside your categories; and the floating “Offers for you” button. Also short videos, Instagram pictures, a branches map, reviews and questions.',
         ),
       },
       {
@@ -408,7 +408,7 @@ const ALL: Tutorial[] = [
         title: t('أسفل الصفحة ونشر التعديلات', 'The footer and publishing'),
         text: t(
           'اختر ألوان أسفل الصفحة، واكتب نبذة متجرك، وأضف مجموعات الروابط والنشرة البريدية وحساباتك في مواقع التواصل، ثم عاين المتجر على الجوال واضغط «نشر» لتظهر التعديلات لعملائك.',
-          'Choose the footer’s colours, write about your store, add link groups, the newsletter and your social accounts, then preview the store on a phone and press «نشر» so your customers see the changes.',
+          'Choose the footer’s colours, write about your store, add link groups, the newsletter and your social accounts, then preview the store on a phone and press “Publish” so your customers see the changes.',
         ),
       },
     ],
@@ -444,7 +444,7 @@ const ALL: Tutorial[] = [
         title: t('طريقة تركيب الثيم وتفعيله في زد', 'Installing and activating the theme on Zid'),
         text: t(
           'بعد شراء الثيم افتح لوحة تحكم زد، ثم «المتجر الإلكتروني» ثم «الثيمات»، وستجد ديوان تحت الثيمات المثبّتة. اضغط النقاط الثلاث واختر «تفعيل»، ثم «تخصيص» ليفتح المحرّر.',
-          'After buying the theme, open Zid’s control panel, then «المتجر الإلكتروني» and «الثيمات»: DIWAN is under the installed themes. Press the three dots, choose «تفعيل», then «تخصيص» to open the editor.',
+          'After buying the theme, open Zid’s control panel, then “Online store” and “Themes”: DIWAN is under the installed themes. Press the three dots, choose “Activate”, then “Customize” to open the editor.',
         ),
       },
       {
@@ -460,7 +460,7 @@ const ALL: Tutorial[] = [
         title: t('الأشكال الجاهزة والألوان والخطوط', 'Ready looks, colours and fonts'),
         text: t(
           'يأتي ديوان بخمسة أشكال جاهزة: ديوان بالأزرق الملكي، ونخيل بالأخضر، ورمال بلون الطين، وورد بالوردي، وليل الداكن، وتعاينها كلها من «معاينة القوالب». ومن أيقونة الإعدادات تغيّر ألوان المتجر كله، والأزرار وحركتها، والخطوط، وعرض المحتوى واستدارة الزوايا، ورأس الصفحات الداخلية بصورة لكل صفحة، والنافذة المنبثقة، وزر واتساب، وزر العودة للأعلى.',
-          'DIWAN comes with five ready looks: DIWAN in royal blue, Nakheel in green, Rimal in clay, Ward in pink and dark Layl, all previewed from «معاينة القوالب». The settings icon opens the colours of the whole store, buttons and how they fill on hover, fonts, the content width and rounded corners, the head of the inner pages with a picture for each, the pop-up window, the WhatsApp button and the back-to-top button.',
+          'DIWAN comes with five ready looks: DIWAN in royal blue, Nakheel in green, Rimal in clay, Ward in pink and dark Layl, all previewed from “Preview templates”. The settings icon opens the colours of the whole store, buttons and how they fill on hover, fonts, the content width and rounded corners, the head of the inner pages with a picture for each, the pop-up window, the WhatsApp button and the back-to-top button.',
         ),
       },
       {
@@ -476,7 +476,7 @@ const ALL: Tutorial[] = [
         title: t('ترتيب أقسام الصفحة الرئيسية وإضافتها وتعديلها', 'Arranging, adding and editing the home page sections'),
         text: t(
           'اسحب القسم من النقاط بجانبه لتغيير مكانه، ومن النقاط الثلاث أخفِه أو كرّره أو احذفه أو انسخه للإنجليزية. أضف قسماً من «إضافة قسم» من بين 30 قسماً، وعدّل أي قسم بالقلم. لكل قسم ألوانه ومسافاته للكمبيوتر وللجوال، ولكل لغة محتوى صفحة رئيسية مستقل.',
-          'Drag a section by its handle to move it; from its three dots hide, duplicate, delete or copy it to English. Add one of 30 sections with «إضافة قسم» and edit any section with its pencil. Every section has its own colours, and its own spacing for desktop and phone. Each language has its own home page content.',
+          'Drag a section by its handle to move it; from its three dots hide, duplicate, delete or copy it to English. Add one of 30 sections with “Add section” and edit any section with its pencil. Every section has its own colours, and its own spacing for desktop and phone. Each language has its own home page content.',
         ),
       },
       {
@@ -484,7 +484,7 @@ const ALL: Tutorial[] = [
         title: t('أقسام ديوان المميزة: تسوّق حسب الغرفة، ومجموعات تفتح، ومقارنة المنتجات', 'DIWAN’s own sections: shop by room, opening collections and product comparison'),
         text: t(
           'رف الأقسام بصورها، والبانر الرئيسي بالصور أو بالفيديو، و«تسوّق حسب الغرفة»: صورة غرفة كاملة عليها نقاط يضيف العميل منها كل قطعة إلى السلة من مكانها. ومعها شريط العرض بعدّاد وكود ينسخه العميل بضغطة، ومجموعات تكبر صورتها ويظهر منتجها، وطبقات المنتج من الداخل، ومقارنة حتى أربعة منتجات جنباً إلى جنب، وزر «عروض لك» العائم، ورأي عميل بجانب المنتج الذي يتحدث عنه.',
-          'The shelf of categories with their pictures; the main banner with pictures or video; and shop by room, a picture of a whole room with dots from which the customer adds each piece to the cart on the spot. Also the offer strip with a countdown and a code copied in one tap, collections that open to show their product, a product’s inner layers one by one, a comparison of up to four products side by side, the floating «عروض لك» button, and a review beside the product it talks about.',
+          'The shelf of categories with their pictures; the main banner with pictures or video; and shop by room, a picture of a whole room with dots from which the customer adds each piece to the cart on the spot. Also the offer strip with a countdown and a code copied in one tap, collections that open to show their product, a product’s inner layers one by one, a comparison of up to four products side by side, the floating “Offers for you” button, and a review beside the product it talks about.',
         ),
       },
       {
@@ -500,7 +500,7 @@ const ALL: Tutorial[] = [
         title: t('أسفل الصفحة ونشر التعديلات', 'The footer and publishing'),
         text: t(
           'اختر ألوان أسفل الصفحة، واكتب نبذة متجرك، وأضف مجموعات الروابط والنشرة البريدية وحساباتك في مواقع التواصل، ثم عاين المتجر على الجوال واضغط «نشر» لتظهر التعديلات لعملائك.',
-          'Choose the footer’s colours, write about your store, add link groups, the newsletter and your social accounts, then preview the store on a phone and press «نشر» so your customers see the changes.',
+          'Choose the footer’s colours, write about your store, add link groups, the newsletter and your social accounts, then preview the store on a phone and press “Publish” so your customers see the changes.',
         ),
       },
     ],
@@ -574,7 +574,7 @@ export const TUTORIALS_PAGE: {
       q: t('هل يرى عملائي التعديلات قبل أن أنتهي منها؟', 'Do my customers see my changes before I finish?'),
       a: t(
         'لا. في زد يرى عملاؤك ثيمك الحالي حتى تضغط «تفعيل»، ولا تظهر تعديلات المحرّر إلا بعد «نشر». وفي سلة تبقى النسخة التجريبية في «تصميم المتجر» بعيدة عن عملائك حتى تنشرها.',
-        'No. On Zid your customers see your current theme until you press «تفعيل», and the editor’s changes show only after «نشر». On Salla the trial copy under «تصميم المتجر» stays out of sight until you publish it.',
+        'No. On Zid your customers see your current theme until you press “Activate”, and the editor’s changes show only after “Publish”. On Salla the trial copy under “Store design” stays out of sight until you publish it.',
       ),
     },
     {

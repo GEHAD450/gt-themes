@@ -97,15 +97,15 @@ export function Annotated({
   );
 }
 
-/** What each arrow says, as a numbered list under the picture. */
-export function MarkerLegend({ markers, locale }: { markers: Marker[]; locale: Locale }) {
+/** What each arrow says, as a numbered list under the picture (`plain`: the picture has no arrows). */
+export function MarkerLegend({ markers, locale, plain }: { markers: Marker[]; locale: Locale; plain?: boolean }) {
   if (markers.length === 0) return null;
   return (
     <ol className="grid gap-2 sm:grid-cols-2">
       {markers.map((marker, index) => (
         <li key={index} className="flex items-start gap-3 rounded-xl border border-white/10 bg-white/[0.02] px-3 py-2.5 text-sm leading-relaxed text-white/75">
           <span className="grid h-6 w-6 shrink-0 place-items-center rounded-full text-xs font-black text-[#1a1203]" style={{ background: INK }}>
-            {index + 1}
+            {plain ? '•' : index + 1}
           </span>
           <span>{pick(marker.text, locale)}</span>
         </li>

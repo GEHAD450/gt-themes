@@ -86,6 +86,9 @@ export interface DocSection {
   /** Width and height of the pictures, read from the files when the site is built. */
   image_size?: [number, number];
   image_mobile_size?: [number, number];
+  /** The size of the picture's English twin (public/en), when there is one. */
+  image_en?: [number, number];
+  image_mobile_en?: [number, number];
   /** Numbered arrows over the desktop picture, each with a line of explanation. */
   markers?: Marker[];
   text?: Text;
@@ -112,6 +115,7 @@ export interface ThemeDemo {
   note?: Text;
   image?: string;
   image_size?: [number, number];
+  image_en?: [number, number];
 }
 
 /**
@@ -149,6 +153,8 @@ export interface Theme {
   price_label?: Text;
   cover?: string;
   cover_size?: [number, number];
+  /** The size of the cover's English twin (public/en), when there is one. */
+  cover_en?: [number, number];
   demos?: ThemeDemo[];
   /** A short recording of one demo store on a phone. */
   video?: ThemeVideo;
@@ -160,6 +166,8 @@ export interface Theme {
 
 /** A short phone recording of a live demo store: its home page, then one product page. */
 export interface ThemeVideo {
+  /** its twin under public/en exists: the store's English side */
+  english?: boolean;
   /** The mp4 under /docs/<slug>/ */
   src: string;
   /** Its first frame, shown until it plays */
@@ -201,6 +209,8 @@ export interface Post {
   /** A wide picture (1200×630), also used when the article is shared. */
   cover?: string;
   cover_size?: [number, number];
+  /** The size of the cover's English twin (public/en), when there is one. */
+  cover_en?: [number, number];
   /** The day it was published: YYYY-MM-DD. */
   date: string;
   tags?: string[];

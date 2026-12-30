@@ -32,7 +32,7 @@ export function OwnColours({ whatsapp }: { whatsapp: string }) {
     const video = ref.current;
     if (!video || !near || phone === null) return;
     const mine = ++turn.current;
-    video.src = filmFile('custom', phone);
+    video.src = filmFile('custom', phone, !isAr);
     seekTo(video, 0.02).then(() => {
       if (turn.current !== mine) return;
       video.classList.add('shown');
@@ -45,14 +45,14 @@ export function OwnColours({ whatsapp }: { whatsapp: string }) {
     };
     frame = requestAnimationFrame(hold);
     return () => cancelAnimationFrame(frame);
-  }, [near, phone, calm]);
+  }, [near, phone, calm, isAr]);
 
   const paint = async (index: number) => {
     const video = ref.current, { from, to } = PAINTS[index];
     setOn(index);
     if (!video || phone === null) return;
     const mine = ++turn.current;
-    if (!video.getAttribute('src')) video.src = filmFile('custom', phone);
+    if (!video.getAttribute('src')) video.src = filmFile('custom', phone, !isAr);
     video.pause();
     until.current = 0;
     const moves = to - from > 1 && !calm;
@@ -74,7 +74,10 @@ export function OwnColours({ whatsapp }: { whatsapp: string }) {
         <p className="lead">{isAr ? 'هكذا نبني الثيم الخاص: نبدأ من هويتك، ثم تأخذ كل قطعة في المتجر لونها منها.' : 'This is how we build a custom theme: we start from your identity, and every part of the store takes its colour from it.'}</p>
         <div className="swatches" role="group" aria-label={isAr ? 'ألوان المتجر' : 'Store colours'}>
           {PAINTS.map((paintOf, index) => (
-            <button key={index} type="button" aria-pressed={index === on} aria-label={pick(paintOf.name, locale)} style={{ '--k': paintOf.colour } as React.CSSProperties} onClick={() => paint(index)} />
+            <button key={index} type="button" aria-pressed={index === on} style={{ '--k': paintOf.colour } as React.CSSProperties} onClick={() => paint(index)}>
+              <i aria-hidden="true" />
+              {pick(paintOf.name, locale)}
+            </button>
           ))}
         </div>
         <a href={whatsappLink(whatsapp, pick(ASK.custom, locale))} target="_blank" rel="noreferrer" className="b1">{isAr ? 'اطلب ثيمك الخاص' : 'Order your own theme'}</a>

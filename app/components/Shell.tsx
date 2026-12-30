@@ -202,6 +202,26 @@ export function Shell({ profile, long = false, children }: { profile: Profile; l
     return () => { over = true; window.clearTimeout(timer); window.removeEventListener('load', begin); events.forEach((name) => document.removeEventListener(name, early, true)); };
   }, [pathname]);
 
+  // a picture marked `data-tilt` leans towards the pointer, with a light that follows it (computers only)
+  useEffect(() => {
+    if (!window.matchMedia('(hover: hover) and (prefers-reduced-motion: no-preference)').matches) return;
+    let on: HTMLElement | null = null;
+    const move = (event: PointerEvent) => {
+      const part = (event.target as Element | null)?.closest?.<HTMLElement>('[data-tilt]') ?? null;
+      if (on && on !== part) { on.style.removeProperty('--rx'); on.style.removeProperty('--ry'); on.style.removeProperty('--shine'); }
+      on = part;
+      if (!part) return;
+      const box = part.getBoundingClientRect(), x = (event.clientX - box.left) / box.width, y = (event.clientY - box.top) / box.height;
+      part.style.setProperty('--ry', `${((x - 0.5) * 9).toFixed(2)}deg`);
+      part.style.setProperty('--rx', `${((0.5 - y) * 7).toFixed(2)}deg`);
+      part.style.setProperty('--shine', '1');
+      part.style.setProperty('--mx', `${(x * 100).toFixed(1)}%`);
+      part.style.setProperty('--my', `${(y * 100).toFixed(1)}%`);
+    };
+    document.addEventListener('pointermove', move, { passive: true });
+    return () => document.removeEventListener('pointermove', move);
+  }, []);
+
   // the logo already leads home, so the wide menu leaves "Home" out; the phone menu lists it
   const links = [
     { href: '/', label: isAr ? 'الرئيسية' : 'Home', on: pathname === '/', phoneOnly: true },
@@ -231,7 +251,7 @@ export function Shell({ profile, long = false, children }: { profile: Profile; l
         </nav>
         <div className="lang" dir="ltr">
           {(['en', 'ar'] as const).map((code) => (
-            <button key={code} type="button" onClick={() => setLocale(code)} aria-pressed={locale === code} aria-label={code === 'ar' ? 'العربية' : 'English'}>
+            <button key={code} type="button" onClick={() => setLocale(code)} aria-pressed={locale === code} aria-label={code === 'en' ? 'English' : isAr ? 'العربية' : 'Arabic'}>
               {code.toUpperCase()}
             </button>
           ))}

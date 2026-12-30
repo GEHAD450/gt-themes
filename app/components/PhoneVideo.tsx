@@ -12,6 +12,8 @@ import type { ThemeVideo } from '@/lib/types';
  */
 export function PhoneVideo({ video, label, isAr }: { video: ThemeVideo; label: string; isAr: boolean }) {
   const ref = useRef<HTMLVideoElement>(null);
+  /** the English side of the store has a film of its own */
+  const side = !isAr && video.english ? '/en' : '';
   /** paused by the visitor, or not to start by itself: coming back on screen does not play it */
   const held = useRef(false);
   const [playing, setPlaying] = useState(false);
@@ -30,7 +32,7 @@ export function PhoneVideo({ video, label, isAr }: { video: ThemeVideo; label: s
     );
     watch.observe(el);
     return () => watch.disconnect();
-  }, []);
+  }, [side]);
 
   const toggle = () => {
     const el = ref.current;
@@ -50,8 +52,9 @@ export function PhoneVideo({ video, label, isAr }: { video: ThemeVideo; label: s
       <div className="w-full rounded-[2.4rem] border border-white/15 bg-black p-2 shadow-2xl shadow-black/50">
         <video
           ref={ref}
-          src={asset(video.src)}
-          poster={asset(video.poster)}
+          key={side}
+          src={asset(side + video.src)}
+          poster={asset(side + video.poster)}
           width={video.size[0]}
           height={video.size[1]}
           muted

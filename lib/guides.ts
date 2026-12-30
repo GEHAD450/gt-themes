@@ -75,7 +75,7 @@ export const PLATFORM_GUIDES: Record<Platform, PlatformGuide> = {
       items: [
         t('ابدأ بما يسأل عنه عميلك قبل الشراء: المقاس في الأزياء، والرائحة في العطور، والمواصفات في الأجهزة. الثيم المناسب فيه قسم يجيب عن هذا السؤال.', 'Start from what your customer asks before buying: the size in fashion, the scent in perfume, the specifications in devices. The right theme has a section that answers it.'),
         t('افتح المتجر التجريبي من جوالك، وجرّب صفحة منتج له خيارات كثيرة، ثم أضفه إلى السلة.', 'Open the demo store on your phone, try a product with many options, then add it to the cart.'),
-        t('ابحث في بطاقة الثيم داخل السوق عن وسم «واجهة مطورة»: يعني أن الثيم مبني لواجهة زد الجديدة.', 'In the market, look for the «واجهة مطورة» badge on the theme’s card: it means the theme is built for Zid’s new storefront.'),
+        t('ابحث في بطاقة الثيم داخل السوق عن وسم «واجهة مطورة»: يعني أن الثيم مبني لواجهة زد الجديدة.', 'In the market, look for the “Enhanced interface” badge on the theme’s card: it means the theme is built for Zid’s new storefront.'),
         t('اقرأ دليل الاستخدام قبل الدفع، لتعرف ما تغيّره بنفسك ومقاسات الصور المطلوبة.', 'Read the guide before paying, to know what you can change yourself and the picture sizes it needs.'),
       ],
     },
@@ -83,19 +83,19 @@ export const PLATFORM_GUIDES: Record<Platform, PlatformGuide> = {
       title: t('أسعار ثيمات زد', 'What Zid themes cost'),
       paragraphs: [
         t('المطوّر هو من يحدد السعر، ويظهر بالريال في بطاقة الثيم وصفحته. أسعار ثيماتنا: ماركو وفيوز وعبق وديوان وبستان ودرب وكشتة 450 ر.س لكل منها، عرض إطلاق بدل 890 ر.س.', 'The developer sets the price, shown in riyals on the theme’s card and page. Ours: MARCO, FUSE, Abaq, Diwan, Bustan, Darb and Kashta at SAR 450 each, a launch offer instead of SAR 890.'),
-        t('والثيم منفصل عن باقتك: حسب صفحة أسعار زد في ديسمبر 2026، الوصول إلى متجر الثيمات من مزايا باقة الانطلاقة وما فوقها. وفي السوق ثيمات مجانية أيضاً إن كنت في البداية.', 'The theme is separate from your plan: according to Zid’s pricing page in December 2026, access to the theme store comes with the الانطلاقة plan and above. The market has free themes too, if you are just starting.'),
+        t('والثيم منفصل عن باقتك: حسب صفحة أسعار زد في ديسمبر 2026، الوصول إلى متجر الثيمات من مزايا باقة الانطلاقة وما فوقها. وفي السوق ثيمات مجانية أيضاً إن كنت في البداية.', 'The theme is separate from your plan: according to Zid’s pricing page in December 2026, access to the theme store comes with the Intilaqah (launch) plan and above. The market has free themes too, if you are just starting.'),
       ],
     },
     install: {
       title: t('طريقة تثبيت ثيم من سوق ثيمات زد', 'How to install a theme from Zid’s market'),
       steps: [
-        t('خذ نسخة من ثيمك الحالي بزر «تصدير» في محرر الثيم.', 'Keep a copy of your current theme with the «تصدير» button in the theme editor.'),
-        t('افتح «المتجر الإلكتروني» ثم «الثيمات» ثم «اكتشاف جميع الثيمات»، وابحث باسم الثيم: MARCO أو abaq أو FUSE أو ديوان أو بستان.', 'Open «المتجر الإلكتروني», then «الثيمات», then «اكتشاف جميع الثيمات», and search by the theme’s name: MARCO, abaq, FUSE, ديوان or بستان.'),
-        t('اضغط «معاينة» وجرّبه، ثم «شراء الثيم».', 'Press «معاينة» to try it, then «شراء الثيم».'),
-        t('جهّزه من «تخصيص» بصورك ونصوصك، واضغط «نشر».', 'Prepare it under «تخصيص» with your pictures and texts, then press «نشر».'),
-        t('اضغط «تفعيل» في ساعة هادئة، وراجع متجرك من الجوال.', 'Press «تفعيل» at a quiet hour, and check your store on a phone.'),
+        t('خذ نسخة من ثيمك الحالي بزر «تصدير» في محرر الثيم.', 'Keep a copy of your current theme with the “Export” button in the theme editor.'),
+        t('افتح «المتجر الإلكتروني» ثم «الثيمات» ثم «اكتشاف جميع الثيمات»، وابحث باسم الثيم: MARCO أو abaq أو FUSE أو ديوان أو بستان.', 'Open “Online store”, then “Themes”, then “Explore all themes”, and search by the theme’s name: MARCO, abaq, FUSE, DIWAN or BUSTAN.'),
+        t('اضغط «معاينة» وجرّبه، ثم «شراء الثيم».', 'Press “Preview” to try it, then “Buy the theme”.'),
+        t('جهّزه من «تخصيص» بصورك ونصوصك، واضغط «نشر».', 'Prepare it under “Customize” with your pictures and texts, then press “Publish”.'),
+        t('اضغط «تفعيل» في ساعة هادئة، وراجع متجرك من الجوال.', 'Press “Activate” at a quiet hour, and check your store on a phone.'),
       ],
-      note: t('عملاؤك يرون ثيمك القديم حتى تضغط «تفعيل»، ويبقى القديم محفوظاً إن أردت الرجوع إليه.', 'Your customers see the old theme until you press «تفعيل», and it stays saved if you want it back.'),
+      note: t('عملاؤك يرون ثيمك القديم حتى تضغط «تفعيل»، ويبقى القديم محفوظاً إن أردت الرجوع إليه.', 'Your customers see the old theme until you press “Activate”, and it stays saved if you want it back.'),
     },
     faq: [
       {
@@ -138,11 +138,11 @@ export const PLATFORM_GUIDES: Record<Platform, PlatformGuide> = {
     install: {
       title: t('طريقة تركيب ثيم من متجر ثيمات سلة', 'How to install a theme from Salla’s theme store'),
       steps: [
-        t('افتح «المتجر وقنوات البيع» ثم «متجر الثيمات».', 'Open «المتجر وقنوات البيع», then «متجر الثيمات».'),
-        t('اضغط «جربه مجاناً»، فتظهر نسخة تجريبية في «تصميم المتجر».', 'Press «جربه مجاناً»: a trial copy appears under «تصميم المتجر».'),
+        t('افتح «المتجر وقنوات البيع» ثم «متجر الثيمات».', 'Open “Store and sales channels”, then “Theme store”.'),
+        t('اضغط «جربه مجاناً»، فتظهر نسخة تجريبية في «تصميم المتجر».', 'Press “Try it for free”: a trial copy appears under “Store design”.'),
         t('جهّز النسخة بصورك ومنتجاتك، وافتحها من جوالك.', 'Prepare the copy with your pictures and products, and open it on your phone.'),
-        t('اضغط «شراء الثيم» وأكمل الدفع.', 'Press «شراء الثيم» and pay.'),
-        t('اضغط «نشر» في ساعة هادئة، ولا تحذف الثيم القديم بعد.', 'Press «نشر» at a quiet hour, and do not delete the old theme yet.'),
+        t('اضغط «شراء الثيم» وأكمل الدفع.', 'Press “Buy the theme” and pay.'),
+        t('اضغط «نشر» في ساعة هادئة، ولا تحذف الثيم القديم بعد.', 'Press “Publish” at a quiet hour, and do not delete the old theme yet.'),
       ],
       note: t('التجربة متاحة في الباقات المدفوعة، حسب مركز مساعدة سلة في ديسمبر 2026.', 'Trials come with the paid plans, according to Salla’s help centre in December 2026.'),
     },

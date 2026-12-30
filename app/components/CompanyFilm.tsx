@@ -4,7 +4,7 @@ import { useState } from 'react';
 import Link from 'next/link';
 import { ArrowLeft, ArrowRight, Play } from 'lucide-react';
 import type { FILM } from '@/lib/promos';
-import { pick, whatsappLink } from '@/lib/site';
+import { pick, picture, whatsappLink } from '@/lib/site';
 import { embedUrl } from '@/lib/tutorials';
 import { useLocale, WhatsAppIcon } from './Shell';
 import { Big } from './Words';
@@ -32,7 +32,7 @@ export function CompanyFilm({ film, whatsapp }: { film: typeof FILM; whatsapp: s
           ) : (
             <button type="button" onClick={() => setOn(true)} aria-label={isAr ? `تشغيل الفيديو: ${title}` : `Play the video: ${title}`} className="group absolute inset-0">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={film.poster} alt={title} width={720} height={1280} loading="lazy" decoding="async" className="h-full w-full object-cover transition duration-700 group-hover:scale-105" />
+              <img src={picture(film.poster, locale, [720, 1280])} alt={title} width={720} height={1280} loading="lazy" decoding="async" className="h-full w-full object-cover transition duration-700 group-hover:scale-105" />
               <span className="absolute inset-0 grid place-items-center bg-black/10 transition group-hover:bg-black/0">
                 <span className="grid h-20 w-20 place-items-center rounded-full bg-snow text-brand-700 shadow-2xl shadow-black/50 transition group-hover:scale-110">
                   <Play className="ms-1 h-8 w-8 fill-current" />

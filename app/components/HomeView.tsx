@@ -5,9 +5,10 @@ import Link from 'next/link';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import type { PostCard, ThemeCard } from '@/lib/content';
 import type { FILM } from '@/lib/promos';
-import type { Platform, Profile } from '@/lib/types';
+import type { Profile } from '@/lib/types';
 import { HOME_FAQ } from '@/lib/guides';
-import { asset, pick, PLATFORMS, whatsappLink } from '@/lib/site';
+import { iconOf } from '@/lib/icons';
+import { pick, whatsappLink } from '@/lib/site';
 import { Answers } from './Answers';
 import { PostCardLink } from './BlogViews';
 import { CompanyFilm } from './CompanyFilm';
@@ -16,9 +17,10 @@ import { FilmBack } from './Film';
 import { Hero } from './Hero';
 import { WorkingHours } from './Hours';
 import { OwnColours } from './OwnColours';
+import { PlatformBook } from './PlatformBook';
 import { Shell, useEnglishTitle, useLocale, WhatsAppIcon } from './Shell';
 import { ThemePicker, TradesLine } from './ThemePicker';
-import { Big } from './Words';
+import { Big, Words } from './Words';
 
 function Counter({ target, label }: { target: number; label: string }) {
   const ref = useRef<HTMLDivElement>(null);
@@ -86,10 +88,11 @@ export function HomeView({ profile, themes, posts, film }: { profile: Profile; t
   );
 }
 
-function HomeBody({ profile, themes, posts, film }: { profile: Profile; themes: ThemeCard[]; posts: PostCard[]; film: typeof FILM | null }) {
+function HomeBody({ profile, themes, posts: allPosts, film }: { profile: Profile; themes: ThemeCard[]; posts: PostCard[]; film: typeof FILM | null }) {
   const { locale } = useLocale();
   useEnglishTitle('Salla & Zid themes and store setup');
   const isAr = locale === 'ar';
+  const posts = allPosts.filter((post) => isAr || post.english).slice(0, 3);
   const Arrow = isAr ? ArrowLeft : ArrowRight;
   const whatsapp = whatsappLink(profile.whatsapp, pick(profile.whatsapp_message, locale));
   const services = profile.services ?? [];
@@ -107,29 +110,11 @@ function HomeBody({ profile, themes, posts, film }: { profile: Profile; themes: 
       {themes.length > 0 && <ThemePicker themes={themes} />}
 
       {/* platforms */}
-      <section id="platforms" className="platforms">
-        <div className="band-in">
-          <Big title={isAr ? 'اختر منصة متجرك' : 'Pick your store’s platform'}>
-            <p className="lead">{isAr ? 'في كل منصة تجد ثيماتها، ولكل ثيم شرح مصوّر لأقسامه وإعداداته.' : 'Each platform lists its themes, and each theme has an illustrated guide.'}</p>
-          </Big>
-        </div>
-        <div className="sides">
-          {(['zid', 'salla'] as Platform[]).map((key) => (
-            <Link key={key} href={`/platform/${key}/`} className={`side night ${key}`}>
-              <picture>
-                <source media="(min-width: 600px)" srcSet={asset(`/film/side-${key}-w.webp`)} width={1500} height={840} />
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={asset(`/film/side-${key}.webp`)} alt="" width={720} height={1280} loading="lazy" decoding="async" />
-              </picture>
-              <h3>{pick(PLATFORMS[key].name, locale)}</h3>
-              <p>{pick(PLATFORMS[key].desc, locale)}</p>
-              <span className="go">
-                {isAr ? `ثيمات ${pick(PLATFORMS[key].name, 'ar')}` : `${pick(PLATFORMS[key].name, 'en')} themes`}
-                <Arrow className="h-5 w-5" />
-              </span>
-            </Link>
-          ))}
-        </div>
+      <section id="platforms" className="band white platforms">
+        <Big title={isAr ? 'اختر منصة متجرك' : 'Pick your store’s platform'}>
+          <p className="lead">{isAr ? 'في كل منصة تجد ثيماتها، ولكل ثيم شرح مصوّر لأقسامه وإعداداته.' : 'Each platform lists its themes, and each theme has an illustrated guide.'}</p>
+        </Big>
+        <PlatformBook themes={themes} />
       </section>
 
       <OwnColours whatsapp={profile.whatsapp} />
@@ -143,10 +128,12 @@ function HomeBody({ profile, themes, posts, film }: { profile: Profile; themes: 
           <div className="rows">
             {services.map((service, index) => {
               const title = pick(service.title, locale);
+              const Icon = iconOf(service.icon);
               const ask = whatsappLink(profile.whatsapp, isAr ? `مرحباً، أريد الاستفسار عن خدمة: ${pick(service.title, 'ar')}` : `Hello, I would like to ask about: ${title}`);
               return (
                 <details key={index} name="services" open={index === 0}>
                   <summary>
+                    <span className="mark"><Icon /></span>
                     <h3>{title}</h3>
                   </summary>
                   <div className="two">
@@ -211,11 +198,11 @@ function HomeBody({ profile, themes, posts, film }: { profile: Profile; themes: 
             <Counter key={index} target={stat.value} label={pick(stat.label, locale)} />
           ))}
         </div>
+        <p className="bio">
+          <Rich text={pick(profile.bio, locale)} />
+        </p>
         <div className="about-grid">
           <div>
-            <p className="bio">
-              <Rich text={pick(profile.bio, locale)} />
-            </p>
             {points.length > 0 && (
               <ul className="points">
                 {points.map((point, index) => (
@@ -231,13 +218,13 @@ function HomeBody({ profile, themes, posts, film }: { profile: Profile; themes: 
                 <li key={index}>{pick(item, locale)}</li>
               ))}
             </ul>
-            <ul className="tags" dir="ltr">
-              {profile.skills.map((skill) => (
-                <li key={skill}>{skill}</li>
-              ))}
-            </ul>
           </div>
         </div>
+        <ul className="tags" dir="ltr">
+          {profile.skills.map((skill) => (
+            <li key={skill}>{skill}</li>
+          ))}
+        </ul>
       </section>
 
       {/* why */}
@@ -246,12 +233,16 @@ function HomeBody({ profile, themes, posts, film }: { profile: Profile; themes: 
           <p className="kicker">{isAr ? 'لماذا GT-THEMES' : 'Why GT-THEMES'}</p>
           <Big title={isAr ? 'ثيم جاهز، وشرح لا يتركك وحدك' : 'A ready theme, and a guide that stays with you'} />
           <div className="reasons">
-            {features.map((feature, index) => (
-              <div key={index} className="reveal">
-                <h3>{pick(feature.title, locale)}</h3>
-                <p>{pick(feature.text, locale)}</p>
-              </div>
-            ))}
+            {features.map((feature, index) => {
+              const Icon = iconOf(feature.icon);
+              return (
+                <div key={index} className="reveal" style={{ '--i': index % 3 } as React.CSSProperties}>
+                  <span className="mark"><Icon /></span>
+                  <h3>{pick(feature.title, locale)}</h3>
+                  <p>{pick(feature.text, locale)}</p>
+                </div>
+              );
+            })}
           </div>
         </section>
       )}
@@ -285,8 +276,9 @@ function HomeBody({ profile, themes, posts, film }: { profile: Profile; themes: 
       {/* contact */}
       <section id="contact" className="end night">
         <FilmBack film="orbit" />
-        <p className="shout">{isAr ? 'متجرك يستحق ' : 'Your store deserves '}<em>{isAr ? 'تصميمًا عالميًا' : 'world-class design'}</em></p>
+        <p className="shout reveal"><Words text={isAr ? 'متجرك يستحق' : 'Your store deserves'} /> <em><Words text={isAr ? 'تصميمًا عالميًا' : 'world-class design'} from={2} /></em></p>
         <div className="reach paper">
+          <div>
           <h2>
             {isAr ? 'عندك سؤال أو طلب؟' : 'A question or a request?'} <em>{isAr ? 'راسلنا مباشرة.' : 'Message us directly.'}</em>
           </h2>
@@ -297,6 +289,8 @@ function HomeBody({ profile, themes, posts, film }: { profile: Profile; themes: 
             <WhatsAppIcon className="h-6 w-6" />
             {isAr ? 'افتح محادثة واتساب' : 'Open a WhatsApp chat'}
           </a>
+          </div>
+          <div>
           {profile.hours && (
             <p className="hours">
               <WorkingHours hours={profile.hours} locale={locale} />
@@ -320,6 +314,7 @@ function HomeBody({ profile, themes, posts, film }: { profile: Profile; themes: 
               <a href={`tel:${profile.phone}`} dir="ltr">{profile.phone}</a>
             </li>
           </ul>
+          </div>
         </div>
       </section>
     </>

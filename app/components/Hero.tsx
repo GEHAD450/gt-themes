@@ -78,7 +78,7 @@ export function Hero({ profile, whatsapp }: { profile: Profile; whatsapp: string
     tabs.current.forEach((other) => other?.style.setProperty('--k', '0'));
     if (!video || !tab || !settled || phone === null || calm) return;
     const slide = now ? SLIDES[now - 1] : null;
-    const load = (film: HTMLVideoElement, name: string) => { const src = filmFile(name as never, phone); if (film.getAttribute('src') !== src) film.src = src; };
+    const load = (film: HTMLVideoElement, name: string) => { const src = filmFile(name as never, phone, !isAr); if (film.getAttribute('src') !== src) film.src = src; };
     load(video, slide?.film ?? 'orbit');
     if (held || !seen) { video.pause(); return; }
     video.playbackRate = slide?.rate ?? 1;
@@ -98,7 +98,7 @@ export function Hero({ profile, whatsapp }: { profile: Profile; whatsapp: string
     };
     frame = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(frame);
-  }, [now, settled, phone, calm, held, seen, show, count]);
+  }, [now, settled, phone, calm, held, seen, show, count, isAr]);
 
   // a slide starts its film from the beginning
   useEffect(() => { const video = films.current[now]; if (video?.readyState) video.currentTime = 0; }, [now]);

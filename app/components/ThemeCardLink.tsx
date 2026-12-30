@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { ArrowLeft, ArrowRight, Eye, LayoutTemplate, ShoppingBag } from 'lucide-react';
 import type { ThemeCard } from '@/lib/content';
-import { asset, countOf, pick, PLATFORMS, SECTIONS } from '@/lib/site';
+import { countOf, pick, picture, PLATFORMS, SECTIONS } from '@/lib/site';
 import { PriceTag } from './PriceTag';
 import { useLocale } from './Shell';
 
@@ -28,7 +28,7 @@ export function ThemeCardLink({ theme }: { theme: ThemeCard }) {
         {theme.cover ? (
           // eslint-disable-next-line @next/next/no-img-element
           <img
-            src={asset(theme.cover)}
+            src={picture(theme.cover, locale, theme.cover_en)}
             alt={isAr ? `واجهة ثيم ${name} على ${pick(platform.name, locale)}` : `The ${name} theme for ${pick(platform.name, locale)}`}
             width={theme.cover_size?.[0]}
             height={theme.cover_size?.[1]}

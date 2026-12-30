@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import type { ThemeCard } from '@/lib/content';
 import { STORE_KINDS } from '@/lib/choose';
-import { asset, countOf, marketUrl, pick, PLATFORMS, SECTIONS } from '@/lib/site';
+import { countOf, marketUrl, pick, picture, PLATFORMS, SECTIONS } from '@/lib/site';
 import { PriceTag } from './PriceTag';
 import { useLocale } from './Shell';
 
@@ -41,7 +41,7 @@ export function CompareTable({ themes, pictures }: { themes: ThemeCard[]; /** a 
                 <th scope="row">
                   {pictures && theme.cover && (
                     // eslint-disable-next-line @next/next/no-img-element
-                    <img src={asset(theme.cover)} alt={isAr ? `واجهة ثيم ${pick(theme.name, 'ar')} على ${pick(platform.name, 'ar')}` : `The ${pick(theme.name, 'en')} theme for ${pick(platform.name, 'en')}`} width={theme.cover_size?.[0]} height={theme.cover_size?.[1]} loading="lazy" decoding="async" className="pic" />
+                    <img src={picture(theme.cover, locale, theme.cover_en)} alt={isAr ? `واجهة ثيم ${pick(theme.name, 'ar')} على ${pick(platform.name, 'ar')}` : `The ${pick(theme.name, 'en')} theme for ${pick(platform.name, 'en')}`} width={theme.cover_size?.[0]} height={theme.cover_size?.[1]} loading="lazy" decoding="async" className="pic" />
                   )}
                   <Link href={`/theme/${theme.slug}/`}>{pick(theme.name, locale)}</Link>{' '}
                   <i className={theme.platform}>{'\u200c'}{store}</i>

@@ -20,6 +20,9 @@ export const asset = (file: string | undefined | null): string => {
   return `${BASE_PATH}${file.startsWith('/') ? '' : '/'}${file}`;
 };
 
+/** The same picture for the reader's language: the English one lives in `public/en` under the same name, when there is one. */
+export const picture = (file: string | undefined | null, locale: Locale, english?: [number, number]): string => asset(file && locale === 'en' && english ? `/en${file}` : file);
+
 /**
  * A size such as "1440×900" inside Arabic text: the two numbers are separate runs to the
  * browser, so a right-to-left line shows them swapped — "900×1440", the wrong picture size.

@@ -1,7 +1,8 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { latin, optionNames } from './latin';
 import { ltrSizesIn } from './site';
-import type { Platform, Post, Profile, StoreEntry, Text, Theme } from './types';
+import type { Platform, Post, Profile, StoreEntry, Theme } from './types';
 
 /**
  * The site's content, read from the `content/` folder when the site is built. Nothing is
@@ -42,47 +43,39 @@ function sizeOf(file: string | undefined): [number, number] | undefined {
   return undefined;
 }
 
-/**
- * English texts quote an option by the name the Arabic editor shows («شكل الهيرو»), so the
- * merchant finds it on screen. Where the guide knows the option's English name, it follows
- * the quote — «شكل الهيرو» (Hero layout) — unless the writer already explained it in brackets.
- */
-function glossed(theme: Theme): Theme {
-  const names = new Map<string, string>();
-  for (const group of theme.groups) {
-    for (const section of group.sections) {
-      for (const setting of section.settings ?? []) if (setting.label_en) names.set(setting.label, setting.label_en);
-    }
+/** The names of the editors' options in English, gathered once from every theme's guide. */
+let names: Map<string, string> | undefined;
+const optionsInEnglish = () => (names ??= optionNames(themeFiles().map((name) => read<Theme>(`themes/${name}`))));
+
+/** Every English text of a theme or an article, without the Arabic names it quotes from the editors. */
+function inEnglish<T>(value: T): T {
+  if (Array.isArray(value)) return value.map(inEnglish) as T;
+  if (!value || typeof value !== 'object') return value;
+  const all = Object.entries(value as Record<string, unknown>);
+  if ('ar' in (value as object) && 'en' in (value as object)) {
+    const clean = (text: unknown): unknown => (typeof text === 'string' ? latin(text, optionsInEnglish()) : Array.isArray(text) ? text.map(clean) : text);
+    return Object.fromEntries(all.map(([key, text]) => [key, key === 'en' ? clean(text) : text])) as T;
   }
-  if (names.size === 0) return theme;
-  const gloss = (line: string): string => line.replace(/«([^«»]+)»(?!\s*\()/g, (quote, label: string) => (names.has(label) ? `${quote} (${names.get(label)})` : quote));
-  const english = <T extends Text | undefined>(value: T): T => (value?.en ? ({ ...value, en: gloss(value.en) } as T) : value);
-  return {
-    ...theme,
-    groups: theme.groups.map((group) => ({
-      ...group,
-      sections: group.sections.map((section) => ({
-        ...section,
-        text: english(section.text),
-        tip: english(section.tip),
-        steps: section.steps?.en ? { ...section.steps, en: section.steps.en.map(gloss) } : section.steps,
-        settings: section.settings?.map((setting) => ({ ...setting, note: english(setting.note) })),
-        markers: section.markers?.map((marker) => ({ ...marker, text: english(marker.text) })),
-      })),
-    })),
-  };
+  return Object.fromEntries(all.map(([key, inner]) => [key, inEnglish(inner)])) as T;
 }
+
+/** The size of a picture's English twin: the same file under `public/en`. */
+const englishOf = (file: string | undefined): [number, number] | undefined => (file ? sizeOf(`/en${file}`) : undefined);
 
 const sized = (theme: Theme): Theme => ({
   ...theme,
   cover_size: sizeOf(theme.cover),
-  demos: theme.demos?.map((demo) => ({ ...demo, image_size: sizeOf(demo.image) })),
+  cover_en: englishOf(theme.cover),
+  video: theme.video && { ...theme.video, english: fs.existsSync(path.join(process.cwd(), 'public/en', theme.video.src)) },
+  demos: theme.demos?.map((demo) => ({ ...demo, image_size: sizeOf(demo.image), image_en: englishOf(demo.image) })),
   groups: theme.groups.map((group) => ({
     ...group,
     sections: group.sections.map((section) => ({
       ...section,
       image_size: sizeOf(section.image),
       image_mobile_size: sizeOf(section.image_mobile),
+      image_en: englishOf(section.image),
+      image_mobile_en: englishOf(section.image_mobile),
     })),
   })),
 });
@@ -93,13 +86,13 @@ const ORDER = ['kashta', 'darb', 'diwan', 'bustan', 'marco', 'abaq', 'fuse', 'ma
 /** Every theme the site shows. A hidden theme is left out; only its own page reads it, through getTheme. */
 export const getThemes = (): Theme[] => getAllThemes().filter((theme) => !theme.hidden);
 
-export function getAllThemes(): Theme[] {
+function themeFiles(): string[] {
   const dir = path.join(CONTENT, 'themes');
-  if (!fs.existsSync(dir)) return [];
-  const themes = fs
-    .readdirSync(dir)
-    .filter((name) => name.endsWith('.json'))
-    .map((name) => sized(glossed(read<Theme>(`themes/${name}`))));
+  return fs.existsSync(dir) ? fs.readdirSync(dir).filter((name) => name.endsWith('.json')) : [];
+}
+
+export function getAllThemes(): Theme[] {
+  const themes = themeFiles().map((name) => sized(inEnglish(read<Theme>(`themes/${name}`))));
   const rank = (slug: string) => (ORDER.includes(slug) ? ORDER.indexOf(slug) : ORDER.length);
   return themes.sort((a, b) => rank(a.slug) - rank(b.slug) || a.slug.localeCompare(b.slug));
 }
@@ -127,9 +120,9 @@ export function getPosts(): Post[] {
   return fs
     .readdirSync(dir)
     .filter((name) => name.endsWith('.json'))
-    .map((name) => read<Post>(`blog/${name}`))
+    .map((name) => inEnglish(read<Post>(`blog/${name}`)))
     .filter((post) => post.published && post.slug && post.title?.ar)
-    .map((post) => ({ ...post, cover_size: sizeOf(post.cover) }))
+    .map((post) => ({ ...post, cover_size: sizeOf(post.cover), cover_en: englishOf(post.cover) }))
     .sort((a, b) => b.date.localeCompare(a.date) || a.slug.localeCompare(b.slug));
 }
 
@@ -200,9 +193,9 @@ export function morePosts(post: Post, count = 2): Post[] {
 }
 
 /** An article as the lists need it — without its text. */
-export type PostCard = Omit<Post, 'body'>;
+export type PostCard = Omit<Post, 'body'> & { /** it can be read in English too */ english: boolean };
 
 export const toPostCard = (post: Post): PostCard => {
-  const { body: _body, ...rest } = post;
-  return rest;
+  const { body, ...rest } = post;
+  return { ...rest, english: Boolean(body.en?.trim()) };
 };

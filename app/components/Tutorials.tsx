@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { BookOpen, ChevronLeft, ChevronRight, CirclePlay, Clock, ListVideo, Play, ShoppingCart, Youtube } from 'lucide-react';
 import { PLATFORM_GUIDES } from '@/lib/guides';
 import type { Platform, Profile, Text } from '@/lib/types';
-import { asset, countOf, offerText, pick, PLATFORMS } from '@/lib/site';
+import { countOf, offerText, pick, picture, PLATFORMS } from '@/lib/site';
 import { clockOf, embedUrl, TUTORIALS, TUTORIALS_PAGE, watchUrl, type Tutorial } from '@/lib/tutorials';
 import type { Promo } from '@/lib/promos';
 import { Answers } from './Answers';
@@ -43,19 +43,21 @@ function useSeek() {
  * moments search engines link to).
  */
 function Player({ tutorial, title, seek, eager, fromAddress }: { tutorial: Tutorial; title: string; seek: Seek | null; eager?: boolean; fromAddress?: boolean }) {
+  const { locale } = useLocale();
   const [start, setStart] = useState(0);
+  const [pressed, setPressed] = useState(false);
   useEffect(() => {
     if (!fromAddress) return;
     const at = Math.floor(Number(new URLSearchParams(window.location.search).get('t')) || 0);
     if (at > 0 && at < tutorial.seconds) setStart(at);
   }, [fromAddress, tutorial.seconds]);
   const at = seek ? seek.at : start;
-  const src = `${embedUrl(tutorial.youtube)}?rel=0&playsinline=1${at > 0 ? `&start=${at}` : ''}${seek ? '&autoplay=1' : ''}`;
+  const src = `${embedUrl(tutorial.youtube)}?rel=0&playsinline=1${at > 0 ? `&start=${at}` : ''}${seek || pressed ? '&autoplay=1' : ''}`;
   return (
     <div className="relative aspect-video w-full overflow-hidden rounded-2xl border border-white/10 bg-black shadow-2xl shadow-black/40">
       {/* a new player for every jump: changing the address of the same one would add a step to the browser's Back */}
       <iframe
-        key={`${seek?.n ?? 0}-${start}`}
+        key={`${seek?.n ?? 0}-${start}-${pressed}`}
         src={src}
         title={title}
         loading={eager ? 'eager' : 'lazy'}
@@ -64,6 +66,13 @@ function Player({ tutorial, title, seek, eager, fromAddress }: { tutorial: Tutor
         allowFullScreen
         className="absolute inset-0 h-full w-full"
       />
+      {/* our own cover over the player, sharp and in the reader's language, until it is pressed */}
+      {!seek && !pressed && (
+        <button type="button" onClick={() => setPressed(true)} aria-label={locale === 'ar' ? `تشغيل الفيديو: ${title}` : `Play the video: ${title}`} className="absolute inset-0 h-full w-full bg-black">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={picture(tutorial.poster, locale, [1280, 720])} alt="" width={1280} height={720} loading={eager ? 'eager' : 'lazy'} decoding="async" className="h-full w-full object-cover" />
+        </button>
+      )}
     </div>
   );
 }
@@ -113,7 +122,7 @@ export function TutorialCard({ tutorial, themeName }: { tutorial: Tutorial; them
     <Link href={`/tutorials/${tutorial.slug}/`} className="card group block overflow-hidden transition hover:-translate-y-1 hover:border-white/25">
       <div className="relative aspect-video overflow-hidden bg-black">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={asset(tutorial.poster)} alt={title} width={1280} height={720} loading="lazy" className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
+        <img src={picture(tutorial.poster, locale, [1280, 720])} alt={title} width={1280} height={720} loading="lazy" className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
         <span dir="ltr" className="absolute bottom-3 end-3 rounded-md bg-black/75 px-2 py-0.5 font-mono text-xs font-bold text-snow">
           {clockOf(tutorial.seconds)}
         </span>
@@ -406,12 +415,14 @@ export function ThemePromo({ promo, color, preview, buy }: { promo: Promo; color
   const { locale } = useLocale();
   const isAr = locale === 'ar';
   const title = pick(promo.title, locale);
+  const [pressed, setPressed] = useState(false);
   return (
     <section id="promo" className="mt-12 scroll-mt-28">
       <div className="card grid items-center gap-8 p-6 sm:p-8 md:grid-cols-[auto_1fr] md:gap-12">
         <div className="relative mx-auto aspect-[9/16] w-full max-w-[19rem] overflow-hidden rounded-3xl border border-white/10 bg-black shadow-2xl shadow-black/40">
           <iframe
-            src={`${embedUrl(promo.youtube)}?rel=0&playsinline=1`}
+            key={String(pressed)}
+            src={`${embedUrl(promo.youtube)}?rel=0&playsinline=1${pressed ? '&autoplay=1' : ''}`}
             title={title}
             loading="lazy"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -419,6 +430,15 @@ export function ThemePromo({ promo, color, preview, buy }: { promo: Promo; color
             allowFullScreen
             className="absolute inset-0 h-full w-full"
           />
+          {!pressed && (
+            <button type="button" onClick={() => setPressed(true)} aria-label={isAr ? `تشغيل الفيديو: ${title}` : `Play the video: ${title}`} className="absolute inset-0 h-full w-full bg-black">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={picture(promo.poster, locale, [720, 1280])} alt="" width={720} height={1280} loading="lazy" decoding="async" className="h-full w-full object-cover" />
+              <span className="absolute inset-0 m-auto grid h-16 w-16 place-items-center rounded-full bg-[#f7c25c] text-[#140a26] shadow-xl">
+                <Play className="h-7 w-7 fill-current" />
+              </span>
+            </button>
+          )}
         </div>
         <div>
           <h2 className="flex items-center gap-3 text-2xl font-black sm:text-3xl">

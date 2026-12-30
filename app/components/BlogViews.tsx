@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { ArrowLeft, ArrowRight, CalendarDays, ChevronLeft, ChevronRight, Clock, PenLine, ShoppingCart } from 'lucide-react';
 import type { PostCard, ThemeCard } from '@/lib/content';
 import type { Locale, Post, Profile } from '@/lib/types';
-import { asset, marketUrl, pick, PLATFORMS, tagText, whatsappLink } from '@/lib/site';
+import { marketUrl, pick, picture, PLATFORMS, tagText, whatsappLink } from '@/lib/site';
 import { PageHead } from './PageHead';
 import { headingsOf, Prose, readingMinutes } from './Prose';
 import { ShareArticle } from './ShareArticle';
@@ -30,7 +30,7 @@ export function PostCardLink({ post }: { post: PostCard }) {
         {post.cover && (
           // eslint-disable-next-line @next/next/no-img-element
           <img
-            src={asset(post.cover)}
+            src={picture(post.cover, locale, post.cover_en)}
             alt=""
             width={post.cover_size?.[0]}
             height={post.cover_size?.[1]}
@@ -72,8 +72,10 @@ export function BlogIndex({ profile, posts }: { profile: Profile; posts: PostCar
   );
 }
 
-function IndexBody({ posts }: { posts: PostCard[] }) {
+function IndexBody({ posts: all }: { posts: PostCard[] }) {
   const { locale } = useLocale();
+  // the English blog lists what can be read in English
+  const posts = locale === 'ar' ? all : all.filter((post) => post.english);
   useEnglishTitle('Blog');
   const isAr = locale === 'ar';
   const Chevron = isAr ? ChevronLeft : ChevronRight;
@@ -138,7 +140,7 @@ function ThemeRow({ theme }: { theme: ThemeCard }) {
         {theme.cover && (
           // eslint-disable-next-line @next/next/no-img-element
           <img
-            src={asset(theme.cover)}
+            src={picture(theme.cover, locale, theme.cover_en)}
             alt=""
             width={theme.cover_size?.[0]}
             height={theme.cover_size?.[1]}
@@ -172,17 +174,17 @@ function ThemeRow({ theme }: { theme: ThemeCard }) {
   );
 }
 
-function PostBody({ profile, post, more, themes }: { profile: Profile; post: Post; more: PostCard[]; themes: ThemeCard[] }) {
-  const { locale } = useLocale();
+function PostBody({ profile, post, more: allMore, themes }: { profile: Profile; post: Post; more: PostCard[]; themes: ThemeCard[] }) {
+  const { locale, setLocale } = useLocale();
   const isAr = locale === 'ar';
   const Chevron = isAr ? ChevronLeft : ChevronRight;
-  const title = pick(post.title, locale);
-  useEnglishTitle(pick(post.title, 'en'));
-  // an article written in Arabic only keeps its Arabic text, right to left, when the site is in English
+  // an article written in Arabic only says so to an English reader, and offers the way to read it
   const arabicOnly = !isAr && !post.body.en?.trim();
-  const body = arabicOnly ? post.body.ar : pick(post.body, locale);
+  const title = (!isAr && !post.title.en && 'An article in Arabic') || pick(post.title, locale);
+  useEnglishTitle(post.title.en || 'Blog');
+  const more = isAr ? allMore : allMore.filter((other) => other.english);
+  const body = arabicOnly ? '' : pick(post.body, locale);
   const sections = headingsOf(body);
-  const listInArabic = isAr || arabicOnly;
   const minutes = readingMinutes(body);
   const ask = whatsappLink(profile.whatsapp, isAr ? `مرحباً، قرأت مقال «${pick(post.title, 'ar')}» وعندي سؤال` : `Hello, I read "${title}" and I have a question`);
 
@@ -201,39 +203,46 @@ function PostBody({ profile, post, more, themes }: { profile: Profile; post: Pos
 
       <header className="mt-6">
         <h1 className="text-3xl font-black leading-[1.45] sm:text-4xl sm:leading-[1.45]">{title}</h1>
-        <p className="mt-4 text-lg leading-relaxed text-white/60">{pick(post.summary, locale)}</p>
+        {(isAr || post.summary.en) && <p className="mt-4 text-lg leading-relaxed text-white/60">{pick(post.summary, locale)}</p>}
         <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-white/50">
           <span>{pick(profile.name, locale)}</span>
           <span className="inline-flex items-center gap-1.5">
             <CalendarDays className="h-4 w-4" />
             <time dateTime={post.date}>{dayText(post.date, locale)}</time>
           </span>
-          <span className="inline-flex items-center gap-1.5">
-            <Clock className="h-4 w-4" />
-            {isAr ? `${minutes.toLocaleString('ar-EG')} د قراءة` : `${minutes} min read`}
-          </span>
+          {!arabicOnly && (
+            <span className="inline-flex items-center gap-1.5">
+              <Clock className="h-4 w-4" />
+              {isAr ? `${minutes.toLocaleString('ar-EG')} د قراءة` : `${minutes} min read`}
+            </span>
+          )}
         </div>
         <ShareArticle path={`/blog/${post.slug}/`} title={title} />
       </header>
       </PageHead>
 
-      {post.cover && (
+      {post.cover && (isAr || post.cover_en) && (
         <div className="mt-8 overflow-hidden rounded-2xl border border-white/10">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={asset(post.cover)} alt={title} width={post.cover_size?.[0]} height={post.cover_size?.[1]} className="block h-auto w-full" />
+          <img src={picture(post.cover, locale, post.cover_en)} alt={title} width={post.cover_size?.[0]} height={post.cover_size?.[1]} className="block h-auto w-full" />
         </div>
       )}
 
-      {arabicOnly && <p className="mt-8 rounded-xl border border-white/10 bg-white/[0.03] px-4 py-3 text-sm text-white/60">This article is written in Arabic.</p>}
+      {arabicOnly && (
+        <div className="card mt-8 flex flex-col items-start gap-4 p-6">
+          <p className="text-white/75">This article is written in Arabic. We have not translated it into English yet.</p>
+          <button type="button" onClick={() => setLocale('ar')} className="btn btn-primary">Read it in Arabic</button>
+        </div>
+      )}
 
       {/* a long article opens with its sections, each a link down to it */}
       {sections.length >= 4 && (
-        <nav aria-label={listInArabic ? 'في هذا المقال' : 'In this article'} dir={arabicOnly ? 'rtl' : undefined} lang={arabicOnly ? 'ar' : undefined} className="card mt-8 p-5 sm:p-6">
-          <h2 className="text-base font-black text-white">{listInArabic ? 'في هذا المقال' : 'In this article'}</h2>
+        <nav aria-label={isAr ? 'في هذا المقال' : 'In this article'} className="card mt-8 p-5 sm:p-6">
+          <h2 className="text-base font-black text-white">{isAr ? 'في هذا المقال' : 'In this article'}</h2>
           <ol className="mt-3 space-y-2 text-[0.95rem] leading-relaxed">
             {sections.map((name, index) => (
               <li key={index} className="flex gap-3">
-                <span className="w-5 shrink-0 text-white/35">{(index + 1).toLocaleString(listInArabic ? 'ar-EG' : 'en')}</span>
+                {!sections.some((s) => /^\s*[\d٠-٩]+\s*[.)\-–:]/.test(s)) && <span className="w-5 shrink-0 text-white/35">{(index + 1).toLocaleString(isAr ? 'ar-EG' : 'en')}</span>}
                 <a href={`#section-${index + 1}`} className="text-white/75 underline-offset-4 hover:text-brand-200 hover:underline">
                   {name}
                 </a>
@@ -243,7 +252,7 @@ function PostBody({ profile, post, more, themes }: { profile: Profile; post: Pos
         </nav>
       )}
 
-      <div className="mt-10" dir={arabicOnly ? 'rtl' : undefined} lang={arabicOnly ? 'ar' : undefined}>
+      <div className="mt-10">
         <Prose text={body} />
       </div>
 
