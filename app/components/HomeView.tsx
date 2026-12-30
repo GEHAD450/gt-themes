@@ -8,6 +8,7 @@ import type { FILM } from '@/lib/promos';
 import type { Profile } from '@/lib/types';
 import { HOME_FAQ } from '@/lib/guides';
 import { iconOf } from '@/lib/icons';
+import { HOME_PRICES } from '@/lib/services';
 import { pick, whatsappLink } from '@/lib/site';
 import { Answers } from './Answers';
 import { PostCardLink } from './BlogViews';
@@ -139,6 +140,13 @@ function HomeBody({ profile, themes, posts: allPosts, film }: { profile: Profile
                   <div className="two">
                     <div>
                       <p>{pick(service.text, locale)}</p>
+                      {HOME_PRICES[service.icon] && (
+                        <ul className="serv-price">
+                          {HOME_PRICES[service.icon].map((line, at) => (
+                            <li key={at}>{pick(line, locale)}</li>
+                          ))}
+                        </ul>
+                      )}
                       {service.tags && service.tags.length > 0 && (
                         <ul className="tags">
                           {service.tags.map((tag, at) => (
@@ -162,6 +170,12 @@ function HomeBody({ profile, themes, posts: allPosts, film }: { profile: Profile
                 </details>
               );
             })}
+          </div>
+          <div className="act after">
+            <Link href="/services/" className="b2">
+              {isAr ? 'ما تشمله كل خدمة وسعرها' : 'What each service covers and costs'}
+              <Arrow className="h-5 w-5" />
+            </Link>
           </div>
         </section>
       )}

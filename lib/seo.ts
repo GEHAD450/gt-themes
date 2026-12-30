@@ -1,4 +1,5 @@
 import type { Platform, Profile, Theme } from './types';
+import { PRICED } from './services';
 import { absolute, PLATFORMS, SOCIAL_LINKS } from './site';
 import type { FILM, Promo } from './promos';
 import { embedUrl, isoDuration, type Tutorial } from './tutorials';
@@ -164,6 +165,37 @@ export const faqData = (items: { q: string; a: string }[]) => ({
     '@type': 'Question',
     name: item.q,
     acceptedAnswer: { '@type': 'Answer', text: item.a },
+  })),
+});
+
+/** The services with a price: what each covers, for stores in Saudi Arabia. */
+export const servicesData = () => ({
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  '@id': absolute('/services/#services'),
+  name: 'خدمات GT-THEMES لمتاجر سلة وزد',
+  itemListElement: PRICED.map((service, index) => ({
+    '@type': 'ListItem',
+    position: index + 1,
+    item: {
+      '@type': 'Service',
+      '@id': absolute(`/services/#${service.id}`),
+      name: service.name.ar,
+      alternateName: service.name.en,
+      description: service.text.ar,
+      url: absolute(`/services/#${service.id}`),
+      areaServed: 'SA',
+      provider: { '@type': 'Organization', '@id': absolute('/#organization'), name: 'GT-THEMES', url: absolute('/') },
+      offers: {
+        '@type': 'Offer',
+        priceCurrency: 'SAR',
+        ...(service.from
+          ? { priceSpecification: { '@type': 'PriceSpecification', minPrice: service.price, priceCurrency: 'SAR' } }
+          : service.monthly
+            ? { priceSpecification: { '@type': 'UnitPriceSpecification', price: service.price, priceCurrency: 'SAR', unitCode: 'MON', unitText: 'شهر' } }
+            : { price: service.price }),
+      },
+    },
   })),
 });
 

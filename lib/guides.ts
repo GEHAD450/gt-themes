@@ -53,7 +53,7 @@ export const HOME_FAQ: Answer[] = [
       'لا. الأقسام والصور والألوان تُعدَّل من محرر الثيم في لوحة التحكم دون كود، ولكل قسم في ثيماتنا شرح مصوّر. وإن كنت تفضّل أن يصلك المتجر جاهزاً، فهذه خدمة تجهيز المتاجر.',
       'No. Sections, pictures and colours are edited in the theme editor of your control panel without code, and every section of our themes has an illustrated guide. If you would rather get the store ready-made, that is our store setup service.',
     ),
-    more: { href: '/#services', label: t('خدماتنا', 'Our services') },
+    more: { href: '/services/', label: t('خدماتنا وأسعارها', 'Our services and prices') },
   },
   {
     q: t('ثيم جاهز أم تصميم خاص؟', 'A ready theme or a custom one?'),

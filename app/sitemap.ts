@@ -31,6 +31,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/',
     '/platform/salla/',
     '/platform/zid/',
+    '/services/',
     '/demos/',
     '/tutorials/',
     '/which-theme/',

@@ -225,7 +225,7 @@ export function Shell({ profile, long = false, children }: { profile: Profile; l
   // the logo already leads home, so the wide menu leaves "Home" out; the phone menu lists it
   const links = [
     { href: '/', label: isAr ? 'الرئيسية' : 'Home', on: pathname === '/', phoneOnly: true },
-    { href: '/#services', label: isAr ? 'خدماتنا' : 'Services', on: false },
+    { href: '/services/', label: isAr ? 'خدماتنا' : 'Services', on: pathname.startsWith('/services') },
     { href: '/platform/salla/', label: isAr ? 'ثيمات سلة' : 'Salla themes', on: pathname.startsWith('/platform/salla') },
     { href: '/platform/zid/', label: isAr ? 'ثيمات زد' : 'Zid themes', on: pathname.startsWith('/platform/zid') },
     { href: '/demos/', label: isAr ? 'متاجر تجريبية' : 'Live demos', on: pathname.startsWith('/demos') },
@@ -290,6 +290,7 @@ export function Shell({ profile, long = false, children }: { profile: Profile; l
         </div>
         <nav aria-label={isAr ? 'روابط الموقع' : 'Site links'} className="foot-links">
           {[
+            { href: '/services/', label: isAr ? 'خدماتنا وأسعارها' : 'Our services and prices' },
             { href: '/tutorials/', label: isAr ? 'طريقة تركيب الثيمات بالفيديو' : 'How to install a theme, on video' },
             { href: '/demos/', label: isAr ? 'متاجر تجريبية حيّة' : 'Live demo stores' },
             { href: '/which-theme/', label: isAr ? 'أي ثيم يناسب متجرك؟' : 'Which theme suits your store?' },

@@ -646,3 +646,68 @@ html[dir='ltr'] .slide .say :is(h1, h2) { font-size: clamp(32px, 9vw, 52px); }
 
 /* a theme's picture beside its name */
 .compare .pic { display: inline-block; max-width: none; width: 92px; height: 58px; margin-inline-end: 14px; border-radius: 11px; object-fit: cover; object-position: 50% 0; vertical-align: middle; }
+
+/* ---- the services page: two priced offers side by side, the way of an order, and two plain lists ---- */
+.offers { display: grid; }
+.offer { display: flex; flex-direction: column; padding: 56px var(--edge) 60px; }
+.offer.gold { background: var(--gold); --accent: var(--ink); --b: var(--ink); --bt: #fff; }
+.offer.deep { background: var(--deep); }
+.offer.care { background: var(--vio); }
+.offer.mild { background: #d9d0ee; --accent: var(--vio); --b: var(--ink); }
+.offer h2 { font-weight: 900; font-size: clamp(25px, 6.6vw, 30px); line-height: 1.5; text-wrap: balance; }
+.offer-text { margin-top: 8px; font-size: 17px; line-height: 1.8; max-width: 46ch; }
+.offer-price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 14px; margin-top: 22px; font-weight: 800; font-size: 20px; }
+.offer-price b { font-weight: 900; font-size: clamp(76px, 24vw, 104px); line-height: 1.1; letter-spacing: -.045em; font-variant-numeric: lining-nums; }
+.offer-note { margin-top: 6px; font-size: 16px; line-height: 1.75; max-width: 46ch; }
+.offer .points { margin: 26px 0 32px; padding-top: 26px; border-top: 2px solid var(--line); font-size: 17px; line-height: 1.7; }
+.offer .b1 { margin-top: auto; }
+.site .offer .b1:hover { background: #fff; color: var(--ink); }
+@media (max-width: 599px) { .offer:is(.care, .mild) .offer-price b { font-size: 21.5vw; } .offer:is(.care, .mild) .offer-price { gap: 0 9px; font-size: 18px; } }
+.offer-hours { margin-top: 34px; text-align: center; font-size: 15.5px; }
+
+.way { display: grid; max-width: 1120px; margin-inline: auto; }
+.way li { position: relative; padding: 0 0 34px; padding-inline-start: 74px; }
+.way li::before { content: ''; position: absolute; inset-block: 50px 6px; inset-inline-start: 23px; width: 3px; background: var(--line); }
+.way li:last-child { padding-bottom: 0; }
+.way li:last-child::before { display: none; }
+.way b { position: absolute; top: 0; inset-inline-start: 0; width: 48px; height: 48px; display: grid; place-items: center; border-radius: 15px; background: var(--vio); color: #fff; font-weight: 900; font-size: 22px; line-height: 1; }
+.way h3 { font-weight: 800; font-size: 21px; line-height: 1.6; padding-top: 6px; }
+.way p { margin-top: 4px; font-size: 16.5px; line-height: 1.8; max-width: 44ch; }
+
+.lists { display: grid; gap: 46px; max-width: 1120px; margin-inline: auto; }
+.lists h2 { font-weight: 900; font-size: clamp(23px, 6vw, 27px); line-height: 1.5; text-wrap: balance; }
+.lists .points { margin-top: 18px; font-size: 17px; line-height: 1.7; }
+
+.serv-price { display: grid; gap: 4px; margin-top: 14px; font-weight: 800; font-size: 18px; line-height: 1.7; color: var(--accent); }
+/* on a phone the home page's services stand in the middle, with room around every part, and the button comes last */
+@media (max-width: 899px) {
+  .serv .rows summary { position: relative; flex-direction: column; gap: 14px; padding: 34px 44px; text-align: center; }
+  .serv .rows summary::after { position: absolute; top: 48px; inset-inline-end: 4px; }
+  .serv .rows summary .mark { width: 58px; height: 58px; border-radius: 18px; }
+  .serv .rows summary .mark svg { width: 28px; height: 28px; }
+  .serv .rows summary h3 { font-size: 22px; line-height: 1.6; }
+  .serv .rows details[open] summary { padding-bottom: 18px; }
+  .serv .rows details > div { padding: 0 6px 48px; line-height: 1.95; }
+  .serv .rows .two { gap: 30px; text-align: center; }
+  .serv .rows .two > div { display: contents; }
+  .serv .rows .two > div > p { max-width: 34ch; margin-inline: auto; text-wrap: balance; }
+  .serv .rows .tags { order: 1; justify-content: center; margin: 0; }
+  .serv .rows .points { order: 2; gap: 16px; }
+  .serv .rows .points li { display: block; max-width: 32ch; margin-inline: auto; text-wrap: balance; }
+  .serv .rows .points li::before { display: none; }
+  .serv .rows .two .b1 { order: 3; width: 100%; margin-top: 4px; }
+  .serv-price { margin: 0; gap: 10px; font-size: 19px; }
+}
+@media (min-width: 900px) {
+  .offers { grid-template-columns: 1fr 1fr; }
+  .offer { padding: clamp(60px, 5vw, 92px) clamp(40px, 6vw, 110px); }
+  .offer h2, .lists h2 { font-size: clamp(28px, 2.4vw, 40px); }
+  .offer-price b { font-size: clamp(110px, 10.4vw, 176px); }
+  .offer-text, .offer-note { min-height: 3.6em; }
+  .offer .b1 { align-self: flex-start; }
+  .way { grid-template-columns: repeat(4, 1fr); gap: 28px; }
+  .way li { padding: 74px 0 0; }
+  .way li::before { inset-block: 23px auto; inset-inline: 62px -14px; width: auto; height: 3px; }
+  .way li:last-child::before { display: none; }
+  .lists { grid-template-columns: 1fr 1fr; gap: 80px; }
+}

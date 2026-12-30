@@ -1,5 +1,6 @@
 import { getPosts, getProfile, getThemes } from '@/lib/content';
 import { SITE_DESCRIPTION } from '@/lib/seo';
+import { PRICED } from '@/lib/services';
 import { absolute, offerText, PLATFORMS } from '@/lib/site';
 
 /**
@@ -37,6 +38,7 @@ export function GET(): Response {
     '## الخدمات',
     '',
     ...services.map((service) => `- ${service.title.ar} (${service.title.en}): ${line(service.text.ar)}`),
+    ...PRICED.map((service) => `- ${service.name.ar} (${service.name.en}): ${service.from ? 'يبدأ من ' : ''}${service.price} ريال${service.monthly ? ' شهريًا' : ''}. ${absolute('/services/')}`),
     '',
     '## صفحات مهمة',
     '',
