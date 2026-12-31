@@ -1,0 +1,3168 @@
+{
+  "slug": "bahja",
+  "platform": "zid",
+  "hidden": true,
+  "name": {
+    "ar": "بهجة",
+    "en": "Bahja"
+  },
+  "tagline": {
+    "ar": "ثيم متاجر الهدايا والورد على زد: علبة تُفتح، وورق يختاره العميل، وبطاقة يكتبها",
+    "en": "A theme for gift and flower stores on Zid: a box that opens, paper the shopper picks and a card they write"
+  },
+  "summary": {
+    "ar": "بهجة ثيم لمتاجر زد التي تبيع الهدايا والورد، ومستلزمات الأطفال، والعطور والبخور، والإكسسوارات. يفتح الزائر علبة في أول الصفحة، ويختار لون الورق والشريط، ويكتب كلمات البطاقة ويراها قبل الشراء، ويركّب هديته من قطع متجرك. ويأتي بأربعة تصميمات جاهزة و32 قسمًا، منها نوافذ المناسبات، ولمن الهدية، وكم الميزانية، واسم على الشريط، وعدّاد التوصيل، وهدايا الشركات، وستة ألوان كاملة.",
+    "en": "Bahja is a theme for Zid stores that sell gifts and flowers, baby and children’s goods, perfume and incense, and accessories. Visitors open a box at the top of the page, choose the paper and ribbon, write the card and read it before buying, and build their own gift from your pieces. It comes with four ready designs and 32 sections, among them occasion windows, who is it for, what is the budget, a name on the ribbon, a delivery counter, company gifts and six full palettes."
+  },
+  "seo": {
+    "title": {
+      "ar": "ثيم بهجة لمتاجر الهدايا والورد على زد",
+      "en": "Bahja: gift and flower store theme for Zid"
+    },
+    "description": {
+      "ar": "ثيم زد لمتاجر الهدايا والورد ومستلزمات الأطفال والعطور والبخور والإكسسوارات، بأربعة متاجر تجريبية و32 قسمًا. طريقة تركيب وتثبيت ثيم على متجر زد مع شرح مصوّر.",
+      "en": "A Zid theme for gifts, flowers, baby goods, perfume and accessories, with four demo stores and 32 sections. How to install a theme on a Zid store, illustrated."
+    }
+  },
+  "cover": "/docs/bahja/cover.webp",
+  "price": 450,
+  "price_was": 890,
+  "price_label": {
+    "ar": "عرض إطلاق",
+    "en": "Launch offer"
+  },
+  "demos": [
+    {
+      "label": {
+        "ar": "بهجة: هدايا لكل مناسبة",
+        "en": "Bahja: gifts for every occasion"
+      },
+      "url": "https://esarce.zid.store",
+      "image": "/docs/bahja/look-bahja.webp"
+    },
+    {
+      "label": {
+        "ar": "بتلة: ورد ونباتات",
+        "en": "Batla: flowers and plants"
+      },
+      "url": "https://ugndyu.zid.store",
+      "image": "/docs/bahja/look-batla.webp"
+    },
+    {
+      "label": {
+        "ar": "مهد: مستلزمات أطفال وهدايا مواليد",
+        "en": "Mahd: baby and children’s goods"
+      },
+      "url": "https://t75f3h.zid.store",
+      "image": "/docs/bahja/look-mahd.webp"
+    },
+    {
+      "label": {
+        "ar": "وقار: إكسسوارات وعطور وبخور",
+        "en": "Waqar: accessories, perfume, incense"
+      },
+      "url": "https://j7pzj2.zid.store",
+      "image": "/docs/bahja/look-waqar.webp"
+    }
+  ],
+  "highlights": [
+    {
+      "ar": "علبة هدية تُفك فيونكتها في أول الصفحة ويخرج منها منتجك",
+      "en": "A gift box unties at the top of the page and your product comes out"
+    },
+    {
+      "ar": "أربعة متاجر تجريبية: هدايا، وورد، ومستلزمات أطفال، وإكسسوارات وعطور",
+      "en": "Four demo stores: gifts, flowers, baby goods, accessories and perfume"
+    },
+    {
+      "ar": "32 قسمًا للصفحة الرئيسية",
+      "en": "32 home page sections"
+    },
+    {
+      "ar": "يختار العميل الورق والشريط ويكتب البطاقة ويراها قبل الشراء",
+      "en": "Shoppers pick paper and ribbon, write the card and read it before buying"
+    },
+    {
+      "ar": "«ركّب هديتك»: علبة تمتلئ والإجمالي يتغير معها",
+      "en": "Build your gift: a box that fills while the total changes"
+    },
+    {
+      "ar": "عربي وإنجليزي كاملان، ومصمَّم للجوال أولًا",
+      "en": "Complete in Arabic and English, made for phones first"
+    }
+  ],
+  "groups": [
+    {
+      "id": "start",
+      "title": {
+        "ar": "البداية",
+        "en": "Getting started"
+      },
+      "sections": [
+        {
+          "id": "install",
+          "title": {
+            "ar": "طريقة تركيب ثيم بهجة وتثبيته على متجرك في زد",
+            "en": "How to install Bahja on your Zid store"
+          },
+          "image": "/docs/bahja/install.webp",
+          "image_mobile": "/docs/bahja/install-m.webp",
+          "text": {
+            "ar": "بعد إضافة ثيم بهجة إلى متجرك في زد، فعّله ثم افتح محرر التخصيص. كل ما في هذا الدليل يُضبط من المحرر ومن لوحة زد، دون أي كود.",
+            "en": "After adding Bahja to your Zid store, activate it and open the customiser. Everything in this guide is set in the customiser and the Zid dashboard, with no code."
+          },
+          "steps": {
+            "ar": [
+              "من لوحة التحكم ← المتجر الإلكتروني ← تصميم المتجر.",
+              "اختر ثيم بهجة من ثيماتك ثم فعّله.",
+              "افتح محرر التخصيص.",
+              "اختر أحد التصميمات الجاهزة، ثم ابدأ بتغيير النصوص والمنتجات."
+            ],
+            "en": [
+              "In the dashboard, go to Online Store → Store design.",
+              "Pick Bahja from your themes and activate it.",
+              "Open the customiser.",
+              "Pick one of the ready designs, then start changing texts and products."
+            ]
+          },
+          "tip": {
+            "ar": "جهّز قبل البدء: الشعار، وصورة لكل منتج بخلفية شفافة إن أمكن، وصورًا لمناسباتك، وألوان الورق والشريط التي تغلّف بها.",
+            "en": "Have these ready first: your logo, a picture of every product, with no background if you can, pictures of your occasions, and the paper and ribbon colours you wrap with."
+          }
+        },
+        {
+          "id": "looks",
+          "title": {
+            "ar": "التصميمات الجاهزة",
+            "en": "The ready designs"
+          },
+          "image": "/docs/bahja/looks.webp",
+          "image_mobile": "/docs/bahja/looks-m.webp",
+          "text": {
+            "ar": "يأتي بهجة بأربعة تصميمات، لكل منها ألوانه وخطه وأول شاشة وترتيب أقسام: بهجة لمتاجر الهدايا، وبتلة لمحلات الورد، ومهد لمستلزمات الأطفال وهدايا المواليد، ووقار للإكسسوارات والعطور والبخور.",
+            "en": "Bahja comes with four designs, each with its own colours, type, first screen and order of sections: Bahja for gift stores, Batla for florists, Mahd for baby and children’s goods, Waqar for accessories, perfume and incense."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم «التصميمات الجاهزة».",
+              "اختر الأقرب إلى ما تبيعه.",
+              "غيّر الصور والنصوص، واختر منتجاتك في كل قسم."
+            ],
+            "en": [
+              "Open the customiser, then the ready designs.",
+              "Pick the one closest to what you sell.",
+              "Change the pictures and texts and pick your products in each section."
+            ]
+          },
+          "tip": {
+            "ar": "التصميم الجاهز نقطة بداية. يمكنك خلط أقسام من أكثر من تصميم، فكلها في الثيم نفسه.",
+            "en": "A ready design is a starting point. You can mix sections from several designs; all of them are in the same theme."
+          }
+        }
+      ]
+    },
+    {
+      "id": "header-group",
+      "title": {
+        "ar": "أعلى الصفحة وشريط الجوال",
+        "en": "Header and phone bar"
+      },
+      "sections": [
+        {
+          "id": "strip-bar",
+          "title": {
+            "ar": "شريط الإعلانات أعلى الصفحة",
+            "en": "The announcement strip"
+          },
+          "image": "/docs/bahja/strip-bar.webp",
+          "image_mobile": "/docs/bahja/strip-bar-m.webp",
+          "text": {
+            "ar": "جمل قصيرة فوق الهيدر، تتبدل أو تمر متصلة.",
+            "en": "Short lines above the header that change or pass in one run."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم الهيدر ← «شريط الإعلانات».",
+              "اكتب جملتين أو ثلاثًا، ولكل جملة رابط إن أردت.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then the header → «شريط الإعلانات» (Announcement bar).",
+              "Write two or three lines, each with a link if you like.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الجمل",
+              "label_en": "Lines",
+              "note": {
+                "ar": "جملة لكل خبر.",
+                "en": "A line for each piece of news."
+              }
+            },
+            {
+              "label": "شريط يتحرك بدل الجملة الواحدة",
+              "label_en": "Moving lines instead of one line at a time",
+              "note": {
+                "ar": "يجعل الجمل تمر متصلة.",
+                "en": "Makes the lines pass in one run."
+              }
+            }
+          ]
+        },
+        {
+          "id": "head",
+          "title": {
+            "ar": "شكل الهيدر",
+            "en": "The header"
+          },
+          "image": "/docs/bahja/head.webp",
+          "image_mobile": "/docs/bahja/head-m.webp",
+          "text": {
+            "ar": "الشعار والقائمة والبحث والسلة، بأربعة ترتيبات، ويصبح شفافًا فوق السلايدر.",
+            "en": "Logo, menu, search and cart in four arrangements, see-through over the slider."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم الهيدر ← «الهيدر».",
+              "اختر الترتيب ثم الارتفاع.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then the header → «الهيدر» (Header).",
+              "Choose the arrangement, then the height.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل الهيدر على الكمبيوتر",
+              "label_en": "Header layout on computers",
+              "note": {
+                "ar": "الشعار في الوسط، أو في البداية، أو فوق القائمة، أو الشعار وزر القائمة فقط.",
+                "en": "The logo in the middle, at the start, above the menu, or just the logo and a menu button."
+              }
+            },
+            {
+              "label": "شفاف فوق الواجهة إذا كانت صورة كبيرة (الشكلان 1 و3)",
+              "label_en": "See-through over a first screen with a large picture (looks 1 and 3)",
+              "note": {
+                "ar": "شفاف فوق السلايدر الرئيسي.",
+                "en": "See-through over the main slider."
+              }
+            },
+            {
+              "label": "السلة تفتح من الجانب",
+              "label_en": "Cart opens from the side",
+              "note": {
+                "ar": "تفتح السلة في الجانب بدل صفحتها.",
+                "en": "Opens the cart at the side in place of its page."
+              }
+            }
+          ]
+        },
+        {
+          "id": "menu",
+          "title": {
+            "ar": "القائمة وصورها",
+            "en": "The menu and its pictures"
+          },
+          "image": "/docs/bahja/menu.webp",
+          "image_mobile": "/docs/bahja/menu-m.webp",
+          "text": {
+            "ar": "القائمة تأتي من لوحة زد، وتظهر بجانب كل تصنيف صورته. وتفتح بطاقة صغيرة تحت الاسم، أو صف صور بعرض الشاشة.",
+            "en": "The menu comes from the Zid dashboard, with each category’s picture beside its name. It opens as a small card under the name, or as a row of pictures across the screen."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم الهيدر ← «القائمة».",
+              "رتّب القائمة من لوحة زد ← المتجر الإلكتروني ← القوائم.",
+              "اختر شكل القائمة المنسدلة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then the header → «القائمة» (Menu).",
+              "Arrange the menu in the Zid dashboard → Online store → Menus.",
+              "Choose how it opens.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل القائمة المنسدلة",
+              "label_en": "Drop menu look",
+              "note": {
+                "ar": "بطاقة صغيرة، أو بعرض الشاشة.",
+                "en": "A small card, or the width of the screen."
+              }
+            },
+            {
+              "label": "صورة كل قسم بجانب اسمه داخل القائمة",
+              "label_en": "The picture of each category beside its name",
+              "note": {
+                "ar": "صور التصنيفات بجانب أسمائها.",
+                "en": "Category pictures beside their names."
+              }
+            },
+            {
+              "label": "صور القوائم الكبيرة",
+              "label_en": "Pictures in the wide menus",
+              "note": {
+                "ar": "صورة لبند ليس تصنيفًا.",
+                "en": "A picture for an entry that is not a category."
+              }
+            }
+          ]
+        },
+        {
+          "id": "search",
+          "title": {
+            "ar": "البحث السريع",
+            "en": "Quick search"
+          },
+          "image": "/docs/bahja/search.webp",
+          "image_mobile": "/docs/bahja/search-m.webp",
+          "text": {
+            "ar": "نافذة بحث تعرض المنتجات أثناء الكتابة، وتقترح كلمات جاهزة.",
+            "en": "A search window that shows products while typing and suggests words."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم الهيدر ← «البحث».",
+              "اكتب الكلمات المقترحة مفصولة بفاصلة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then the header → «البحث» (Search).",
+              "Write the suggested words separated by commas.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "كلمات مقترحة تحت البحث (افصل بينها بفاصلة)",
+              "label_en": "Suggested words under the search (separate them with commas)",
+              "note": {
+                "ar": "أسماء هداياك الأكثر طلبًا.",
+                "en": "The names of your most wanted gifts."
+              }
+            }
+          ]
+        },
+        {
+          "id": "dock",
+          "title": {
+            "ar": "شريط الجوال السفلي",
+            "en": "The bottom bar on phones"
+          },
+          "image": "/docs/bahja/dock.webp",
+          "image_mobile": "/docs/bahja/dock-m.webp",
+          "text": {
+            "ar": "أزرار ثابتة أسفل الجوال: القائمة، والبحث، والسلة، والحساب.",
+            "en": "Fixed buttons at the bottom of phones: the menu, search, cart and account."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «شريط الجوال السفلي».",
+              "شغّل الشريط أو أوقفه، وغيّر ترتيب أزراره.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «شريط الجوال السفلي» (Phone bottom bar).",
+              "Turn the bar on or off and change its buttons.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "أزرار الشريط (من 3 إلى 5)",
+              "label_en": "Buttons of the bar (3 to 5)",
+              "note": {
+                "ar": "الأزرار وترتيبها.",
+                "en": "The buttons and their order."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "title": {
+        "ar": "أقسام الصفحة الرئيسية",
+        "en": "Home page sections"
+      },
+      "sections": [
+        {
+          "id": "hero",
+          "title": {
+            "ar": "السلايدر الرئيسي",
+            "en": "Main slider"
+          },
+          "image": "/docs/bahja/hero.webp",
+          "image_mobile": "/docs/bahja/hero-m.webp",
+          "text": {
+            "ar": "أول ما يراه الزائر: علبة هدية تُفك فيونكتها ويخرج منها منتجك وسط الورد، أو صورة، أو فيديو. ولكل شريحة لونها ونصها وزراها.",
+            "en": "The first thing visitors see: a gift box that unties and opens on your product among flowers, or a picture, or a film. Each slide has its own colour, text and two buttons."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «السلايدر الرئيسي»، أو اضغط عليه إن كان موجودًا.",
+              "أضف شريحة لكل نوع من هداياك.",
+              "اختر ما يظهر في الشريحة، ثم ارفع صورته.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «السلايدر الرئيسي» (Main slider), or click it if it is already there.",
+              "Add a slide for each kind of gift.",
+              "Choose what the slide shows, then upload its picture.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "بجانب النص",
+              "label_en": "Beside the text",
+              "note": {
+                "ar": "علبة تُفتح على صورة منتجك، أو صورة فقط، أو خلفية بنص.",
+                "en": "A box opening on your product, a picture alone, or a background with text."
+              }
+            },
+            {
+              "label": "صورة الهدية داخل العلبة أو بجانب النص (بلا خلفية أفضل)",
+              "label_en": "Picture in the box or beside the text (no background is best)",
+              "note": {
+                "ar": "صورة المنتج الذي يخرج من العلبة، بخلفية شفافة.",
+                "en": "The product that comes out of the box, with no background."
+              }
+            },
+            {
+              "label": "فيديو الخلفية (اختياري)",
+              "label_en": "Background video (optional)",
+              "note": {
+                "ar": "فيديو في خلفية الشريحة، ومعه خانة لفيديو الجوال.",
+                "en": "A film behind the slide, with a field for the phone’s film."
+              }
+            },
+            {
+              "label": "أوراق ملونة تتطاير عند الفتح",
+              "label_en": "Petals fly when the box opens",
+              "note": {
+                "ar": "أوراق ملونة تتطاير حين تُفتح العلبة.",
+                "en": "Coloured petals fly when the box opens."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "الصورة بخلفية شفافة تبدو كأنها خرجت من العلبة فعلًا. إن لم تتوفر فاختر «صورة».",
+            "en": "A picture with no background really looks as if it came out of the box. If you have none, choose “Picture”."
+          }
+        },
+        {
+          "id": "count",
+          "title": {
+            "ar": "عدّاد التوصيل",
+            "en": "Delivery clock"
+          },
+          "image": "/docs/bahja/count.webp",
+          "image_mobile": "/docs/bahja/count-m.webp",
+          "text": {
+            "ar": "سطر يقول للزائر هل تصل هديته اليوم أم غدًا، وكم بقي من الوقت، وسيارة توصيل تتقدم على الطريق.",
+            "en": "A line that tells visitors whether a gift arrives today or tomorrow, how long is left, with a delivery van moving along the road."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «عدّاد التوصيل»، أو اضغط عليه إن كان موجودًا.",
+              "حدد آخر ساعة للطلب بتوقيت السعودية.",
+              "اكتب ما يظهر قبل الموعد وما يظهر بعده.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «عدّاد التوصيل» (Delivery clock), or click it if it is already there.",
+              "Set the last hour to order, Saudi time.",
+              "Write what shows before that hour and after it.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "آخر ساعة للطلب بتوقيت السعودية",
+              "label_en": "Last hour to order, Saudi time",
+              "note": {
+                "ar": "بعدها ينتقل العدّاد إلى الغد.",
+                "en": "After it the counter moves to tomorrow."
+              }
+            },
+            {
+              "label": "لا توصيل يوم الجمعة",
+              "label_en": "No delivery on Friday",
+              "note": {
+                "ar": "إن كنت لا توصّل يوم الجمعة.",
+                "en": "If you do not deliver on Fridays."
+              }
+            }
+          ]
+        },
+        {
+          "id": "occ",
+          "title": {
+            "ar": "المناسبات: نوافذ تُفتح",
+            "en": "Occasions: windows that open"
+          },
+          "image": "/docs/bahja/occ.webp",
+          "image_mobile": "/docs/bahja/occ-m.webp",
+          "text": {
+            "ar": "نوافذ مغلقة عليها اسم المناسبة، تُفتح فتظهر صورتها، والضغط ينقل إلى هداياها.",
+            "en": "Closed windows with the name of an occasion. They open on its picture, and a press goes to its gifts."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «المناسبات: نوافذ تُفتح»، أو اضغط عليه إن كان موجودًا.",
+              "أضف نافذة لكل مناسبة واختر تصنيفها.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «المناسبات: نوافذ تُفتح» (Occasions: windows that open), or click it if it is already there.",
+              "Add a window for each occasion and pick its category.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "متى تُفتح؟",
+              "label_en": "When do they open?",
+              "note": {
+                "ar": "تُفتح وحدها حين تظهر، أو حين يمر عليها الزائر.",
+                "en": "They open by themselves when seen, or when the visitor passes over."
+              }
+            },
+            {
+              "label": "لون الدرفتين",
+              "label_en": "Colour of the doors",
+              "note": {
+                "ar": "لون النافذة وهي مغلقة.",
+                "en": "The colour of the closed window."
+              }
+            }
+          ]
+        },
+        {
+          "id": "goods",
+          "title": {
+            "ar": "صف منتجات",
+            "en": "Products"
+          },
+          "image": "/docs/bahja/goods.webp",
+          "image_mobile": "/docs/bahja/goods-m.webp",
+          "text": {
+            "ar": "صف منتجات أو شبكة، وله حتى خمسة تبويبات، لكل تبويب مصدره.",
+            "en": "A row or a grid of products with up to five tabs, each with its own source."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «صف منتجات»، أو اضغط عليه إن كان موجودًا.",
+              "سمِّ التبويب واختر مصدره: الأحدث، أو الأكثر طلبًا، أو تصنيف، أو منتجات تختارها.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «صف منتجات» (Products), or click it if it is already there.",
+              "Name the tab and choose its source: newest, best sellers, a category or products you pick.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الشكل",
+              "label_en": "Look",
+              "note": {
+                "ar": "صف يتحرك أو شبكة ثابتة.",
+                "en": "A moving row or a still grid."
+              }
+            },
+            {
+              "label": "حركة الصف",
+              "label_en": "Movement of the row",
+              "note": {
+                "ar": "مستمرة بلا توقف، أو بطاقة بعد بطاقة، أو باليد والأسهم فقط.",
+                "en": "Never stopping, one card after another, or by hand and arrows only."
+              }
+            },
+            {
+              "label": "كم منتجًا؟",
+              "label_en": "How many products?",
+              "note": {
+                "ar": "عدد المنتجات في كل تبويب.",
+                "en": "Products in each tab."
+              }
+            }
+          ]
+        },
+        {
+          "id": "who",
+          "title": {
+            "ar": "لمن الهدية؟",
+            "en": "Who is it for?"
+          },
+          "image": "/docs/bahja/who.webp",
+          "image_mobile": "/docs/bahja/who-m.webp",
+          "text": {
+            "ar": "يختار الزائر لمن الهدية: لها، له، لأمي، لطفل، فتظهر ثلاث هدايا تناسبه.",
+            "en": "The visitor picks who the gift is for: her, him, mum, a child, and three fitting gifts appear."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «لمن الهدية؟»، أو اضغط عليه إن كان موجودًا.",
+              "أضف شخصًا، ثم اختر له ثلاثة منتجات.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «لمن الهدية؟» (Who is it for?), or click it if it is already there.",
+              "Add a person, then pick three products for them.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "صورة كبيرة",
+              "label_en": "Large picture",
+              "note": {
+                "ar": "صورة تعبّر عن الشخص، والأفضل أن تكون طولية.",
+                "en": "A picture that suits the person, best if tall."
+              }
+            },
+            {
+              "label": "تتنقل وحدها",
+              "label_en": "Moves by itself",
+              "note": {
+                "ar": "تنتقل البطاقات وحدها.",
+                "en": "The cards change by themselves."
+              }
+            }
+          ]
+        },
+        {
+          "id": "maker",
+          "title": {
+            "ar": "ركّب هديتك",
+            "en": "Build your gift"
+          },
+          "image": "/docs/bahja/maker.webp",
+          "image_mobile": "/docs/bahja/maker-m.webp",
+          "text": {
+            "ar": "يركّب العميل هديته بنفسه: يختار حجم العلبة، ثم لون الورق والشريط، ثم القطع، ثم كلمات البطاقة، ويرى العلبة تمتلئ والإجمالي يتغير.",
+            "en": "Shoppers build the gift themselves: the box, the paper and ribbon, the pieces and the words on the card, watching it fill and the total change."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «ركّب هديتك»، أو اضغط عليه إن كان موجودًا.",
+              "أضف في زد منتجًا لكل حجم علبة بسعره، ومعه خانتا نص: «بطاقة الإهداء» و«محتويات الهدية».",
+              "اختر هذه المنتجات في «أحجام العلب» واكتب سعة كل علبة.",
+              "اختر القطع التي تدخل العلبة، ثم ألوان الورق والشريط.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «ركّب هديتك» (Build your gift), or click it if it is already there.",
+              "In Zid add a product for each box size with its price, with two text fields: a gift card and the gift’s contents.",
+              "Pick those products under the box sizes and write how many pieces each holds.",
+              "Pick the pieces that go in, then the paper and ribbon colours.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "كم قطعة تسع؟",
+              "label_en": "How many pieces?",
+              "note": {
+                "ar": "أقصى عدد قطع في العلبة.",
+                "en": "The most pieces in the box."
+              }
+            },
+            {
+              "label": "ألوان الورق",
+              "label_en": "Paper colours",
+              "note": {
+                "ar": "ألوان الورق المتوفرة في متجرك.",
+                "en": "The paper colours you have."
+              }
+            },
+            {
+              "label": "عبارات جاهزة للبطاقة",
+              "label_en": "Ready card phrases",
+              "note": {
+                "ar": "عبارات يضغطها العميل بدل الكتابة.",
+                "en": "Ready lines the shopper can press instead of writing."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "خانات النص في المنتج هي التي تنقل إليك اختيار العميل مع الطلب، فلا تنسَ إضافتها في زد.",
+            "en": "The text fields on the product bring you the shopper’s choices with the order, so remember to add them in Zid."
+          }
+        },
+        {
+          "id": "film",
+          "title": {
+            "ar": "فيديو كبير",
+            "en": "Large film"
+          },
+          "image": "/docs/bahja/film.webp",
+          "image_mobile": "/docs/bahja/film-m.webp",
+          "text": {
+            "ar": "فيديو يكبر مع النزول حتى يملأ الشاشة.",
+            "en": "A film that grows as the visitor scrolls until it fills the screen."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «فيديو كبير»، أو اضغط عليه إن كان موجودًا.",
+              "ارفع فيديو عريضًا بلا صوت، وصورة تظهر قبله.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «فيديو كبير» (Large film), or click it if it is already there.",
+              "Upload a wide silent film and a picture to show before it.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "فيديو الجوال (اختياري)",
+              "label_en": "Phone video (optional)",
+              "note": {
+                "ar": "فيديو طولي للجوال.",
+                "en": "A tall film for phones."
+              }
+            },
+            {
+              "label": "يكبر مع النزول",
+              "label_en": "Grows while scrolling",
+              "note": {
+                "ar": "أوقفه إن أردت الفيديو بعرض الشاشة من البداية.",
+                "en": "Turn it off to have the film full width from the start."
+              }
+            }
+          ]
+        },
+        {
+          "id": "cats",
+          "title": {
+            "ar": "التصنيفات",
+            "en": "Categories"
+          },
+          "image": "/docs/bahja/cats.webp",
+          "image_mobile": "/docs/bahja/cats-m.webp",
+          "text": {
+            "ar": "تصنيفات متجرك بخمسة أشكال: علب هدايا يُرفع غطاؤها، أو دوائر، أو بطاقات بصور كبيرة، أو بطاقات معلقة بشريط، أو شبكة بأحجام مختلفة.",
+            "en": "Your categories in five looks: gift boxes whose lid lifts, circles, large picture cards, tags hanging from a ribbon, or a grid of mixed sizes."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «التصنيفات»، أو اضغط عليه إن كان موجودًا.",
+              "اختر الشكل.",
+              "اترك التصنيفات تلقائية، أو اختر التي تريدها ولونها وصورتها.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «التصنيفات» (Categories), or click it if it is already there.",
+              "Choose the look.",
+              "Leave the categories automatic, or pick yours with a colour and a picture.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الشكل",
+              "label_en": "Look",
+              "note": {
+                "ar": "خمسة أشكال.",
+                "en": "Five looks."
+              }
+            },
+            {
+              "label": "تصنيفات المتجر تلقائيًا (أو اختر من القائمة تحت)",
+              "label_en": "The store categories by themselves (or pick below)",
+              "note": {
+                "ar": "تصنيفات المتجر كلها تلقائيًا.",
+                "en": "All the store’s categories by themselves."
+              }
+            },
+            {
+              "label": "حركة الصف",
+              "label_en": "Movement of the row",
+              "note": {
+                "ar": "مستمرة بلا توقف، أو بطاقة بعد بطاقة، أو باليد والأسهم فقط.",
+                "en": "Never stopping, one card after another, or by hand and arrows only."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ba",
+          "title": {
+            "ar": "قبل وبعد بالشريط",
+            "en": "Before and after"
+          },
+          "image": "/docs/bahja/ba.webp",
+          "image_mobile": "/docs/bahja/ba-m.webp",
+          "text": {
+            "ar": "صورتان فوق بعضهما، يسحب الزائر الشريط بينهما: ورق بورق، أو قبل التغليف وبعده.",
+            "en": "Two pictures on top of each other with a ribbon to drag between them: one paper and another, or before and after wrapping."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «قبل وبعد بالشريط»، أو اضغط عليه إن كان موجودًا.",
+              "ارفع صورتين بالمقاس نفسه ومن الزاوية نفسها.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «قبل وبعد بالشريط» (Before and after), or click it if it is already there.",
+              "Upload two pictures of the same size, taken from the same place.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "اسمها",
+              "label_en": "Its name",
+              "note": {
+                "ar": "اسم الصورة الأولى.",
+                "en": "The name of the first picture."
+              }
+            },
+            {
+              "label": "اسمها",
+              "label_en": "Its name",
+              "note": {
+                "ar": "اسم الصورة الثانية.",
+                "en": "The name of the second."
+              }
+            }
+          ]
+        },
+        {
+          "id": "band",
+          "title": {
+            "ar": "شريط عروض متحرك",
+            "en": "Moving offers strip"
+          },
+          "image": "/docs/bahja/band.webp",
+          "image_mobile": "/docs/bahja/band-m.webp",
+          "text": {
+            "ar": "شريط عروض يمر بعرض الصفحة، ومع كل عرض صورته.",
+            "en": "A band of offers passing across the page, each with its picture."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «شريط عروض متحرك»، أو اضغط عليه إن كان موجودًا.",
+              "اكتب عرضًا قصيرًا في كل بند.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «شريط عروض متحرك» (Moving offers strip), or click it if it is already there.",
+              "Write one short offer in each item.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "سرعة الشريط (كم ثانية للفة؟)",
+              "label_en": "Seconds for one turn",
+              "note": {
+                "ar": "كلما زاد الرقم كان الشريط أهدأ.",
+                "en": "The larger the number, the calmer the band."
+              }
+            },
+            {
+              "label": "في الاتجاه العكسي",
+              "label_en": "In the other direction",
+              "note": {
+                "ar": "يمر في الاتجاه الآخر.",
+                "en": "Passes the other way."
+              }
+            }
+          ]
+        },
+        {
+          "id": "budget",
+          "title": {
+            "ar": "كم الميزانية؟",
+            "en": "What is the budget?"
+          },
+          "image": "/docs/bahja/budget.webp",
+          "image_mobile": "/docs/bahja/budget-m.webp",
+          "text": {
+            "ar": "مؤشر يحركه الزائر على ميزانيته، فتظهر الهدايا التي تناسبها.",
+            "en": "A slider the visitor moves to a budget, and the gifts that fit it appear."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «كم الميزانية؟»، أو اضغط عليه إن كان موجودًا.",
+              "اختر مصدر الهدايا وعددها.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «كم الميزانية؟» (What is the budget?), or click it if it is already there.",
+              "Choose where the gifts come from and how many.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "خطوة المؤشر",
+              "label_en": "Slider step",
+              "note": {
+                "ar": "مقدار الحركة الواحدة بالريال.",
+                "en": "How many riyals each step moves."
+              }
+            },
+            {
+              "label": "نص النتيجة، مثل: {n} هدايا تناسب الميزانية",
+              "label_en": "Result, like: {n} gifts fit the budget",
+              "note": {
+                "ar": "اكتب {n} مكان العدد.",
+                "en": "Write {n} where the number goes."
+              }
+            }
+          ]
+        },
+        {
+          "id": "story",
+          "title": {
+            "ar": "قصص مصوّرة: سلايدر",
+            "en": "Picture stories slider"
+          },
+          "image": "/docs/bahja/story.webp",
+          "image_mobile": "/docs/bahja/story-m.webp",
+          "text": {
+            "ar": "قصص مصورة من متجرك: بطاقات كبيرة تتحرك، أو صورة كاملة وتحتها صور صغيرة.",
+            "en": "Picture stories from your store: large moving cards, or one full picture with small ones below."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «قصص مصوّرة: سلايدر»، أو اضغط عليه إن كان موجودًا.",
+              "أضف قصة لكل صورة: عنوان وسطر وزر.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «قصص مصوّرة: سلايدر» (Picture stories slider), or click it if it is already there.",
+              "Add a story for each picture: a title, a line and a button.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الشكل",
+              "label_en": "Look",
+              "note": {
+                "ar": "بطاقات متحركة أو صورة كاملة.",
+                "en": "Moving cards or one full picture."
+              }
+            },
+            {
+              "label": "فيديو (اختياري)",
+              "label_en": "Video (optional)",
+              "note": {
+                "ar": "فيديو قصير مكان الصورة.",
+                "en": "A short film in place of the picture."
+              }
+            },
+            {
+              "label": "حركة الصف",
+              "label_en": "Movement of the row",
+              "note": {
+                "ar": "مستمرة بلا توقف، أو بطاقة بعد بطاقة، أو باليد والأسهم فقط.",
+                "en": "Never stopping, one card after another, or by hand and arrows only."
+              }
+            }
+          ]
+        },
+        {
+          "id": "name",
+          "title": {
+            "ar": "اسم على الشريط",
+            "en": "A name on the ribbon"
+          },
+          "image": "/docs/bahja/name.webp",
+          "image_mobile": "/docs/bahja/name-m.webp",
+          "text": {
+            "ar": "يكتب الزائر اسمًا فيراه على شريط الهدية قبل الطلب، بالخط الذي يختاره.",
+            "en": "The visitor types a name and sees it on the ribbon of the gift before ordering, in the font they choose."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «اسم على الشريط»، أو اضغط عليه إن كان موجودًا.",
+              "ارفع صورة علبة بخلفية شفافة.",
+              "اربط الزر بالمنتج الذي يُكتب عليه الاسم.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «اسم على الشريط» (A name on the ribbon), or click it if it is already there.",
+              "Upload a picture of a box with no background.",
+              "Link the button to the product that carries the name.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الخطوط",
+              "label_en": "Fonts",
+              "note": {
+                "ar": "الخطوط التي تستطيع طباعتها فعلًا.",
+                "en": "The fonts you can really print."
+              }
+            },
+            {
+              "label": "أقصى عدد حروف",
+              "label_en": "Most letters",
+              "note": {
+                "ar": "أقصى عدد حروف.",
+                "en": "The most letters."
+              }
+            }
+          ]
+        },
+        {
+          "id": "reels",
+          "title": {
+            "ar": "هدايا تتحرك: فيديوهات",
+            "en": "Moving gifts: videos"
+          },
+          "image": "/docs/bahja/reels.webp",
+          "image_mobile": "/docs/bahja/reels-m.webp",
+          "text": {
+            "ar": "فيديوهات طولية قصيرة، ومع كل فيديو منتجه وزر إضافته.",
+            "en": "Short tall films, each with its product and an add button."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «هدايا تتحرك: فيديوهات»، أو اضغط عليه إن كان موجودًا.",
+              "ارفع الفيديو وصورته، ثم اختر المنتج.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «هدايا تتحرك: فيديوهات» (Moving gifts: videos), or click it if it is already there.",
+              "Upload the film and its picture, then pick the product.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الأوسط أكبر والباقي مائل",
+              "label_en": "The middle one larger, the rest tilted",
+              "note": {
+                "ar": "الأوسط أكبر والبقية مائلة.",
+                "en": "The middle one larger and the rest tilted."
+              }
+            },
+            {
+              "label": "زر الصوت",
+              "label_en": "Sound button",
+              "note": {
+                "ar": "زر يشغّل الصوت.",
+                "en": "A button that turns the sound on."
+              }
+            }
+          ]
+        },
+        {
+          "id": "look",
+          "title": {
+            "ar": "تسوق من الصورة",
+            "en": "Shop the picture"
+          },
+          "image": "/docs/bahja/look.webp",
+          "image_mobile": "/docs/bahja/look-m.webp",
+          "text": {
+            "ar": "صورة كبيرة عليها علامات، وكل علامة تفتح منتجها.",
+            "en": "A large picture with marks, each opening its product."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «تسوق من الصورة»، أو اضغط عليه إن كان موجودًا.",
+              "ارفع الصورة واختر حتى أربعة منتجات.",
+              "حرّك كل علامة إلى مكان منتجها بالنسبة المئوية.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «تسوق من الصورة» (Shop the picture), or click it if it is already there.",
+              "Upload the picture and pick up to four products.",
+              "Move each mark to its product with the percentages.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "مكان النقطة 1: من اليسار %",
+              "label_en": "Dot 1: from the left %",
+              "note": {
+                "ar": "المسافة الأفقية للعلامة الأولى.",
+                "en": "How far across the first mark stands."
+              }
+            },
+            {
+              "label": "مكان النقطة 1: من فوق %",
+              "label_en": "Dot 1: from the top %",
+              "note": {
+                "ar": "المسافة من أعلى الصورة.",
+                "en": "How far down it stands."
+              }
+            }
+          ]
+        },
+        {
+          "id": "say",
+          "title": {
+            "ar": "آراء العملاء",
+            "en": "Customer reviews"
+          },
+          "image": "/docs/bahja/say.webp",
+          "image_mobile": "/docs/bahja/say-m.webp",
+          "text": {
+            "ar": "آراء عملائك في أظرف تُفتح بالضغط، أو بطاقات تتحرك، أو رأي واحد كبير.",
+            "en": "Your customers’ words in envelopes that open at a press, in moving cards, or one large quote."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «آراء العملاء»، أو اضغط عليه إن كان موجودًا.",
+              "اكتب رأيًا حقيقيًا من رسائل عملائك.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «آراء العملاء» (Customer reviews), or click it if it is already there.",
+              "Write a real one from your customers’ messages.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الشكل",
+              "label_en": "Look",
+              "note": {
+                "ar": "ثلاثة أشكال.",
+                "en": "Three looks."
+              }
+            },
+            {
+              "label": "النجوم",
+              "label_en": "Stars",
+              "note": {
+                "ar": "من نجمة إلى خمس.",
+                "en": "From one star to five."
+              }
+            },
+            {
+              "label": "سطر صغير تحت الآراء",
+              "label_en": "Small line under the reviews",
+              "note": {
+                "ar": "سطر صغير تحت الآراء، واتركه فارغًا إن لم تحتجه.",
+                "en": "A small line under them; leave it empty if you do not need it."
+              }
+            }
+          ]
+        },
+        {
+          "id": "split",
+          "title": {
+            "ar": "صورة بجانب نص",
+            "en": "Picture beside text"
+          },
+          "image": "/docs/bahja/split.webp",
+          "image_mobile": "/docs/bahja/split-m.webp",
+          "text": {
+            "ar": "صورة بجانب نص، وورق التغليف ينفتح عن الصورة حين يصل إليها الزائر.",
+            "en": "A picture beside a text, with wrapping paper that peels off as the visitor reaches it."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «صورة بجانب نص»، أو اضغط عليه إن كان موجودًا.",
+              "أضف جزءًا لكل فكرة، وبدّل جهة الصورة بينها.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «صورة بجانب نص» (Picture beside text), or click it if it is already there.",
+              "Add a part for each idea and change the picture’s side between them.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "لون ورق التغليف",
+              "label_en": "Wrapping paper colour",
+              "note": {
+                "ar": "لون الورق الذي ينفتح.",
+                "en": "The colour of the paper that opens."
+              }
+            },
+            {
+              "label": "ورق التغليف ينفتح عن الصورة",
+              "label_en": "The wrapping tears open",
+              "note": {
+                "ar": "أوقفه لتظهر الصورة مباشرة.",
+                "en": "Turn it off to show the picture at once."
+              }
+            }
+          ]
+        },
+        {
+          "id": "strip",
+          "title": {
+            "ar": "لوحة عرض أو اشتراك",
+            "en": "Offer or subscription banner"
+          },
+          "image": "/docs/bahja/strip.webp",
+          "image_mobile": "/docs/bahja/strip-m.webp",
+          "text": {
+            "ar": "لوحة لعرض موسمي أو اشتراك أسبوعي، ومعها عدّاد إن كان للعرض نهاية.",
+            "en": "A panel for a seasonal offer or a weekly subscription, with a timer if the offer ends."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «لوحة عرض أو اشتراك»، أو اضغط عليه إن كان موجودًا.",
+              "اكتب العنوان والزر، ثم تاريخ النهاية إن وُجد.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «لوحة عرض أو اشتراك» (Offer or subscription banner), or click it if it is already there.",
+              "Write the title and the button, then the end date if there is one.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "تاريخ نهاية العرض، مثل: 2027-02-01 (اختياري)",
+              "label_en": "End date, like: 2027-02-01 (optional)",
+              "note": {
+                "ar": "بالشكل 2027-02-01.",
+                "en": "Written as 2027-02-01."
+              }
+            },
+            {
+              "label": "إخفاء القسم بعد انتهاء الوقت",
+              "label_en": "Hide the section when the time is over",
+              "note": {
+                "ar": "يختفي القسم وحده بعد انتهاء العرض.",
+                "en": "The section hides itself when the offer ends."
+              }
+            }
+          ]
+        },
+        {
+          "id": "star",
+          "title": {
+            "ar": "منتج مميز",
+            "en": "Featured gift"
+          },
+          "image": "/docs/bahja/star.webp",
+          "image_mobile": "/docs/bahja/star-m.webp",
+          "text": {
+            "ar": "منتج واحد في علبة كبيرة، ومعه مزاياه وزر السلة.",
+            "en": "One product in a large box, with its points and a cart button."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «منتج مميز»، أو اضغط عليه إن كان موجودًا.",
+              "اختر المنتج واكتب ثلاث مزايا، كل ميزة في سطر.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «منتج مميز» (Featured gift), or click it if it is already there.",
+              "Pick the product and write three points, one per line.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "لون العلبة",
+              "label_en": "Box colour",
+              "note": {
+                "ar": "لون العلبة.",
+                "en": "The colour of the box."
+              }
+            },
+            {
+              "label": "لون الشريط",
+              "label_en": "Ribbon colour",
+              "note": {
+                "ar": "لون الشريط.",
+                "en": "The colour of the ribbon."
+              }
+            }
+          ]
+        },
+        {
+          "id": "coupon",
+          "title": {
+            "ar": "قسيمة خصم",
+            "en": "Discount voucher"
+          },
+          "image": "/docs/bahja/coupon.webp",
+          "image_mobile": "/docs/bahja/coupon-m.webp",
+          "text": {
+            "ar": "قسيمة تُقص من حافتها، ويضغط الزائر فيُنسخ الكود.",
+            "en": "A coupon with a cut edge. A press copies the code."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «قسيمة خصم»، أو اضغط عليه إن كان موجودًا.",
+              "أنشئ الكود في زد ← التسويق، ثم اكتبه هنا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «قسيمة خصم» (Discount voucher), or click it if it is already there.",
+              "Create the code in Zid → Marketing, then write it here.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الرقم الكبير، مثل: 15%",
+              "label_en": "Large number, like: 15%",
+              "note": {
+                "ar": "الرقم الكبير، مثل 15%.",
+                "en": "The large number, such as 15%."
+              }
+            },
+            {
+              "label": "الكود",
+              "label_en": "Code",
+              "note": {
+                "ar": "مطابق تمامًا للكود في زد.",
+                "en": "Exactly as it is in Zid."
+              }
+            }
+          ]
+        },
+        {
+          "id": "corp",
+          "title": {
+            "ar": "هدايا الشركات",
+            "en": "Company gifts"
+          },
+          "image": "/docs/bahja/corp.webp",
+          "image_mobile": "/docs/bahja/corp-m.webp",
+          "text": {
+            "ar": "قسم لطلبات الشركات: يختار الزائر العدد فتترتب العلب أمامه، ثم يطلب عرض سعر.",
+            "en": "A section for company orders: the visitor picks a number, the boxes line up, and they ask for a quote."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «هدايا الشركات»، أو اضغط عليه إن كان موجودًا.",
+              "اكتب الأعداد التي تقبلها، ثم اربط الزر بقسم التواصل.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «هدايا الشركات» (Company gifts), or click it if it is already there.",
+              "Write the numbers you accept, then link the button to your contact section.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الأعداد، بينها فاصلة. مثل: 10، 40، 80",
+              "label_en": "Counts with commas, like: 10, 40, 80",
+              "note": {
+                "ar": "أعداد بينها فاصلة.",
+                "en": "Numbers with commas between them."
+              }
+            }
+          ]
+        },
+        {
+          "id": "events",
+          "title": {
+            "ar": "فعاليات وورش",
+            "en": "Events and workshops"
+          },
+          "image": "/docs/bahja/events.webp",
+          "image_mobile": "/docs/bahja/events-m.webp",
+          "text": {
+            "ar": "مواعيد ورش التغليف والتنسيق، على بطاقات تتحرك.",
+            "en": "Dates of wrapping and flower workshops on moving cards."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «فعاليات وورش»، أو اضغط عليه إن كان موجودًا.",
+              "أضف كل ورشة بموعدها ورابط حجزها.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «فعاليات وورش» (Events and workshops), or click it if it is already there.",
+              "Add each workshop with its time and booking link.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الموعد، مثل: السبت 6 مساءً",
+              "label_en": "Time, like: Saturday 6 pm",
+              "note": {
+                "ar": "اليوم والساعة.",
+                "en": "The day and the hour."
+              }
+            },
+            {
+              "label": "حركة الصف",
+              "label_en": "Movement of the row",
+              "note": {
+                "ar": "مستمرة بلا توقف، أو بطاقة بعد بطاقة، أو باليد والأسهم فقط.",
+                "en": "Never stopping, one card after another, or by hand and arrows only."
+              }
+            }
+          ]
+        },
+        {
+          "id": "shop",
+          "title": {
+            "ar": "كل المنتجات",
+            "en": "All products"
+          },
+          "image": "/docs/bahja/shop.webp",
+          "image_mobile": "/docs/bahja/shop-m.webp",
+          "text": {
+            "ar": "كل منتجات متجرك في الصفحة الرئيسية، مع أزرار للتصنيفات وترتيب بالسعر.",
+            "en": "All your products on the home page, with category buttons and sorting by price."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «كل المنتجات»، أو اضغط عليه إن كان موجودًا.",
+              "اختر عدد المنتجات في كل مرة وطريقة عرض البقية.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «كل المنتجات» (All products), or click it if it is already there.",
+              "Choose how many show at a time and how the rest appear.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "أزرار التصنيفات فوق المنتجات",
+              "label_en": "Category buttons above the products",
+              "note": {
+                "ar": "أزرار التصنيفات فوق المنتجات.",
+                "en": "Category buttons above the products."
+              }
+            },
+            {
+              "label": "عرض بقية المنتجات",
+              "label_en": "Showing the rest",
+              "note": {
+                "ar": "بزر، أو مع النزول، أو بفتح صفحة المنتجات.",
+                "en": "By a button, while scrolling, or by opening the products page."
+              }
+            }
+          ]
+        },
+        {
+          "id": "logos",
+          "title": {
+            "ar": "شعارات العلامات",
+            "en": "Brand logos"
+          },
+          "image": "/docs/bahja/logos.webp",
+          "image_mobile": "/docs/bahja/logos-m.webp",
+          "text": {
+            "ar": "أسماء العلامات أو شعاراتها على شريط واحد.",
+            "en": "Names or logos of brands on one strip."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «شعارات العلامات»، أو اضغط عليه إن كان موجودًا.",
+              "ارفع الشعار بخلفية شفافة، أو اكتب الاسم فقط.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «شعارات العلامات» (Brand logos), or click it if it is already there.",
+              "Upload the logo with no background, or only write the name.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "ثابتة بلا حركة",
+              "label_en": "Still, no movement",
+              "note": {
+                "ar": "يوقف حركة الشريط.",
+                "en": "Stops the strip."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ask",
+          "title": {
+            "ar": "الأسئلة الشائعة",
+            "en": "Questions and answers"
+          },
+          "image": "/docs/bahja/ask.webp",
+          "image_mobile": "/docs/bahja/ask-m.webp",
+          "text": {
+            "ar": "أسئلة يفتحها الزائر، وتصل إلى محركات البحث أيضًا.",
+            "en": "Questions that open at a press and reach search engines too."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «الأسئلة الشائعة»، أو اضغط عليه إن كان موجودًا.",
+              "ابدأ بما يسألك عنه العملاء كل يوم: الموعد، والبطاقة، والتغليف.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «الأسئلة الشائعة» (Questions and answers), or click it if it is already there.",
+              "Start with what customers ask every day: the time, the card, the wrapping.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الأعمدة (كمبيوتر)",
+              "label_en": "Columns (computer)",
+              "note": {
+                "ar": "عمود أو عمودان على الكمبيوتر.",
+                "en": "One or two columns on computers."
+              }
+            },
+            {
+              "label": "إظهار الأسئلة لمحركات البحث",
+              "label_en": "Tell search engines about the questions",
+              "note": {
+                "ar": "يعرّف محركات البحث بالأسئلة وإجاباتها.",
+                "en": "Tells search engines about the questions and answers."
+              }
+            }
+          ]
+        },
+        {
+          "id": "perks",
+          "title": {
+            "ar": "مميزات المتجر",
+            "en": "Store promises"
+          },
+          "image": "/docs/bahja/perks.webp",
+          "image_mobile": "/docs/bahja/perks-m.webp",
+          "text": {
+            "ar": "مزايا متجرك بأيقونات تُرسم أمام العين، أو في بطاقات.",
+            "en": "What your store offers, with icons drawn before the eye or on cards."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «مميزات المتجر»، أو اضغط عليه إن كان موجودًا.",
+              "أربع مزايا قصيرة تكفي.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «مميزات المتجر» (Store promises), or click it if it is already there.",
+              "Four short points are enough.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الشكل",
+              "label_en": "Look",
+              "note": {
+                "ar": "أيقونات أو بطاقات.",
+                "en": "Icons or cards."
+              }
+            },
+            {
+              "label": "أيقونة خاصة من جهازك (اختيارية)",
+              "label_en": "Own sign picture (optional)",
+              "note": {
+                "ar": "أيقونة من جهازك بدل أيقونات الثيم.",
+                "en": "Your own icon in place of the theme’s."
+              }
+            }
+          ]
+        },
+        {
+          "id": "posts",
+          "title": {
+            "ar": "من المدونة: سلايدر",
+            "en": "From the blog: slider"
+          },
+          "image": "/docs/bahja/posts.webp",
+          "image_mobile": "/docs/bahja/posts-m.webp",
+          "text": {
+            "ar": "أحدث مقالات مدونتك في سلايدر، أو مقالات تكتبها هنا.",
+            "en": "Your newest articles in a slider, or ones you write here."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «من المدونة: سلايدر»، أو اضغط عليه إن كان موجودًا.",
+              "اترك القائمة فارغة لتظهر مدونة المتجر وحدها.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «من المدونة: سلايدر» (From the blog: slider), or click it if it is already there.",
+              "Leave the list empty and your store’s blog shows by itself.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "كم مقالًا من المدونة؟",
+              "label_en": "How many blog posts?",
+              "note": {
+                "ar": "عدد المقالات.",
+                "en": "How many articles."
+              }
+            },
+            {
+              "label": "حركة الصف",
+              "label_en": "Movement of the row",
+              "note": {
+                "ar": "مستمرة بلا توقف، أو بطاقة بعد بطاقة، أو باليد والأسهم فقط.",
+                "en": "Never stopping, one card after another, or by hand and arrows only."
+              }
+            }
+          ]
+        },
+        {
+          "id": "reach",
+          "title": {
+            "ar": "تواصل معنا والخريطة",
+            "en": "Contact and map"
+          },
+          "image": "/docs/bahja/reach.webp",
+          "image_mobile": "/docs/bahja/reach-m.webp",
+          "text": {
+            "ar": "نموذج تصل رسالته إلى واتساب، وبجانبه العنوان وساعات العمل وخريطتك.",
+            "en": "A form whose message reaches your WhatsApp, beside your address, hours and map."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «تواصل معنا والخريطة»، أو اضغط عليه إن كان موجودًا.",
+              "اكتب العنوان والساعات، ثم رابط موقعك على الخرائط.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «تواصل معنا والخريطة» (Contact and map), or click it if it is already there.",
+              "Write the address and hours, then your place’s link on the map.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "نموذج يرسل الرسالة على واتساب",
+              "label_en": "A form that sends to WhatsApp",
+              "note": {
+                "ar": "أوقفه إن أردت العنوان والخريطة فقط.",
+                "en": "Turn it off to keep only the address and the map."
+              }
+            },
+            {
+              "label": "رابط تضمين الخريطة (اختياري)، يبدأ بـ https://www.google.com/maps/embed",
+              "label_en": "Map embed address (optional), starts with https://www.google.com/maps/embed",
+              "note": {
+                "ar": "رابط يبدأ بعنوان التضمين المكتوب بجانب الخانة.",
+                "en": "A link that starts with the address written beside the field."
+              }
+            }
+          ]
+        },
+        {
+          "id": "insta",
+          "title": {
+            "ar": "صور إنستغرام",
+            "en": "Instagram pictures"
+          },
+          "image": "/docs/bahja/insta.webp",
+          "image_mobile": "/docs/bahja/insta-m.webp",
+          "text": {
+            "ar": "صور حسابك في صف متحرك، مع زر المتابعة.",
+            "en": "Pictures from your account in a moving row, with a follow button."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «صور إنستغرام»، أو اضغط عليه إن كان موجودًا.",
+              "ارفع الصور واكتب رابط الحساب.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «صور إنستغرام» (Instagram pictures), or click it if it is already there.",
+              "Upload the pictures and write the link to your account.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "إظهار الصورة كاملة",
+              "label_en": "Show the whole picture",
+              "note": {
+                "ar": "للصور بخلفية شفافة كي تظهر كاملة.",
+                "en": "For pictures with no background, so they show whole."
+              }
+            }
+          ]
+        },
+        {
+          "id": "news",
+          "title": {
+            "ar": "النشرة البريدية",
+            "en": "Newsletter"
+          },
+          "image": "/docs/bahja/news.webp",
+          "image_mobile": "/docs/bahja/news-m.webp",
+          "text": {
+            "ar": "خانة بريد لمن يريد أفكار الهدايا قبل المواسم.",
+            "en": "An e-mail field for people who want gift ideas before each season."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «النشرة البريدية»، أو اضغط عليه إن كان موجودًا.",
+              "ألصق رابط نموذج خدمة البريد التي تستعملها إن وُجد.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «النشرة البريدية» (Newsletter), or click it if it is already there.",
+              "Paste the link of your e-mail service’s form if you have one.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "رابط نموذج خدمة البريد (اختياري)",
+              "label_en": "Form address of an e-mail service (optional)",
+              "note": {
+                "ar": "اتركه فارغًا إن كنت لا تستعمل خدمة بريد.",
+                "en": "Leave it empty if you do not use an e-mail service."
+              }
+            }
+          ]
+        },
+        {
+          "id": "text",
+          "title": {
+            "ar": "نص حر",
+            "en": "Free text"
+          },
+          "image": "/docs/bahja/text.webp",
+          "image_mobile": "/docs/bahja/text-m.webp",
+          "text": {
+            "ar": "مساحة تكتب فيها ما تشاء: تعريف، أو إعلان، أو تعليمات.",
+            "en": "A space to write what you like: an introduction, a notice or instructions."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «نص حر»، أو اضغط عليه إن كان موجودًا.",
+              "اكتب النص ونسّقه.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «نص حر» (Free text), or click it if it is already there.",
+              "Write the text and format it.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "عرض النص",
+              "label_en": "Text width",
+              "note": {
+                "ar": "نص ضيق أسهل في القراءة.",
+                "en": "A narrow text is easier to read."
+              }
+            }
+          ]
+        },
+        {
+          "id": "seen",
+          "title": {
+            "ar": "شاهدته قبل قليل",
+            "en": "Recently viewed"
+          },
+          "image": "/docs/bahja/seen.webp",
+          "image_mobile": "/docs/bahja/seen-m.webp",
+          "text": {
+            "ar": "آخر ما فتحه الزائر من منتجات، ولا يظهر إلا لمن زار بعضها.",
+            "en": "The last products the visitor opened. It shows only to someone who opened a few."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «شاهدته قبل قليل»، أو اضغط عليه إن كان موجودًا.",
+              "ضعه قرب آخر الصفحة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «شاهدته قبل قليل» (Recently viewed), or click it if it is already there.",
+              "Place it near the end of the page.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "كم منتجًا؟",
+              "label_en": "How many products?",
+              "note": {
+                "ar": "عدد المنتجات.",
+                "en": "How many products."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "order-group",
+      "title": {
+        "ar": "الهدية: من البطاقة إلى السلة",
+        "en": "The gift: from card to cart"
+      },
+      "sections": [
+        {
+          "id": "product",
+          "title": {
+            "ar": "صفحة المنتج: الورق والشريط والبطاقة",
+            "en": "The product page: paper, ribbon and card"
+          },
+          "image": "/docs/bahja/product.webp",
+          "image_mobile": "/docs/bahja/product-m.webp",
+          "text": {
+            "ar": "يختار العميل لون الورق ثم الشريط، فيلتف حول صورة المنتج أمامه، ويكتب كلمات البطاقة ويراها عليها قبل الشراء.",
+            "en": "The shopper picks the paper and the ribbon, sees them wrap round the product, and writes the card’s words and reads them on it before buying."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «صفحة المنتج».",
+              "اكتب ألوان الورق والشريط المتوفرة في متجرك.",
+              "أضف في زد خانتي نص للمنتج: «بطاقة الإهداء» و«التغليف». فيهما يصلك كلام العميل ولون الورق والشريط، والمنتج الذي ليس فيه خانة «التغليف» لا تظهر له الألوان.",
+              "اختر شكل صور المنتج من أربعة أشكال.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة المنتج» (Product page).",
+              "Write the paper and ribbon colours you have.",
+              "In Zid add two text fields to the product: «بطاقة الإهداء» (gift card) and «التغليف» (wrapping). They bring you the words and the colours; a product without the wrapping field shows no colours.",
+              "Choose one of the four gallery looks.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "ألوان الورق",
+              "label_en": "Paper colours",
+              "note": {
+                "ar": "ألوان الورق.",
+                "en": "The paper colours."
+              }
+            },
+            {
+              "label": "ألوان الشريط",
+              "label_en": "Ribbon colours",
+              "note": {
+                "ar": "ألوان الشريط.",
+                "en": "The ribbon colours."
+              }
+            },
+            {
+              "label": "عبارات جاهزة للبطاقة",
+              "label_en": "Ready words for the card",
+              "note": {
+                "ar": "عبارات جاهزة للبطاقة.",
+                "en": "Ready lines for the card."
+              }
+            },
+            {
+              "label": "شكل صور المنتج",
+              "label_en": "Look of the product pictures",
+              "note": {
+                "ar": "المنتج يطفو، أو صورة وعمود صغير، أو فسيفساء، أو شرائح.",
+                "en": "The product floating, a picture with a side column, a mosaic, or slides."
+              }
+            },
+            {
+              "label": "شريط شراء ثابت أثناء التمرير",
+              "label_en": "Sticky buy bar",
+              "note": {
+                "ar": "شريط الاسم والسعر والزر أسفل الشاشة.",
+                "en": "The bar with the name, price and button at the bottom."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "منتج لا يُغلّف؟ أوقف خيار «التغليف أمام العين» في المجموعة نفسها.",
+            "en": "A store that does not wrap? Turn the paper and ribbon off in the same group."
+          }
+        },
+        {
+          "id": "card",
+          "title": {
+            "ar": "بطاقة المنتج",
+            "en": "The product card"
+          },
+          "image": "/docs/bahja/card.webp",
+          "image_mobile": "/docs/bahja/card-m.webp",
+          "text": {
+            "ar": "صورة المنتج واسمه وسعره وزر الإضافة، ومعها شارات الخصم والجديد والأكثر طلبًا.",
+            "en": "The product’s picture, name, price and add button, with badges for sale, new and best seller."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «بطاقة المنتج».",
+              "اختر عدد الأعمدة ومقاس الصورة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «بطاقة المنتج» (Product card).",
+              "Choose the columns and the picture’s shape.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "وضع الصورة داخل البطاقة",
+              "label_en": "Picture inside the card",
+              "note": {
+                "ar": "المنتج كاملًا للصور بخلفية شفافة، و«تملأ المساحة» للصور المصوّرة في مكان.",
+                "en": "Whole for pictures with no background, filling for photographs of a scene."
+              }
+            },
+            {
+              "label": "نسبة الصورة",
+              "label_en": "Picture shape",
+              "note": {
+                "ar": "مربعة، أو طولية للورد.",
+                "en": "Square, or tall for flowers."
+              }
+            },
+            {
+              "label": "زر الإضافة",
+              "label_en": "Add button",
+              "note": {
+                "ar": "زر ينفتح عند المرور، أو زر ثابت بعرض البطاقة.",
+                "en": "A button that opens under the pointer, or a fixed one across the card."
+              }
+            }
+          ]
+        },
+        {
+          "id": "quick",
+          "title": {
+            "ar": "العرض السريع",
+            "en": "Quick view"
+          },
+          "image": "/docs/bahja/quick.webp",
+          "image_mobile": "/docs/bahja/quick-m.webp",
+          "text": {
+            "ar": "المنتج في نافذة دون مغادرة الصفحة، بأربعة أشكال: بطاقة تُفتح مثل الظرف، أو صاعدة من الأسفل، أو من الجانب، أو نافذة بسيطة.",
+            "en": "The product in a window without leaving the page, in four looks: a card that opens like an envelope, a sheet from the bottom, a side panel, or a simple window."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «العرض السريع».",
+              "اختر الشكل ثم ألوانه.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «العرض السريع» (Quick view).",
+              "Choose the look, then its colours.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الشكل",
+              "label_en": "Look",
+              "note": {
+                "ar": "أربعة أشكال.",
+                "en": "Four looks."
+              }
+            },
+            {
+              "label": "فيونكة وشريط على النافذة",
+              "label_en": "Bow and ribbon on the window",
+              "note": {
+                "ar": "فيونكة أعلى النافذة.",
+                "en": "A bow on top of the window."
+              }
+            }
+          ]
+        },
+        {
+          "id": "when",
+          "title": {
+            "ar": "نافذة «متى تصل الهدية؟»",
+            "en": "The “When will it arrive?” window"
+          },
+          "image": "/docs/bahja/when.webp",
+          "image_mobile": "/docs/bahja/when-m.webp",
+          "text": {
+            "ar": "زر في صفحة المنتج يفتح جدولًا بالمدن وآخر وقت للطلب وموعد الوصول.",
+            "en": "A button on the product page opens a table of cities, the last hour to order and the arrival."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «نافذة مواعيد التوصيل».",
+              "اكتب الجدول: السطر الأول للعناوين، وكل سطر بعده صف، وبين الخانات فاصلة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «نافذة مواعيد التوصيل» (Delivery times window).",
+              "Write the table: the first line is the headings, each next line a row, with commas between cells.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الجدول: كل صف في سطر، وبين الخانات فاصلة إنجليزية",
+              "label_en": "The table: one row per line, cells separated by commas",
+              "note": {
+                "ar": "مثال: الرياض, 5 مساءً, اليوم نفسه.",
+                "en": "Example: Riyadh, 5 pm, the same day."
+              }
+            },
+            {
+              "label": "إظهار نافذة مواعيد التوصيل (صفحة المنتج والعرض السريع)",
+              "label_en": "Show the delivery times window (product page and quick view)",
+              "note": {
+                "ar": "يظهر الزر في صفحة المنتج والعرض السريع.",
+                "en": "Shows the button on the product page and in the quick view."
+              }
+            }
+          ]
+        },
+        {
+          "id": "offer-timer",
+          "title": {
+            "ar": "عدّاد العروض على المنتجات",
+            "en": "The offer timer on products"
+          },
+          "image": "/docs/bahja/offer-timer.webp",
+          "image_mobile": "/docs/bahja/offer-timer-m.webp",
+          "text": {
+            "ar": "عدّاد على بطاقة المنتج المخفّض وفي صفحته، من تاريخ التخفيض في زد أو من تاريخ موحد.",
+            "en": "A timer on discounted products and their page, from the sale date in Zid or from one date for all."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «عدّاد العروض».",
+              "حدد أين يظهر العدّاد وشكله.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «عدّاد العروض» (Offer countdown).",
+              "Choose where the timer shows and its look.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "العدّاد على بطاقة المنتج المخفّض",
+              "label_en": "Countdown on the card of a reduced product",
+              "note": {
+                "ar": "على بطاقة المنتج.",
+                "en": "On the product card."
+              }
+            },
+            {
+              "label": "العدّاد في صفحة المنتج والعرض السريع",
+              "label_en": "Countdown on the product page and quick view",
+              "note": {
+                "ar": "في صفحة المنتج.",
+                "en": "On the product page."
+              }
+            }
+          ]
+        },
+        {
+          "id": "cart",
+          "title": {
+            "ar": "السلة والسلة الجانبية",
+            "en": "The cart and the side cart"
+          },
+          "image": "/docs/bahja/cart.webp",
+          "image_mobile": "/docs/bahja/cart-m.webp",
+          "text": {
+            "ar": "سلة تعرض الهدية وكلمات بطاقتها والكود والإجمالي، ومعها سلة جانبية تفتح فوق الصفحة.",
+            "en": "A cart with the gift, the words on its card, the coupon and the total, plus a side cart over the page."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «صفحة السلة والسلة الجانبية».",
+              "غيّر ألوان السلة وزر الدفع إن أردت.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة السلة والسلة الجانبية» (Cart page and side cart).",
+              "Change the colours of the cart and its checkout button if you like.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "خلفية زر إتمام الطلب",
+              "label_en": "Checkout button background",
+              "note": {
+                "ar": "لون زر إتمام الشراء.",
+                "en": "The colour of the checkout button."
+              }
+            },
+            {
+              "label": "عرض السلة الجانبية",
+              "label_en": "Side cart width",
+              "note": {
+                "ar": "عرض السلة الجانبية على الكمبيوتر.",
+                "en": "The width of the side cart on computers."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "شريط «بقي كذا للتوصيل المجاني» يظهر وحده حين تنشئ في زد عرض توصيل مجاني بحد أدنى.",
+            "en": "The “left for free delivery” bar shows by itself once you create a free delivery offer with a least total in Zid."
+          }
+        },
+        {
+          "id": "extra-zid",
+          "title": {
+            "ar": "الطلب المسبق وحدود الطلب والعلامات",
+            "en": "Pre-order, limits and brands"
+          },
+          "image": "",
+          "text": {
+            "ar": "كلمات الطلب المسبق، وأقل وأكثر كمية، وصفحة العلامات، كما تضبطها في لوحة زد.",
+            "en": "Words for pre-order, the least and most a shopper can buy, and the brands page, as set in the Zid dashboard."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «الطلب المسبق والعلامات وحدود الطلب».",
+              "فعّل الميزة للمنتج من لوحة زد، ثم اكتب كلماتها هنا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «الطلب المسبق والعلامات وحدود الطلب» (Preorders, brands and order limits).",
+              "Turn the feature on for the product in Zid, then write its words here.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شارة الطلب المسبق (إن لم تكتب نصًا للشارة في الحملة)",
+              "label_en": "Preorder badge (when the campaign has no badge text)",
+              "note": {
+                "ar": "الشارة على المنتج المتاح للطلب المسبق.",
+                "en": "The badge on a pre-order product."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pages-group",
+      "title": {
+        "ar": "الصفحات الداخلية والنصوص",
+        "en": "Inner pages and words"
+      },
+      "sections": [
+        {
+          "id": "list-page",
+          "title": {
+            "ar": "صفحة المنتجات والتصنيفات",
+            "en": "The product list and categories"
+          },
+          "image": "/docs/bahja/list-page.webp",
+          "image_mobile": "/docs/bahja/list-page-m.webp",
+          "text": {
+            "ar": "قائمة المنتجات مع تصفية بالسعر والتصنيف، ولوحة إعلان تختار مكانها بين المنتجات.",
+            "en": "The list with filters by price and category, and an advert panel placed among the products."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «صفحة المنتجات وصفحة القسم».",
+              "اختر عدد الأعمدة لكل جهاز.",
+              "أضف لوحة الإعلان واربطها بقسم «ركّب هديتك» مثلًا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة المنتجات وصفحة القسم» (Products and category pages).",
+              "Choose the columns for each device.",
+              "Add the advert panel and link it, for example, to the gift builder.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "العدد في الصف (كمبيوتر)",
+              "label_en": "Per row (computer)",
+              "note": {
+                "ar": "عدد الأعمدة على الكمبيوتر.",
+                "en": "Columns on computers."
+              }
+            },
+            {
+              "label": "مكان الفلاتر في صفحة القسم",
+              "label_en": "Where the filters are on a category page",
+              "note": {
+                "ar": "جهة التصفية، أو إخفاؤها.",
+                "en": "The side of the filters, or none."
+              }
+            },
+            {
+              "label": "لوحة كبيرة بين المنتجات",
+              "label_en": "A large panel between the products",
+              "note": {
+                "ar": "لوحة إعلان بين المنتجات.",
+                "en": "An advert panel among the products."
+              }
+            }
+          ]
+        },
+        {
+          "id": "cats-page",
+          "title": {
+            "ar": "صفحة كل التصنيفات",
+            "en": "The page of all categories"
+          },
+          "image": "/docs/bahja/cats-page.webp",
+          "image_mobile": "/docs/bahja/cats-page-m.webp",
+          "text": {
+            "ar": "كل تصنيفات متجرك في صفحة واحدة، بثلاثة أشكال.",
+            "en": "All your categories on one page, in three looks."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «صفحة كل الأقسام».",
+              "اختر الشكل وعدد الأعمدة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة كل الأقسام» (All categories page).",
+              "Choose the look and the columns.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل الصفحة",
+              "label_en": "Look of the page",
+              "note": {
+                "ar": "لوحات، أو قائمة كبيرة تتبدّل صورتها، أو بطاقات.",
+                "en": "Panels, a large list whose picture changes, or cards."
+              }
+            }
+          ]
+        },
+        {
+          "id": "crumb",
+          "title": {
+            "ar": "رأس الصفحات الداخلية",
+            "en": "The top of inner pages"
+          },
+          "image": "/docs/bahja/crumb.webp",
+          "image_mobile": "/docs/bahja/crumb-m.webp",
+          "text": {
+            "ar": "العنوان ومسار الصفحة، بخمسة أشكال، ولكل نوع من الصفحات صورته.",
+            "en": "The title and the path in five looks, with a picture for each kind of page."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «رأس الصفحات الداخلية».",
+              "اختر الشكل، ثم ارفع صورة لمن تريد من الصفحات.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «رأس الصفحات الداخلية» (Inner page hero).",
+              "Choose the look, then upload a picture for the pages you like.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل رأس الصفحة",
+              "label_en": "Look of the page head",
+              "note": {
+                "ar": "خمسة أشكال.",
+                "en": "Five looks."
+              }
+            },
+            {
+              "label": "صورة افتراضية",
+              "label_en": "Default image",
+              "note": {
+                "ar": "صورة لكل الصفحات التي ليس لها صورة.",
+                "en": "A picture for every page without its own."
+              }
+            }
+          ]
+        },
+        {
+          "id": "blog-page",
+          "title": {
+            "ar": "المدونة والصفحات النصية",
+            "en": "The blog and text pages"
+          },
+          "image": "/docs/bahja/blog-page.webp",
+          "image_mobile": "/docs/bahja/blog-page-m.webp",
+          "text": {
+            "ar": "قائمة المقالات وصفحة المقال، وصفحات مثل «من نحن» و«التوصيل والتغليف».",
+            "en": "The list of articles and the article page, and pages such as “About us” and “Delivery and wrapping”."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «المدونة والصفحات النصية».",
+              "اكتب مقالًا قبل كل موسم، واربطه من الصفحة الرئيسية.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «المدونة والصفحات النصية» (Blog and text pages).",
+              "Write an article before each season and link it from the home page.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "أول مقال كبير",
+              "label_en": "First article is large",
+              "note": {
+                "ar": "أول مقال بعرض أكبر.",
+                "en": "The first article is wider."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lost-page",
+          "title": {
+            "ar": "صفحة الرابط غير الموجود",
+            "en": "The page for a missing link"
+          },
+          "image": "/docs/bahja/lost-page.webp",
+          "image_mobile": "/docs/bahja/lost-page-m.webp",
+          "text": {
+            "ar": "صفحة لطيفة بدل الخطأ، فيها بحث ومنتجات تعيد الزائر إلى متجرك.",
+            "en": "A friendly page in place of an error, with a search and products to bring the visitor back."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «صفحة 404».",
+              "اكتب العنوان والنص بأسلوب متجرك.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة 404» (404 page).",
+              "Write the title and text in your store’s voice.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "مربع البحث",
+              "label_en": "Search box",
+              "note": {
+                "ar": "خانة البحث في الصفحة.",
+                "en": "The search field on the page."
+              }
+            }
+          ]
+        },
+        {
+          "id": "texts",
+          "title": {
+            "ar": "نصوص المتجر",
+            "en": "The store’s words"
+          },
+          "image": "",
+          "text": {
+            "ar": "كل كلمة يكتبها الثيم في متجرك لها خانة هنا، بالعربية والإنجليزية.",
+            "en": "Every word the theme writes in your store has a field here, in Arabic and English."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «نصوص المتجر».",
+              "ابحث عن الجملة التي تريد تغييرها واكتب بدلًا منها.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «نصوص المتجر» (Store texts).",
+              "Find the line you want to change and write yours.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "السلة الجانبية الفارغة: الجملة",
+              "label_en": "Empty side cart: message",
+              "note": {
+                "ar": "عنوان السلة الفارغة.",
+                "en": "The title of the empty cart."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extra",
+      "title": {
+        "ar": "الألوان والحركة والنوافذ وآخر الصفحة",
+        "en": "Colours, motion, windows and footer"
+      },
+      "sections": [
+        {
+          "id": "palette",
+          "title": {
+            "ar": "ألوان الثيم بضغطة واحدة",
+            "en": "The theme’s colours in one click"
+          },
+          "image": "/docs/bahja/palette.webp",
+          "image_mobile": "/docs/bahja/palette-m.webp",
+          "text": {
+            "ar": "ستة ألوان كاملة: فرحة وتوت وليمون وبحر وليلك، ومساء بخلفية داكنة. يتغيّر معها السلايدر والأزرار والسلة وآخر الصفحة.",
+            "en": "Six full palettes: Farha, Berry, Lemon, Sea and Lilac, and Evening on a dark ground. The slider, buttons, cart and footer all follow."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «ستايل الثيم».",
+              "اختر الأقرب إلى شعارك.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «ستايل الثيم» (Theme style).",
+              "Choose the one closest to your logo.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "اختر الستايل",
+              "label_en": "Choose a style",
+              "note": {
+                "ar": "اختيار واحد يغيّر ألوان الثيم كلها.",
+                "en": "One choice that changes every colour."
+              }
+            }
+          ]
+        },
+        {
+          "id": "colors",
+          "title": {
+            "ar": "ألوانك الخاصة",
+            "en": "Your own colours"
+          },
+          "image": "/docs/bahja/colors.webp",
+          "image_mobile": "/docs/bahja/colors-m.webp",
+          "text": {
+            "ar": "أي لون تكتبه هنا يحل محل لون الستايل الذي اخترته، والباقي يبقى كما هو.",
+            "en": "Any colour written here replaces the one in the palette you chose; the rest stays."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «ألوان المتجر».",
+              "ابدأ باللون المميز فقط، فهو لون الأزرار والكلمات المهمة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «ألوان المتجر» (Store colours).",
+              "Start with the accent alone; it is the colour of buttons and marked words.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "اللون الرئيسي",
+              "label_en": "Main colour",
+              "note": {
+                "ar": "لون الأزرار والكلمات المميزة.",
+                "en": "Buttons and marked words."
+              }
+            },
+            {
+              "label": "لون الشريط والفيونكة",
+              "label_en": "Ribbon and bow colour",
+              "note": {
+                "ar": "لون الشرائط والفيونكات.",
+                "en": "Ribbons and bows."
+              }
+            },
+            {
+              "label": "لون التخفيض",
+              "label_en": "Sale colour",
+              "note": {
+                "ar": "لون سعر التخفيض.",
+                "en": "The colour of a sale price."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ribbon",
+          "title": {
+            "ar": "الشريط الممتد في الصفحة",
+            "en": "The ribbon that runs down the page"
+          },
+          "image": "/docs/bahja/ribbon.webp",
+          "image_mobile": "/docs/bahja/ribbon-m.webp",
+          "text": {
+            "ar": "شريط يُرسم خلف الأقسام مع نزول الزائر.",
+            "en": "A ribbon drawn behind the sections as the visitor scrolls."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «الشريط الممتد في الرئيسية».",
+              "غيّر لونه وعرضه، أو أخفه.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «الشريط الممتد في الرئيسية» (The ribbon down the home page).",
+              "Change its colour and width, or hide it.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "إظهار الشريط",
+              "label_en": "Show the ribbon",
+              "note": {
+                "ar": "إظهار الشريط.",
+                "en": "Shows the ribbon."
+              }
+            },
+            {
+              "label": "عرضه (كمبيوتر)",
+              "label_en": "Width (computer)",
+              "note": {
+                "ar": "عرضه على الكمبيوتر.",
+                "en": "Its width on computers."
+              }
+            }
+          ]
+        },
+        {
+          "id": "type",
+          "title": {
+            "ar": "الخطوط",
+            "en": "Fonts"
+          },
+          "image": "/docs/bahja/type.webp",
+          "image_mobile": "/docs/bahja/type-m.webp",
+          "text": {
+            "ar": "خط للعناوين وخط للنصوص، وشكل عناوين الأقسام.",
+            "en": "A font for titles, one for text, and the look of section titles."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «الخطوط».",
+              "اختر الخطين من القائمة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «الخطوط» (Fonts).",
+              "Choose both from the list.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "خط العناوين",
+              "label_en": "Title font",
+              "note": {
+                "ar": "خط العناوين.",
+                "en": "The title font."
+              }
+            },
+            {
+              "label": "شكل عناوين الأقسام",
+              "label_en": "Section titles",
+              "note": {
+                "ar": "في البداية، أو في الوسط، أو فوق خط، أو مرقّمة.",
+                "en": "At the start, centred, over a line, or numbered."
+              }
+            }
+          ]
+        },
+        {
+          "id": "buttons",
+          "title": {
+            "ar": "الأزرار وحركتها",
+            "en": "Buttons and their motion"
+          },
+          "image": "/docs/bahja/buttons.webp",
+          "image_mobile": "/docs/bahja/buttons-m.webp",
+          "text": {
+            "ar": "لون الأزرار واستدارتها، وتسع حركات عند مرور المؤشر.",
+            "en": "The colour and roundness of buttons, and nine motions under the pointer."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «الأزرار».",
+              "غيّر الاستدارة أولًا، فهي أكثر ما يغيّر الشكل.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «الأزرار» (Buttons).",
+              "Change the roundness first; it changes the look the most.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "حركة الزر عند المرور",
+              "label_en": "Button motion on hover",
+              "note": {
+                "ar": "شكل الحركة.",
+                "en": "The motion."
+              }
+            },
+            {
+              "label": "يبدأ الامتلاء من",
+              "label_en": "The fill starts from",
+              "note": {
+                "ar": "من أين تبدأ.",
+                "en": "Where it starts."
+              }
+            }
+          ]
+        },
+        {
+          "id": "motion",
+          "title": {
+            "ar": "الحركات والأسهم",
+            "en": "Motion and arrows"
+          },
+          "image": "/docs/bahja/motion.webp",
+          "image_mobile": "/docs/bahja/motion-m.webp",
+          "text": {
+            "ar": "ظهور الأقسام، وأسهم السلايدرات، وصعود الأقسام فوق بعضها.",
+            "en": "How sections appear, the sliders’ arrows, and sections rising over one another."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «الحركات».",
+              "اترك الصعود متوقفًا لصفحة طويلة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «الحركات» (Animations).",
+              "Keep the rising off on a long page.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "تفعيل حركات الظهور",
+              "label_en": "Enable scroll animations",
+              "note": {
+                "ar": "يوقف كل الحركات.",
+                "en": "Turns all motion off."
+              }
+            },
+            {
+              "label": "أسهم التنقل في السلايدر والصفوف المتحركة",
+              "label_en": "Arrows on the sliders and the moving rows",
+              "note": {
+                "ar": "على كل الأجهزة، أو الكمبيوتر فقط، أو مخفية.",
+                "en": "On every device, on computers only, or hidden."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "من يطلب في جهازه تقليل الحركة لا يراها، دون أي إعداد منك.",
+            "en": "Anyone who asks their device for less motion does not see it, with no setting from you."
+          }
+        },
+        {
+          "id": "popup",
+          "title": {
+            "ar": "نافذة الترحيب والعرض",
+            "en": "The welcome window"
+          },
+          "image": "/docs/bahja/popup.webp",
+          "image_mobile": "/docs/bahja/popup-m.webp",
+          "text": {
+            "ar": "عرض يظهر مرة واحدة للزائر، بثلاثة أشكال: بطاقة في الوسط، أو إشعار صغير، أو تذكرة أسفل الصفحة.",
+            "en": "An offer shown once to a visitor, in three forms: a card in the middle, a small notice, or a ticket at the bottom."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «نافذة الترحيب والعرض».",
+              "شغّل النافذة واختر شكلها.",
+              "اكتب كود خصم أنشأته في زد، أو اجعلها زرًا فقط.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «نافذة الترحيب والعرض» (Welcome window).",
+              "Turn the window on and choose its form.",
+              "Write a coupon you created in Zid, or make it a button only.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل النافذة",
+              "label_en": "Look of the window",
+              "note": {
+                "ar": "الإشعار الصغير لا يوقف تصفح الزائر.",
+                "en": "The small notice does not stop the visitor."
+              }
+            },
+            {
+              "label": "ما الذي يأخذه الزائر؟",
+              "label_en": "What does the visitor get?",
+              "note": {
+                "ar": "كود، أو بريد، أو زر فقط.",
+                "en": "A code, an e-mail field or a button only."
+              }
+            },
+            {
+              "label": "بعد ظهورها مرة لا تظهر للزائر نفسه لمدة (أيام). اكتب 0 لتظهر مع كل زيارة وتحديث",
+              "label_en": "Once shown, hide it from the same visitor for (days). 0 = show on every visit and refresh",
+              "note": {
+                "ar": "لا تعود للزائر نفسه قبل هذه المدة.",
+                "en": "It does not return to the same visitor before this time."
+              }
+            }
+          ]
+        },
+        {
+          "id": "whatsapp",
+          "title": {
+            "ar": "زر واتساب",
+            "en": "The WhatsApp button"
+          },
+          "image": "",
+          "text": {
+            "ar": "زر ثابت عليه فيونكة صغيرة، أو بطاقة هدية معلقة بخيط، يفتح محادثة برسالة جاهزة.",
+            "en": "A fixed button with a small bow, or a gift tag on a string, that opens a chat with a ready message."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «زر واتساب».",
+              "اكتب الرقم مع رمز الدولة دون أصفار أو علامة +.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «زر واتساب» (WhatsApp button).",
+              "Write the number with the country code, without zeros or a + sign.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الشكل",
+              "label_en": "Look",
+              "note": {
+                "ar": "ثلاثة أشكال.",
+                "en": "Three looks."
+              }
+            },
+            {
+              "label": "لون الزر",
+              "label_en": "Button colour",
+              "note": {
+                "ar": "لون الزر، ومعه لون الأيقونة والخيط.",
+                "en": "The button’s colour, with the icon’s and the string’s beside it."
+              }
+            }
+          ]
+        },
+        {
+          "id": "top-bow",
+          "title": {
+            "ar": "زر العودة للأعلى",
+            "en": "The back to top button"
+          },
+          "image": "/docs/bahja/top-bow.webp",
+          "image_mobile": "/docs/bahja/top-bow-m.webp",
+          "text": {
+            "ar": "فيونكة بداخلها سهم، أو علبة يلتف الشريط حولها مع القراءة، أو زر بسيط.",
+            "en": "A bow with an arrow inside, a box the ribbon wraps as the visitor reads, or a simple button."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «زر العودة للأعلى».",
+              "اختر الشكل واللون.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «زر العودة للأعلى» (Back-to-top button).",
+              "Choose the look and the colour.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الشكل",
+              "label_en": "Look",
+              "note": {
+                "ar": "ثلاثة أشكال.",
+                "en": "Three looks."
+              }
+            },
+            {
+              "label": "لون عقدة الفيونكة أو العلبة أو الزر",
+              "label_en": "Colour of the knot, the box or the button",
+              "note": {
+                "ar": "لون الفيونكة.",
+                "en": "The colour of the bow."
+              }
+            },
+            {
+              "label": "لون السهم",
+              "label_en": "Arrow colour",
+              "note": {
+                "ar": "لون السهم.",
+                "en": "The colour of the arrow."
+              }
+            }
+          ]
+        },
+        {
+          "id": "loader",
+          "title": {
+            "ar": "شاشة التحميل",
+            "en": "The loading screen"
+          },
+          "image": "",
+          "text": {
+            "ar": "هدية تُفك فيونكتها فتنفتح على متجرك، أو علبة صغيرة تُربط ثم تُفتح، أو اسمك وشريط يُرسم تحته.",
+            "en": "A gift that unties and opens on your store, a small box tied and opened, or your name with a ribbon drawn under it."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «شاشة التحميل».",
+              "اختر الشكل، ثم اكتب الاسم أو ارفع الشعار.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «شاشة التحميل» (Loading screen).",
+              "Choose the look, then write the name or upload the logo.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الشكل",
+              "label_en": "Look",
+              "note": {
+                "ar": "ثلاثة أشكال.",
+                "en": "Three looks."
+              }
+            },
+            {
+              "label": "أين تظهر",
+              "label_en": "Where",
+              "note": {
+                "ar": "الصفحة الرئيسية فقط أو كل الصفحات.",
+                "en": "The home page only, or every page."
+              }
+            }
+          ]
+        },
+        {
+          "id": "footer",
+          "title": {
+            "ar": "آخر الصفحة: الشكل والخلفية",
+            "en": "The footer: look and background"
+          },
+          "image": "/docs/bahja/footer.webp",
+          "image_mobile": "/docs/bahja/footer-m.webp",
+          "text": {
+            "ar": "فوتر بفيديو أو صورة أو لون، ومعه اسم متجرك كبيرًا في آخره.",
+            "en": "A footer with a film, a picture or a colour, and your store’s name large at the end."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم الفوتر ← «شكل الفوتر وألوانه».",
+              "اختر نوع الخلفية، وزد التعتيم حتى يُقرأ النص بسهولة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then the footer → «شكل الفوتر وألوانه» (Footer look and colours).",
+              "Choose the background and raise the shade until the text is easy to read.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "خلفية الفوتر",
+              "label_en": "Footer background",
+              "note": {
+                "ar": "فيديو، أو صورة، أو لون.",
+                "en": "A film, a picture or a colour."
+              }
+            },
+            {
+              "label": "كلمة أخرى بدل اسم المتجر (اختياري)",
+              "label_en": "Another word instead of the store name (optional)",
+              "note": {
+                "ar": "الكلمة الكبيرة آخر الصفحة.",
+                "en": "The large word at the end."
+              }
+            }
+          ]
+        },
+        {
+          "id": "footer-links",
+          "title": {
+            "ar": "روابط الفوتر وبطاقات المساعدة",
+            "en": "Footer links and help cards"
+          },
+          "image": "/docs/bahja/footer-links.webp",
+          "image_mobile": "/docs/bahja/footer-links-m.webp",
+          "text": {
+            "ar": "أعمدة روابط، وبطاقات مساعدة، وخانة بريد أو رابط قناتك.",
+            "en": "Columns of links, help cards, and an e-mail field or a link to your channel."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم الفوتر ← «أعمدة الروابط».",
+              "اكتب روابطك، وأهمها التوصيل والاستبدال.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then the footer → «أعمدة الروابط» (Link columns).",
+              "Write your links; the most important are delivery and exchange.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الأعمدة",
+              "label_en": "Columns",
+              "note": {
+                "ar": "أعمدة الروابط.",
+                "en": "The columns of links."
+              }
+            }
+          ]
+        },
+        {
+          "id": "seo",
+          "title": {
+            "ar": "الظهور في جوجل والمشاركة",
+            "en": "Google and sharing"
+          },
+          "image": "",
+          "text": {
+            "ar": "وصف متجرك في نتائج البحث، والصورة التي تظهر عند مشاركة الرابط.",
+            "en": "Your store’s description in search results, and the picture shown when the link is shared."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «SEO والمشاركة».",
+              "اكتب جملة واحدة تقول ما تبيعه ولمن.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «SEO والمشاركة» (SEO & Sharing).",
+              "Write one sentence that says what you sell and to whom.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "وصف المتجر (SEO)",
+              "label_en": "Store description (SEO)",
+              "note": {
+                "ar": "من 120 إلى 155 حرفًا.",
+                "en": "120 to 155 letters."
+              }
+            },
+            {
+              "label": "صورة المشاركة (Open Graph)",
+              "label_en": "Social share image (Open Graph)",
+              "note": {
+                "ar": "مقاس 1200 × 630.",
+                "en": "1200 × 630."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faq-group",
+      "kind": "faq",
+      "title": {
+        "ar": "أسئلة شائعة",
+        "en": "Common questions"
+      },
+      "sections": [
+        {
+          "id": "q-kinds",
+          "title": {
+            "ar": "هل الثيم للهدايا فقط؟",
+            "en": "Is the theme for gifts only?"
+          },
+          "image": "",
+          "text": {
+            "ar": "صُمّم لمن يغلّف ما يبيعه: الهدايا والورد، ومستلزمات الأطفال وهدايا المواليد، والعطور والبخور، والإكسسوارات، والحلى. ويعمل مع أي منتج آخر، فأقسام التغليف تظهر حين تضيفها فقط.",
+            "en": "It was made for stores that wrap what they sell: gifts, flowers, baby and children’s goods, perfume and incense, accessories and sweets. It works with any other product too; the wrapping sections show only when you add them."
+          }
+        },
+        {
+          "id": "q-card",
+          "title": {
+            "ar": "كيف تصلني كلمات البطاقة ولون الورق؟",
+            "en": "How do the card’s words and the paper colour reach me?"
+          },
+          "image": "",
+          "text": {
+            "ar": "تصلك مع الطلب في خانات النص التي أضفتها للمنتج في زد. أضف خانة باسم «بطاقة الإهداء» وخانة باسم «التغليف»، وللعلب التي يركّبها العميل خانة باسم «محتويات الهدية».",
+            "en": "They come with the order, in the text fields you added to the product in Zid. Add one called «بطاقة الإهداء» (gift card) and one called «التغليف» (wrapping), and for boxes the shopper builds add «محتويات الهدية» (inside the gift)."
+          }
+        },
+        {
+          "id": "q-maker",
+          "title": {
+            "ar": "لماذا لا يظهر قسم «ركّب هديتك»؟",
+            "en": "Why does the gift builder not show?"
+          },
+          "image": "",
+          "text": {
+            "ar": "يحتاج منتجًا واحدًا على الأقل في «أحجام العلب»، وقطعًا للاختيار. أضف العلبة منتجًا في زد بسعرها، ثم اخترها في القسم.",
+            "en": "It needs at least one product under the box sizes, and pieces to choose. Add the box in Zid as a product with its price, then pick it in the section."
+          }
+        },
+        {
+          "id": "q-cut",
+          "title": {
+            "ar": "هل أحتاج صورًا بخلفية شفافة؟",
+            "en": "Do I need pictures with no background?"
+          },
+          "image": "",
+          "text": {
+            "ar": "تبدو أجمل في السلايدر و«ركّب هديتك»، لكنها ليست شرطًا. للصور المصوّرة في مكان اختر من «بطاقة المنتج» أن تملأ الصورة مكانها.",
+            "en": "They look best in the slider and the gift builder, but they are not required. For photographs of a scene, set the picture to fill its place in the product card group."
+          }
+        },
+        {
+          "id": "q-today",
+          "title": {
+            "ar": "كيف يعرف العدّاد أن الهدية تصل اليوم؟",
+            "en": "How does the counter know a gift arrives today?"
+          },
+          "image": "",
+          "text": {
+            "ar": "من آخر ساعة طلب تكتبها في القسم، بتوقيت السعودية. وهو لا يغيّر خيارات الشحن في زد، فاكتب فيه ما تستطيع تنفيذه.",
+            "en": "From the last hour you write in the section, Saudi time. It does not change the shipping options in Zid, so write what you can really do."
+          }
+        },
+        {
+          "id": "q-empty",
+          "title": {
+            "ar": "أضفت قسمًا ولم يظهر.",
+            "en": "I added a section and it does not show."
+          },
+          "image": "",
+          "text": {
+            "ar": "القسم الذي ليس فيه ما يعرضه يختفي عن الزائر. اختر له منتجات أو أضف بنوده. وقسم «شاهدته قبل قليل» لا يظهر إلا بعد أن يزور العميل بعض المنتجات.",
+            "en": "A section with nothing to show stays hidden from visitors. Pick its products or add its items. “Seen a moment ago” shows only after the shopper has visited some products."
+          }
+        },
+        {
+          "id": "q-video",
+          "title": {
+            "ar": "ما مقاس الفيديو المناسب؟",
+            "en": "What size should a film be?"
+          },
+          "image": "",
+          "text": {
+            "ar": "ملف mp4 بلا صوت وبحجم خفيف. طولي 9:16 لقسم الفيديوهات، وعريض 16:9 لبقية الأقسام، ومدته من 5 إلى 15 ثانية. وارفع معه صورة تظهر حتى يبدأ.",
+            "en": "A light mp4 without sound: tall 9:16 for the films section and wide 16:9 elsewhere, 5 to 15 seconds. Upload a still with it that shows until it starts."
+          }
+        },
+        {
+          "id": "q-slow",
+          "title": {
+            "ar": "هل الحركات تبطئ المتجر؟",
+            "en": "Does the motion slow the store down?"
+          },
+          "image": "",
+          "text": {
+            "ar": "الحركات مرسومة بالمتصفح نفسه، وتتوقف لمن يطلب تقليل الحركة في جهازه. ويمكنك إيقافها كلها من إعدادات الثيم ← «الحركات».",
+            "en": "The motion is drawn by the browser itself, and stops for anyone who asks their device for less motion. You can turn it all off in theme settings → «الحركات» (Motion)."
+          }
+        },
+        {
+          "id": "q-english",
+          "title": {
+            "ar": "كيف أكتب النصوص بالإنجليزية؟",
+            "en": "How do I write the English texts?"
+          },
+          "image": "",
+          "text": {
+            "ar": "بدّل لغة المحرر إلى الإنجليزية واكتب نصوص كل قسم. لكل لغة نصوصها، وكل جملة في المتجر لها خانة في إعدادات الثيم ← «نصوص المتجر».",
+            "en": "Switch the customiser to English and write each section’s texts. Each language keeps its own, and every line in the store has a field in theme settings → «نصوص المتجر» (Store words)."
+          }
+        },
+        {
+          "id": "q-reviews",
+          "title": {
+            "ar": "من أين تأتي آراء العملاء؟",
+            "en": "Where do the reviews come from?"
+          },
+          "image": "",
+          "text": {
+            "ar": "آراء الصفحة الرئيسية تكتبها أنت من رسائل عملائك الحقيقية. أما تقييمات صفحة المنتج فتأتي من زد وحدها.",
+            "en": "You write the ones on the home page from real messages of your customers. The reviews on a product page come from Zid by themselves."
+          }
+        }
+      ]
+    }
+  ]
+}
