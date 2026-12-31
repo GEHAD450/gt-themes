@@ -5,10 +5,11 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { Mail, Phone } from 'lucide-react';
 import type { Locale, Profile } from '@/lib/types';
-import { opens } from '@/lib/sections';
+import { isOn, opens } from '@/lib/sections';
 import { asset, pick, SOCIAL_LINKS, whatsappLink } from '@/lib/site';
 import { WorkingHours } from './Hours';
 import { Logo } from './Logo';
+import { ToTop } from './ToTop';
 
 /* --- the reader's language: Arabic first, English on request, remembered on the device --- */
 const LocaleContext = createContext<{ locale: Locale; setLocale: (next: Locale) => void }>({
@@ -325,7 +326,7 @@ export function Shell({ profile, long = false, children }: { profile: Profile; l
         <div className="word" aria-hidden="true">{profile.brand}</div>
       </footer>
 
-      <a
+      {isOn('site:whatsapp') && <a
         href={whatsapp}
         target="_blank"
         rel="noreferrer"
@@ -333,7 +334,8 @@ export function Shell({ profile, long = false, children }: { profile: Profile; l
         className="wa"
       >
         <WhatsAppIcon className="h-7 w-7" />
-      </a>
+      </a>}
+      {isOn('site:top') && <ToTop />}
     </div>
   );
 }

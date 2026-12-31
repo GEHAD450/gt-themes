@@ -5,8 +5,10 @@ import { getProfile, getThemes } from '@/lib/content';
 import { CLOSED_SCRIPT } from '@/lib/closed';
 import { SITE_DESCRIPTION as description } from '@/lib/seo';
 import { absolute, asset, ga4IdOf, SITE_URL } from '@/lib/site';
+import { isOn } from '@/lib/sections';
 import { Analytics, type ThemeLinks } from './components/Analytics';
 import { LocaleProvider } from './components/Shell';
+import { Splash } from './components/Splash';
 
 const face = (family: string, file: string, weight: string, range: string) =>
   `@font-face{font-family:'${family}';src:url(${asset(`/fonts/${file}.woff2`)}) format('woff2');font-weight:${weight};font-display:swap;unicode-range:${range}}`;
@@ -59,6 +61,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <style dangerouslySetInnerHTML={{ __html: FONTS }} />
       </head>
       <body>
+        {isOn('site:splash') && <Splash />}
         <LocaleProvider>{children}</LocaleProvider>
         {/* visits are counted only once an ID is set in the control panel; the privacy page then says so */}
         {ga4 && <Analytics id={ga4} links={links} />}

@@ -42,6 +42,13 @@ export const PAGE_PARTS: (Part & { path: string })[] = [
   { key: 'page:about', path: '/about/', name: 'من نحن' },
 ];
 
+/** The small things that stay on the screen on every page. */
+export const SITE_PARTS: Part[] = [
+  { key: 'site:splash', name: 'شاشة التحميل', note: 'لوجو GT يتحرك أقل من ثانية ونصف، مرة واحدة في كل زيارة.' },
+  { key: 'site:top', name: 'زر الرجوع إلى أعلى', note: 'يظهر بعد النزول في الصفحة.' },
+  { key: 'site:whatsapp', name: 'زر واتساب العائم' },
+];
+
 /** What a part cannot stand without. */
 const NEEDS: Record<string, string[]> = { 'home:platforms': ['page:salla', 'page:zid'], 'home:blog': ['page:blog'] };
 

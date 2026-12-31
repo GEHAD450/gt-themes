@@ -3,7 +3,7 @@
 import { useEffect, useState } from 'react';
 import type { github } from '@/lib/admin';
 import { ALL_LANDINGS } from '@/lib/landings';
-import { HOME_PARTS, PAGE_PARTS, type Part } from '@/lib/sections';
+import { HOME_PARTS, PAGE_PARTS, SITE_PARTS, type Part } from '@/lib/sections';
 import { explain } from './SignIn';
 import { ASK_ZID, Note, store, Switch, usePress, useThemes, type Stored } from './switches';
 
@@ -63,6 +63,10 @@ export function SectionsTab({ hub, token }: { hub: ReturnType<typeof github>; to
 
       <Group title="أقسام الصفحة الرئيسية" text="الواجهة وقسم «تواصل» ثابتان، لأن أزرار الموقع كلها تصل إليهما.">
         {HOME_PARTS.map((part) => row(part))}
+      </Group>
+
+      <Group title="في كل الصفحات" text="أشياء ثابتة على الشاشة في الموقع كله.">
+        {SITE_PARTS.map((part) => row(part))}
       </Group>
 
       <Group title="صفحات الموقع" text="الصفحة المخفية تخرج من القائمة والروابط ومحركات البحث، وتبقى مفتوحة لمن معه رابطها. الدعم والخصوصية ثابتتان.">

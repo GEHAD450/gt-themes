@@ -98,6 +98,23 @@ html[dir='ltr'] .site[data-menu] .top nav { clip-path: circle(150% at calc(100% 
 .wa svg { width: 28px; height: 28px; }
 .wa:hover { transform: scale(1.07); }
 .site:has(.hero):not(.opened) .wa, .site[data-menu] .wa { opacity: 0; visibility: hidden; }
+.to-top { position: fixed; z-index: 30; right: 16px; bottom: 16px; width: 56px; height: 56px; display: grid; place-items: center; border-radius: 50%; background: #fff; color: #4c1d95; box-shadow: 0 10px 24px -8px rgb(0 0 0 / .5), inset 0 0 0 1.5px #4c1d9526; opacity: 0; visibility: hidden; transform: translateY(18px); transition: transform .5s var(--out), opacity .3s, visibility .3s; }
+.to-top.on { opacity: 1; visibility: visible; transform: none; }
+.to-top.on:hover { transform: translateY(-4px); }
+.to-top svg { width: 26px; height: 26px; }
+.site[data-menu] .to-top { opacity: 0; visibility: hidden; }
+
+/* ============ the welcome ============ */
+#gt-splash { display: none; }
+#gt-splash[data-on] { position: fixed; z-index: 100; inset: 0; pointer-events: none; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px; background: radial-gradient(circle at 50% 45%, #3b1583, #140a26 70%); animation: gt-bye .42s 1.05s cubic-bezier(.7, 0, .3, 1) forwards; }
+#gt-splash svg { width: 104px; height: 104px; animation: gt-in .5s cubic-bezier(.2, 1.4, .4, 1) both; }
+#gt-splash path { stroke-dasharray: 1; stroke-dashoffset: 1; animation: gt-draw .55s .12s ease-out forwards; }
+#gt-splash path + path { animation-delay: .4s; animation-duration: .42s; }
+#gt-splash i { width: 104px; height: 4px; border-radius: 9px; background: linear-gradient(#f7c25c, #f7c25c) no-repeat 0 0 / 0 100%, #ffffff2b; animation: gt-fill .95s .1s ease-out forwards; }
+@keyframes gt-bye { to { opacity: 0; visibility: hidden; transform: scale(1.06); } }
+@keyframes gt-in { from { opacity: 0; transform: scale(.6); } }
+@keyframes gt-draw { to { stroke-dashoffset: 0; } }
+@keyframes gt-fill { to { background-size: 100% 100%; } }
 
 /* ============ one rhythm ============ */
 /* every section opens and closes with the same room (--pad), and its heading stands the same distance from what follows (--gap) */
