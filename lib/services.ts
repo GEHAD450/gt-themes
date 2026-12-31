@@ -52,7 +52,7 @@ export const PRICED: PricedService[] = [
     priceNote: t('السعر يشمل تنفيذ الثيم وتجهيز المتجر معًا.', 'The price covers building the theme and setting up the store.'),
     points: [
       t('كل ما في خدمة تجهيز المتجر', 'Everything in the store setup service'),
-      t('تصميم متوافق برمجيًا مع السيو ومع جميع شاشات الجوال', 'A layout whose code suits search engines and every phone screen'),
+      t('تصميم مهيّأ للسيو من أساسه البرمجي، ومتناسق على جميع شاشات الجوال', 'Coded for search engines from the ground up, and at ease on every phone screen'),
       t('أقسام تعدّلها من لوحة المتجر دون كود', 'Sections you edit from the store’s panel, without code'),
       t('صفحات المنتج والتصنيف والسلة بالهوية نفسها', 'Product, category and cart pages in the same identity'),
       t('عربي وإنجليزي', 'Arabic and English'),
