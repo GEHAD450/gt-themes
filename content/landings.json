@@ -1,0 +1,242 @@
+[
+  {
+    "id": "abaq",
+    "name": {
+      "ar": "ليلة عبق",
+      "en": "ABAQ Night"
+    },
+    "line": {
+      "ar": "صفحة هبوط للعطور",
+      "en": "A landing page for perfume"
+    },
+    "special": {
+      "ar": "قلّب ساعات الليل",
+      "en": "Turn the hours of the night"
+    },
+    "text": {
+      "ar": "يسحب الزائر القمر حول الصورة، فتتغير الساعة والسماء ومكونات العطر معه.",
+      "en": "The visitor drags a moon round the picture, and the hour, the sky, the notes and the picture change with it."
+    },
+    "demo": "https://f7azow.zid.store/l/abaq-night",
+    "ground": "#1B141E",
+    "ink": "#F5EDE1",
+    "button": "#D3A85A",
+    "buttonInk": "#1B141E"
+  },
+  {
+    "id": "marco",
+    "name": {
+      "ar": "جلد وخيط",
+      "en": "MARCO Leather"
+    },
+    "line": {
+      "ar": "صفحة هبوط للحقائب والأزياء",
+      "en": "A landing page for bags and fashion"
+    },
+    "special": {
+      "ar": "عدسة على الخامة",
+      "en": "A lens over the material"
+    },
+    "text": {
+      "ar": "يسحب الزائر العدسة فوق الصورة، ويرى الجلد والخيط عن قرب قبل أن يشتري.",
+      "en": "A lens the visitor drags over a close picture, magnifying it up to five times, with points that explain the material."
+    },
+    "demo": "https://0nyzqw.zid.store/l/leather-bag",
+    "ground": "#F6F0E6",
+    "ink": "#1F1B18",
+    "button": "#1F1B18",
+    "buttonInk": "#F6F0E6"
+  },
+  {
+    "id": "fuse",
+    "name": {
+      "ar": "هدوء",
+      "en": "FUSE Quiet"
+    },
+    "line": {
+      "ar": "صفحة هبوط للأجهزة والصوتيات",
+      "en": "A landing page for devices and audio"
+    },
+    "special": {
+      "ar": "اسمع الفرق",
+      "en": "Hear the difference"
+    },
+    "text": {
+      "ar": "يشغّل الزائر صوت المكان، ثم يرفع العزل بإصبعه ويسمع الضوضاء تختفي.",
+      "en": "The visitor picks a place such as a plane, a café or the street, plays the sound, then moves the slider: the noise falls and the tune stays."
+    },
+    "demo": "https://is0e6s.zid.store/l/quiet-headphones",
+    "ground": "#090B11",
+    "ink": "#EDF3F7",
+    "button": "#5FE3E8",
+    "buttonInk": "#071013"
+  },
+  {
+    "id": "bustan",
+    "name": {
+      "ar": "قطاف",
+      "en": "BUSTAN Harvest"
+    },
+    "line": {
+      "ar": "صفحة هبوط للأطعمة الطازجة",
+      "en": "A landing page for fresh food"
+    },
+    "special": {
+      "ar": "ماذا في الصندوق هذا الشهر؟",
+      "en": "What is in the crate this month?"
+    },
+    "text": {
+      "ar": "تفتح الصفحة على الشهر الحالي، ويختار الزائر أي شهر ليرى ما في موسمه.",
+      "en": "A strip of twelve months opens on the current one by itself and shows only what is in season."
+    },
+    "demo": "https://bftkqf.zid.store/l/harvest-crate",
+    "ground": "#F4F8E9",
+    "ink": "#1E3322",
+    "button": "#2E7D3A",
+    "buttonInk": "#FFFFFF"
+  },
+  {
+    "id": "diwan",
+    "name": {
+      "ar": "ركن",
+      "en": "DIWAN Corner"
+    },
+    "line": {
+      "ar": "صفحة هبوط للأثاث",
+      "en": "A landing page for furniture"
+    },
+    "special": {
+      "ar": "هل يناسب مساحتك؟",
+      "en": "Does it fit your space?"
+    },
+    "text": {
+      "ar": "يكتب الزائر عرض جداره بإصبعه، ويرى القطعة بحجمها الحقيقي أمامه.",
+      "en": "The visitor sets the width of the wall, the piece is drawn to scale and the free space around it appears."
+    },
+    "demo": "https://fjefxp.zid.store/l/linen-chair",
+    "ground": "#FAF7F2",
+    "ink": "#2B2622",
+    "button": "#A4552F",
+    "buttonInk": "#FFFFFF"
+  },
+  {
+    "id": "darb",
+    "name": {
+      "ar": "لمعة",
+      "en": "DARB Gloss"
+    },
+    "line": {
+      "ar": "صفحة هبوط للعناية بالسيارات",
+      "en": "A landing page for car care"
+    },
+    "special": {
+      "ar": "امسح وشاهد",
+      "en": "Wipe and see"
+    },
+    "text": {
+      "ar": "يمسح الزائر الغبار عن الصورة بإصبعه، وتظهر النتيجة تحته مع نسبة النظافة.",
+      "en": "The visitor wipes the dust off the picture with a finger and sees the result beneath it."
+    },
+    "demo": "https://ylefzd.zid.store/l/gloss-wax",
+    "ground": "#15171B",
+    "ink": "#F4F5F7",
+    "button": "#FFC814",
+    "buttonInk": "#15171B"
+  },
+  {
+    "id": "kashta",
+    "name": {
+      "ar": "سمر",
+      "en": "KASHTA Lantern"
+    },
+    "line": {
+      "ar": "صفحة هبوط لأدوات الرحلات",
+      "en": "A landing page for outdoor gear"
+    },
+    "special": {
+      "ar": "أشعل الفانوس",
+      "en": "Light the lantern"
+    },
+    "text": {
+      "ar": "يدير الزائر المقبض فيضيء المشهد، ويرى كم ساعة تكفي البطارية عند كل درجة.",
+      "en": "A knob dims or lights the whole scene, while the words and the battery hours follow."
+    },
+    "demo": "https://nkdthz.zid.store/l/camp-lantern",
+    "ground": "#0F1726",
+    "ink": "#F7EFE2",
+    "button": "#F39A3B",
+    "buttonInk": "#1A1208"
+  },
+  {
+    "id": "juman",
+    "name": {
+      "ar": "ندى",
+      "en": "JUMAN Dew"
+    },
+    "line": {
+      "ar": "صفحة هبوط للعناية والجمال",
+      "en": "A landing page for beauty and care"
+    },
+    "special": {
+      "ar": "روتين الصباح والمساء",
+      "en": "A morning and evening routine"
+    },
+    "text": {
+      "ar": "زر واحد يبدّل القسم كله من ضوء الصباح إلى هدوء المساء، ومعه الخطوات والكمية.",
+      "en": "The visitor switches between morning and evening, and the colours, the steps and the dots of cream in each step change."
+    },
+    "demo": "https://anxbth.zid.store/l/rose-cream",
+    "ground": "#FDF3F2",
+    "ink": "#3B2430",
+    "button": "#B0476A",
+    "buttonInk": "#FFFFFF"
+  },
+  {
+    "id": "sufra",
+    "name": {
+      "ar": "محمصة",
+      "en": "SUFRA Roast"
+    },
+    "line": {
+      "ar": "صفحة هبوط للقهوة",
+      "en": "A landing page for coffee"
+    },
+    "special": {
+      "ar": "من الذهبي إلى الداكن",
+      "en": "From golden to dark"
+    },
+    "text": {
+      "ar": "يحرك الزائر المؤشر، فيتغير لون الحبوب والنكهة ومقاييس الطعم الثلاثة.",
+      "en": "A slider from light to dark changes the colour of the beans and shows the flavour, the best way to brew, and gauges for acidity, body and bitterness."
+    },
+    "demo": "https://utyvcp.zid.store/l/fresh-roast",
+    "ground": "#F3E7D3",
+    "ink": "#2E1B10",
+    "button": "#8A3B12",
+    "buttonInk": "#FFF6E6"
+  },
+  {
+    "id": "lamha",
+    "name": {
+      "ar": "كود",
+      "en": "LAMHA Card"
+    },
+    "line": {
+      "ar": "صفحة هبوط للمنتجات الرقمية",
+      "en": "A landing page for digital goods"
+    },
+    "special": {
+      "ar": "البطاقة بين يديك",
+      "en": "The card in your hands"
+    },
+    "text": {
+      "ar": "يحرك الزائر البطاقة بإصبعه، ثم يقلبها ليرى أين يظهر الكود بعد الشراء.",
+      "en": "A three-dimensional card tilts with the finger or the mouse, changes value with a press and turns over to show a sample code."
+    },
+    "demo": "https://m1gpu8.zid.store/l/gift-card",
+    "ground": "#FFFFFF",
+    "ink": "#17132B",
+    "button": "#5B3DF5",
+    "buttonInk": "#FFFFFF"
+  }
+]

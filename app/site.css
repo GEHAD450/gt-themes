@@ -711,3 +711,33 @@ html[dir='ltr'] .slide .say :is(h1, h2) { font-size: clamp(32px, 9vw, 52px); }
   .way li:last-child::before { display: none; }
   .lists { grid-template-columns: 1fr 1fr; gap: 80px; }
 }
+
+/* landing pages for Zid */
+.lands { display: grid; gap: 22px; max-width: 1240px; margin: 34px auto 0; }
+.land { display: grid; overflow: hidden; border-radius: 30px; background: var(--lg); color: var(--li); }
+.land-pic { height: 420px; overflow: hidden; padding: 30px 0 0; display: flex; justify-content: center; }
+.land-pic img { width: 236px; height: auto; align-self: flex-start; border: 7px solid #0b0b0f; border-radius: 34px; box-shadow: 0 30px 50px -22px #0008; }
+.land-words { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 30px 24px 34px; background: inherit; position: relative; }
+.land h3 { font-weight: 900; font-size: 30px; line-height: 1.45; }
+.land-line { font-weight: 700; font-size: 17px; opacity: .82; margin-bottom: 12px; }
+.land-words p { font-size: 17px; line-height: 1.85; max-width: 40ch; }
+.land-price { margin-top: 16px; font-weight: 700; }
+.land-price b { font-weight: 900; font-size: 44px; line-height: 1.2; letter-spacing: -.03em; }
+.land-act { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 18px; width: 100%; }
+.site .land-act a { flex: 1 1 150px; max-width: 260px; }
+.site .land-act .b1 { background: var(--lb); color: var(--lt); }
+.site .land-act .b2 { color: var(--li); }
+.offers.one { display: block; background: var(--deep); }
+.offers.one .offer { max-width: 760px; margin-inline: auto; }
+.offers.one .offer .points { margin-bottom: 0; }
+.land-note { margin: 22px 0 26px; }
+@media (min-width: 900px) {
+  .lands { grid-template-columns: 1fr 1fr; gap: 26px; }
+  .land { grid-template-columns: 250px 1fr; }
+  .land-pic { height: 100%; min-height: 430px; padding: 34px 0 0; order: 2; }
+  .land-pic img { width: 212px; }
+  .land { grid-template-columns: 1fr 250px; }
+  .land-words { align-items: flex-start; text-align: start; padding: 38px 30px 34px; justify-content: center; }
+  .land-act { justify-content: flex-start; }
+}
+@media (min-width: 900px) { .way.land-way { grid-template-columns: repeat(3, 1fr); row-gap: 40px; } .way.land-way li:nth-child(3n)::before { display: none; } }
