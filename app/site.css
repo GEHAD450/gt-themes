@@ -713,8 +713,13 @@ html[dir='ltr'] .slide .say :is(h1, h2) { font-size: clamp(32px, 9vw, 52px); }
 }
 
 /* clients' stores */
-.clients { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px; max-width: 1240px; margin-inline: auto; }
-.clients li { display: flex; flex-direction: column; align-items: center; width: min(100%, 390px); padding: 14px 14px 22px; border-radius: 28px; background: #fff; color: #1c1030; --fg: 28 16 48; text-align: center; }
+.belt { margin-inline: calc(var(--edge) * -1); overflow: hidden; touch-action: pan-y; cursor: grab; user-select: none; -webkit-user-select: none; }
+.belt:active { cursor: grabbing; }
+.belt-in { display: flex; width: max-content; will-change: transform; }
+.belt.still { overflow-x: auto; touch-action: auto; cursor: auto; }
+.clients { display: flex; flex: none; }
+.clients.one { justify-content: center; } .clients.one li { margin: 0; }
+.clients li { display: flex; flex-direction: column; align-items: center; flex: none; width: min(80vw, 350px); margin-inline-end: 18px; padding: 14px 14px 22px; border-radius: 28px; background: #fff; color: #1c1030; --fg: 28 16 48; text-align: center; }
 .client-pic { display: grid; place-items: center; width: 100%; aspect-ratio: 16 / 11; margin-bottom: 18px; overflow: hidden; border-radius: 18px; background: var(--vio); color: #fff; }
 .client-pic img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; transition: scale 1.1s var(--out); }
 .client-pic span { font-weight: 900; font-size: 92px; line-height: 1.3; }
