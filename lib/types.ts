@@ -196,6 +196,10 @@ export interface StoreEntry {
   /** The theme's slug. */
   theme: string;
   note?: string;
+  /** A picture of the store, uploaded from the control panel. */
+  image?: string;
+  /** Kept in the panel's list, shown nowhere on the site. */
+  hidden?: boolean;
   added: string;
 }
 

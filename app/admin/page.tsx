@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { getThemes } from '@/lib/content';
+import { demoHosts, getThemes } from '@/lib/content';
 import { AdminApp } from './AdminApp';
 
 export const metadata: Metadata = { title: 'لوحة التحكم', robots: { index: false, follow: false } };
@@ -15,7 +15,7 @@ export default function AdminPage() {
       <AdminApp
         repo={process.env.NEXT_PUBLIC_REPO || ''}
         branch={process.env.NEXT_PUBLIC_BRANCH || 'main'}
-        themes={getThemes().map((theme) => ({ slug: theme.slug, name: theme.name.ar }))}
+        themes={getThemes().map((theme) => ({ slug: theme.slug, name: theme.name.ar, demos: demoHosts(theme) }))}
       />
     </main>
   );

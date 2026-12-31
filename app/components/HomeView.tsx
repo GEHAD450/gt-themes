@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import Link from './Door';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
-import type { PostCard, ThemeCard } from '@/lib/content';
+import type { ClientStore, PostCard, ThemeCard } from '@/lib/content';
 import type { FILM } from '@/lib/promos';
 import type { Profile } from '@/lib/types';
 import { HOME_FAQ } from '@/lib/guides';
@@ -13,6 +13,7 @@ import { HOME_PRICES } from '@/lib/services';
 import { pick, whatsappLink } from '@/lib/site';
 import { Answers } from './Answers';
 import { PostCardLink } from './BlogViews';
+import { ClientStores } from './ClientStores';
 import { CompanyFilm } from './CompanyFilm';
 import { CompareTable } from './CompareTable';
 import { FilmBack } from './Film';
@@ -83,15 +84,15 @@ function Rich({ text }: { text: string }) {
 }
 
 /** The home page: what GT-THEMES offers, the two platforms, the themes, who is behind it, how to get help. */
-export function HomeView({ profile, themes, posts, film }: { profile: Profile; themes: ThemeCard[]; posts: PostCard[]; film: typeof FILM | null }) {
+export function HomeView({ profile, themes, posts, film, stores }: { profile: Profile; themes: ThemeCard[]; posts: PostCard[]; film: typeof FILM | null; stores: ClientStore[] }) {
   return (
     <Shell profile={profile}>
-      <HomeBody profile={profile} themes={themes} posts={posts} film={film} />
+      <HomeBody profile={profile} themes={themes} posts={posts} film={film} stores={stores} />
     </Shell>
   );
 }
 
-function HomeBody({ profile, themes, posts: allPosts, film }: { profile: Profile; themes: ThemeCard[]; posts: PostCard[]; film: typeof FILM | null }) {
+function HomeBody({ profile, themes, posts: allPosts, film, stores }: { profile: Profile; themes: ThemeCard[]; posts: PostCard[]; film: typeof FILM | null; stores: ClientStore[] }) {
   const { locale } = useLocale();
   useEnglishTitle('Salla & Zid themes and store setup');
   const isAr = locale === 'ar';
@@ -111,6 +112,9 @@ function HomeBody({ profile, themes, posts: allPosts, film }: { profile: Profile
 
       {/* themes: pick a platform, then a trade */}
       {isOn('home:themes') && themes.length > 0 && <ThemePicker themes={themes} />}
+
+      {/* clients' stores, once the owner shows them */}
+      {stores.length > 0 && <ClientStores stores={stores} whatsapp={profile.whatsapp} />}
 
       {/* platforms */}
       {isOn('home:platforms') && <section id="platforms" className="band white platforms">

@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { getPosts, getProfile, getThemes, toCard, toPostCard } from '@/lib/content';
+import { getClientStores, getPosts, getProfile, getThemes, toCard, toPostCard } from '@/lib/content';
 import { HOME_FAQ } from '@/lib/guides';
 import { companyFilm } from '@/lib/promos';
 import { isOn } from '@/lib/sections';
@@ -19,7 +19,7 @@ export default function HomePage() {
   return (
     <>
       <JsonLd items={[organizationData(profile), websiteData(profile), themesListData(getThemes()), ...(isOn('home:questions') ? [faqData(HOME_FAQ.map((item) => ({ q: item.q.ar, a: item.a.ar })))] : []), ...(film ? [filmData(film, profile)] : [])]} />
-      <HomeView profile={profile} themes={getThemes().map(toCard)} posts={posts.filter((post, index) => index < 3 || english.includes(post))} film={film} />
+      <HomeView profile={profile} themes={getThemes().map(toCard)} posts={posts.filter((post, index) => index < 3 || english.includes(post))} film={film} stores={isOn('home:stores') ? getClientStores() : []} />
     </>
   );
 }

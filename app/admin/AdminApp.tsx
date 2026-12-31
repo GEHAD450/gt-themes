@@ -7,14 +7,16 @@ import { fits, github, GitHubError, lockToken, lockWithCode, newDeviceKey, newRe
 import { dayName, hourText, WEEK, ZONES } from '@/lib/hours';
 import { ICONS, iconOf } from '@/lib/icons';
 import { endSession, keepSession, openDevice, openSession } from '@/lib/session';
-import { asset, ga4IdOf } from '@/lib/site';
+import { asset, ga4IdOf, hostOf } from '@/lib/site';
 import { BlogTab } from './BlogEditor';
 import { dropDraft, readPlace, unsaved, useDraft, writePlace, type Tab } from './keep';
 import { LibraryTab } from './LibraryTab';
 import { SectionsTab } from './SectionsTab';
 import { CodeShown, explain, Forgot, keyEnds, KeyForm, keyName, KeysPage, Login, PasswordTab, Upgrade } from './SignIn';
-import { Field, Lines, Rows, ThemesTab } from './ThemeEditor';
+import { Note, store as storeFile, Switch, usePress, type Stored } from './switches';
+import { Field, Lines, PictureField, Rows, shrink, ThemesTab } from './ThemeEditor';
 
+type ThemeName = { slug: string; name: string; /** the hosts of its demo stores */ demos: string[] };
 type Stage = 'loading' | 'offline' | 'unreachable' | 'setup' | 'login' | 'forgot' | 'ready';
 
 const LOCK_FILE = 'content/admin.json';
@@ -27,7 +29,7 @@ const today = () => new Date().toISOString().slice(0, 10);
  * A device stays signed in (lib/session.ts), and a refresh comes back to the same place with the
  * unsaved work (keep.ts). The browser lets this page talk to GitHub only (scripts/panel-csp.mjs).
  */
-export function AdminApp({ repo, branch, themes }: { repo: string; branch: string; themes: { slug: string; name: string }[] }) {
+export function AdminApp({ repo, branch, themes }: { repo: string; branch: string; themes: ThemeName[] }) {
   const hub = useMemo(() => github(repo, branch), [repo, branch]);
   const [stage, setStage] = useState<Stage>('loading');
   const [file, setFile] = useState<AdminFile | null>(null);
@@ -402,10 +404,14 @@ type Hub = ReturnType<typeof github>;
 
 const blankStore = (theme: string): StoreEntry => ({ id: '', name: '', url: '', theme, note: '', added: '' });
 
-function StoresTab({ hub, token, themes }: { hub: Hub; token: string; themes: { slug: string; name: string }[] }) {
+function StoresTab({ hub, token, themes }: { hub: Hub; token: string; themes: ThemeName[] }) {
   const [stores, setStores] = useState<StoreEntry[] | null>(null);
   const [sha, setSha] = useState<string | undefined>();
   const [draft, setDraft] = useState<StoreEntry>(blankStore(themes[0]?.slug ?? ''));
+  /** Pictures uploaded in this visit, shown from the device until the site is rebuilt. */
+  const [uploaded, setUploaded] = useState<Record<string, string>>({});
+  const [sections, setSections] = useState<Stored<Record<string, boolean>> | null>(null);
+  const section = usePress();
   const [busy, setBusy] = useState(false);
   const [note, setNote] = useState('');
 
@@ -417,6 +423,7 @@ function StoresTab({ hub, token, themes }: { hub: Hub; token: string; themes: { 
         setSha(id);
       })
       .catch((reason) => setNote(explain(reason)));
+    hub.read<Record<string, boolean>>('content/sections.json', token).then(setSections).catch((reason) => setNote(explain(reason)));
   }, [hub, token]);
 
   const commit = async (next: StoreEntry[], message: string) => {
@@ -435,9 +442,29 @@ function StoresTab({ hub, token, themes }: { hub: Hub; token: string; themes: { 
 
   if (!stores) return <p className="mt-10 text-center text-white/50">{note || 'جارٍ تحميل المتاجر…'}</p>;
   const themeName = (slug: string) => themes.find((theme) => theme.slug === slug)?.name ?? slug;
+  const ours = (url: string) => themes.some((theme) => theme.demos.includes(hostOf(url)));
+  const clients = stores.filter((item) => !item.hidden && !ours(item.url)).length;
+  const sectionOn = sections?.value['home:stores'] !== false;
+  const flipSection = () => {
+    if (!sections) return;
+    const on = !sectionOn;
+    void section.press('home:stores', 'قسم المتاجر في الصفحة الرئيسية', on, async () =>
+      setSections(await storeFile<Record<string, boolean>>(hub, token, 'content/sections.json', sections, (value) => ({ ...value, 'home:stores': on }), `Site: ${on ? 'show' : 'hide'} home:stores`))
+    );
+  };
 
   return (
     <div className="mt-6 space-y-6">
+      <Note text={section.note} />
+      {sections && (
+        <div className="card flex items-center gap-4 p-4 sm:px-6">
+          <div className="min-w-0 flex-1">
+            <p className="font-semibold leading-relaxed text-white">قسم «متاجر فعّلت ثيماتنا» في الصفحة الرئيسية</p>
+            <p className="mt-0.5 text-xs leading-relaxed text-white/45">{clients === 0 ? 'لا توجد متاجر عملاء ظاهرة بعد، فلن يظهر القسم حتى يُضاف أول متجر.' : `متاجر العملاء الظاهرة فيه: ${clients}`}</p>
+          </div>
+          <Switch name="قسم المتاجر في الصفحة الرئيسية" on={sectionOn} busy={Boolean(section.busy)} locked={Boolean(section.busy)} onPress={flipSection} />
+        </div>
+      )}
       <form
         className="card space-y-4 p-6"
         onSubmit={(event) => {
@@ -487,6 +514,18 @@ function StoresTab({ hub, token, themes }: { hub: Hub; token: string; themes: { 
             </label>
             <input id="store-note" className="field" placeholder="مثال: عطور — الرياض" value={draft.note ?? ''} onChange={(event) => setDraft({ ...draft, note: event.target.value })} />
           </div>
+          <PictureField
+            label="صورة من المتجر (اختياري، لقطة عريضة من الصفحة الرئيسية)"
+            src={draft.image ? uploaded[draft.image] || hub.raw(`public${draft.image}`) : ''}
+            onPick={async (chosen) => {
+              const bytes = await shrink(chosen, 900);
+              const image = `/stores/store-${Date.now().toString(36)}.webp`;
+              await hub.upload(`public${image}`, bytes, 'Pictures: a store', token);
+              setUploaded((seen) => ({ ...seen, [image]: URL.createObjectURL(new Blob([bytes as BlobPart], { type: 'image/webp' })) }));
+              setDraft((now) => ({ ...now, image }));
+            }}
+            onClear={() => setDraft({ ...draft, image: undefined })}
+          />
         </div>
         <div className="flex flex-wrap gap-3">
           <button type="submit" className="btn btn-primary" disabled={busy}>
@@ -506,16 +545,24 @@ function StoresTab({ hub, token, themes }: { hub: Hub; token: string; themes: { 
         {stores.length === 0 && <p className="p-6 text-center text-white/50">لا توجد متاجر بعد.</p>}
         {stores.map((store) => (
           <div key={store.id} className="flex flex-wrap items-center gap-3 p-4">
-            <div className="min-w-0 flex-1">
+            <div className="min-w-[11rem] flex-1">
               <div className="font-semibold text-white">{store.name}</div>
               <div className="text-xs text-white/50">
                 {themeName(store.theme)}
                 {store.note ? ` · ${store.note}` : ''}
               </div>
+              {ours(store.url) && <div className="mt-0.5 text-xs text-amber-200/80">متجر تجريبي من متاجرنا: لا يظهر في الصفحة الرئيسية.</div>}
               <a href={store.url} target="_blank" rel="noreferrer" dir="ltr" className="block truncate text-xs text-brand-300 hover:underline">
                 {store.url}
               </a>
             </div>
+            <Switch
+              name={`متجر ${store.name}`}
+              on={!store.hidden}
+              busy={false}
+              locked={busy}
+              onPress={() => void commit(stores.map((item) => (item.id === store.id ? { ...item, hidden: store.hidden ? undefined : true } : item)), `Stores: ${store.hidden ? 'show' : 'hide'} ${store.id}`)}
+            />
             <button type="button" className="btn btn-ghost px-3 py-2" onClick={() => setDraft({ ...store, note: store.note ?? '' })} aria-label={`تعديل ${store.name}`}>
               <Pencil className="h-4 w-4" />
             </button>

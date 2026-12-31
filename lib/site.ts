@@ -155,3 +155,12 @@ export const SOCIAL_LINKS: { name: string; label: string; href: string }[] = [
   { name: 'youtube', label: 'YouTube', href: 'https://www.youtube.com/@GT-THEMES' },
   { name: 'facebook', label: 'Facebook', href: 'https://www.facebook.com/1475265932339136' },
 ];
+
+/** The host of an address, "" when it is not one. */
+export const hostOf = (url: string): string => {
+  try {
+    return new URL(url).host.replace(/^www\./, '');
+  } catch {
+    return '';
+  }
+};

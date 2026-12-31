@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { latin, optionNames } from './latin';
-import { ltrSizesIn } from './site';
+import { hostOf, ltrSizesIn } from './site';
 import type { Platform, Post, Profile, StoreEntry, Theme } from './types';
 
 /**
@@ -15,7 +15,23 @@ const read = <T,>(file: string): T => ltrSizesIn(JSON.parse(fs.readFileSync(path
 
 export const getProfile = (): Profile => read<Profile>('profile.json');
 
-export const getStores = (): StoreEntry[] => read<StoreEntry[]>('stores.json');
+export const getStores = (): StoreEntry[] => read<StoreEntry[]>('stores.json').filter((store) => !store.hidden);
+
+/** A client's store as the home page shows it. */
+export type ClientStore = Omit<StoreEntry, 'hidden' | 'added'> & { themeName: Theme['name']; platform: Platform; themeOpen: boolean };
+
+/** The stores of clients, the newest first. Our own demo stores are never among them: the home page says «client stores». */
+export function getClientStores(): ClientStore[] {
+  const themes = getAllThemes();
+  const demos = new Set(themes.flatMap(demoHosts));
+  return getStores()
+    .filter((store) => !demos.has(hostOf(store.url)))
+    .sort((a, b) => b.added.localeCompare(a.added))
+    .flatMap(({ hidden: _hidden, added: _added, ...store }) => {
+      const theme = themes.find((item) => item.slug === store.theme);
+      return theme ? [{ ...store, themeName: theme.name, platform: theme.platform, themeOpen: !theme.hidden }] : [];
+    });
+}
 
 /**
  * A WebP picture's width and height, from the first bytes of the file. The pages give them to
@@ -96,6 +112,9 @@ export function getAllThemes(): Theme[] {
   const rank = (slug: string) => (ORDER.includes(slug) ? ORDER.indexOf(slug) : ORDER.length);
   return themes.sort((a, b) => rank(a.slug) - rank(b.slug) || a.slug.localeCompare(b.slug));
 }
+
+/** The addresses of a theme's own demo stores. */
+export const demoHosts = (theme: Theme): string[] => (theme.demos ?? []).map((demo) => hostOf(demo.url)).filter(Boolean);
 
 export const getTheme = (slug: string): Theme | undefined => getAllThemes().find((theme) => theme.slug === slug);
 

@@ -622,7 +622,7 @@ export function Lines({ label, value, onChange, ltr }: { label: string; value: s
   );
 }
 
-function PictureField({ label, src, onPick, onClear }: { label: string; src: string; onPick: (file: File) => Promise<void>; onClear: () => void }) {
+export function PictureField({ label, src, onPick, onClear }: { label: string; src: string; onPick: (file: File) => Promise<void>; onClear: () => void }) {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
   return (

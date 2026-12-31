@@ -18,6 +18,7 @@ export interface Part {
 export const HOME_PARTS: Part[] = [
   { key: 'home:trades', name: 'شريط أنواع المتاجر' },
   { key: 'home:themes', name: 'اختيار الثيم (المنصة ثم نوع المتجر)' },
+  { key: 'home:stores', name: 'متاجر فعّلت ثيماتنا', note: 'متاجره تُضاف من تبويب «متاجر فعّلت الثيمات»، ولا يظهر القسم وهو بدون متاجر عملاء.' },
   { key: 'home:platforms', name: 'اختر منصة متجرك (الكتاب)', note: 'يختفي وحده لو صفحة سلة أو صفحة زد مخفية.' },
   { key: 'home:own', name: 'جرّب ألوانك' },
   { key: 'home:services', name: 'الخدمات' },
