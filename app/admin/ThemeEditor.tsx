@@ -7,6 +7,7 @@ import { github, GitHubError } from '@/lib/admin';
 import { Annotated } from '../components/Annotated';
 import { dropDraft, unsaved, useDraft } from './keep';
 import { explain } from './SignIn';
+import { Note, Switch, usePress, useThemes } from './switches';
 
 type Hub = ReturnType<typeof github>;
 
@@ -36,6 +37,8 @@ export function ThemesTab({ hub, token, start, onPlace }: { hub: Hub; token: str
   const [note, setNote] = useState('');
   const [fresh, setFresh] = useState({ slug: '', platform: 'salla' as Platform, ar: '', en: '' });
   const [busy, setBusy] = useState(false);
+  const switching = usePress();
+  const { themes, flip } = useThemes(hub, token, switching.press, switching.setNote);
 
   const load = () =>
     hub
@@ -52,15 +55,27 @@ export function ThemesTab({ hub, token, start, onPlace }: { hub: Hub; token: str
 
   return (
     <div className="mt-6 space-y-6">
+      <Note text={switching.note} />
       <div className="card divide-y divide-white/10">
-        {files.map((slug) => (
-          <button key={slug} type="button" onClick={() => setOpen(slug)} className="flex w-full items-center justify-between gap-3 p-4 text-start transition hover:bg-white/5">
-            <span dir="ltr" className="font-mono text-white">
-              {slug}
-            </span>
-            <span className="text-sm text-brand-300">تعديل الشرح والصور</span>
-          </button>
-        ))}
+        {files.map((slug) => {
+          const theme = themes?.find((item) => item.value.slug === slug);
+          return (
+            <div key={slug} className="flex items-center gap-2 pe-3 sm:pe-4">
+              <button type="button" onClick={() => setOpen(slug)} className="flex min-w-0 flex-1 flex-wrap items-center justify-between gap-x-3 gap-y-1 p-4 text-start transition hover:bg-white/5">
+                <span className="flex min-w-0 flex-wrap items-baseline gap-x-2">
+                  {theme && <span className="font-semibold text-white">{theme.value.name.ar}</span>}
+                  <span dir="ltr" className={`font-mono ${theme ? 'text-sm text-white/45' : 'text-white'}`}>
+                    {slug}
+                  </span>
+                </span>
+                <span className="text-sm text-brand-300">تعديل الشرح والصور</span>
+              </button>
+              {theme && (
+                <Switch name={`ثيم ${theme.value.name.ar}`} on={!theme.value.hidden} busy={switching.busy === `theme:${slug}`} locked={Boolean(switching.busy)} onPress={() => flip(theme)} />
+              )}
+            </div>
+          );
+        })}
       </div>
 
       <form

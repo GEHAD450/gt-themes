@@ -321,8 +321,6 @@ export function Shell({ profile, long = false, children }: { profile: Profile; l
           <span>
             © {new Date().getFullYear()} {profile.brand}
           </span>
-          {/* a plain link: the panel starts as a page of its own, without the site's Google Analytics */}
-          <a href={asset('/admin/')}>{isAr ? 'لوحة التحكم' : 'Control panel'}</a>
         </div>
         <div className="word" aria-hidden="true">{profile.brand}</div>
       </footer>
