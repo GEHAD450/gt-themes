@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import Link from './Door';
 import { ChevronLeft, ChevronRight, ExternalLink, ShoppingCart } from 'lucide-react';
 import type { ThemeCard } from '@/lib/content';
 import type { Profile } from '@/lib/types';

@@ -713,6 +713,17 @@ html[dir='ltr'] .slide .say :is(h1, h2) { font-size: clamp(32px, 9vw, 52px); }
 }
 
 /* landing pages for Zid */
+@media (min-width: 1060px) and (max-width: 1260px) { .top nav:has(a[href*='landing-pages']) a { padding: 8px 6px; font-size: 14px; } }
+.lp-row { display: flex; gap: 14px; margin: 0 calc(var(--edge) * -1); padding: 6px var(--edge) 18px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: var(--edge); scrollbar-width: none; }
+.lp-row::-webkit-scrollbar { display: none; }
+.lp-row li { flex: 0 0 min(66vw, 262px); scroll-snap-align: start; }
+.site .lp-row a { display: flex; flex-direction: column; align-items: center; height: 100%; padding: 22px 16px 0; border-radius: 28px; overflow: hidden; background: var(--lg); color: var(--li); text-align: center; }
+.lp-pic { display: block; height: 300px; margin-top: auto; padding-top: 18px; overflow: hidden; }
+.lp-pic img { width: 178px; height: auto; border: 6px solid #0b0b0f; border-radius: 30px; box-shadow: 0 26px 44px -22px #0009; transition: transform .8s var(--out); }
+.lp-row b { font-weight: 900; font-size: 24px; line-height: 1.5; }
+.lp-line { font-size: 15px; line-height: 1.7; opacity: .85; }
+@media (hover: hover) { .lp-row a:hover img { transform: translateY(-14px); } }
+@media (min-width: 1000px) { .lp-row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px; max-width: 1240px; margin-inline: auto; padding: 0; overflow: visible; } .lp-pic { height: 270px; } .lp-pic img { width: 168px; } }
 .lands { display: grid; gap: 22px; max-width: 1240px; margin: 34px auto 0; }
 .land { display: grid; overflow: hidden; border-radius: 30px; background: var(--lg); color: var(--li); }
 .land-pic { height: 420px; overflow: hidden; padding: 30px 0 0; display: flex; justify-content: center; }

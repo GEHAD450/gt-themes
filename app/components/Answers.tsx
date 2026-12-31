@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import Link from './Door';
 import type { Answer } from '@/lib/guides';
 import { pick } from '@/lib/site';
 import { useLocale } from './Shell';

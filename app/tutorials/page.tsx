@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { getProfile, tutorialThemes } from '@/lib/content';
+import { robotsOf } from '@/lib/sections';
 import { breadcrumbData, collectionData, faqData } from '@/lib/seo';
 import { absolute } from '@/lib/site';
 import { TUTORIALS, TUTORIALS_PAGE } from '@/lib/tutorials';
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: url },
+  robots: robotsOf('page:tutorials'),
   openGraph: {
     title,
     description,

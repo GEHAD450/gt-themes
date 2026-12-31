@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import Link from './Door';
 import { ArrowLeft, ArrowRight, CalendarDays, ChevronLeft, ChevronRight, Clock, PenLine, ShoppingCart } from 'lucide-react';
 import type { PostCard, ThemeCard } from '@/lib/content';
 import type { Locale, Post, Profile } from '@/lib/types';
@@ -196,7 +196,7 @@ function PostBody({ profile, post, more: allMore, themes }: { profile: Profile; 
           {isAr ? 'الرئيسية' : 'Home'}
         </Link>
         <Chevron className="h-4 w-4" />
-        <Link href="/blog/" className="hover:text-white">
+        <Link keep href="/blog/" className="hover:text-white">
           {isAr ? 'المدونة' : 'Blog'}
         </Link>
       </nav>

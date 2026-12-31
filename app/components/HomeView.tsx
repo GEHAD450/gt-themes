@@ -1,13 +1,14 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import Link from 'next/link';
+import Link from './Door';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
 import type { PostCard, ThemeCard } from '@/lib/content';
 import type { FILM } from '@/lib/promos';
 import type { Profile } from '@/lib/types';
 import { HOME_FAQ } from '@/lib/guides';
 import { iconOf } from '@/lib/icons';
+import { isOn } from '@/lib/sections';
 import { HOME_PRICES } from '@/lib/services';
 import { pick, whatsappLink } from '@/lib/site';
 import { Answers } from './Answers';
@@ -17,6 +18,7 @@ import { CompareTable } from './CompareTable';
 import { FilmBack } from './Film';
 import { Hero } from './Hero';
 import { WorkingHours } from './Hours';
+import { LandingsTeaser } from './LandingsTeaser';
 import { OwnColours } from './OwnColours';
 import { PlatformBook } from './PlatformBook';
 import { Shell, useEnglishTitle, useLocale, WhatsAppIcon } from './Shell';
@@ -105,23 +107,25 @@ function HomeBody({ profile, themes, posts: allPosts, film }: { profile: Profile
   return (
     <>
       <Hero profile={profile} whatsapp={whatsapp} />
-      <TradesLine themes={themes} />
+      {isOn('home:trades') && <TradesLine themes={themes} />}
 
       {/* themes: pick a platform, then a trade */}
-      {themes.length > 0 && <ThemePicker themes={themes} />}
+      {isOn('home:themes') && themes.length > 0 && <ThemePicker themes={themes} />}
 
       {/* platforms */}
-      <section id="platforms" className="band white platforms">
+      {isOn('home:platforms') && <section id="platforms" className="band white platforms">
         <Big title={isAr ? 'اختر منصة متجرك' : 'Pick your store’s platform'}>
           <p className="lead">{isAr ? 'في كل منصة تجد ثيماتها، ولكل ثيم شرح مصوّر لأقسامه وإعداداته.' : 'Each platform lists its themes, and each theme has an illustrated guide.'}</p>
         </Big>
         <PlatformBook themes={themes} />
-      </section>
+      </section>}
 
-      <OwnColours whatsapp={profile.whatsapp} />
+      {isOn('home:own') && <OwnColours whatsapp={profile.whatsapp} />}
+
+      {isOn('landings') && <LandingsTeaser />}
 
       {/* services */}
-      {services.length > 0 && (
+      {isOn('home:services') && services.length > 0 && (
         <section id="services" className="band serv night">
           <Big title={isAr ? 'أربع خدمات،' : 'Four services,'} accent={isAr ? 'ومتجر جاهز للبيع' : 'one store ready to sell'}>
             <p className="lead">{isAr ? 'اختر ما يحتاجه متجرك، وراسلنا على واتساب لنبدأ.' : 'Pick what your store needs and message us on WhatsApp to start.'}</p>
@@ -181,10 +185,10 @@ function HomeBody({ profile, themes, posts: allPosts, film }: { profile: Profile
       )}
 
       {/* the company's film, once it is public */}
-      {film && <CompanyFilm film={film} whatsapp={profile.whatsapp} />}
+      {isOn('home:film') && film && <CompanyFilm film={film} whatsapp={profile.whatsapp} />}
 
       {/* the themes side by side */}
-      {themes.length > 0 && (
+      {isOn('home:compare') && themes.length > 0 && (
         <section id="compare" className="band pale">
           <Big title={isAr ? 'قارن بين الثيمات' : 'Compare the themes'} accent={isAr ? 'وأسعارها' : 'and their prices'}>
             <p className="lead">{isAr ? 'لمن يناسب كل ثيم، وكم تصميماً جاهزاً فيه، وكم سعره.' : 'Who each theme suits, how many ready designs it has, and what it costs.'}</p>
@@ -202,7 +206,7 @@ function HomeBody({ profile, themes, posts: allPosts, film }: { profile: Profile
       )}
 
       {/* about */}
-      <section id="about" className="band white about-us">
+      {isOn('home:about') && <section id="about" className="band white about-us">
         <p className="kicker">{isAr ? 'من وراء GT-THEMES' : 'Behind GT-THEMES'}</p>
         <Big title={pick(profile.name, locale)}>
           <p className="lead">{pick(profile.role, locale)}</p>
@@ -239,10 +243,10 @@ function HomeBody({ profile, themes, posts: allPosts, film }: { profile: Profile
             <li key={skill}>{skill}</li>
           ))}
         </ul>
-      </section>
+      </section>}
 
       {/* why */}
-      {features.length > 0 && (
+      {isOn('home:why') && features.length > 0 && (
         <section className="band gold why">
           <p className="kicker">{isAr ? 'لماذا GT-THEMES' : 'Why GT-THEMES'}</p>
           <Big title={isAr ? 'ثيم جاهز، وشرح لا يتركك وحدك' : 'A ready theme, and a guide that stays with you'} />
@@ -262,13 +266,13 @@ function HomeBody({ profile, themes, posts: allPosts, film }: { profile: Profile
       )}
 
       {/* questions before choosing a theme */}
-      <section id="questions" className="band white">
+      {isOn('home:questions') && <section id="questions" className="band white">
         <Big title={isAr ? 'أسئلة قبل اختيار' : 'Before you choose'} accent={isAr ? 'ثيم سلة أو زد' : 'a Salla or Zid theme'} />
         <Answers items={HOME_FAQ} />
-      </section>
+      </section>}
 
       {/* the newest articles */}
-      {posts.length > 0 && (
+      {isOn('home:blog') && posts.length > 0 && (
         <section id="blog" className="band pale">
           <Big title={isAr ? 'أحدث المقالات' : 'Latest articles'}>
             <p className="lead">{isAr ? 'شروح عملية لأصحاب متاجر سلة وزد.' : 'Practical notes for Salla and Zid store owners.'}</p>

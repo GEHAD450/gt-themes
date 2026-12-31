@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import Link from 'next/link';
+import Link from './Door';
 import { BookOpen, ChevronLeft, ChevronRight, CirclePlay, Clock, ListVideo, Play, ShoppingCart, Youtube } from 'lucide-react';
 import { PLATFORM_GUIDES } from '@/lib/guides';
 import type { Platform, Profile, Text } from '@/lib/types';
@@ -176,7 +176,7 @@ function Trail({ steps }: { steps: { href?: string; label: string }[] }) {
         <span key={step.label} className="contents">
           <Chevron className="h-4 w-4" />
           {step.href ? (
-            <Link href={step.href} className="hover:text-white">
+            <Link keep href={step.href} className="hover:text-white">
               {step.label}
             </Link>
           ) : (
@@ -389,7 +389,7 @@ function Watch({ tutorial, theme, themes }: { tutorial: Tutorial; theme: Tutoria
             {isAr ? 'صفحة الدعم' : 'The support page'}
           </Link>
           {isAr ? '، أو ' : ', or '}
-          <Link href="/tutorials/" className={linkClass}>
+          <Link keep href="/tutorials/" className={linkClass}>
             {isAr ? 'كل شروحات التركيب' : 'all the tutorials'}
           </Link>
           .

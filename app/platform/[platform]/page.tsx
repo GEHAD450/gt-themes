@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { getPosts, getProfile, postPlatforms, themesOf, toCard, toPostCard } from '@/lib/content';
 import { PLATFORM_GUIDES } from '@/lib/guides';
+import { robotsOf } from '@/lib/sections';
 import { breadcrumbData, collectionData, faqData, platformSeo } from '@/lib/seo';
 import { absolute, isPlatform, PLATFORMS } from '@/lib/site';
 import { JsonLd } from '../../components/JsonLd';
@@ -16,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ platform:
   if (!isPlatform(platform)) return {};
   const { title, description, full } = platformSeo(platform);
   const url = absolute(`/platform/${platform}/`);
-  return { title: full ? { absolute: full } : title, description, alternates: { canonical: url }, openGraph: { title: full || title, description, url } };
+  return { title: full ? { absolute: full } : title, description, alternates: { canonical: url }, robots: robotsOf(`page:${platform}`), openGraph: { title: full || title, description, url } };
 }
 
 export default async function PlatformPage({ params }: { params: Promise<{ platform: string }> }) {

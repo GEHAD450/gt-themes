@@ -5,6 +5,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { Mail, Phone } from 'lucide-react';
 import type { Locale, Profile } from '@/lib/types';
+import { opens } from '@/lib/sections';
 import { asset, pick, SOCIAL_LINKS, whatsappLink } from '@/lib/site';
 import { WorkingHours } from './Hours';
 import { Logo } from './Logo';
@@ -228,11 +229,12 @@ export function Shell({ profile, long = false, children }: { profile: Profile; l
     { href: '/services/', label: isAr ? 'خدماتنا' : 'Services', on: pathname.startsWith('/services') },
     { href: '/platform/salla/', label: isAr ? 'ثيمات سلة' : 'Salla themes', on: pathname.startsWith('/platform/salla') },
     { href: '/platform/zid/', label: isAr ? 'ثيمات زد' : 'Zid themes', on: pathname.startsWith('/platform/zid') },
+    { href: '/landing-pages/', label: isAr ? 'صفحات هبوط' : 'Landing pages', on: pathname.startsWith('/landing-pages') },
     { href: '/demos/', label: isAr ? 'متاجر تجريبية' : 'Live demos', on: pathname.startsWith('/demos') },
     { href: '/tutorials/', label: isAr ? 'شروحات' : 'Tutorials', on: pathname.startsWith('/tutorials') },
     { href: '/blog/', label: isAr ? 'المدونة' : 'Blog', on: pathname.startsWith('/blog') },
     { href: '/#contact', label: isAr ? 'تواصل' : 'Contact', on: false, phoneOnly: true },
-  ];
+  ].filter((link) => opens(link.href));
   const whatsapp = whatsappLink(profile.whatsapp, pick(profile.whatsapp_message, locale));
 
   return (
@@ -291,6 +293,7 @@ export function Shell({ profile, long = false, children }: { profile: Profile; l
         <nav aria-label={isAr ? 'روابط الموقع' : 'Site links'} className="foot-links">
           {[
             { href: '/services/', label: isAr ? 'خدماتنا وأسعارها' : 'Our services and prices' },
+            { href: '/landing-pages/', label: isAr ? 'صفحات هبوط لمتاجر زد' : 'Landing pages for Zid stores' },
             { href: '/tutorials/', label: isAr ? 'طريقة تركيب الثيمات بالفيديو' : 'How to install a theme, on video' },
             { href: '/demos/', label: isAr ? 'متاجر تجريبية حيّة' : 'Live demo stores' },
             { href: '/which-theme/', label: isAr ? 'أي ثيم يناسب متجرك؟' : 'Which theme suits your store?' },
@@ -298,7 +301,7 @@ export function Shell({ profile, long = false, children }: { profile: Profile; l
             { href: '/about/', label: isAr ? 'من نحن' : 'About us' },
             { href: '/support/', label: isAr ? 'الدعم والاسترجاع' : 'Support and refunds' },
             { href: '/privacy/', label: isAr ? 'سياسة الخصوصية' : 'Privacy policy' },
-          ].map((link) => (
+          ].filter((link) => opens(link.href)).map((link) => (
             <Link key={link.href} href={link.href}>
               {link.label}
             </Link>

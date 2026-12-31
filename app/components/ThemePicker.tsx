@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import Link from './Door';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { ThemeCard } from '@/lib/content';
 import type { Platform } from '@/lib/types';

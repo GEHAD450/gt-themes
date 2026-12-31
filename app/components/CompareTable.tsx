@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import Link from './Door';
 import type { ThemeCard } from '@/lib/content';
 import { STORE_KINDS } from '@/lib/choose';
 import { countOf, marketUrl, pick, picture, PLATFORMS, SECTIONS } from '@/lib/site';

@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { getProfile } from '@/lib/content';
+import { robotsOf } from '@/lib/sections';
 import { breadcrumbData, faqData, servicesData } from '@/lib/seo';
 import { SERVICE_FAQ, SETUP_FROM } from '@/lib/services';
 import { absolute } from '@/lib/site';
@@ -13,6 +14,7 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: absolute('/services/') },
+  robots: robotsOf('page:services'),
   openGraph: { title, description, url: absolute('/services/') },
 };
 

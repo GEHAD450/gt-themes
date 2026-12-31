@@ -1,4 +1,6 @@
 import { getPosts, getProfile, getThemes } from '@/lib/content';
+import { LANDINGS, LANDINGS_LIVE, LANDING_PRICE } from '@/lib/landings';
+import { opens } from '@/lib/sections';
 import { SITE_DESCRIPTION } from '@/lib/seo';
 import { PRICED } from '@/lib/services';
 import { absolute, offerText, PLATFORMS } from '@/lib/site';
@@ -40,15 +42,20 @@ export function GET(): Response {
     ...services.map((service) => `- ${service.title.ar} (${service.title.en}): ${line(service.text.ar)}`),
     ...PRICED.map((service) => `- ${service.name.ar} (${service.name.en}): ${service.from ? 'يبدأ من ' : ''}${service.price} ريال${service.monthly ? ' شهريًا' : ''}. ${absolute('/services/')}`),
     '',
+    ...(LANDINGS_LIVE ? ['## صفحات هبوط لمتاجر زد', '', `صفحات هبوط جاهزة لمنتج واحد، سعر الصفحة ${LANDING_PRICE} ريال: ${absolute('/landing-pages/')}`, '', ...LANDINGS.map((page) => `- ${page.name.ar} (${page.name.en}): ${line(page.line.ar)}`), ''] : []),
     '## صفحات مهمة',
     '',
-    `- [ثيمات زد](${absolute('/platform/zid/')})`,
-    `- [ثيمات سلة](${absolute('/platform/salla/')})`,
-    `- [أي ثيم يناسب متجري؟](${absolute('/which-theme/')})`,
-    `- [متاجر تجريبية حيّة](${absolute('/demos/')})`,
-    `- [من نحن](${absolute('/about/')})`,
-    `- [الدعم والاسترجاع](${absolute('/support/')})`,
-    `- [المدونة](${absolute('/blog/')})`,
+    ...[
+      ['ثيمات زد', '/platform/zid/'],
+      ['ثيمات سلة', '/platform/salla/'],
+      ['أي ثيم يناسب متجري؟', '/which-theme/'],
+      ['متاجر تجريبية حيّة', '/demos/'],
+      ['من نحن', '/about/'],
+      ['الدعم والاسترجاع', '/support/'],
+      ['المدونة', '/blog/'],
+    ]
+      .filter(([, path]) => opens(path))
+      .map(([name, path]) => `- [${name}](${absolute(path)})`),
     '',
     '## أحدث المقالات',
     '',

@@ -1,6 +1,7 @@
 import type { Metadata } from 'next';
 import { STORE_KINDS } from '@/lib/choose';
 import { getProfile, getThemes, toCard } from '@/lib/content';
+import { robotsOf } from '@/lib/sections';
 import { breadcrumbData, collectionData } from '@/lib/seo';
 import { absolute } from '@/lib/site';
 import { ChooseView } from '../components/ChooseView';
@@ -14,6 +15,7 @@ export const metadata: Metadata = {
   title,
   description,
   alternates: { canonical: absolute('/which-theme/') },
+  robots: robotsOf('page:which-theme'),
   openGraph: { title, description, url: absolute('/which-theme/') },
 };
 

@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { getPosts, getThemes } from '@/lib/content';
+import { opens } from '@/lib/sections';
 import { absolute } from '@/lib/site';
 import { companyFilm, promosOf } from '@/lib/promos';
 import { embedUrl, TUTORIALS, tutorialsOf, type Tutorial } from '@/lib/tutorials';
@@ -32,6 +33,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/platform/salla/',
     '/platform/zid/',
     '/services/',
+    '/landing-pages/',
     '/demos/',
     '/tutorials/',
     '/which-theme/',
@@ -40,7 +42,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/about/',
     '/support/',
     '/privacy/',
-  ];
+  ].filter(opens);
   const quiet = ['/about/', '/support/', '/privacy/'];
   return [
     ...pages.map((page) => ({

@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useMemo, useState } from 'react';
-import { BookOpen, CalendarClock, ExternalLink, KeyRound, LifeBuoy, Loader2, LogOut, Newspaper, Pencil, Plus, Save, ShieldCheck, Store, Trash2, UserRound } from 'lucide-react';
+import { BookOpen, CalendarClock, ExternalLink, Eye, KeyRound, LifeBuoy, Loader2, LogOut, Newspaper, Pencil, Plus, Save, ShieldCheck, Store, Trash2, UserRound } from 'lucide-react';
 import type { Feature, Profile, Service, StoreEntry, Text, WorkHours } from '@/lib/types';
 import { fits, github, GitHubError, lockToken, lockWithCode, newDeviceKey, newRecoveryCode, openWithCode, unlockToken, type AdminFile } from '@/lib/admin';
 import { dayName, hourText, WEEK, ZONES } from '@/lib/hours';
@@ -11,6 +11,7 @@ import { asset, ga4IdOf } from '@/lib/site';
 import { BlogTab } from './BlogEditor';
 import { dropDraft, readPlace, unsaved, useDraft, writePlace, type Tab } from './keep';
 import { LibraryTab } from './LibraryTab';
+import { SectionsTab } from './SectionsTab';
 import { CodeShown, explain, Forgot, keyEnds, KeyForm, keyName, KeysPage, Login, PasswordTab, Upgrade } from './SignIn';
 import { Field, Lines, Rows, ThemesTab } from './ThemeEditor';
 
@@ -352,6 +353,7 @@ export function AdminApp({ repo, branch, themes }: { repo: string; branch: strin
                 ['blog', 'المدونة', Newspaper],
                 ['library', 'مكتبة المقالات', CalendarClock],
                 ['stores', 'متاجر فعّلت الثيمات', Store],
+                ['sections', 'إظهار وإخفاء', Eye],
                 ['profile', 'الصفحة الرئيسية وبياناتي', UserRound],
                 ['password', 'كلمة المرور', KeyRound],
               ] as const
@@ -368,6 +370,7 @@ export function AdminApp({ repo, branch, themes }: { repo: string; branch: strin
           {tab === 'blog' && <BlogTab hub={hub} token={token} start={item} onPlace={(open) => writePlace('blog', open)} />}
           {tab === 'library' && <LibraryTab hub={hub} token={token} />}
           {tab === 'stores' && <StoresTab hub={hub} token={token} themes={themes} />}
+          {tab === 'sections' && <SectionsTab hub={hub} token={token} />}
           {tab === 'profile' && <ProfileTab hub={hub} token={token} />}
           {tab === 'password' && !safe && <Upgrade repo={repo} onKey={newKey} />}
           {tab === 'password' && (

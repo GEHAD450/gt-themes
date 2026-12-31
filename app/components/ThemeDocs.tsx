@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useMemo, useState } from 'react';
-import Link from 'next/link';
+import Link from './Door';
 import { ChevronDown, ChevronLeft, ChevronRight, CirclePlay, ExternalLink, Eye, Lightbulb, Link2, Monitor, Search, ShoppingCart, Smartphone, Store, X } from 'lucide-react';
 import type { PostCard } from '@/lib/content';
 import type { Question } from '@/lib/faq';
@@ -110,7 +110,7 @@ function Body({ profile, theme, stores, posts: allPosts, questions, promos }: Pr
           {isAr ? 'الرئيسية' : 'Home'}
         </Link>
         <Chevron className="h-4 w-4" />
-        <Link href={`/platform/${theme.platform}/`} className="hover:text-white">
+        <Link keep href={`/platform/${theme.platform}/`} className="hover:text-white">
           {pick(platform.name, locale)}
         </Link>
         <Chevron className="h-4 w-4" />

@@ -1,11 +1,12 @@
 import data from '@/content/landings.json';
 import type { Answer } from './guides';
+import { isOn } from './sections';
 import type { Text } from './types';
 
 const t = (ar: string, en: string): Text => ({ ar, en });
 
-/** The landing pages for Zid. Nothing on the site leads here until this is true. */
-export const LANDINGS_LIVE = false;
+/** The landing pages for Zid. Nothing on the site leads here until the owner shows them from the control panel. */
+export const LANDINGS_LIVE = isOn('landings');
 export const LANDING_PRICE = 250;
 
 export interface Landing {
@@ -24,7 +25,9 @@ export interface Landing {
   buttonInk: string;
 }
 
-export const LANDINGS = data as Landing[];
+export const ALL_LANDINGS = data as Landing[];
+
+export const LANDINGS = ALL_LANDINGS.filter((page) => isOn(`landing:${page.id}`));
 
 /** The words are the ones Zid's own screens use. */
 export const LANDING_STEPS: { title: Text; text: Text }[] = [

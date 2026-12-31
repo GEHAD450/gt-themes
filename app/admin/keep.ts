@@ -9,7 +9,7 @@ import { useEffect } from 'react';
 
 /* ------------------------------------------------------------------ the place, in the address */
 
-export const TABS = ['themes', 'blog', 'library', 'stores', 'profile', 'password'] as const;
+export const TABS = ['themes', 'blog', 'library', 'stores', 'sections', 'profile', 'password'] as const;
 export type Tab = (typeof TABS)[number];
 
 /** #blog/salla-image-sizes → the tab "blog" with that article open ("" is a new one, null the list). */

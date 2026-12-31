@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import Link from './Door';
 import { ArrowLeft, ArrowRight, ChevronLeft, ChevronRight } from 'lucide-react';
 import { NEEDS, NOT_INCLUDED, PRICED, SERVICE_FAQ, STEPS } from '@/lib/services';
 import { pick, whatsappLink } from '@/lib/site';
@@ -124,6 +124,10 @@ function Body({ profile }: { profile: Profile }) {
         <div className="act after">
           <Link href="/which-theme/" className="b2">
             {isAr ? 'أي ثيم يناسب متجرك؟' : 'Which theme suits your store?'}
+            <Arrow className="h-5 w-5" />
+          </Link>
+          <Link href="/landing-pages/" className="b2">
+            {isAr ? 'صفحات هبوط جاهزة لزد' : 'Ready landing pages for Zid'}
             <Arrow className="h-5 w-5" />
           </Link>
         </div>

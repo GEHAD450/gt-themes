@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import Link from './Door';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { LANDINGS, LANDING_CUSTOM, LANDING_FAQ, LANDING_POINTS, LANDING_PRICE, LANDING_STEPS } from '@/lib/landings';
 import { asset, pick, whatsappLink } from '@/lib/site';

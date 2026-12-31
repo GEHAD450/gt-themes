@@ -1,7 +1,7 @@
 'use client';
 
 import { useState } from 'react';
-import Link from 'next/link';
+import Link from './Door';
 import { ArrowLeft, ArrowRight, Play } from 'lucide-react';
 import type { FILM } from '@/lib/promos';
 import { pick, picture, whatsappLink } from '@/lib/site';

@@ -1,10 +1,11 @@
 'use client';
 
-import Link from 'next/link';
+import Link from './Door';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import type { Profile } from '@/lib/types';
 import { hourText } from '@/lib/hours';
 import { ASK, SLIDES } from '@/lib/scenes';
+import { opens } from '@/lib/sections';
 import { pick, whatsappLink } from '@/lib/site';
 import { filmFile, Still, useCalm, usePhone, useSettled } from './Film';
 import { useOpenNow } from './Hours';
@@ -152,7 +153,7 @@ export function Hero({ profile, whatsapp }: { profile: Profile; whatsapp: string
           </h1>
           <p className="lead">{pick(profile.hero_subtitle, locale)}</p>
           <div className="act">
-            <a href="#themes" className="b1">{isAr ? 'تصفّح الثيمات وشروحها' : 'Browse the themes and guides'}</a>
+            <Link href={opens('#themes') ? '#themes' : '/platform/zid/'} className="b1">{isAr ? 'تصفّح الثيمات وشروحها' : 'Browse the themes and guides'}</Link>
             <a href={whatsapp} target="_blank" rel="noreferrer" className="b2"><WhatsAppIcon className="h-5 w-5" />{isAr ? 'تواصل على واتساب' : 'Chat on WhatsApp'}</a>
           </div>
         </div>

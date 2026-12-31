@@ -1,6 +1,6 @@
 'use client';
 
-import Link from 'next/link';
+import Link from './Door';
 import { Check, ChevronLeft, ChevronRight, CirclePlay, Eye } from 'lucide-react';
 import type { PostCard, ThemeCard } from '@/lib/content';
 import { PLATFORM_GUIDES } from '@/lib/guides';
@@ -78,6 +78,11 @@ function Body({ platform, themes, posts: allPosts }: { platform: Platform; theme
         <Link href="/which-theme/" className="btn btn-ghost">
           {isAr ? 'أي ثيم يناسب متجرك؟' : 'Which theme suits your store?'}
         </Link>
+        {platform === 'zid' && (
+          <Link href="/landing-pages/" className="btn btn-ghost">
+            {isAr ? 'صفحات هبوط لمتاجر زد' : 'Landing pages for Zid stores'}
+          </Link>
+        )}
       </div>
 
       {themes.length > 0 && (
