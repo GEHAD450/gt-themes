@@ -2,8 +2,8 @@
   {
     "id": "abaq",
     "name": {
-      "ar": "ليلة عبق",
-      "en": "ABAQ Night"
+      "ar": "ليلة عطر",
+      "en": "Night Scent"
     },
     "line": {
       "ar": "صفحة هبوط للعطور",
@@ -27,7 +27,7 @@
     "id": "marco",
     "name": {
       "ar": "جلد وخيط",
-      "en": "MARCO Leather"
+      "en": "Leather & Thread"
     },
     "line": {
       "ar": "صفحة هبوط للحقائب والأزياء",
@@ -51,7 +51,7 @@
     "id": "fuse",
     "name": {
       "ar": "هدوء",
-      "en": "FUSE Quiet"
+      "en": "Quiet"
     },
     "line": {
       "ar": "صفحة هبوط للأجهزة والصوتيات",
@@ -75,7 +75,7 @@
     "id": "bustan",
     "name": {
       "ar": "قطاف",
-      "en": "BUSTAN Harvest"
+      "en": "Harvest"
     },
     "line": {
       "ar": "صفحة هبوط للأطعمة الطازجة",
@@ -99,7 +99,7 @@
     "id": "diwan",
     "name": {
       "ar": "ركن",
-      "en": "DIWAN Corner"
+      "en": "Corner"
     },
     "line": {
       "ar": "صفحة هبوط للأثاث",
@@ -123,7 +123,7 @@
     "id": "darb",
     "name": {
       "ar": "لمعة",
-      "en": "DARB Gloss"
+      "en": "Gloss"
     },
     "line": {
       "ar": "صفحة هبوط للعناية بالسيارات",
@@ -147,7 +147,7 @@
     "id": "kashta",
     "name": {
       "ar": "سمر",
-      "en": "KASHTA Lantern"
+      "en": "Lantern"
     },
     "line": {
       "ar": "صفحة هبوط لأدوات الرحلات",
@@ -171,7 +171,7 @@
     "id": "juman",
     "name": {
       "ar": "ندى",
-      "en": "JUMAN Dew"
+      "en": "Dew"
     },
     "line": {
       "ar": "صفحة هبوط للعناية والجمال",
@@ -195,7 +195,7 @@
     "id": "sufra",
     "name": {
       "ar": "محمصة",
-      "en": "SUFRA Roast"
+      "en": "Roast"
     },
     "line": {
       "ar": "صفحة هبوط للقهوة",
@@ -219,7 +219,7 @@
     "id": "lamha",
     "name": {
       "ar": "كود",
-      "en": "LAMHA Card"
+      "en": "Gift Code"
     },
     "line": {
       "ar": "صفحة هبوط للمنتجات الرقمية",
