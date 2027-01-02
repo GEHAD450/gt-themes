@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import { getProfile, getThemes, toCard } from '@/lib/content';
 import { robotsOf } from '@/lib/sections';
-import { aboutData, breadcrumbData } from '@/lib/seo';
+import { aboutData, breadcrumbData, organizationData } from '@/lib/seo';
 import { absolute } from '@/lib/site';
 import { AboutView } from '../components/AboutView';
 import { JsonLd } from '../components/JsonLd';
@@ -22,7 +22,7 @@ export default function AboutPage() {
   const profile = getProfile();
   return (
     <>
-      <JsonLd items={[aboutData(profile, description), breadcrumbData([{ name: 'من نحن', path: '/about/' }])]} />
+      <JsonLd items={[organizationData(profile), aboutData(profile, description), breadcrumbData([{ name: 'من نحن', path: '/about/' }])]} />
       <AboutView profile={profile} themes={getThemes().map(toCard)} />
     </>
   );

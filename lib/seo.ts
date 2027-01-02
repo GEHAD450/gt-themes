@@ -85,7 +85,8 @@ export const websiteData = (profile: Profile) => ({
  */
 export const themeAppData = (theme: Theme) => ({
   '@context': 'https://schema.org',
-  '@type': 'SoftwareApplication',
+  // sold on the market: a product with its price too
+  '@type': theme.store_url && theme.price ? ['SoftwareApplication', 'Product'] : 'SoftwareApplication',
   '@id': absolute(`/theme/${theme.slug}/#theme`),
   name: `${theme.name.ar} (${theme.name.en})`,
   alternateName: theme.name.en,
@@ -100,6 +101,8 @@ export const themeAppData = (theme: Theme) => ({
   publisher: { '@id': absolute('/#organization') },
   ...(theme.store_url && theme.price
     ? {
+        brand: { '@type': 'Brand', name: 'GT-THEMES' },
+        category: `ثيمات ${PLATFORMS[theme.platform].name.ar}`,
         offers: {
           '@type': 'Offer',
           price: theme.price,

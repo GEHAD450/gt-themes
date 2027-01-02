@@ -164,3 +164,14 @@ export const hostOf = (url: string): string => {
     return '';
   }
 };
+
+/**
+ * A theme page's heading, in the shape people search for: «ثيم درب» + «لمتاجر قطع غيار السيارات على زد».
+ * Taken from the page's own title; a theme whose title has another shape keeps its name alone.
+ */
+export const themeHeading = (theme: Theme, locale: 'ar' | 'en'): { lead: string; rest?: string } => {
+  const title = (locale === 'ar' ? theme.seo?.title?.ar : theme.seo?.title?.en) ?? '';
+  const name = (locale === 'ar' ? theme.name.ar : theme.name.en) ?? theme.name.ar;
+  const lead = locale === 'ar' ? `ثيم ${name}` : `${name}:`;
+  return title.startsWith(`${lead} `) ? { lead, rest: title.slice(lead.length + 1) } : { lead: name };
+};

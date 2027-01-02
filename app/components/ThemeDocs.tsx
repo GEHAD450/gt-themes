@@ -6,7 +6,7 @@ import { ChevronDown, ChevronLeft, ChevronRight, CirclePlay, ExternalLink, Eye, 
 import type { PostCard } from '@/lib/content';
 import type { Question } from '@/lib/faq';
 import type { DocSection, Profile, StoreEntry, Theme } from '@/lib/types';
-import { countOf, liveStores, marketUrl, offerText, pick, picture, PLATFORMS, SECTIONS, whatsappLink } from '@/lib/site';
+import { countOf, liveStores, marketUrl, offerText, pick, picture, PLATFORMS, SECTIONS, themeHeading, whatsappLink } from '@/lib/site';
 import { PriceTag } from './PriceTag';
 import type { Promo } from '@/lib/promos';
 import { SCENES } from '@/lib/scenes';
@@ -43,6 +43,7 @@ function Body({ profile, theme, stores, posts: allPosts, questions, promos }: Pr
   const posts = isAr ? allPosts : allPosts.filter((post) => post.english);
   const platform = PLATFORMS[theme.platform];
   const name = pick(theme.name, locale);
+  const heading = themeHeading(theme, locale);
   useEnglishTitle(`${pick(theme.name, 'en')} theme guide`);
   const Chevron = isAr ? ChevronLeft : ChevronRight;
   const [query, setQuery] = useState('');
@@ -123,15 +124,25 @@ function Body({ profile, theme, stores, posts: allPosts, questions, promos }: Pr
           <span className="section-tag" style={{ color: platform.color, borderColor: `${platform.color}55`, background: `${platform.color}18` }}>
             {isAr ? `ثيم ${pick(platform.name, locale)}` : `${pick(platform.name, locale)} theme`}
           </span>
-          <h1 className="mt-4 text-4xl font-black sm:text-5xl">{name}</h1>
-          {theme.tagline && <p className="mt-2 text-lg text-brand-300">{pick(theme.tagline, locale)}</p>}
+          <h1 className="mt-4 text-4xl font-black sm:text-5xl">
+            {heading.lead}
+            {heading.rest && <span className="mt-3 block text-lg font-semibold leading-relaxed text-brand-300 sm:text-xl"> {heading.rest}</span>}
+          </h1>
+          {!heading.rest && theme.tagline && <p className="mt-2 text-lg text-brand-300">{pick(theme.tagline, locale)}</p>}
           {theme.summary && <p className="mt-4 leading-relaxed text-white/65">{pick(theme.summary, locale)}</p>}
           {buy && theme.price ? (
             <p className="mt-5 flex flex-wrap items-baseline gap-x-2 gap-y-1">
               <PriceTag theme={theme} locale={locale} big />
-              <span className="text-sm text-white/50">{isAr ? `في ${market} الرسمي` : `on ${market}`}</span>
             </p>
           ) : null}
+          {buy && (
+            <p className="mt-3">
+              <a href={buy} target="_blank" rel="noopener" className="inline-flex items-center gap-2 text-sm text-white/70 underline decoration-white/25 underline-offset-4 hover:text-white">
+                <span aria-hidden className="h-2 w-2 shrink-0 rounded-full bg-emerald-400" />
+                {isAr ? `متاح الآن في ${market}` : `Available now on ${market}`}
+              </a>
+            </p>
+          )}
           <div className="mt-5 flex flex-wrap gap-3">
             {buy && (
               <a href={buy} target="_blank" rel="noopener" className="btn btn-primary" title={isAr ? `اشترِ الثيم من ${market}` : `Buy the theme on ${market}`}>
@@ -161,7 +172,6 @@ function Body({ profile, theme, stores, posts: allPosts, questions, promos }: Pr
               </a>
             )}
           </div>
-          {buy && !theme.price && <p className="mt-3 text-xs text-white/45">{isAr ? `الشراء من ${market} الرسمي.` : `Bought on ${market}.`}</p>}
         </div>
         {theme.cover && (
           <button
