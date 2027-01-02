@@ -1,0 +1,3430 @@
+{
+  "slug": "wanees",
+  "platform": "zid",
+  "hidden": true,
+  "name": {
+    "ar": "ونيس",
+    "en": "Wanees"
+  },
+  "tagline": {
+    "ar": "ثيم متاجر الحيوانات الأليفة على زد: غرفة كاملة هي المتجر، ودفتر لكل أليف",
+    "en": "A pet store theme for Zid: a whole room that is the store, and a notebook for every pet"
+  },
+  "summary": {
+    "ar": "ونيس ثيم لمتاجر زد التي تبيع مستلزمات الحيوانات الأليفة والأحواض والخيل والصقور ومستلزمات الأطفال. يضغط الزائر على نوع أليفه فيتغير المتجر كله معه: الغرفة والألوان والمنتجات والكلام. ومعه دفتر فيه حاسبة الطعام وتذكير إعادة الطلب وتقويم العناية والحجز على واتساب. ويأتي بأربعة تصميمات جاهزة و33 قسمًا.",
+    "en": "Wanees is a theme for Zid stores that sell pet supplies, tanks, horse and falcon goods, and children’s things. The visitor presses their pet’s kind and the whole store follows: the room, the colours, the products and the words. It comes with a notebook that has a food calculator, a reorder reminder, a care calendar and booking on WhatsApp, with four ready designs and 33 sections."
+  },
+  "seo": {
+    "title": {
+      "ar": "ثيم ونيس لمتاجر الحيوانات الأليفة على زد",
+      "en": "Wanees: pet store theme for Zid"
+    },
+    "description": {
+      "ar": "ثيم زد لمتاجر الحيوانات الأليفة والأحواض والخيل ومستلزمات الأطفال، بأربعة متاجر تجريبية و33 قسمًا. طريقة تركيب وتثبيت ثيم على متجر زد مع شرح مصوّر.",
+      "en": "A Zid theme for pet stores, tanks, horses and children’s things, with four demo stores and 33 sections. How to install a theme on a Zid store, illustrated."
+    }
+  },
+  "cover": "/docs/wanees/cover.webp",
+  "price": 450,
+  "price_was": 890,
+  "price_label": {
+    "ar": "عرض إطلاق",
+    "en": "Launch offer"
+  },
+  "demos": [
+    {
+      "label": {
+        "ar": "ونيس: مستلزمات الأليفة",
+        "en": "Wanees: pet supplies"
+      },
+      "url": "https://pd6zlj.zid.store",
+      "image": "/docs/wanees/look-wanees.webp"
+    },
+    {
+      "label": {
+        "ar": "دبدوب: مستلزمات الأطفال",
+        "en": "Dabdoob: children’s things"
+      },
+      "url": "https://i3vmme.zid.store",
+      "image": "/docs/wanees/look-dabdoob.webp"
+    },
+    {
+      "label": {
+        "ar": "لُجّة: أحواض وأسماك",
+        "en": "Lujja: tanks and fish"
+      },
+      "url": "https://56lfwr.zid.store",
+      "image": "/docs/wanees/look-lujja.webp"
+    },
+    {
+      "label": {
+        "ar": "مربط: خيل وصقور وإبل",
+        "en": "Marbat: horses, falcons and camels"
+      },
+      "url": "https://e6a6ln.zid.store",
+      "image": "/docs/wanees/look-marbat.webp"
+    }
+  ],
+  "highlights": [
+    {
+      "ar": "غرفة كاملة في أول الصفحة، كل قطعة فيها منتج",
+      "en": "A whole room at the top of the page, where every piece is a product"
+    },
+    {
+      "ar": "يضغط الزائر على نوع أليفه فيتغير المتجر كله معه",
+      "en": "Visitors press their pet’s kind and the whole store follows"
+    },
+    {
+      "ar": "حاسبة طعام وتذكير بإعادة الطلب قبل نهاية الكيس",
+      "en": "A food calculator and a reminder before the bag ends"
+    },
+    {
+      "ar": "تقويم عناية وحجز مواعيد على واتساب",
+      "en": "A care calendar and booking on WhatsApp"
+    },
+    {
+      "ar": "أربعة متاجر تجريبية: أليفة، وأطفال، وأحواض، وخيل وصقور",
+      "en": "Four demo stores: pets, children, tanks, horses and falcons"
+    },
+    {
+      "ar": "33 قسمًا، وعربي وإنجليزي كاملان، ومصمَّم للجوال أولًا",
+      "en": "33 sections, complete in Arabic and English, made for phones first"
+    }
+  ],
+  "groups": [
+    {
+      "id": "start",
+      "title": {
+        "ar": "البداية والشخصيات",
+        "en": "Getting started and the characters"
+      },
+      "sections": [
+        {
+          "id": "install",
+          "title": {
+            "ar": "طريقة تركيب ثيم ونيس وتثبيته على متجرك في زد",
+            "en": "How to install Wanees on your Zid store"
+          },
+          "image": "/docs/wanees/install.webp",
+          "image_mobile": "/docs/wanees/install-m.webp",
+          "text": {
+            "ar": "بعد إضافة ثيم ونيس إلى متجرك في زد، فعّله ثم افتح محرر التخصيص. كل ما في هذا الدليل يُضبط من المحرر ومن لوحة زد، دون أي كود.",
+            "en": "After adding Wanees to your Zid store, activate it and open the customiser. Everything in this guide is set in the customiser and the Zid dashboard, with no code."
+          },
+          "steps": {
+            "ar": [
+              "من لوحة التحكم ← المتجر الإلكتروني ← تصميم المتجر.",
+              "اختر ثيم ونيس من ثيماتك ثم فعّله.",
+              "افتح محرر التخصيص.",
+              "اختر أحد التصميمات الجاهزة، ثم ابدأ بتغيير الصور والنصوص والمنتجات."
+            ],
+            "en": [
+              "In the dashboard, go to Online Store → Store design.",
+              "Pick Wanees from your themes and activate it.",
+              "Open the customiser.",
+              "Pick one of the ready designs, then start changing pictures, texts and products."
+            ]
+          },
+          "tip": {
+            "ar": "جهّز قبل البدء: الشعار، وصورة لكل منتج بخلفية شفافة إن أمكن، ووزن كل كيس طعام في صفحة المنتج، فمنه تُحسب مدة الكيس.",
+            "en": "Have these ready first: your logo, a picture of every product, with no background if you can, and the weight of every bag of food on its product page, since the days it lasts are worked out from it."
+          }
+        },
+        {
+          "id": "looks",
+          "title": {
+            "ar": "التصميمات الجاهزة",
+            "en": "The ready designs"
+          },
+          "image": "/docs/wanees/looks.webp",
+          "image_mobile": "/docs/wanees/looks-m.webp",
+          "text": {
+            "ar": "يأتي ونيس بأربعة تصميمات، لكل منها شخصياته وألوانه وخطه وترتيب أقسامه: ونيس لمستلزمات الأليفة، ودبدوب لمستلزمات الأطفال، ولُجّة للأحواض والأسماك، ومربط للخيل والصقور والإبل.",
+            "en": "Wanees comes with four designs, each with its own characters, colours, type and order of sections: Wanees for pet supplies, Dabdoob for children’s things, Lujja for tanks and fish, Marbat for horses, falcons and camels."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص ثم «التصميمات الجاهزة».",
+              "اختر الأقرب إلى ما تبيعه.",
+              "غيّر الصور والنصوص، واختر منتجاتك في كل قسم."
+            ],
+            "en": [
+              "Open the customiser, then the ready designs.",
+              "Pick the one closest to what you sell.",
+              "Change the pictures and texts and pick your products in each section."
+            ]
+          },
+          "tip": {
+            "ar": "التصميم الجاهز نقطة بداية. يمكنك خلط أقسام من أكثر من تصميم، فكلها في الثيم نفسه.",
+            "en": "A ready design is a starting point. You can mix sections from several designs; all of them are in the same theme."
+          }
+        },
+        {
+          "id": "animals",
+          "title": {
+            "ar": "الشخصيات: أنواع الأليفة في متجرك",
+            "en": "The characters: the kinds of pet in your store"
+          },
+          "image": "/docs/wanees/animals.webp",
+          "image_mobile": "/docs/wanees/animals-m.webp",
+          "text": {
+            "ar": "كل نوع في متجرك له صور واسم وألوان وكلام ومواعيد عناية. يختاره الزائر مرة، فيتبدل المتجر كله معه. وقد تكون الشخصية قطة أو صقرًا أو دمية لمتجر أطفال.",
+            "en": "Each kind has pictures, a name, colours, words and care dates. The visitor picks it once and the whole store follows. A character can be a cat, a falcon, or a soft toy for a children’s store."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «الأليف وألوانه وأكله ومواعيده».",
+              "أضف نوعًا لكل ما تبيع له، أو احذف ما لا يلزمك.",
+              "ارفع صورته بخلفية شفافة في ثلاثة أعمار، ثم صورة وجهه المستديرة.",
+              "اختر تصنيف منتجاته وتصنيف طعامه.",
+              "اختر كيف تُحسب كمية الطعام: من الوزن والسعرات، أو بالجرام لكل وحدة، أو بلا حساب.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «الأليف وألوانه وأكله ومواعيده» (The pets: colours, food and care).",
+              "Add a kind for everything you sell for, or remove the ones you do not need.",
+              "Upload its picture with no background at three ages, then its round face.",
+              "Pick the category of its products and of its food.",
+              "Choose how food is worked out: from weight and calories, in grams for each unit, or not at all.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "تصنيف منتجاته: تظهر عليها علامة «يناسب»",
+              "label_en": "Its category: these products carry the «suits» badge",
+              "note": {
+                "ar": "تظهر علامة «يناسب» على منتجات هذا التصنيف.",
+                "en": "Products of this category carry the “suits” mark."
+              }
+            },
+            {
+              "label": "كيف تُحسب كمية الأكل؟",
+              "label_en": "How is the food worked out?",
+              "note": {
+                "ar": "طريقة حساب الطعام.",
+                "en": "How food is worked out."
+              }
+            },
+            {
+              "label": "المواعيد: الاسم | كل كم يوم",
+              "label_en": "Care: name | every how many days",
+              "note": {
+                "ar": "كل موعد في سطر: الاسم ثم عدد الأيام.",
+                "en": "One date on each line: its name, then the number of days."
+              }
+            },
+            {
+              "label": "ارتفاعه على الجوال % (فارغ: تلقائي)",
+              "label_en": "Height on phones % (empty: automatic)",
+              "note": {
+                "ar": "ارتفاعه على الجوال. اتركه فارغًا ليضبطه الثيم وحده.",
+                "en": "Its height on phones. Leave it empty and the theme sets it."
+              }
+            },
+            {
+              "label": "بعده عن الأرض %",
+              "label_en": "Distance from the floor %",
+              "note": {
+                "ar": "بعده عن الأرض، وللجوال خانة مستقلة.",
+                "en": "Its distance from the floor; phones have a field of their own."
+              }
+            },
+            {
+              "label": "لون الجدار",
+              "label_en": "Wall",
+              "note": {
+                "ar": "لكل نوع سبعة ألوان خاصة به.",
+                "en": "Every kind has seven colours of its own."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "خمس شخصيات أو أقل تكفي أغلب المتاجر، وواحدة فقط تعمل أيضًا.",
+            "en": "Five characters or fewer are enough for most stores. One alone works too."
+          }
+        },
+        {
+          "id": "notebook",
+          "title": {
+            "ar": "دفتر الأليف والحجز",
+            "en": "The pet notebook and booking"
+          },
+          "image": "/docs/wanees/notebook.webp",
+          "image_mobile": "/docs/wanees/notebook-m.webp",
+          "text": {
+            "ar": "نافذة فيها ملف الأليف وحاسبة الطعام ومواعيد العناية وحجز الخدمات. تبقى البيانات على جهاز العميل، ويصلك طلب الحجز على واتساب.",
+            "en": "A window with the pet’s profile, the food calculator, the care dates and booking. The details stay on the customer’s device, and booking requests reach you on WhatsApp."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «دفتر الأليف والحجز».",
+              "أضف خدماتك: الاسم والمدة والسعر والصورة.",
+              "اكتب ساعات العمل، واختر يوم الإجازة.",
+              "اكتب رقم واتساب في مجموعة «زر واتساب».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «دفتر الأليف والحجز» (The notebook and booking).",
+              "Add your services: name, time, price and picture.",
+              "Write your hours and choose the day off.",
+              "Write your number in the WhatsApp group.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "خدمات الحجز (اتركها فارغة لإخفاء الحجز)",
+              "label_en": "Booking services (empty hides booking)",
+              "note": {
+                "ar": "الخدمات التي تُحجز.",
+                "en": "The services to book."
+              }
+            },
+            {
+              "label": "ساعات الحجز، بينها |",
+              "label_en": "Booking times, with | between",
+              "note": {
+                "ar": "الساعات المتاحة، وبينها خط عمودي |.",
+                "en": "The hours on offer, with | between them."
+              }
+            },
+            {
+              "label": "يوم الإجازة",
+              "label_en": "Day off",
+              "note": {
+                "ar": "اليوم الذي لا يُحجز فيه.",
+                "en": "The day with no bookings."
+              }
+            },
+            {
+              "label": "علامة «يناسب» على بطاقات المنتجات",
+              "label_en": "«Suits» badge on product cards",
+              "note": {
+                "ar": "علامة «يناسب» على بطاقات المنتجات.",
+                "en": "The “suits” mark on product cards."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "متجر لا يقدم خدمات؟ اترك قائمة الخدمات فارغة، فيختفي الحجز من الدفتر.",
+            "en": "No services? Leave the list empty and booking leaves the notebook."
+          }
+        },
+        {
+          "id": "pet-words",
+          "title": {
+            "ar": "كلمات الدفتر والعلامات",
+            "en": "The notebook’s words"
+          },
+          "image": "",
+          "text": {
+            "ar": "كل كلمة في الدفتر والغرفة تُكتب من هنا. وفي أي جملة تكتب {name} يظهر اسم الأليف مكانها.",
+            "en": "Every word in the notebook and the room is written here. Where a sentence has {name}, the pet’s name appears."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «كلمات الدفتر والعلامات».",
+              "غيّر الكلمة وأبقِ {name} حيث تريد الاسم.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «كلمات الدفتر والعلامات» (Words of the notebook and badges).",
+              "Change the words and keep {name} where the name should be.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "علامة المنتج",
+              "label_en": "Product badge",
+              "note": {
+                "ar": "العلامة على المنتج المناسب.",
+                "en": "The mark on a product that suits."
+              }
+            },
+            {
+              "label": "ملاحظة الحاسبة",
+              "label_en": "Calculator note",
+              "note": {
+                "ar": "تنبيه تحت الحاسبة.",
+                "en": "The note under the calculator."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "header-group",
+      "title": {
+        "ar": "أعلى الصفحة وشريط الجوال",
+        "en": "Header and phone bar"
+      },
+      "sections": [
+        {
+          "id": "strip-bar",
+          "title": {
+            "ar": "شريط الإعلانات أعلى الصفحة",
+            "en": "The announcement strip"
+          },
+          "image": "/docs/wanees/strip-bar.webp",
+          "image_mobile": "/docs/wanees/strip-bar-m.webp",
+          "text": {
+            "ar": "جمل قصيرة فوق الهيدر، تتبدل أو تمر متصلة.",
+            "en": "Short lines above the header that change or pass in one run."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم الهيدر ← «شريط الإعلانات».",
+              "اكتب جملتين أو ثلاثًا، ولكل جملة رابط إن أردت.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then the header → «شريط الإعلانات» (Announcement bar).",
+              "Write two or three lines, each with a link if you like.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الجمل",
+              "label_en": "Lines",
+              "note": {
+                "ar": "جملة لكل خبر.",
+                "en": "A line for each piece of news."
+              }
+            },
+            {
+              "label": "شريط يتحرك بدل الجملة الواحدة",
+              "label_en": "Moving lines instead of one line at a time",
+              "note": {
+                "ar": "يجعل الجمل تمر متصلة.",
+                "en": "Makes the lines pass in one run."
+              }
+            }
+          ]
+        },
+        {
+          "id": "head",
+          "title": {
+            "ar": "شكل الهيدر",
+            "en": "The header"
+          },
+          "image": "/docs/wanees/head.webp",
+          "image_mobile": "/docs/wanees/head-m.webp",
+          "text": {
+            "ar": "الشعار والقائمة والبحث والسلة، بأربعة ترتيبات، ويصبح شفافًا فوق السلايدر.",
+            "en": "Logo, menu, search and cart in four arrangements, see-through over the slider."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم الهيدر ← «الهيدر».",
+              "اختر الترتيب ثم الارتفاع.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then the header → «الهيدر» (Header).",
+              "Choose the arrangement, then the height.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل الهيدر على الكمبيوتر",
+              "label_en": "Header layout on computers",
+              "note": {
+                "ar": "الشعار في الوسط، أو في البداية، أو فوق القائمة، أو الشعار وزر القائمة فقط.",
+                "en": "The logo in the middle, at the start, above the menu, or just the logo and a menu button."
+              }
+            },
+            {
+              "label": "شفاف فوق الواجهة إذا كانت صورة كبيرة (الشكلان 1 و3)",
+              "label_en": "See-through over a first screen with a large picture (looks 1 and 3)",
+              "note": {
+                "ar": "شفاف فوق السلايدر الرئيسي.",
+                "en": "See-through over the main slider."
+              }
+            },
+            {
+              "label": "السلة تفتح من الجانب",
+              "label_en": "Cart opens from the side",
+              "note": {
+                "ar": "تفتح السلة في الجانب بدل صفحتها.",
+                "en": "Opens the cart at the side in place of its page."
+              }
+            }
+          ]
+        },
+        {
+          "id": "menu",
+          "title": {
+            "ar": "القائمة وصورها",
+            "en": "The menu and its pictures"
+          },
+          "image": "/docs/wanees/menu.webp",
+          "image_mobile": "/docs/wanees/menu-m.webp",
+          "text": {
+            "ar": "القائمة تأتي من لوحة زد، وتظهر بجانب كل تصنيف صورته. وتفتح بطاقة صغيرة تحت الاسم، أو صف صور بعرض الشاشة.",
+            "en": "The menu comes from the Zid dashboard, with each category’s picture beside its name. It opens as a small card under the name, or as a row of pictures across the screen."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم الهيدر ← «القائمة».",
+              "رتّب القائمة من لوحة زد ← المتجر الإلكتروني ← القوائم.",
+              "اختر شكل القائمة المنسدلة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then the header → «القائمة» (Menu).",
+              "Arrange the menu in the Zid dashboard → Online store → Menus.",
+              "Choose how it opens.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل القائمة المنسدلة",
+              "label_en": "Drop menu look",
+              "note": {
+                "ar": "بطاقة صغيرة، أو بعرض الشاشة.",
+                "en": "A small card, or the width of the screen."
+              }
+            },
+            {
+              "label": "صورة كل قسم بجانب اسمه داخل القائمة",
+              "label_en": "The picture of each category beside its name",
+              "note": {
+                "ar": "صور التصنيفات بجانب أسمائها.",
+                "en": "Category pictures beside their names."
+              }
+            },
+            {
+              "label": "صور القوائم الكبيرة",
+              "label_en": "Pictures in the wide menus",
+              "note": {
+                "ar": "صورة لبند ليس تصنيفًا.",
+                "en": "A picture for an entry that is not a category."
+              }
+            }
+          ]
+        },
+        {
+          "id": "search",
+          "title": {
+            "ar": "البحث السريع",
+            "en": "Quick search"
+          },
+          "image": "/docs/wanees/search.webp",
+          "image_mobile": "/docs/wanees/search-m.webp",
+          "text": {
+            "ar": "نافذة بحث تعرض المنتجات أثناء الكتابة، وتقترح كلمات جاهزة.",
+            "en": "A search window that shows products while typing and suggests words."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم الهيدر ← «البحث».",
+              "اكتب الكلمات المقترحة مفصولة بفاصلة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then the header → «البحث» (Search).",
+              "Write the suggested words separated by commas.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "كلمات مقترحة تحت البحث (افصل بينها بفاصلة)",
+              "label_en": "Suggested words under the search (separate them with commas)",
+              "note": {
+                "ar": "أسماء منتجاتك الأكثر طلبًا.",
+                "en": "The names of your most wanted products."
+              }
+            }
+          ]
+        },
+        {
+          "id": "dock",
+          "title": {
+            "ar": "شريط الجوال السفلي",
+            "en": "The bottom bar on phones"
+          },
+          "image": "/docs/wanees/dock.webp",
+          "image_mobile": "/docs/wanees/dock-m.webp",
+          "text": {
+            "ar": "أزرار ثابتة أسفل الجوال: القائمة، والأقسام، والأليف، والبحث، والسلة.",
+            "en": "Fixed buttons at the bottom of phones: home, categories, the pet, search and cart."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «شريط الجوال السفلي».",
+              "شغّل الشريط أو أوقفه، وغيّر ترتيب أزراره.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «شريط الجوال السفلي» (Phone bottom bar).",
+              "Turn the bar on or off and change its buttons.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "أزرار الشريط (من 3 إلى 5)",
+              "label_en": "Buttons of the bar (3 to 5)",
+              "note": {
+                "ar": "الأزرار وترتيبها.",
+                "en": "The buttons and their order."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "home",
+      "title": {
+        "ar": "أقسام الصفحة الرئيسية",
+        "en": "Home page sections"
+      },
+      "sections": [
+        {
+          "id": "room",
+          "title": {
+            "ar": "غرفة الأليف: الغرفة هي المتجر",
+            "en": "The pet’s room: the room is the store"
+          },
+          "image": "/docs/wanees/room.webp",
+          "image_mobile": "/docs/wanees/room-m.webp",
+          "text": {
+            "ar": "أول ما يراه الزائر: غرفة كاملة فيها أليفه، وكل قطعة فيها منتج من متجرك. لمسة تضيف القطعة، وزر يضيف الغرفة كلها.",
+            "en": "The first thing visitors see: a whole room with their pet, where every piece is a product. A touch adds a piece, one button adds the room."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «غرفة الأليف: الغرفة هي المتجر»، أو اضغط عليه إن كان موجودًا.",
+              "أضف القطع واختر منتج كل قطعة.",
+              "اختر لمن تظهر: لكل الأنواع أو لنوع واحد.",
+              "حرّك مكانها وحجمها بالمؤشرات، ولكل من الكمبيوتر والجوال مكانه.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «غرفة الأليف: الغرفة هي المتجر» (The pet’s room: the room is the store), or click it if it is already there.",
+              "Add pieces and pick the product of each.",
+              "Choose who it shows for: every kind, or one.",
+              "Move and size it with the sliders; computers and phones have their own.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "صورة أخرى (بلا خلفية أفضل)",
+              "label_en": "Another picture (no background is best)",
+              "note": {
+                "ar": "صورتك أنت بدل الرسم الجاهز، بخلفية شفافة.",
+                "en": "Your own picture in place of the ready one, with no background."
+              }
+            },
+            {
+              "label": "الملصق فوق القطعة",
+              "label_en": "Label above the piece",
+              "note": {
+                "ar": "ما يظهر فوقها: السعر، أو كمية الطعام، أو كم يكفي الكيس.",
+                "en": "What shows above it: the price, the amount of food, or how long the bag lasts."
+              }
+            },
+            {
+              "label": "كيف توضع؟",
+              "label_en": "How does it stand?",
+              "note": {
+                "ar": "كيف توضع القطعة: في مكانها، أو على رف فوق الجدار، أو معلّقة بحبل، على الجوال فقط أو على كل الشاشات.",
+                "en": "How the piece stands: in its place, on a wall shelf, or hanging from a rope; on phones only or on every screen."
+              }
+            },
+            {
+              "label": "الشكل الهادئ خلف الأليف (جوال)",
+              "label_en": "Calm shape behind the pet (phone)",
+              "note": {
+                "ar": "الشكل الهادئ خلف الأليف على الجوال: قوس، أو دائرة، أو بلا شكل.",
+                "en": "The calm shape behind the pet on phones: an arch, a circle, or none."
+              }
+            },
+            {
+              "label": "السعر تحت الصور الصغيرة (جوال)",
+              "label_en": "Price under the small pictures (phone)",
+              "note": {
+                "ar": "السعر تحت الصور الصغيرة أسفل الغرفة.",
+                "en": "The price under the small pictures below the room."
+              }
+            },
+            {
+              "label": "صورة للحائط (اختيارية)",
+              "label_en": "Picture for the wall (optional)",
+              "note": {
+                "ar": "صورة للجدار كله إن أردت غرفة حقيقية.",
+                "en": "A picture for the whole wall if you want a real room."
+              }
+            },
+            {
+              "label": "النافذة: نهار وليل بحسب الساعة",
+              "label_en": "The window: day and night by the clock",
+              "note": {
+                "ar": "النافذة، ومعها الباب والتقويم والسجادة، يُخفى كل منها وحده.",
+                "en": "The window, door, calendar and rug can each be hidden."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "خمس قطع تكفي. الغرفة المزدحمة يصعب لمسها على الجوال.",
+            "en": "Five pieces are enough. A crowded room is hard to touch on a phone."
+          }
+        },
+        {
+          "id": "fridge",
+          "title": {
+            "ar": "على الثلاجة: ورقات اليوم",
+            "en": "On the fridge: today’s notes"
+          },
+          "image": "/docs/wanees/fridge.webp",
+          "image_mobile": "/docs/wanees/fridge-m.webp",
+          "text": {
+            "ar": "أوراق صغيرة على باب الثلاجة: حصة اليوم، وكم يكفي الكيس، وموعد العناية، وأقرب حجز. تتغير وحدها مع الأليف.",
+            "en": "Small papers on a fridge door: today’s food, how long the bag lasts, the next care date and the nearest slot. They change with the pet."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «على الثلاجة: ورقات اليوم»، أو اضغط عليه إن كان موجودًا.",
+              "أضف ورقة واختر ما تقوله.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «على الثلاجة: ورقات اليوم» (On the fridge: today’s notes), or click it if it is already there.",
+              "Add a note and choose what it says.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "ماذا تعرض؟",
+              "label_en": "What does it show?",
+              "note": {
+                "ar": "ما تعرضه الورقة.",
+                "en": "What the note shows."
+              }
+            },
+            {
+              "label": "لون الورقة",
+              "label_en": "Note colour",
+              "note": {
+                "ar": "لون الورقة.",
+                "en": "The paper’s colour."
+              }
+            }
+          ]
+        },
+        {
+          "id": "perks",
+          "title": {
+            "ar": "مميزات المتجر: قلادات الطوق",
+            "en": "Store promises: collar tags"
+          },
+          "image": "/docs/wanees/perks.webp",
+          "image_mobile": "/docs/wanees/perks-m.webp",
+          "text": {
+            "ar": "مميزات متجرك في قلادات معلقة، أو في صف بسيط.",
+            "en": "What your store promises, on hanging tags or in a simple row."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «مميزات المتجر: قلادات الطوق»، أو اضغط عليه إن كان موجودًا.",
+              "اكتب ميزة لكل قلادة واختر أيقونتها.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «مميزات المتجر: قلادات الطوق» (Store promises: collar tags), or click it if it is already there.",
+              "Write a promise for each tag and pick its icon.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الشكل",
+              "label_en": "Look",
+              "note": {
+                "ar": "شكل المميزات.",
+                "en": "The look of the row."
+              }
+            },
+            {
+              "label": "أيقونة خاصة من جهازك (اختيارية)",
+              "label_en": "Own sign picture (optional)",
+              "note": {
+                "ar": "أيقونتك أنت بدل الجاهزة.",
+                "en": "Your own icon in place of a ready one."
+              }
+            }
+          ]
+        },
+        {
+          "id": "street",
+          "title": {
+            "ar": "شارع الأقسام: كل بيت قسم",
+            "en": "A street of houses: each house a category"
+          },
+          "image": "/docs/wanees/street.webp",
+          "image_mobile": "/docs/wanees/street-m.webp",
+          "text": {
+            "ar": "كل قسم من متجرك بيت له سقف وباب، وعلى الطريق أمامه خط متقطع.",
+            "en": "Each department is a house with a roof and a door, on a street with a dashed line."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «شارع الأقسام: كل بيت قسم»، أو اضغط عليه إن كان موجودًا.",
+              "أضف بيتًا لكل قسم واختر ما في بابه.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «شارع الأقسام: كل بيت قسم» (A street of houses: each house a category), or click it if it is already there.",
+              "Add a house for each department and choose what stands in its door.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "ارتفاع البيت",
+              "label_en": "Height of the house",
+              "note": {
+                "ar": "ارتفاع البيت.",
+                "en": "The height of the house."
+              }
+            },
+            {
+              "label": "لون السقف",
+              "label_en": "Roof colour",
+              "note": {
+                "ar": "لون السقف.",
+                "en": "The roof’s colour."
+              }
+            },
+            {
+              "label": "صورة أخرى (بلا خلفية أفضل)",
+              "label_en": "Another picture (no background is best)",
+              "note": {
+                "ar": "صورة منتجك في الباب.",
+                "en": "Your product’s picture in the door."
+              }
+            }
+          ]
+        },
+        {
+          "id": "fit",
+          "title": {
+            "ar": "يناسب أليفي: منتجات النوع المختار",
+            "en": "Suits my pet: products of the chosen kind"
+          },
+          "image": "/docs/wanees/fit.webp",
+          "image_mobile": "/docs/wanees/fit-m.webp",
+          "text": {
+            "ar": "منتجات النوع الذي اختاره الزائر، ومعها أزرار تصفية قصيرة.",
+            "en": "Products for the kind the visitor chose, with short filter buttons."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «يناسب أليفي: منتجات النوع المختار»، أو اضغط عليه إن كان موجودًا.",
+              "اختر تصنيف كل نوع من «الشخصيات» أولًا.",
+              "أضف أزرار التصفية التي تريدها.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «يناسب أليفي: منتجات النوع المختار» (Suits my pet: products of the chosen kind), or click it if it is already there.",
+              "Pick each kind’s category in the characters first.",
+              "Add the filters you want.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "التصنيف",
+              "label_en": "Category",
+              "note": {
+                "ar": "يعرض ما يجمع بين التصنيفين.",
+                "en": "Shows what is in both categories."
+              }
+            },
+            {
+              "label": "كم منتجًا؟",
+              "label_en": "How many products?",
+              "note": {
+                "ar": "عدد المنتجات.",
+                "en": "How many products."
+              }
+            },
+            {
+              "label": "حركة الصف",
+              "label_en": "Movement of the row",
+              "note": {
+                "ar": "مستمرة بلا توقف، أو بطاقة بعد بطاقة، أو باليد والأسهم فقط.",
+                "en": "Never stopping, one card after another, or by hand and arrows only."
+              }
+            }
+          ]
+        },
+        {
+          "id": "bowl",
+          "title": {
+            "ar": "عروض حتى يفرغ الطبق",
+            "en": "Offers until the bowl is empty"
+          },
+          "image": "/docs/wanees/bowl.webp",
+          "image_mobile": "/docs/wanees/bowl-m.webp",
+          "text": {
+            "ar": "عروض تنتهي مع الوقت، وبجانبها طبق ينقص كلما اقترب الموعد.",
+            "en": "Offers with an end, beside a bowl that gets lower as the time comes."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «عروض حتى يفرغ الطبق»، أو اضغط عليه إن كان موجودًا.",
+              "اختر منتجات العرض، ويحسن أن تكون مخفّضة في زد.",
+              "اختر متى ينتهي: نهاية اليوم، أو الأسبوع، أو تاريخ تكتبه.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «عروض حتى يفرغ الطبق» (Offers until the bowl is empty), or click it if it is already there.",
+              "Pick the offer’s products; ideally they have a sale price in Zid.",
+              "Choose the end: the day, the week, or a date you write.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "متى ينتهي العرض؟",
+              "label_en": "When does it end?",
+              "note": {
+                "ar": "موعد النهاية.",
+                "en": "When it ends."
+              }
+            },
+            {
+              "label": "إخفاء القسم بعد الانتهاء",
+              "label_en": "Hide the section when it ends",
+              "note": {
+                "ar": "يختفي القسم بعد انتهاء العرض.",
+                "en": "The section leaves when the offer ends."
+              }
+            }
+          ]
+        },
+        {
+          "id": "eat",
+          "title": {
+            "ar": "هل يأكل هذا؟",
+            "en": "Can it eat this?"
+          },
+          "image": "/docs/wanees/eat.webp",
+          "image_mobile": "/docs/wanees/eat-m.webp",
+          "text": {
+            "ar": "يختار الزائر طعامًا فيقول الأليف: نعم أو لا، ومعها السبب في سطر.",
+            "en": "The visitor picks a food and the pet says yes or no, with the reason in one line."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «هل يأكل هذا؟»، أو اضغط عليه إن كان موجودًا.",
+              "أضف طعامًا واختر لأي نوع هو.",
+              "اكتب السبب في جملة قصيرة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «هل يأكل هذا؟» (Can it eat this?), or click it if it is already there.",
+              "Add a food and choose the kind it is for.",
+              "Write the reason in a short line.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الجواب",
+              "label_en": "Answer",
+              "note": {
+                "ar": "يناسبه أم لا.",
+                "en": "Good for it or not."
+              }
+            },
+            {
+              "label": "ملاحظة صغيرة",
+              "label_en": "Small note",
+              "note": {
+                "ar": "تنبيه أسفل القسم.",
+                "en": "The note under the section."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "راجع الإجابات مع طبيب بيطري قبل النشر، فهي نصيحة باسم متجرك.",
+            "en": "Check the answers with a vet before publishing. They are advice in your store’s name."
+          }
+        },
+        {
+          "id": "film",
+          "title": {
+            "ar": "فيديو كبير بأذنين",
+            "en": "A wide film with ears"
+          },
+          "image": "/docs/wanees/film.webp",
+          "image_mobile": "/docs/wanees/film-m.webp",
+          "text": {
+            "ar": "فيديو كبير بأذنين فوقه، ويتبدل مع نوع الأليف.",
+            "en": "A wide film with ears on top that changes with the kind of pet."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «فيديو كبير بأذنين»، أو اضغط عليه إن كان موجودًا.",
+              "ارفع الفيديو وصورة ثابتة تظهر قبله.",
+              "أضف فيديو لكل نوع إن أردت.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «فيديو كبير بأذنين» (A wide film with ears), or click it if it is already there.",
+              "Upload the film and a still picture shown before it.",
+              "Add a film for each kind if you like.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "فيديو الجوال (اختياري)",
+              "label_en": "Phone video (optional)",
+              "note": {
+                "ar": "نسخة طولية للجوال.",
+                "en": "A tall version for phones."
+              }
+            },
+            {
+              "label": "مكان العنوان على الكمبيوتر",
+              "label_en": "Where the title stands on computers",
+              "note": {
+                "ar": "مكان العنوان على الكمبيوتر: يمين أو يسار أو وسط، حتى لا يغطي الوجه.",
+                "en": "Where the title stands on computers: right, left or middle, so it never covers a face."
+              }
+            },
+            {
+              "label": "تعتيم الأسفل",
+              "label_en": "Darken the lower part",
+              "note": {
+                "ar": "تعتيم حتى يُقرأ النص.",
+                "en": "A shade so the text can be read."
+              }
+            },
+            {
+              "label": "الأذنان فوق الفيديو",
+              "label_en": "Ears above the film",
+              "note": {
+                "ar": "الأذنان فوق الفيديو.",
+                "en": "The ears above the film."
+              }
+            }
+          ]
+        },
+        {
+          "id": "shelf",
+          "title": {
+            "ar": "رفوف الأليف",
+            "en": "The pet’s shelves"
+          },
+          "image": "/docs/wanees/shelf.webp",
+          "image_mobile": "/docs/wanees/shelf-m.webp",
+          "text": {
+            "ar": "رف خشبي عليه ما يحتاجه الأليف كل أسبوع، ويجلس هو بجانبها.",
+            "en": "A wooden shelf with what the pet needs every week, and the pet sitting beside it all."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «رفوف الأليف»، أو اضغط عليه إن كان موجودًا.",
+              "أضف قطعة واختر منتجها أو تصنيفها.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «رفوف الأليف» (The pet’s shelves), or click it if it is already there.",
+              "Add a piece and pick its product or category.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "صورة أخرى (بلا خلفية أفضل)",
+              "label_en": "Another picture (no background is best)",
+              "note": {
+                "ar": "صورة القطعة على الرف.",
+                "en": "The piece’s picture on the shelf."
+              }
+            },
+            {
+              "label": "الأليف يجلس على الرف مع أغراضه",
+              "label_en": "The pet sits on the shelf with its things",
+              "note": {
+                "ar": "يجلس الأليف على الرف بجانب أغراضه.",
+                "en": "The pet sits on the shelf beside its things."
+              }
+            }
+          ]
+        },
+        {
+          "id": "grow",
+          "title": {
+            "ar": "يكبر، ويكبر المتجر معه",
+            "en": "It grows, and the store grows with it"
+          },
+          "image": "/docs/wanees/grow.webp",
+          "image_mobile": "/docs/wanees/grow-m.webp",
+          "text": {
+            "ar": "مؤشر من الصغر إلى الكبر، تتغير معه صورة الأليف وما يحتاجه في كل عمر.",
+            "en": "A slider from young to old. The pet’s picture changes with it, and so does what it needs."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «يكبر، ويكبر المتجر معه»، أو اضغط عليه إن كان موجودًا.",
+              "اكتب المراحل وما يلزم في كل مرحلة من «الشخصيات».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «يكبر، ويكبر المتجر معه» (It grows, and the store grows with it), or click it if it is already there.",
+              "Write the stages and their needs in the characters.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "نص الزر (يفتح منتجاته)",
+              "label_en": "Button text (opens its products)",
+              "note": {
+                "ar": "ينقل إلى المنتجات المناسبة لهذا العمر.",
+                "en": "Goes to the products for that age."
+              }
+            },
+            {
+              "label": "لون القوس خلف الأليف",
+              "label_en": "Colour of the arch behind it",
+              "note": {
+                "ar": "لون القوس خلف الأليف.",
+                "en": "The colour of the arch behind the pet."
+              }
+            }
+          ]
+        },
+        {
+          "id": "star",
+          "title": {
+            "ar": "منتج مميز بجانب الأليف",
+            "en": "Featured product beside the pet"
+          },
+          "image": "/docs/wanees/star.webp",
+          "image_mobile": "/docs/wanees/star-m.webp",
+          "text": {
+            "ar": "منتج واحد بجانب الأليف، ومعه نقاطه وسعره وزر الإضافة.",
+            "en": "One product beside the pet, with its points, price and add button."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «منتج مميز بجانب الأليف»، أو اضغط عليه إن كان موجودًا.",
+              "اختر المنتج واكتب ثلاث نقاط، كل نقطة في سطر.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «منتج مميز بجانب الأليف» (Featured product beside the pet), or click it if it is already there.",
+              "Pick the product and write three points, one on each line.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الأليف بجانب المنتج",
+              "label_en": "The pet beside the product",
+              "note": {
+                "ar": "ظهور الأليف بجانب المنتج.",
+                "en": "Shows the pet beside the product."
+              }
+            },
+            {
+              "label": "صورة أخرى (بلا خلفية أفضل)",
+              "label_en": "Another picture (no background is best)",
+              "note": {
+                "ar": "صورة أخرى للمنتج إن أردت.",
+                "en": "Another picture for the product if you like."
+              }
+            }
+          ]
+        },
+        {
+          "id": "goods",
+          "title": {
+            "ar": "صف منتجات",
+            "en": "Products"
+          },
+          "image": "/docs/wanees/goods.webp",
+          "image_mobile": "/docs/wanees/goods-m.webp",
+          "text": {
+            "ar": "صف منتجات أو شبكة، وله حتى خمسة تبويبات، لكل تبويب مصدره.",
+            "en": "A row or a grid of products with up to five tabs, each with its own source."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «صف منتجات»، أو اضغط عليه إن كان موجودًا.",
+              "سمِّ التبويب واختر مصدر منتجاته.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «صف منتجات» (Products), or click it if it is already there.",
+              "Name the tab and choose where its products come from.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الزر الأول: المنتجات",
+              "label_en": "First tab: products",
+              "note": {
+                "ar": "الأحدث، أو الأكثر طلبًا، أو تصنيف، أو منتجات تختارها.",
+                "en": "New, most wanted, a category, or products you pick."
+              }
+            },
+            {
+              "label": "الزر الأول: شكل الحركة",
+              "label_en": "First tab: how it moves",
+              "note": {
+                "ar": "حركة التبويب نفسه: ثابت، أو يتقدم بطاقة بعد بطاقة، أو ينساب دون توقف. ولكل تبويب حركته.",
+                "en": "How this tab moves: still, card by card, or gliding without a stop. Each tab has its own."
+              }
+            },
+            {
+              "label": "الشكل",
+              "label_en": "Look",
+              "note": {
+                "ar": "صف يُسحب أو شبكة.",
+                "en": "A row to swipe, or a grid."
+              }
+            },
+            {
+              "label": "حركة الصف",
+              "label_en": "Movement of the row",
+              "note": {
+                "ar": "مستمرة بلا توقف، أو بطاقة بعد بطاقة، أو باليد والأسهم فقط.",
+                "en": "Never stopping, one card after another, or by hand and arrows only."
+              }
+            }
+          ]
+        },
+        {
+          "id": "reels",
+          "title": {
+            "ar": "فيديوهات قصيرة",
+            "en": "Short videos"
+          },
+          "image": "/docs/wanees/reels.webp",
+          "image_mobile": "/docs/wanees/reels-m.webp",
+          "text": {
+            "ar": "فيديوهات قصيرة طولية، وتحت كل فيديو المنتج الذي فيه.",
+            "en": "Short tall films, with the product under each one."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «فيديوهات قصيرة»، أو اضغط عليه إن كان موجودًا.",
+              "ارفع الفيديو واختر منتجه.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «فيديوهات قصيرة» (Short videos), or click it if it is already there.",
+              "Upload the film and pick its product.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "المنتج",
+              "label_en": "Product",
+              "note": {
+                "ar": "يظهر اسمه وسعره تحت الفيديو.",
+                "en": "Its name and price show under the film."
+              }
+            },
+            {
+              "label": "الأوسط أكبر والباقي مائل",
+              "label_en": "The middle one larger, the rest tilted",
+              "note": {
+                "ar": "ميل البطاقات.",
+                "en": "The tilt of the cards."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "فيديو أقل من عشر ثوانٍ وأخف من 4 ميجابايت يفتح بسرعة على الجوال.",
+            "en": "A film under ten seconds and 4 MB opens fast on phones."
+          }
+        },
+        {
+          "id": "day",
+          "title": {
+            "ar": "يوم عناية: خدمات بالحجز",
+            "en": "Care day: services to book"
+          },
+          "image": "/docs/wanees/day.webp",
+          "image_mobile": "/docs/wanees/day-m.webp",
+          "text": {
+            "ar": "خدماتك في بطاقات مقوّسة، والضغط يفتح الحجز على الخدمة نفسها.",
+            "en": "Your services on arched cards. A press opens booking on that service."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «يوم عناية: خدمات بالحجز»، أو اضغط عليه إن كان موجودًا.",
+              "أضف الخدمات من «دفتر الأليف والحجز».",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «يوم عناية: خدمات بالحجز» (Care day: services to book), or click it if it is already there.",
+              "Add the services in the notebook group.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "نص الحجز على البطاقة",
+              "label_en": "Booking words on the card",
+              "note": {
+                "ar": "كلمة الزر.",
+                "en": "The button’s word."
+              }
+            }
+          ]
+        },
+        {
+          "id": "split",
+          "title": {
+            "ar": "صورة بجانب نص",
+            "en": "Picture beside text"
+          },
+          "image": "/docs/wanees/split.webp",
+          "image_mobile": "/docs/wanees/split-m.webp",
+          "text": {
+            "ar": "صورة أو فيديو بجانب نص وزر، بثلاثة أشكال للإطار.",
+            "en": "A picture or film beside a text and a button, in three frames."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «صورة بجانب نص»، أو اضغط عليه إن كان موجودًا.",
+              "اكتب العنوان والنص وارفع الصورة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «صورة بجانب نص» (Picture beside text), or click it if it is already there.",
+              "Write the title and text and upload the picture.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل الصورة",
+              "label_en": "Shape of the picture",
+              "note": {
+                "ar": "قوس، أو أذنان، أو بعرض الصفحة.",
+                "en": "An arch, ears, or the full width."
+              }
+            },
+            {
+              "label": "مكان الصورة",
+              "label_en": "Side of the picture",
+              "note": {
+                "ar": "جهة الصورة.",
+                "en": "The side of the picture."
+              }
+            }
+          ]
+        },
+        {
+          "id": "shop",
+          "title": {
+            "ar": "كل المنتجات",
+            "en": "All products"
+          },
+          "image": "/docs/wanees/shop.webp",
+          "image_mobile": "/docs/wanees/shop-m.webp",
+          "text": {
+            "ar": "كل منتجات المتجر في مكان واحد، مع التصنيفات والترتيب وزر «عرض المزيد».",
+            "en": "Every product in one place, with categories, sorting and a “show more” button."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «كل المنتجات»، أو اضغط عليه إن كان موجودًا.",
+              "حدد عدد المنتجات في كل مرة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «كل المنتجات» (All products), or click it if it is already there.",
+              "Choose how many products load each time.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "كم منتجًا في كل مرة؟",
+              "label_en": "How many each time?",
+              "note": {
+                "ar": "عدد المنتجات في كل دفعة.",
+                "en": "Products in each batch."
+              }
+            },
+            {
+              "label": "تصنيفات المتجر تلقائيًا",
+              "label_en": "The store categories by themselves",
+              "note": {
+                "ar": "كل التصنيفات، أو ما تختاره.",
+                "en": "Every category, or the ones you choose."
+              }
+            },
+            {
+              "label": "قائمة الترتيب",
+              "label_en": "Sorting list",
+              "note": {
+                "ar": "قائمة الترتيب.",
+                "en": "The sorting list."
+              }
+            }
+          ]
+        },
+        {
+          "id": "say",
+          "title": {
+            "ar": "آراء العملاء: صور على الجدار",
+            "en": "Reviews: frames on the wall"
+          },
+          "image": "/docs/wanees/say.webp",
+          "image_mobile": "/docs/wanees/say-m.webp",
+          "text": {
+            "ar": "آراء العملاء في إطارات صور معلقة على جدار.",
+            "en": "Customer reviews in picture frames hung on a wall."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «آراء العملاء: صور على الجدار»، أو اضغط عليه إن كان موجودًا.",
+              "اكتب آراء حقيقية من عملائك، وارفع صورهم بإذنهم.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «آراء العملاء: صور على الجدار» (Reviews: frames on the wall), or click it if it is already there.",
+              "Write real reviews from your customers, with their pictures by permission.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "النجوم",
+              "label_en": "Stars",
+              "note": {
+                "ar": "عدد النجوم.",
+                "en": "The stars."
+              }
+            },
+            {
+              "label": "الشكل",
+              "label_en": "Look",
+              "note": {
+                "ar": "شكل العرض.",
+                "en": "The look."
+              }
+            },
+            {
+              "label": "سرعة الجدار (كم ثانية للفة؟)",
+              "label_en": "Seconds for one turn of the wall",
+              "note": {
+                "ar": "سرعة المرور.",
+                "en": "How fast they pass."
+              }
+            }
+          ]
+        },
+        {
+          "id": "logos",
+          "title": {
+            "ar": "العلامات: أسماء أو شعارات",
+            "en": "Brands: names or logos"
+          },
+          "image": "/docs/wanees/logos.webp",
+          "image_mobile": "/docs/wanees/logos-m.webp",
+          "text": {
+            "ar": "علامات تبيعها، على عظام صغيرة أو لوحات هادئة أو بشعاراتها.",
+            "en": "Brands you sell, on little bones, on calm plates or as logos."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «العلامات: أسماء أو شعارات»، أو اضغط عليه إن كان موجودًا.",
+              "اكتب اسم العلامة أو ارفع شعارها.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «العلامات: أسماء أو شعارات» (Brands: names or logos), or click it if it is already there.",
+              "Write the brand’s name or upload its logo.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الشكل",
+              "label_en": "Look",
+              "note": {
+                "ar": "عظام أو لوحات أو شعارات فقط.",
+                "en": "Bones, plates or logos only."
+              }
+            },
+            {
+              "label": "ثابتة بلا حركة",
+              "label_en": "Still, no movement",
+              "note": {
+                "ar": "توقف الحركة.",
+                "en": "Stops the motion."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ask",
+          "title": {
+            "ar": "الأسئلة الشائعة",
+            "en": "Questions and answers"
+          },
+          "image": "/docs/wanees/ask.webp",
+          "image_mobile": "/docs/wanees/ask-m.webp",
+          "text": {
+            "ar": "أسئلة وأجوبة تُفتح بالضغط، وتصل إلى جوجل بصيغتها الصحيحة.",
+            "en": "Questions that open on a press and reach Google in the right form."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «الأسئلة الشائعة»، أو اضغط عليه إن كان موجودًا.",
+              "اكتب السؤال كما يسأله عملاؤك.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «الأسئلة الشائعة» (Questions and answers), or click it if it is already there.",
+              "Write each question the way your customers ask it.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "السؤال الأول مفتوح",
+              "label_en": "First question open",
+              "note": {
+                "ar": "أول سؤال مفتوح.",
+                "en": "The first one is open."
+              }
+            },
+            {
+              "label": "إظهار الأسئلة لمحركات البحث",
+              "label_en": "Tell search engines about the questions",
+              "note": {
+                "ar": "تعريف الأسئلة لجوجل.",
+                "en": "Describes the questions to Google."
+              }
+            }
+          ]
+        },
+        {
+          "id": "posts",
+          "title": {
+            "ar": "من المدونة: سلايدر",
+            "en": "From the blog: slider"
+          },
+          "image": "/docs/wanees/posts.webp",
+          "image_mobile": "/docs/wanees/posts-m.webp",
+          "text": {
+            "ar": "مقالات مدونتك في صف بطاقات كبيرة.",
+            "en": "Your blog articles in a row of large cards."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «من المدونة: سلايدر»، أو اضغط عليه إن كان موجودًا.",
+              "اترك القائمة فارغة لتظهر أحدث مقالات زد وحدها.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «من المدونة: سلايدر» (From the blog: slider), or click it if it is already there.",
+              "Leave the list empty to show your latest Zid articles by themselves.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "كم مقالًا من المدونة؟",
+              "label_en": "How many blog posts?",
+              "note": {
+                "ar": "عدد المقالات.",
+                "en": "How many articles."
+              }
+            },
+            {
+              "label": "رقم تصنيف في المدونة (اختياري)",
+              "label_en": "Blog category number (optional)",
+              "note": {
+                "ar": "مقالات تصنيف واحد.",
+                "en": "Articles of one category."
+              }
+            }
+          ]
+        },
+        {
+          "id": "reach",
+          "title": {
+            "ar": "تواصل معنا والخريطة",
+            "en": "Contact and map"
+          },
+          "image": "/docs/wanees/reach.webp",
+          "image_mobile": "/docs/wanees/reach-m.webp",
+          "text": {
+            "ar": "نموذج يرسل الرسالة على واتساب، وبجانبه خريطة وعنوان وساعات العمل.",
+            "en": "A form that sends the message on WhatsApp, beside a map, the address and the hours."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «تواصل معنا والخريطة»، أو اضغط عليه إن كان موجودًا.",
+              "اكتب العنوان والساعات ورابط الخريطة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «تواصل معنا والخريطة» (Contact and map), or click it if it is already there.",
+              "Write the address, hours and map link.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "رابط تضمين الخريطة (اختياري)، يبدأ بـ https://www.google.com/maps/embed",
+              "label_en": "Map embed address (optional), starts with https://www.google.com/maps/embed",
+              "note": {
+                "ar": "رابط الخريطة المضمّنة من جوجل.",
+                "en": "The embed link from Google Maps."
+              }
+            },
+            {
+              "label": "رقم واتساب (اتركه فارغًا لرقم المتجر)",
+              "label_en": "WhatsApp number (empty uses the store number)",
+              "note": {
+                "ar": "رقم آخر غير رقم المتجر.",
+                "en": "A number other than the store’s."
+              }
+            }
+          ]
+        },
+        {
+          "id": "news",
+          "title": {
+            "ar": "النشرة البريدية",
+            "en": "Newsletter"
+          },
+          "image": "/docs/wanees/news.webp",
+          "image_mobile": "/docs/wanees/news-m.webp",
+          "text": {
+            "ar": "خانة بريد لمن يريد نصائحك وعروضك.",
+            "en": "An e-mail field for those who want your tips and offers."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «النشرة البريدية»، أو اضغط عليه إن كان موجودًا.",
+              "اكتب ما الذي سيصل ومتى.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «النشرة البريدية» (Newsletter), or click it if it is already there.",
+              "Write what will arrive, and when.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "رابط نموذج خدمة البريد (اختياري)",
+              "label_en": "Form address of an e-mail service (optional)",
+              "note": {
+                "ar": "رابط خدمة البريد التي تستعملها.",
+                "en": "The link of the mail service you use."
+              }
+            }
+          ]
+        },
+        {
+          "id": "hero",
+          "title": {
+            "ar": "السلايدر الرئيسي",
+            "en": "Main slider"
+          },
+          "image": "/docs/wanees/hero.webp",
+          "image_mobile": "/docs/wanees/hero-m.webp",
+          "text": {
+            "ar": "سلايدر كبير بتبويبات: صورة منتج بخلفية شفافة، أو أليفك، أو صورة بعرض الشاشة، أو فيديو.",
+            "en": "A large slider with tabs: a product with no background, your pet, a full-width picture, or a film."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «السلايدر الرئيسي»، أو اضغط عليه إن كان موجودًا.",
+              "أضف شريحة واختر ما يظهر فيها.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «السلايدر الرئيسي» (Main slider), or click it if it is already there.",
+              "Add a slide and choose what it shows.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "بجانب النص",
+              "label_en": "Beside the text",
+              "note": {
+                "ar": "صورة منتج، أو الأليف، أو بلا صورة أمامية.",
+                "en": "A product picture, the pet, or none in front."
+              }
+            },
+            {
+              "label": "صورة الخلفية للجوال (اختيارية)",
+              "label_en": "Phone background (optional)",
+              "note": {
+                "ar": "صورة خاصة بالجوال.",
+                "en": "A picture for phones."
+              }
+            },
+            {
+              "label": "لون الخلفية",
+              "label_en": "Background colour",
+              "note": {
+                "ar": "لون الشريحة.",
+                "en": "The slide’s colour."
+              }
+            },
+            {
+              "label": "كل كم ثانية؟",
+              "label_en": "Every how many seconds?",
+              "note": {
+                "ar": "مدة كل شريحة.",
+                "en": "How long each slide stays."
+              }
+            }
+          ]
+        },
+        {
+          "id": "cats",
+          "title": {
+            "ar": "التصنيفات",
+            "en": "Categories"
+          },
+          "image": "/docs/wanees/cats.webp",
+          "image_mobile": "/docs/wanees/cats-m.webp",
+          "text": {
+            "ar": "تصنيفاتك بأربعة أشكال: دوائر، أو بطاقات، أو بطاقات بأذنين، أو فسيفساء.",
+            "en": "Your categories in four looks: circles, cards, cards with ears, or a mosaic."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «التصنيفات»، أو اضغط عليه إن كان موجودًا.",
+              "اعرضها كلها أو اختر منها.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «التصنيفات» (Categories), or click it if it is already there.",
+              "Show them all or choose some.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الشكل",
+              "label_en": "Look",
+              "note": {
+                "ar": "الشكل.",
+                "en": "The look."
+              }
+            },
+            {
+              "label": "اللون",
+              "label_en": "Colour",
+              "note": {
+                "ar": "لون خلفية كل تصنيف.",
+                "en": "The colour behind each."
+              }
+            },
+            {
+              "label": "حركة الصف",
+              "label_en": "Movement of the row",
+              "note": {
+                "ar": "مستمرة بلا توقف، أو بطاقة بعد بطاقة، أو باليد والأسهم فقط.",
+                "en": "Never stopping, one card after another, or by hand and arrows only."
+              }
+            }
+          ]
+        },
+        {
+          "id": "ba",
+          "title": {
+            "ar": "قبل وبعد",
+            "en": "Before and after"
+          },
+          "image": "/docs/wanees/ba.webp",
+          "image_mobile": "/docs/wanees/ba-m.webp",
+          "text": {
+            "ar": "صورتان فوق بعضهما وخط يحركه الزائر: قبل القص وبعده مثلًا.",
+            "en": "Two pictures over each other with a line to drag: before a trim and after, for instance."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «قبل وبعد»، أو اضغط عليه إن كان موجودًا.",
+              "ارفع صورتين بالمقاس نفسه.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «قبل وبعد» (Before and after), or click it if it is already there.",
+              "Upload two pictures of the same size.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "اسمها",
+              "label_en": "Its name",
+              "note": {
+                "ar": "كلمة الصورة الأولى.",
+                "en": "The first picture’s word."
+              }
+            },
+            {
+              "label": "أقصى ارتفاع (كمبيوتر)",
+              "label_en": "Most height (computer)",
+              "note": {
+                "ar": "الارتفاع على الكمبيوتر.",
+                "en": "The height on computers."
+              }
+            }
+          ]
+        },
+        {
+          "id": "look",
+          "title": {
+            "ar": "تسوق من الصورة",
+            "en": "Shop the picture"
+          },
+          "image": "/docs/wanees/look.webp",
+          "image_mobile": "/docs/wanees/look-m.webp",
+          "text": {
+            "ar": "صورة كبيرة عليها نقاط، كل نقطة منتج.",
+            "en": "A large picture with dots; each dot is a product."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «تسوق من الصورة»، أو اضغط عليه إن كان موجودًا.",
+              "ارفع الصورة واختر حتى أربعة منتجات.",
+              "حرّك النقطة بمؤشري المكان.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «تسوق من الصورة» (Shop the picture), or click it if it is already there.",
+              "Upload the picture and pick up to four products.",
+              "Move each dot with its two sliders.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "مكان النقطة 1: من اليسار %",
+              "label_en": "Dot 1: from the left %",
+              "note": {
+                "ar": "مكان النقطة من الجهة.",
+                "en": "Its place from the side."
+              }
+            },
+            {
+              "label": "مكان النقطة 1: من فوق %",
+              "label_en": "Dot 1: from the top %",
+              "note": {
+                "ar": "مكانها من الأعلى.",
+                "en": "Its place from the top."
+              }
+            }
+          ]
+        },
+        {
+          "id": "band",
+          "title": {
+            "ar": "شريط عروض متحرك",
+            "en": "Moving offers strip"
+          },
+          "image": "/docs/wanees/band.webp",
+          "image_mobile": "/docs/wanees/band-m.webp",
+          "text": {
+            "ar": "شريط متحرك فيه عبارات قصيرة وأيقونات.",
+            "en": "A moving strip of short words and icons."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «شريط عروض متحرك»، أو اضغط عليه إن كان موجودًا.",
+              "اكتب العبارات واختر أيقونة لكل واحدة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «شريط عروض متحرك» (Moving offers strip), or click it if it is already there.",
+              "Write the words and pick an icon for each.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "سرعة الشريط (كم ثانية للفة؟)",
+              "label_en": "Seconds for one turn",
+              "note": {
+                "ar": "سرعة الحركة.",
+                "en": "The speed."
+              }
+            },
+            {
+              "label": "في الاتجاه العكسي",
+              "label_en": "In the other direction",
+              "note": {
+                "ar": "الاتجاه المعاكس.",
+                "en": "The other direction."
+              }
+            }
+          ]
+        },
+        {
+          "id": "strip",
+          "title": {
+            "ar": "لوحة عرض أو اشتراك",
+            "en": "Offer or subscription banner"
+          },
+          "image": "/docs/wanees/strip.webp",
+          "image_mobile": "/docs/wanees/strip-m.webp",
+          "text": {
+            "ar": "لوحة عرض بعرض الصفحة، ومعها عدّاد إن كتبت تاريخًا.",
+            "en": "An offer across the page, with a countdown if you write a date."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «لوحة عرض أو اشتراك»، أو اضغط عليه إن كان موجودًا.",
+              "اكتب العرض وزره.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «لوحة عرض أو اشتراك» (Offer or subscription banner), or click it if it is already there.",
+              "Write the offer and its button.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "تاريخ نهاية العرض، مثل: 2027-02-01 (اختياري)",
+              "label_en": "End date, like: 2027-02-01 (optional)",
+              "note": {
+                "ar": "تاريخ النهاية، ويختفي العدّاد إن تُرك فارغًا.",
+                "en": "The end date. Left empty, the countdown hides."
+              }
+            },
+            {
+              "label": "إخفاء القسم بعد انتهاء الوقت",
+              "label_en": "Hide the section when the time is over",
+              "note": {
+                "ar": "تختفي اللوحة بعده.",
+                "en": "The banner leaves after it."
+              }
+            }
+          ]
+        },
+        {
+          "id": "count",
+          "title": {
+            "ar": "عدّاد التوصيل",
+            "en": "Delivery clock"
+          },
+          "image": "/docs/wanees/count.webp",
+          "image_mobile": "/docs/wanees/count-m.webp",
+          "text": {
+            "ar": "سطر يقول هل يصل الطلب اليوم أم غدًا، وكم بقي من الوقت.",
+            "en": "A line that says whether an order arrives today or tomorrow, and how long is left."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «عدّاد التوصيل»، أو اضغط عليه إن كان موجودًا.",
+              "حدد آخر ساعة للطلب بتوقيت السعودية.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «عدّاد التوصيل» (Delivery clock), or click it if it is already there.",
+              "Set the last hour to order, Saudi time.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "آخر ساعة للطلب بتوقيت السعودية",
+              "label_en": "Last hour to order, Saudi time",
+              "note": {
+                "ar": "بعدها ينتقل العدّاد إلى الغد.",
+                "en": "After it the counter moves to tomorrow."
+              }
+            },
+            {
+              "label": "لا توصيل يوم الجمعة",
+              "label_en": "No delivery on Friday",
+              "note": {
+                "ar": "إن كنت لا توصّل يوم الجمعة.",
+                "en": "If you do not deliver on Fridays."
+              }
+            }
+          ]
+        },
+        {
+          "id": "coupon",
+          "title": {
+            "ar": "قسيمة خصم",
+            "en": "Discount voucher"
+          },
+          "image": "/docs/wanees/coupon.webp",
+          "image_mobile": "/docs/wanees/coupon-m.webp",
+          "text": {
+            "ar": "قسائم خصم يُنسخ كودها بضغطة.",
+            "en": "Vouchers whose code is copied with one press."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «قسيمة خصم»، أو اضغط عليه إن كان موجودًا.",
+              "أنشئ الكود في زد أولًا ثم اكتبه هنا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «قسيمة خصم» (Discount voucher), or click it if it is already there.",
+              "Create the code in Zid first, then write it here.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الكود",
+              "label_en": "Code",
+              "note": {
+                "ar": "الكود كما هو في زد.",
+                "en": "The code as it is in Zid."
+              }
+            },
+            {
+              "label": "اللون",
+              "label_en": "Colour",
+              "note": {
+                "ar": "لون القسيمة.",
+                "en": "The voucher’s colour."
+              }
+            }
+          ]
+        },
+        {
+          "id": "insta",
+          "title": {
+            "ar": "صور إنستغرام",
+            "en": "Instagram pictures"
+          },
+          "image": "/docs/wanees/insta.webp",
+          "image_mobile": "/docs/wanees/insta-m.webp",
+          "text": {
+            "ar": "صور من حسابك في صف مربعات.",
+            "en": "Pictures from your account in a row of squares."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «صور إنستغرام»، أو اضغط عليه إن كان موجودًا.",
+              "ارفع الصور وضع رابط كل منشور.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «صور إنستغرام» (Instagram pictures), or click it if it is already there.",
+              "Upload the pictures and add each post’s link.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "رابط الحساب",
+              "label_en": "Account link",
+              "note": {
+                "ar": "رابط حسابك.",
+                "en": "Your account’s link."
+              }
+            },
+            {
+              "label": "حركة الصف",
+              "label_en": "Movement of the row",
+              "note": {
+                "ar": "مستمرة بلا توقف، أو بطاقة بعد بطاقة، أو باليد والأسهم فقط.",
+                "en": "Never stopping, one card after another, or by hand and arrows only."
+              }
+            }
+          ]
+        },
+        {
+          "id": "text",
+          "title": {
+            "ar": "نص حر",
+            "en": "Free text"
+          },
+          "image": "/docs/wanees/text.webp",
+          "image_mobile": "/docs/wanees/text-m.webp",
+          "text": {
+            "ar": "نص حر بعنوان وزر، يصلح للتعريف بمتجرك.",
+            "en": "Free text with a title and a button, good for introducing your store."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «نص حر»، أو اضغط عليه إن كان موجودًا.",
+              "اكتب النص، ويقبل العناوين والقوائم.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «نص حر» (Free text), or click it if it is already there.",
+              "Write the text; it takes headings and lists.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "عرض النص",
+              "label_en": "Text width",
+              "note": {
+                "ar": "عرض النص.",
+                "en": "The text’s width."
+              }
+            }
+          ]
+        },
+        {
+          "id": "seen",
+          "title": {
+            "ar": "شاهدته قبل قليل",
+            "en": "Recently viewed"
+          },
+          "image": "/docs/wanees/seen.webp",
+          "image_mobile": "/docs/wanees/seen-m.webp",
+          "text": {
+            "ar": "ما شاهده الزائر قبل قليل، ويختفي القسم إن لم يشاهد شيئًا.",
+            "en": "What the visitor looked at. The section hides if there is nothing yet."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص على الصفحة الرئيسية.",
+              "أضف قسم «شاهدته قبل قليل»، أو اضغط عليه إن كان موجودًا.",
+              "حدد عدد المنتجات.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser on the home page.",
+              "Add the section «شاهدته قبل قليل» (Recently viewed), or click it if it is already there.",
+              "Choose how many products.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "كم منتجًا؟",
+              "label_en": "How many products?",
+              "note": {
+                "ar": "عدد المنتجات.",
+                "en": "How many products."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "order-group",
+      "title": {
+        "ar": "الشراء: من البطاقة إلى السلة",
+        "en": "Buying: from card to cart"
+      },
+      "sections": [
+        {
+          "id": "product",
+          "title": {
+            "ar": "صفحة المنتج: بجانب الأليف",
+            "en": "The product page: beside the pet"
+          },
+          "image": "/docs/wanees/product.webp",
+          "image_mobile": "/docs/wanees/product-m.webp",
+          "text": {
+            "ar": "صور المنتج وخياراته وزر الشراء، ومعها سطر يقول إن كان يناسب أليف الزائر وكم يومًا يكفيه الكيس، وصورة تضع المنتج بجانب الأليف بحجمه.",
+            "en": "Pictures, options and the buy button, with a line that says whether it suits the visitor’s pet and how long the bag lasts, and a picture that sets the product beside the pet at its size."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «صفحة المنتج».",
+              "اختر شكل صور المنتج ومكانها.",
+              "اكتب الوزن في اسم المنتج مثل «2 كجم» أو «20 جم»، فمنه تُحسب مدة الكيس. وإن لم يُكتب في الاسم فمن وزن المنتج في زد.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة المنتج» (Product page).",
+              "Choose the look and place of the gallery.",
+              "Write the weight in the product’s name, such as “2 kg” or “20 g”; the days are worked out from it. Without it, the product’s weight in Zid is used.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "المنتج بجانب أليف الزائر، بحجمه الحقيقي",
+              "label_en": "The product beside the visitor’s pet, at its real size",
+              "note": {
+                "ar": "المنتج بجانب الأليف.",
+                "en": "The product beside the pet."
+              }
+            },
+            {
+              "label": "سطر «يناسب» وكم يومًا يكفي الكيس",
+              "label_en": "The «suits» line and how many days a bag lasts",
+              "note": {
+                "ar": "سطر «يناسب» وكم يكفي الكيس.",
+                "en": "The “suits” line and how long the bag lasts."
+              }
+            },
+            {
+              "label": "شكل صور المنتج",
+              "label_en": "Look of the product pictures",
+              "note": {
+                "ar": "شكل صور المنتج.",
+                "en": "The gallery’s look."
+              }
+            },
+            {
+              "label": "شريط شراء ثابت أثناء التمرير",
+              "label_en": "Sticky buy bar",
+              "note": {
+                "ar": "شريط الاسم والسعر والزر أسفل الشاشة.",
+                "en": "The bar with the name, price and button at the bottom."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "سمِّ المقاسات «صغير» و«وسط» و«كبير» كما كتبتها في «الشخصيات»، فيظهر المقاس المناسب للوزن وحده.",
+            "en": "Name the sizes as you wrote them in the characters, and the size that fits the weight is marked by itself."
+          }
+        },
+        {
+          "id": "card",
+          "title": {
+            "ar": "بطاقة المنتج",
+            "en": "The product card"
+          },
+          "image": "/docs/wanees/card.webp",
+          "image_mobile": "/docs/wanees/card-m.webp",
+          "text": {
+            "ar": "صورة المنتج واسمه وسعره وزر الإضافة، ومعها شارات الخصم والجديد والأكثر طلبًا.",
+            "en": "The product’s picture, name, price and add button, with badges for sale, new and best seller."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «بطاقة المنتج».",
+              "اختر عدد الأعمدة ومقاس الصورة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «بطاقة المنتج» (Product card).",
+              "Choose the columns and the picture’s shape.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "وضع الصورة داخل البطاقة",
+              "label_en": "Picture inside the card",
+              "note": {
+                "ar": "المنتج كاملًا للصور بخلفية شفافة، و«تملأ المساحة» للصور المصوّرة في مكان.",
+                "en": "Whole for pictures with no background, filling for photographs of a scene."
+              }
+            },
+            {
+              "label": "نسبة الصورة",
+              "label_en": "Picture shape",
+              "note": {
+                "ar": "مربعة، أو طولية، أو بمقاس الصورة نفسها.",
+                "en": "Square, tall, or the picture’s own shape."
+              }
+            },
+            {
+              "label": "زر الإضافة",
+              "label_en": "Add button",
+              "note": {
+                "ar": "زر ينفتح عند المرور، أو زر ثابت بعرض البطاقة.",
+                "en": "A button that opens under the pointer, or a fixed one across the card."
+              }
+            }
+          ]
+        },
+        {
+          "id": "quick",
+          "title": {
+            "ar": "العرض السريع",
+            "en": "Quick view"
+          },
+          "image": "/docs/wanees/quick.webp",
+          "image_mobile": "/docs/wanees/quick-m.webp",
+          "text": {
+            "ar": "المنتج في نافذة دون مغادرة الصفحة، بأربعة أشكال: بطاقة لها أذنان، أو صاعدة من الأسفل، أو من الجانب، أو نافذة بسيطة.",
+            "en": "The product in a window without leaving the page, in four looks: a card with ears, a sheet from the bottom, a side panel, or a simple window."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «العرض السريع».",
+              "اختر الشكل ثم ألوانه.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «العرض السريع» (Quick view).",
+              "Choose the look, then its colours.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الشكل",
+              "label_en": "Look",
+              "note": {
+                "ar": "أربعة أشكال.",
+                "en": "Four looks."
+              }
+            },
+            {
+              "label": "أذنان فوق النافذة",
+              "label_en": "Ears above the window",
+              "note": {
+                "ar": "الأذنان أعلى النافذة.",
+                "en": "The ears on top of the window."
+              }
+            }
+          ]
+        },
+        {
+          "id": "sizes",
+          "title": {
+            "ar": "دليل المقاسات",
+            "en": "The size guide"
+          },
+          "image": "/docs/wanees/sizes.webp",
+          "image_mobile": "/docs/wanees/sizes-m.webp",
+          "text": {
+            "ar": "زر في صفحة المنتج يفتح جدول المقاسات وطريقة القياس.",
+            "en": "A button on the product page opens the size table and how to measure."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «دليل المقاسات».",
+              "اكتب الجدول: السطر الأول للعناوين، وكل سطر بعده صف، وبين الخانات فاصلة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «دليل المقاسات» (Delivery times window).",
+              "Write the table: the first line is the headings, each next line a row, with commas between cells.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الجدول: كل صف في سطر، وبين الخانات فاصلة إنجليزية",
+              "label_en": "The table: one row per line, cells separated by commas",
+              "note": {
+                "ar": "مثال: وسط, من 5 إلى 15 كجم, 30 إلى 42, 40.",
+                "en": "Example: Medium, 5 to 15 kg, 30 to 42, 40."
+              }
+            },
+            {
+              "label": "يظهر الزر على المنتجات التي لها هذه الكلمة المفتاحية (اتركها فارغة ليظهر على كل المنتجات)",
+              "label_en": "The button shows on products that have this keyword (leave it empty for every product)",
+              "note": {
+                "ar": "يظهر الزر على منتجات لها هذه الكلمة المفتاحية فقط.",
+                "en": "Shows the button only on products with this keyword."
+              }
+            }
+          ]
+        },
+        {
+          "id": "offer-timer",
+          "title": {
+            "ar": "عدّاد العروض على المنتجات",
+            "en": "The offer timer on products"
+          },
+          "image": "/docs/wanees/offer-timer.webp",
+          "image_mobile": "/docs/wanees/offer-timer-m.webp",
+          "text": {
+            "ar": "عدّاد على بطاقة المنتج المخفّض وفي صفحته، من تاريخ التخفيض في زد أو من تاريخ موحد.",
+            "en": "A timer on discounted products and their page, from the sale date in Zid or from one date for all."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «عدّاد العروض».",
+              "حدد أين يظهر العدّاد وشكله.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «عدّاد العروض» (Offer countdown).",
+              "Choose where the timer shows and its look.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "العدّاد على بطاقة المنتج المخفّض",
+              "label_en": "Countdown on the card of a reduced product",
+              "note": {
+                "ar": "على بطاقة المنتج.",
+                "en": "On the product card."
+              }
+            },
+            {
+              "label": "العدّاد في صفحة المنتج والعرض السريع",
+              "label_en": "Countdown on the product page and quick view",
+              "note": {
+                "ar": "في صفحة المنتج.",
+                "en": "On the product page."
+              }
+            }
+          ]
+        },
+        {
+          "id": "cart",
+          "title": {
+            "ar": "السلة والسلة الجانبية",
+            "en": "The cart and the side cart"
+          },
+          "image": "/docs/wanees/cart.webp",
+          "image_mobile": "/docs/wanees/cart-m.webp",
+          "text": {
+            "ar": "سلة تعرض المنتجات والكود والإجمالي، ومعها سلة جانبية تفتح فوق الصفحة.",
+            "en": "A cart with the products, the coupon and the total, plus a side cart over the page."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «صفحة السلة والسلة الجانبية».",
+              "غيّر ألوان السلة وزر الدفع إن أردت.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة السلة والسلة الجانبية» (Cart page and side cart).",
+              "Change the colours of the cart and its checkout button if you like.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "خلفية زر إتمام الطلب",
+              "label_en": "Checkout button background",
+              "note": {
+                "ar": "لون زر إتمام الشراء.",
+                "en": "The colour of the checkout button."
+              }
+            },
+            {
+              "label": "عرض السلة الجانبية",
+              "label_en": "Side cart width",
+              "note": {
+                "ar": "عرض السلة الجانبية على الكمبيوتر.",
+                "en": "The width of the side cart on computers."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "شريط «بقي كذا للتوصيل المجاني» يظهر وحده حين تنشئ في زد عرض توصيل مجاني بحد أدنى.",
+            "en": "The “left for free delivery” bar shows by itself once you create a free delivery offer with a least total in Zid."
+          }
+        },
+        {
+          "id": "extra-zid",
+          "title": {
+            "ar": "الطلب المسبق وحدود الطلب والعلامات",
+            "en": "Pre-order, limits and brands"
+          },
+          "image": "",
+          "text": {
+            "ar": "كلمات الطلب المسبق، وأقل وأكثر كمية، وصفحة العلامات، كما تضبطها في لوحة زد.",
+            "en": "Words for pre-order, the least and most a shopper can buy, and the brands page, as set in the Zid dashboard."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «الطلب المسبق والعلامات وحدود الطلب».",
+              "فعّل الميزة للمنتج من لوحة زد، ثم اكتب كلماتها هنا.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «الطلب المسبق والعلامات وحدود الطلب» (Preorders, brands and order limits).",
+              "Turn the feature on for the product in Zid, then write its words here.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شارة الطلب المسبق (إن لم تكتب نصًا للشارة في الحملة)",
+              "label_en": "Preorder badge (when the campaign has no badge text)",
+              "note": {
+                "ar": "الشارة على المنتج المتاح للطلب المسبق.",
+                "en": "The badge on a pre-order product."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pages-group",
+      "title": {
+        "ar": "الصفحات الداخلية والنصوص",
+        "en": "Inner pages and words"
+      },
+      "sections": [
+        {
+          "id": "list-page",
+          "title": {
+            "ar": "صفحة المنتجات والتصنيفات",
+            "en": "The product list and categories"
+          },
+          "image": "/docs/wanees/list-page.webp",
+          "image_mobile": "/docs/wanees/list-page-m.webp",
+          "text": {
+            "ar": "قائمة المنتجات مع تصفية بالسعر والتصنيف، ولوحة إعلان تختار مكانها بين المنتجات.",
+            "en": "The list with filters by price and category, and an advert panel placed among the products."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «صفحة المنتجات وصفحة القسم».",
+              "اختر عدد الأعمدة لكل جهاز.",
+              "أضف لوحة الإعلان واربطها بدفتر الأليف مثلًا، برابط #wn-book-1.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة المنتجات وصفحة القسم» (Products and category pages).",
+              "Choose the columns for each device.",
+              "Add the advert panel and link it, for example, to the pet notebook with #wn-book-1.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "العدد في الصف (كمبيوتر)",
+              "label_en": "Per row (computer)",
+              "note": {
+                "ar": "عدد الأعمدة على الكمبيوتر.",
+                "en": "Columns on computers."
+              }
+            },
+            {
+              "label": "مكان الفلاتر في صفحة القسم",
+              "label_en": "Where the filters are on a category page",
+              "note": {
+                "ar": "جهة التصفية، أو إخفاؤها.",
+                "en": "The side of the filters, or none."
+              }
+            },
+            {
+              "label": "لوحة كبيرة بين المنتجات",
+              "label_en": "A large panel between the products",
+              "note": {
+                "ar": "لوحة إعلان بين المنتجات.",
+                "en": "An advert panel among the products."
+              }
+            }
+          ]
+        },
+        {
+          "id": "cats-page",
+          "title": {
+            "ar": "صفحة كل التصنيفات",
+            "en": "The page of all categories"
+          },
+          "image": "/docs/wanees/cats-page.webp",
+          "image_mobile": "/docs/wanees/cats-page-m.webp",
+          "text": {
+            "ar": "كل تصنيفات متجرك في صفحة واحدة، بثلاثة أشكال.",
+            "en": "All your categories on one page, in three looks."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «صفحة كل الأقسام».",
+              "اختر الشكل وعدد الأعمدة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة كل الأقسام» (All categories page).",
+              "Choose the look and the columns.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل الصفحة",
+              "label_en": "Look of the page",
+              "note": {
+                "ar": "لوحات، أو قائمة كبيرة تتبدّل صورتها، أو بطاقات.",
+                "en": "Panels, a large list whose picture changes, or cards."
+              }
+            }
+          ]
+        },
+        {
+          "id": "crumb",
+          "title": {
+            "ar": "رأس الصفحات الداخلية",
+            "en": "The top of inner pages"
+          },
+          "image": "/docs/wanees/crumb.webp",
+          "image_mobile": "/docs/wanees/crumb-m.webp",
+          "text": {
+            "ar": "العنوان ومسار الصفحة، بخمسة أشكال، ولكل نوع من الصفحات صورته.",
+            "en": "The title and the path in five looks, with a picture for each kind of page."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «رأس الصفحات الداخلية».",
+              "اختر الشكل، ثم ارفع صورة لمن تريد من الصفحات.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «رأس الصفحات الداخلية» (Inner page hero).",
+              "Choose the look, then upload a picture for the pages you like.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل رأس الصفحة",
+              "label_en": "Look of the page head",
+              "note": {
+                "ar": "خمسة أشكال.",
+                "en": "Five looks."
+              }
+            },
+            {
+              "label": "صورة افتراضية",
+              "label_en": "Default image",
+              "note": {
+                "ar": "صورة لكل الصفحات التي ليس لها صورة.",
+                "en": "A picture for every page without its own."
+              }
+            }
+          ]
+        },
+        {
+          "id": "blog-page",
+          "title": {
+            "ar": "المدونة والصفحات النصية",
+            "en": "The blog and text pages"
+          },
+          "image": "/docs/wanees/blog-page.webp",
+          "image_mobile": "/docs/wanees/blog-page-m.webp",
+          "text": {
+            "ar": "قائمة المقالات وصفحة المقال، وصفحات مثل «من نحن» و«التوصيل والمواعيد».",
+            "en": "The list of articles and the article page, and pages such as “About us” and “Delivery and visits”."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «المدونة والصفحات النصية».",
+              "اكتب مقالًا قبل كل موسم، واربطه من الصفحة الرئيسية.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «المدونة والصفحات النصية» (Blog and text pages).",
+              "Write an article before each season and link it from the home page.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "أول مقال كبير",
+              "label_en": "First article is large",
+              "note": {
+                "ar": "أول مقال بعرض أكبر.",
+                "en": "The first article is wider."
+              }
+            }
+          ]
+        },
+        {
+          "id": "lost-page",
+          "title": {
+            "ar": "صفحة الرابط غير الموجود",
+            "en": "The page for a missing link"
+          },
+          "image": "/docs/wanees/lost-page.webp",
+          "image_mobile": "/docs/wanees/lost-page-m.webp",
+          "text": {
+            "ar": "صفحة لطيفة بدل الخطأ، فيها بحث ومنتجات تعيد الزائر إلى متجرك.",
+            "en": "A friendly page in place of an error, with a search and products to bring the visitor back."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «صفحة 404».",
+              "اكتب العنوان والنص بأسلوب متجرك.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «صفحة 404» (404 page).",
+              "Write the title and text in your store’s voice.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "مربع البحث",
+              "label_en": "Search box",
+              "note": {
+                "ar": "خانة البحث في الصفحة.",
+                "en": "The search field on the page."
+              }
+            }
+          ]
+        },
+        {
+          "id": "texts",
+          "title": {
+            "ar": "نصوص المتجر",
+            "en": "The store’s words"
+          },
+          "image": "",
+          "text": {
+            "ar": "كل كلمة يكتبها الثيم في متجرك لها خانة هنا، بالعربية والإنجليزية.",
+            "en": "Every word the theme writes in your store has a field here, in Arabic and English."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «نصوص المتجر».",
+              "ابحث عن الجملة التي تريد تغييرها واكتب بدلًا منها.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «نصوص المتجر» (Store texts).",
+              "Find the line you want to change and write yours.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "السلة الجانبية الفارغة: الجملة",
+              "label_en": "Empty side cart: message",
+              "note": {
+                "ar": "عنوان السلة الفارغة.",
+                "en": "The title of the empty cart."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "extra",
+      "title": {
+        "ar": "الألوان والحركة والنوافذ وآخر الصفحة",
+        "en": "Colours, motion, windows and footer"
+      },
+      "sections": [
+        {
+          "id": "palette",
+          "title": {
+            "ar": "ألوان الثيم بضغطة واحدة",
+            "en": "The theme’s colours in one click"
+          },
+          "image": "/docs/wanees/palette.webp",
+          "image_mobile": "/docs/wanees/palette-m.webp",
+          "text": {
+            "ar": "ثمانية أشكال للألوان: أولها يتبدل مع كل أليف، وسبعة ثابتة. يتغير معها الجدار والأزرار والسلة وآخر الصفحة.",
+            "en": "Eight colour looks. The first changes with each pet and seven stay fixed. The wall, buttons, cart and footer all follow."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «ستايل الثيم».",
+              "اختر الأقرب إلى شعارك.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «ستايل الثيم» (Theme style).",
+              "Choose the one closest to your logo.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "ستايل المتجر: ضغطة واحدة تغير كل الألوان",
+              "label_en": "Store look: one pick changes every colour",
+              "note": {
+                "ar": "اختيار واحد يغيّر ألوان الثيم كلها.",
+                "en": "One choice that changes every colour."
+              }
+            }
+          ]
+        },
+        {
+          "id": "colors",
+          "title": {
+            "ar": "ألوانك الخاصة",
+            "en": "Your own colours"
+          },
+          "image": "/docs/wanees/colors.webp",
+          "image_mobile": "/docs/wanees/colors-m.webp",
+          "text": {
+            "ar": "أي لون تكتبه هنا يحل محل لون الشكل الذي اخترته، والباقي يبقى كما هو.",
+            "en": "Any colour written here replaces the one in the look you chose; the rest stays."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «ألوان المتجر».",
+              "ابدأ باللون الأساسي ولون الجدار، فهما أكثر ما يراه الزائر.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «ألوان المتجر» (Store colours).",
+              "Start with the main colour and the wall; visitors see them most.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "اللون الرئيسي",
+              "label_en": "Main colour",
+              "note": {
+                "ar": "الأزرار والعناوين.",
+                "en": "Buttons and titles."
+              }
+            },
+            {
+              "label": "لون الجدار والأقسام الملونة",
+              "label_en": "Wall and coloured sections",
+              "note": {
+                "ar": "جدار الغرفة والأقسام الملونة.",
+                "en": "The room’s wall and the coloured sections."
+              }
+            },
+            {
+              "label": "لون اللمسة",
+              "label_en": "Highlight colour",
+              "note": {
+                "ar": "اللون المبهج للشارات.",
+                "en": "The bright colour of badges."
+              }
+            },
+            {
+              "label": "لون الأرضيات والرفوف",
+              "label_en": "Floors and shelves",
+              "note": {
+                "ar": "أرضية الغرفة والرفوف.",
+                "en": "The room’s floor and the shelves."
+              }
+            }
+          ]
+        },
+        {
+          "id": "type",
+          "title": {
+            "ar": "الخطوط",
+            "en": "Fonts"
+          },
+          "image": "/docs/wanees/type.webp",
+          "image_mobile": "/docs/wanees/type-m.webp",
+          "text": {
+            "ar": "خط للعناوين وخط للنصوص، وشكل عناوين الأقسام.",
+            "en": "A font for titles, one for text, and the look of section titles."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «الخطوط».",
+              "اختر الخطين من القائمة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «الخطوط» (Fonts).",
+              "Choose both from the list.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "خط العناوين",
+              "label_en": "Title font",
+              "note": {
+                "ar": "خط العناوين.",
+                "en": "The title font."
+              }
+            },
+            {
+              "label": "شكل عناوين الأقسام",
+              "label_en": "Section titles",
+              "note": {
+                "ar": "في البداية، أو في الوسط، أو فوق خط، أو مرقّمة.",
+                "en": "At the start, centred, over a line, or numbered."
+              }
+            }
+          ]
+        },
+        {
+          "id": "buttons",
+          "title": {
+            "ar": "الأزرار وحركتها",
+            "en": "Buttons and their motion"
+          },
+          "image": "/docs/wanees/buttons.webp",
+          "image_mobile": "/docs/wanees/buttons-m.webp",
+          "text": {
+            "ar": "لون الأزرار واستدارتها، وتسع حركات عند مرور المؤشر.",
+            "en": "The colour and roundness of buttons, and nine motions under the pointer."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «الأزرار».",
+              "غيّر الاستدارة أولًا، فهي أكثر ما يغيّر الشكل.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «الأزرار» (Buttons).",
+              "Change the roundness first; it changes the look the most.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "حركة الزر عند المرور",
+              "label_en": "Button motion on hover",
+              "note": {
+                "ar": "شكل الحركة.",
+                "en": "The motion."
+              }
+            },
+            {
+              "label": "يبدأ الامتلاء من",
+              "label_en": "The fill starts from",
+              "note": {
+                "ar": "من أين تبدأ.",
+                "en": "Where it starts."
+              }
+            }
+          ]
+        },
+        {
+          "id": "motion",
+          "title": {
+            "ar": "الحركات والأسهم",
+            "en": "Motion and arrows"
+          },
+          "image": "/docs/wanees/motion.webp",
+          "image_mobile": "/docs/wanees/motion-m.webp",
+          "text": {
+            "ar": "ظهور الأقسام، وأسهم السلايدرات، وصعود الأقسام فوق بعضها.",
+            "en": "How sections appear, the sliders’ arrows, and sections rising over one another."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «الحركات».",
+              "اترك الصعود متوقفًا لصفحة طويلة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «الحركات» (Animations).",
+              "Keep the rising off on a long page.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "تفعيل حركات الظهور",
+              "label_en": "Enable scroll animations",
+              "note": {
+                "ar": "يوقف كل الحركات.",
+                "en": "Turns all motion off."
+              }
+            },
+            {
+              "label": "أسهم التنقل في السلايدر والصفوف المتحركة",
+              "label_en": "Arrows on the sliders and the moving rows",
+              "note": {
+                "ar": "على كل الأجهزة، أو الكمبيوتر فقط، أو مخفية.",
+                "en": "On every device, on computers only, or hidden."
+              }
+            }
+          ],
+          "tip": {
+            "ar": "من يطلب في جهازه تقليل الحركة لا يراها، دون أي إعداد منك.",
+            "en": "Anyone who asks their device for less motion does not see it, with no setting from you."
+          }
+        },
+        {
+          "id": "popup",
+          "title": {
+            "ar": "نافذة الترحيب والعرض",
+            "en": "The welcome window"
+          },
+          "image": "/docs/wanees/popup.webp",
+          "image_mobile": "/docs/wanees/popup-m.webp",
+          "text": {
+            "ar": "عرض يظهر مرة واحدة للزائر، بثلاثة أشكال: بطاقة في الوسط، أو إشعار صغير، أو تذكرة أسفل الصفحة.",
+            "en": "An offer shown once to a visitor, in three forms: a card in the middle, a small notice, or a ticket at the bottom."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «نافذة الترحيب والعرض».",
+              "شغّل النافذة واختر شكلها.",
+              "اكتب كود خصم أنشأته في زد، أو اجعلها زرًا فقط.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «نافذة الترحيب والعرض» (Welcome window).",
+              "Turn the window on and choose its form.",
+              "Write a coupon you created in Zid, or make it a button only.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "شكل النافذة",
+              "label_en": "Look of the window",
+              "note": {
+                "ar": "الإشعار الصغير لا يوقف تصفح الزائر.",
+                "en": "The small notice does not stop the visitor."
+              }
+            },
+            {
+              "label": "ما الذي يأخذه الزائر؟",
+              "label_en": "What does the visitor get?",
+              "note": {
+                "ar": "كود، أو بريد، أو زر فقط.",
+                "en": "A code, an e-mail field or a button only."
+              }
+            },
+            {
+              "label": "بعد ظهورها مرة لا تظهر للزائر نفسه لمدة (أيام). اكتب 0 لتظهر مع كل زيارة وتحديث",
+              "label_en": "Once shown, hide it from the same visitor for (days). 0 = show on every visit and refresh",
+              "note": {
+                "ar": "لا تعود للزائر نفسه قبل هذه المدة.",
+                "en": "It does not return to the same visitor before this time."
+              }
+            }
+          ]
+        },
+        {
+          "id": "whatsapp",
+          "title": {
+            "ar": "زر واتساب",
+            "en": "The WhatsApp button"
+          },
+          "image": "",
+          "text": {
+            "ar": "زر ثابت له أذنان، أو على شكل عظمة، أو بسيط، يفتح محادثة برسالة جاهزة.",
+            "en": "A fixed button with ears, in the shape of a bone, or plain, that opens a chat with a ready message."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «زر واتساب».",
+              "اكتب الرقم مع رمز الدولة دون أصفار أو علامة +.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «زر واتساب» (WhatsApp button).",
+              "Write the number with the country code, without zeros or a + sign.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الشكل",
+              "label_en": "Look",
+              "note": {
+                "ar": "ثلاثة أشكال.",
+                "en": "Three looks."
+              }
+            },
+            {
+              "label": "لون الزر",
+              "label_en": "Button colour",
+              "note": {
+                "ar": "لون الزر، ومعه لون الأيقونة.",
+                "en": "The button’s colour, with the icon’s beside it."
+              }
+            }
+          ]
+        },
+        {
+          "id": "top-paw",
+          "title": {
+            "ar": "زر العودة للأعلى",
+            "en": "The back to top button"
+          },
+          "image": "/docs/wanees/top-paw.webp",
+          "image_mobile": "/docs/wanees/top-paw-m.webp",
+          "text": {
+            "ar": "بصمة، أو سمكة، أو زر بسيط، وحوله دائرة تكتمل مع القراءة.",
+            "en": "A paw print, a fish, or a simple button, with a ring that fills while reading."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «زر العودة للأعلى».",
+              "اختر الشكل واللون.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «زر العودة للأعلى» (Back-to-top button).",
+              "Choose the look and the colour.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الشكل",
+              "label_en": "Look",
+              "note": {
+                "ar": "ثلاثة أشكال.",
+                "en": "Three looks."
+              }
+            },
+            {
+              "label": "لون خلفية الزر",
+              "label_en": "Colour of the button",
+              "note": {
+                "ar": "لون الزر.",
+                "en": "The button’s colour."
+              }
+            },
+            {
+              "label": "لون السهم",
+              "label_en": "Arrow colour",
+              "note": {
+                "ar": "لون الأيقونة.",
+                "en": "The icon’s colour."
+              }
+            }
+          ]
+        },
+        {
+          "id": "loader",
+          "title": {
+            "ar": "شاشة التحميل",
+            "en": "The loading screen"
+          },
+          "image": "",
+          "text": {
+            "ar": "بصمات تمشي على الشاشة، أو أليف يطل ثم يختفي، أو طبق يمتلئ.",
+            "en": "Paw prints that walk across, a pet that peeks and hides, or a bowl that fills."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «شاشة التحميل».",
+              "اختر الشكل، ثم اكتب الاسم أو ارفع الشعار.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «شاشة التحميل» (Loading screen).",
+              "Choose the look, then write the name or upload the logo.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الشكل",
+              "label_en": "Look",
+              "note": {
+                "ar": "ثلاثة أشكال.",
+                "en": "Three looks."
+              }
+            },
+            {
+              "label": "أين تظهر؟",
+              "label_en": "Where?",
+              "note": {
+                "ar": "الصفحة الرئيسية فقط أو كل الصفحات.",
+                "en": "The home page only, or every page."
+              }
+            }
+          ]
+        },
+        {
+          "id": "footer",
+          "title": {
+            "ar": "آخر الصفحة: الشكل والخلفية",
+            "en": "The footer: look and background"
+          },
+          "image": "/docs/wanees/footer.webp",
+          "image_mobile": "/docs/wanees/footer-m.webp",
+          "text": {
+            "ar": "فوتر بفيديو أو صورة أو لون، ومعه اسم متجرك كبيرًا في آخره.",
+            "en": "A footer with a film, a picture or a colour, and your store’s name large at the end."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم الفوتر ← «شكل الفوتر وألوانه».",
+              "اختر نوع الخلفية، وزد التعتيم حتى يُقرأ النص بسهولة.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then the footer → «شكل الفوتر وألوانه» (Footer look and colours).",
+              "Choose the background and raise the shade until the text is easy to read.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "خلفية الفوتر",
+              "label_en": "Footer background",
+              "note": {
+                "ar": "فيديو، أو صورة، أو لون.",
+                "en": "A film, a picture or a colour."
+              }
+            },
+            {
+              "label": "كلمة أخرى بدل اسم المتجر (اختياري)",
+              "label_en": "Another word instead of the store name (optional)",
+              "note": {
+                "ar": "الكلمة الكبيرة آخر الصفحة.",
+                "en": "The large word at the end."
+              }
+            }
+          ]
+        },
+        {
+          "id": "footer-links",
+          "title": {
+            "ar": "روابط الفوتر وبطاقات المساعدة",
+            "en": "Footer links and help cards"
+          },
+          "image": "/docs/wanees/footer-links.webp",
+          "image_mobile": "/docs/wanees/footer-links-m.webp",
+          "text": {
+            "ar": "أعمدة روابط، وبطاقات مساعدة، وخانة بريد أو رابط قناتك.",
+            "en": "Columns of links, help cards, and an e-mail field or a link to your channel."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم الفوتر ← «أعمدة الروابط».",
+              "اكتب روابطك، وأهمها التوصيل والاستبدال.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then the footer → «أعمدة الروابط» (Link columns).",
+              "Write your links; the most important are delivery and exchange.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "الأعمدة",
+              "label_en": "Columns",
+              "note": {
+                "ar": "أعمدة الروابط.",
+                "en": "The columns of links."
+              }
+            }
+          ]
+        },
+        {
+          "id": "seo",
+          "title": {
+            "ar": "الظهور في جوجل والمشاركة",
+            "en": "Google and sharing"
+          },
+          "image": "",
+          "text": {
+            "ar": "وصف متجرك في نتائج البحث، والصورة التي تظهر عند مشاركة الرابط.",
+            "en": "Your store’s description in search results, and the picture shown when the link is shared."
+          },
+          "steps": {
+            "ar": [
+              "افتح محرر التخصيص، ثم إعدادات الثيم ← «SEO والمشاركة».",
+              "اكتب جملة واحدة تقول ما تبيعه ولمن.",
+              "احفظ التغييرات."
+            ],
+            "en": [
+              "Open the customiser, then theme settings → «SEO والمشاركة» (SEO & Sharing).",
+              "Write one sentence that says what you sell and to whom.",
+              "Save your changes."
+            ]
+          },
+          "settings": [
+            {
+              "label": "وصف المتجر (SEO)",
+              "label_en": "Store description (SEO)",
+              "note": {
+                "ar": "من 120 إلى 155 حرفًا.",
+                "en": "120 to 155 letters."
+              }
+            },
+            {
+              "label": "صورة المشاركة (Open Graph)",
+              "label_en": "Social share image (Open Graph)",
+              "note": {
+                "ar": "مقاس 1200 × 630.",
+                "en": "1200 × 630."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faq-group",
+      "kind": "faq",
+      "title": {
+        "ar": "أسئلة شائعة",
+        "en": "Common questions"
+      },
+      "sections": [
+        {
+          "id": "q-kinds",
+          "title": {
+            "ar": "هل الثيم للقطط والكلاب فقط؟",
+            "en": "Is the theme for cats and dogs only?"
+          },
+          "image": "",
+          "text": {
+            "ar": "لا. الشخصيات تكتبها أنت وترفع صورها، فيصلح للطيور والأسماك والخيل والصقور والإبل، ولمستلزمات الأطفال أيضًا. وفي التصميمات الجاهزة مثال لكل منها.",
+            "en": "No. You write the characters and upload their pictures, so it suits birds, fish, horses, falcons and camels, and children’s things too. The ready designs have an example of each."
+          }
+        },
+        {
+          "id": "q-photos",
+          "title": {
+            "ar": "هل أستطيع تغيير صور الغرفة والشخصيات؟",
+            "en": "Can I change the pictures of the room and the characters?"
+          },
+          "image": "",
+          "text": {
+            "ar": "نعم. كل قطعة في الغرفة وكل شخصية لها خانة صورة في الإعدادات، وكذلك الجدار. والصورة بخلفية شفافة تبدو أجمل.",
+            "en": "Yes. Every piece in the room and every character has a picture field in the settings, and so does the wall. Pictures with no background look best."
+          }
+        },
+        {
+          "id": "q-data",
+          "title": {
+            "ar": "أين تُحفظ بيانات الأليف؟",
+            "en": "Where are the pet’s details kept?"
+          },
+          "image": "",
+          "text": {
+            "ar": "على جهاز العميل فقط. لا يراها المتجر إلا إذا أرسلها العميل مع طلب حجز على واتساب.",
+            "en": "On the customer’s device only. The store sees them only when the customer sends them with a booking on WhatsApp."
+          }
+        },
+        {
+          "id": "q-food",
+          "title": {
+            "ar": "هل حاسبة الطعام دقيقة؟",
+            "en": "Is the food calculator exact?"
+          },
+          "image": "",
+          "text": {
+            "ar": "هي تقدير عام من الوزن والعمر والحركة والسعرات التي تكتبها أنت. ويظهر تحتها تنبيه بأن المرجع هو الجدول على الكيس أو الطبيب البيطري.",
+            "en": "It is a general estimate from weight, age, activity and the calories you write. A note under it says the table on the bag or the vet has the last word."
+          }
+        },
+        {
+          "id": "q-nobook",
+          "title": {
+            "ar": "لا أقدم خدمات، فهل أوقف الحجز؟",
+            "en": "I offer no services. Can I turn booking off?"
+          },
+          "image": "",
+          "text": {
+            "ar": "نعم. اترك قائمة الخدمات فارغة، أو أوقف الدفتر كله من إعداداته.",
+            "en": "Yes. Leave the list of services empty, or turn the whole notebook off in its settings."
+          }
+        },
+        {
+          "id": "q-lang",
+          "title": {
+            "ar": "هل يعمل الثيم بالإنجليزية؟",
+            "en": "Does it work in English?"
+          },
+          "image": "",
+          "text": {
+            "ar": "نعم، كل إعداد له خانة عربية وخانة إنجليزية، ويتبدل الاتجاه وحده.",
+            "en": "Yes. Every setting has an Arabic and an English field, and the direction changes by itself."
+          }
+        },
+        {
+          "id": "q-update",
+          "title": {
+            "ar": "هل تضيع إعداداتي عند تحديث الثيم؟",
+            "en": "Do I lose my settings when the theme is updated?"
+          },
+          "image": "",
+          "text": {
+            "ar": "لا، تبقى إعداداتك ومنتجاتك كما هي، وتصلك الأقسام الجديدة جاهزة للإضافة.",
+            "en": "No. Your settings and products stay as they are, and new sections arrive ready to add."
+          }
+        },
+        {
+          "id": "q-help",
+          "title": {
+            "ar": "لم أصل إلى الشكل الذي أريده، من يساعدني؟",
+            "en": "I cannot get the look I want. Who can help?"
+          },
+          "image": "",
+          "text": {
+            "ar": "راسلنا على support@gt-themes.com أو على واتساب من هذا الموقع، وأرسل رابط متجرك.",
+            "en": "Write to support@gt-themes.com or on WhatsApp from this site, with your store’s link."
+          }
+        }
+      ]
+    }
+  ]
+}
